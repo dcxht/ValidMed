@@ -128,7 +128,12 @@ function loadState(bank) {
 
 function saveState(bank, state) {
   try {
-    localStorage.setItem(storageKey(bank), JSON.stringify(state));
+    // Store ids only (content is re-attached by id on load via hydrateQ) so the
+    // synced namespace stays far under the sync size limit.
+    const slim = { ...state };
+    if (Array.isArray(state.queue)) slim.queue = state.queue.map((q) => ({ id: q.id }));
+    if (Array.isArray(state.missed)) slim.missed = state.missed.map((q) => ({ id: q.id }));
+    localStorage.setItem(storageKey(bank), JSON.stringify(slim));
   } catch {}
 }
 

@@ -5,7 +5,7 @@ const URL = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
 const TOKEN = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
 
 const NAME_RE = /^[a-z]{1,20}$/;
-const MAX_BYTES = 900000;
+const MAX_BYTES = 3500000;
 
 // chethub shelf-log merge: one atomic EVAL (no read/write race). Rules per day,
 // per field: incoming wins; null is a persistent clear-tombstone (old-client
