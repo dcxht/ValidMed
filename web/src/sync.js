@@ -32,8 +32,13 @@ export async function bootstrapSync() {
     if (state && typeof state === "object") {
       // Cloud is the mirror: local keys missing from cloud are dropped, so a
       // server-side reset (empty object) clears the device on next open.
+      // Exception: when the cloud copy is non-empty, a local key it lacks is
+      // unsynced progress (e.g. an earlier push was rejected), so keep it and
+      // push it up instead of deleting it. Only an empty cloud object (the
+      // reset-progress signal) clears the device.
       const drop = [];
-      for (let i = 0; i < localStorage.length; i++) {
+      const cloudEmpty = Object.keys(state).length === 0;
+      for (let i = 0; cloudEmpty && i < localStorage.length; i++) {
         const k = localStorage.key(i);
         if (k && k.startsWith(PREFIX)) {
           const base = k.slice(PREFIX.length);
@@ -46,6 +51,7 @@ export async function bootstrapSync() {
           localStorage.setItem(PREFIX + base, val);
         }
       }
+      if (!cloudEmpty) schedulePush(); // upload any local-only keys kept above
     }
   } catch {}
 }
