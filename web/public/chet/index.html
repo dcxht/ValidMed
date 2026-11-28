@@ -446,12 +446,22 @@ var PASSCODE = 'm';            // <- change the passcode here
    (per-day index map), lift undo (del tombstone), weekly floors (derived from
    the lift log, never stored). */
 var SYNC_URL='/api/sync?name=chethub';
-function gatherSync(){
+function gatherSync(fullLog){
   var state={}, i, k;
   try{
     var v;
     ['chet_shelf_log','chet_shelf_cfg','chet_lift_log','chet_lift_custom','chet_workout_plan','chet_week_plan','chet_session_ratings','chet_run_log','chet_fm_reqs'].forEach(function(k){ v=localStorage.getItem(k); if(v!=null) state[k]=v; });
     for (i=0;i<localStorage.length;i++){ k=localStorage.key(i); if(k&&k.indexOf('chet_todo_')===0) state[k]=localStorage.getItem(k); }
+    // Shelf log: send ONLY the days edited on this device and not yet acknowledged
+    // (the server merges per day, incoming wins). Sending the whole local log let a
+    // stale device overwrite fresher cloud days. When nothing is pending the field is
+    // omitted and the server carries the cloud copy forward. fullLog is used only to
+    // seed an empty cloud.
+    if (!fullLog && state.chet_shelf_log!=null){
+      var dd=getDirty(), full=JSON.parse(state.chet_shelf_log||'{}'), part={}, any=false;
+      for (var dk in dd) if (full[dk]!==undefined){ part[dk]=full[dk]; any=true; }
+      if (any) state.chet_shelf_log=JSON.stringify(part); else delete state.chet_shelf_log;
+    }
   }catch(e){}
   return state;
 }
@@ -465,7 +475,7 @@ function syncPull(){
     if (bootOffline){ bootOffline=false; syncNote(''); }
     return r.json().then(function(j){
       var state=j&&j.state;
-      if(!state||typeof state!=='object'){ syncPushNow(); return true; } // first device: seed cloud
+      if(!state||typeof state!=='object'){ syncPushNow(true); return true; } // first device: seed cloud
       try{
         var ll=JSON.parse(localStorage.getItem('chet_shelf_log')||'{}');
         var cl=state.chet_shelf_log?JSON.parse(state.chet_shelf_log):{};
@@ -528,10 +538,10 @@ function syncOkNote(){
   syncNote('Synced '+(h%12||12)+':'+(m<10?'0':'')+m+' '+(h>=12?'PM':'AM'),'ok');
   setTimeout(function(){ if(syncNoteSeq===seq) syncNote(''); },4000);
 }
-function syncPushNow(){
+function syncPushNow(fullLog){
   try{
     var rev=syncRev;
-    fetch(SYNC_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({state:gatherSync()})})
+    fetch(SYNC_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({state:gatherSync(fullLog===true)})})
       .then(function(r){ if(!r.ok) throw new Error('sync '+r.status);
         if(rev===syncRev){ syncFailN=0; clearDirty(); syncOkNote(); } // only clear edits this ack actually covers
       })
