@@ -359,7 +359,7 @@ html.structured #exam .choices { display: none; }
 .qitem { max-width: 1000px; margin: 0 auto; padding: 18px 24px 28px;
   font-size: calc(12pt * var(--zf, 1)); line-height: 1.45;
   background: var(--vm-card); color: var(--vm-ink); }
-.qstem p { margin: 0 0 .7em; }
+.qstem p { margin: 0 0 .45em; }
 .qfig { display: block; max-width: 100%; margin: .6em 0; }
 .qopts { margin-top: .8em; }
 .qopt { display: flex; align-items: flex-start; gap: .55em; width: 100%;
@@ -393,3 +393,19 @@ html.structured #exam .choices { display: none; }
 .rev-exp-h { max-width: 1000px; margin: 14px auto 4px; padding: 0 10px; font-size: 14px; }
 .rev-exp-text { max-width: 1000px; margin: 0 auto; padding: 0 10px; }
 .rev-exp-text p { margin: 0 0 8px; font-size: 13px; line-height: 1.5; }
+
+/* Structured-mode layout fixes (parallel build) */
+/* Footer pinned to the viewport bottom regardless of content height. */
+#examColumn { display: flex; flex-direction: column; min-height: 100vh; }
+#examColumn #qview { flex: 1 0 auto; }
+/* Toolbar glyphs inherit the bar's color (Mark/Notes were default-black). */
+#InfoPanelFrameID .cpButtonIcon svg, #ControlPanelFrameID .cpButtonIcon svg { fill: currentColor; }
+/* Settings gear+caret: drop the stray separator bar. */
+#Tools .cpButtonIcon span[aria-hidden="true"] { display: none; }
+/* Dark theme: selection affordance needs a lighter blue to stay visible. */
+html.white-on-black .qradio { border-color: #5ea9dd; }
+html.white-on-black .qopt.sel .qradio::after { background: #5ea9dd; }
+html.white-on-black #review .qopt.rev-correct .qradio { border-color: #6fcf82; }
+html.white-on-black #review .qopt.rev-correct .qradio::after { background: #6fcf82; }
+html.white-on-black #review .qopt.rev-wrong .qradio { border-color: #e57373; }
+html.white-on-black #review .qopt.rev-wrong .qradio::after { background: #e57373; }

@@ -115,7 +115,7 @@
   {
    "id": "fm3-q04",
    "number": 4,
-   "stem": "A previously healthy 32-year-old woman comes to the physician because of mild headaches and weakness for 3 months. Her pulse is 80/min, and blood pressure is 150/105 mm Hg. Examination shows no other abnormalities. Serum studies show: Na+ 143 mEq/L Cl- 98 mEq/L K+ 2.4 mEq/L HCO3- 33 mEq/L Urea nitrogen 18 mg/dL Creatinine 0.8 mg/dL Which of the following is the most likely diagnosis?",
+   "stem": "A previously healthy 32-year-old woman comes to the physician because of mild headaches and weakness for 3 months. Her pulse is 80/min, and blood pressure is 150/105 mm Hg. Examination shows no other abnormalities. Serum studies show:\nNa+ 143 mEq/L\nCl- 98 mEq/L\nK+ 2.4 mEq/L\nHCO3- 33 mEq/L\nUrea nitrogen 18 mg/dL\nCreatinine 0.8 mg/dL\n\nWhich of the following is the most likely diagnosis?",
    "choices": [
     {
      "letter": "A",
@@ -403,7 +403,7 @@
   {
    "id": "fm3-q12",
    "number": 12,
-   "stem": "A 26-year-old man comes to the office for a health maintenance examination. He describes drinking at least six beers nightly during the past 2 years. He has no history of serious illness and takes no medications. Vital signs are within normal limits and physical examination discloses no abnormalities. He is concerned about his health and is thinking about quitting drinking alcohol, but he is not sure if he is ready. Serum laboratory studies show: Alkaline phosphatase 65 U/L AST 80 U/L ALT 75 U/L Which of the following strategies is most likely to motivate this patient to change his behavior?",
+   "stem": "A 26-year-old man comes to the office for a health maintenance examination. He describes drinking at least six beers nightly during the past 2 years. He has no history of serious illness and takes no medications. Vital signs are within normal limits and physical examination discloses no abnormalities. He is concerned about his health and is thinking about quitting drinking alcohol, but he is not sure if he is ready. Serum laboratory studies show:\nAlkaline phosphatase 65 U/L\nAST 80 U/L\nALT 75 U/L\n\nWhich of the following strategies is most likely to motivate this patient to change his behavior?",
    "choices": [
     {
      "letter": "A",
@@ -1442,7 +1442,7 @@
   {
    "id": "fm3-q41",
    "number": 41,
-   "stem": "A 75-year-old man comes to the physician with his wife because of a 1-day history of severe lower abdominal pain, nausea, vomiting, and an inability to urinate. Six months ago, the patient's wife began to notice that he was taking longer than usual to urinate and leaving drops of urine on the toilet bowl rim and floor. During the past 5 days, he has made frequent trips to the bathroom and often has needed to return shortly after voiding. He has type 2 diabetes mellitus, hypertension, and stage 2 chronic kidney disease. His medications are glipizide, glargine insulin, and amlodipine. Examination shows suprapubic tenderness. Laboratory studies show: Serum Na+ 140 mEq/L K+ 4.1 mEq/L Cl- 101 mEq/L HCO3- 25 mEq/L Urea nitrogen 23 mg/dL Creatinine 3.4 mg/dL Urine pH 6.3 Specific gravity 1.015 Blood 1+ Glucose negative Bilirubin negative Protein 30 mg/dL Ketones negative Nitrites 1+ Leukocyte esterase 1+ Urobilinogen 0.2 mg/dL (N<2) Which of the following is the most likely underlying cause of this patient's current symptoms?",
+   "stem": "A 75-year-old man comes to the physician with his wife because of a 1-day history of severe lower abdominal pain, nausea, vomiting, and an inability to urinate. Six months ago, the patient's wife began to notice that he was taking longer than usual to urinate and leaving drops of urine on the toilet bowl rim and floor. During the past 5 days, he has made frequent trips to the bathroom and often has needed to return shortly after voiding. He has type 2 diabetes mellitus, hypertension, and stage 2 chronic kidney disease. His medications are glipizide, glargine insulin, and amlodipine. Examination shows suprapubic tenderness. Laboratory studies show:\nSerum\nNa+ 140 mEq/L\nK+ 4.1 mEq/L\nCl- 101 mEq/L\nHCO3- 25 mEq/L\nUrea nitrogen 23 mg/dL\nCreatinine 3.4 mg/dL\nUrine\npH 6.3\nSpecific gravity 1.015\nBlood 1+\nGlucose negative\nBilirubin negative\nProtein 30 mg/dL\nKetones negative\nNitrites 1+\nLeukocyte esterase 1+\nUrobilinogen 0.2 mg/dL (N<2)\n\nWhich of the following is the most likely underlying cause of this patient's current symptoms?",
    "choices": [
     {
      "letter": "A",
@@ -1613,7 +1613,7 @@
   {
    "id": "fm3-q46",
    "number": 46,
-   "stem": "A 67-year-old woman comes to the physician because of a 2-month history of fatigue and increased urine output. She has hypertension treated with enalapril. Her blood pressure is 143/88 mm Hg. Examination shows no other abnormalities. Laboratory studies show: Serum Ca2+ 11.9 mg/dL Phosphorus 2.1 mg/dL Albumin 4.8 g/dL Urine specific gravity 1.005 Which of the following is the most appropriate next step in diagnosis?",
+   "stem": "A 67-year-old woman comes to the physician because of a 2-month history of fatigue and increased urine output. She has hypertension treated with enalapril. Her blood pressure is 143/88 mm Hg. Examination shows no other abnormalities. Laboratory studies show:\nSerum\nCa2+ 11.9 mg/dL\nPhosphorus 2.1 mg/dL\nAlbumin 4.8 g/dL\nUrine specific gravity 1.005\n\nWhich of the following is the most appropriate next step in diagnosis?",
    "choices": [
     {
      "letter": "A",
@@ -1688,7 +1688,7 @@
   {
    "id": "fm3-q48",
    "number": 48,
-   "stem": "A 25-year-old man comes to the physician for evaluation 2 days after his sexual partner was diagnosed with acute hepatitis B. Examination shows no abnormalities. Three days later, laboratory studies show: Hepatitis B surface antigen negative Antibody to hepatitis B surface antigen negative Antibody to hepatitis B core antigen negative In addition to condom use counseling, which of the following is the most appropriate recommendation to prevent hepatitis B in this patient?",
+   "stem": "A 25-year-old man comes to the physician for evaluation 2 days after his sexual partner was diagnosed with acute hepatitis B. Examination shows no abnormalities. Three days later, laboratory studies show:\nHepatitis B surface antigen negative\nAntibody to hepatitis B surface antigen negative\nAntibody to hepatitis B core antigen negative\n\nIn addition to condom use counseling, which of the following is the most appropriate recommendation to prevent hepatitis B in this patient?",
    "choices": [
     {
      "letter": "A",
