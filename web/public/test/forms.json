@@ -171,6 +171,13 @@
                               "structured": "data/ob8"
                         },
                         {
+                              "n": 9,
+                              "dir": "ob-9",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/ob9"
+                        },
+                        {
                               "n": 10,
                               "dir": "ob-10",
                               "items": 50,
