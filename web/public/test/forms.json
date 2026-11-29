@@ -127,6 +127,13 @@
           "items": 50,
           "loaded": true,
           "structured": "data/ob2"
+        },
+        {
+          "n": 3,
+          "dir": "ob-3",
+          "items": 50,
+          "loaded": true,
+          "structured": "data/ob3"
         }
       ]
     },
