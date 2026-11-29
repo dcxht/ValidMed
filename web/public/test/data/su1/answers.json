@@ -1,0 +1,455 @@
+{
+ "form": "SU1",
+ "answers": [
+  {
+   "number": 1,
+   "correct": "A",
+   "correct_discussion": "Acutely inflamed appendix is a medical emergency and therefore doesn't require consent.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 2,
+   "correct": "A",
+   "correct_discussion": "Hyperaldosteronism \u2192 hypokalemia\nAldosterone escape \u2192 normal Na levels",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 3,
+   "correct": "C",
+   "correct_discussion": "Kehr sign: referred pain in shoulder due to irritants (eg, blood) in the peritoneal cavity\nKehr sign in the left shoulder is a classic sxs of a ruptured spleen",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 4,
+   "correct": "B",
+   "correct_discussion": "Circulatory overload \u2192 \u2191 diastolic pressure in LV \u2192 pulmonary edema",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 5,
+   "correct": "D",
+   "correct_discussion": "SCC \u2192 PTHrP \u2192 hypercalcemia",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 6,
+   "correct": "D",
+   "correct_discussion": "Percutaneous core biopsy, localization with needle and surgically sampling, is preferred for evaluation of microcalcifications\nFine-needle aspiration is inadequate as it may miss the cancer cells",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 7,
+   "correct": "B",
+   "correct_discussion": "SOB, JVD, hypotension, hepatomegaly, ST elevation in anterior leads",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 8,
+   "correct": "E",
+   "correct_discussion": "Young age, painless progressive enlargement over 8 months = cancer\nHydrocele and Spermatocele both transilluminate\nEpididymitis is painful",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 9,
+   "correct": "C",
+   "correct_discussion": "Patient is unstable",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 10,
+   "correct": "C",
+   "correct_discussion": "Colitis in HIV + nuclear inclusion bodies = CMV\nPresents with hematochezia, abdominal pain, weight loss, low-grade fever",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 11,
+   "correct": "E",
+   "correct_discussion": "Ranson's criteria \u2192 pancreatitis\nRx: fluids, analgesics, NPO",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 12,
+   "correct": "G",
+   "correct_discussion": "Sphenopalatine artery is the MCC of posterior nosebleeds\n90% of nosebleeds are anteriorly located at Kiesselbach's plexus",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 13,
+   "correct": "D",
+   "correct_discussion": "Parkland formula: 4 x weight in kg x % body surface area that is burnt\n4 \u00d7 75 \u00d7 50 = 15000 ml = 15L",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 14,
+   "correct": "B",
+   "correct_discussion": "Old male with mass in lower quadrant indicated BPH",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 15,
+   "correct": "C",
+   "correct_discussion": "Associated with long bone fractures and liposuction\nTriad: Neurologic dysfunction, petechial rash (usually in axilla), respiratory distress (hypoxemia)\nTherapy is supportive",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 16,
+   "correct": "D",
+   "correct_discussion": "Gram negative rod",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 17,
+   "correct": "E",
+   "correct_discussion": "Abscesses must be drained",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 18,
+   "correct": "E",
+   "correct_discussion": "Compartment syndrome\nParesthesia and pain on passive stretch are early sxs",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 19,
+   "correct": "D",
+   "correct_discussion": "Neuropathic (Charcot) arthropathy",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 20,
+   "correct": "A",
+   "correct_discussion": "Mild tenderness over the chest and a 'somewhat' widened mediastinum warrant an aortic arteriography\nIf the patient had presented with \"tearing chest pain radiating to the back\" and a widened mediastinum following a MVC, then an immediate thoracotomy would be indicated",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 21,
+   "correct": "E",
+   "correct_discussion": "Rupture/perforation is a complication of esophagoscopy\nWater-soluble (gastrograffin) contrast study can diagnose rupture",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 22,
+   "correct": "E",
+   "correct_discussion": "[Source note: \"1 urea nitrogen\" preserves the summary's printed numeral where an upward arrow appears elsewhere in the file, and \"Decompression (DDAVP)\" is printed as in the source - it appears to be the summary's own error for desmopressin (DDAVP).]\n\n1 urea nitrogen must be corrected pre-operatively because 1 urea \u2192 platelet dysfunction \u2192 hemorrhage during surgery\nDecompression (DDAVP) \u2192 \u2191 release of factor VIII/vWf multimers, which can correct the coagulopathy in uremic patients",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 23,
+   "correct": "B",
+   "correct_discussion": "Heparin is best choice for pre-surgical VTE prophylaxis because it has a short half-life (~45 mins) and is easily reversed with protamine sulfate",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - hedged summary key, confirmed against current guidance",
+   "key_note": "The user-supplied answer summary (1A.pdf, self-titled \"CMS Surgery Form 1\", author unknown) prints \"B) Low-dose heparin prophylaxis (not sure)\" - the author hedged. The printed key was checked against current guidance (source consulted Nov 29, 2026: https://www.ncbi.nlm.nih.gov/books/NBK534865/): StatPearls DVT Prophylaxis recommends pharmacologic VTE prophylaxis (low-dose unfractionated heparin or LMWH) for major abdominal or pelvic cancer surgery, extended to 4 weeks - this patient, with a chronic occluded iliac/femoral DVT facing an abdominoperineal resection for rectal cancer, is high-risk, and low-dose heparin prophylaxis immediately prior to the procedure is correct. The printed key B stands; not an official NBME key."
+  },
+  {
+   "number": 24,
+   "correct": "A",
+   "correct_discussion": "The middle meningeal artery runs underneath the pterion, the weak region of the skull where the frontal, parietal, temporal, and sphenoid bones join together\nTraumatic blows to this area classically cause an epidural hematoma",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 25,
+   "correct": "B",
+   "correct_discussion": "Protrudes through femoral canal lateral to the pubic tubercle and medial to the femoral vessels",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 26,
+   "correct": "G",
+   "correct_discussion": "Sliding hiatal hernias account for >90% of hiatal hernias\nAssociated with GERD and reflux esophagitis \u2192 \u2191 risk of Barrett's esophagus",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 27,
+   "correct": "C",
+   "correct_discussion": "Acute rejection has an onset of weeks to months\nCD4 against MHC class II antigen",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 28,
+   "correct": "E",
+   "correct_discussion": "Renin increases on the affected side due to \u2193 blood supply \u2192 \u2191 aldosterone\nBlood supply to unaffected side is normal, so no need to release renin",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 29,
+   "correct": "E",
+   "correct_discussion": "[Researched correction - this item is scored E (VIP-secreting tumor), not the hedged B (glucagonoma) printed in the source summary; the basis is the key note above. The summary's own printed notes are preserved below as printed: they argue for its hedged B and are source content, not the basis of the scored answer.]\n\nGlucagonomas: diarrhea, dermatitis, declining weight which are some of the (D)s of glucagonoma.\nInsulinoma presents with recurrent fasting hypoglycemia\nVIPoma is associated with MEN 1 syndrome and presents with WDHA syndrome (Watery Diarrhea, Hypokalemia, Achlorhydria)",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - hedged summary key superseded by researched evidence",
+   "key_note": "The user-supplied answer summary (1A.pdf, self-titled \"CMS Surgery Form 1\", author unknown) prints \"B) Glucagonoma (not sure)\" - the author hedged. Researched evidence supports E (vasoactive intestinal peptide-secreting tumor) on this item's own findings, and the item is scored E. The examination shows a malar FLUSH: transient facial flushing is a vasodilator effect of VIP, and chronic watery diarrhea with facial flushing/redness and weight loss is the documented presentation of pediatric VIP-secreting tumors, including pancreatic VIPoma with onset as early as 7 months of age (source consulted Nov 29, 2026: https://pmc.ncbi.nlm.nih.gov/articles/PMC8383534/). Glucagonoma instead produces the triad of diabetes mellitus, necrolytic migratory erythema and weight loss (source consulted Nov 29, 2026: https://www.ncbi.nlm.nih.gov/books/NBK532872/); this stem reports no glucose abnormality, and necrolytic migratory erythema is a spreading erythematous eruption with superficial epidermal necrosis, not a malar flush. Reported pediatric glucagonomas cluster in adolescence (mean age about 14 in a 2025 systematic review; https://doi.org/10.3390/diagnostics15172176), which is consistent but secondary to the symptom pattern. Scored with the conflict visible per the user's instruction to find the answer rather than leave the item unscored; not an official key."
+  },
+  {
+   "number": 30,
+   "correct": "H",
+   "correct_discussion": "[Source note: \"Normal PO2 is between 80-10\" is printed as in the summary; the range appears truncated in the source (likely 80-100).]\n\nNormal PO2 is between 80-10\nFiO2 and PEEP determine PO2;\nTidal volume and RR determine PCO2",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 31,
+   "correct": "D",
+   "correct_discussion": "Prophylactic colectomy is the best long-term management in FAP because 100% of cases will eventually progress to CRC\nFAP patients should be screened with a colonoscopy every year starting at age 10-12",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 32,
+   "correct": "B",
+   "correct_discussion": "Crepitus - gas-forming = clostridium",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 33,
+   "correct": "E",
+   "correct_discussion": "Presence of peritoneal signs in a patient with acute abdomen = indication for ex-lap\nPresence of involuntary guarding and rigidity is a contraindication for colonoscopy or sigmoidoscopy",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 34,
+   "correct": "I",
+   "correct_discussion": "Breast cancer metastasis to spinal cord\nDecreased sensation below T4 indicates a thoracic location",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 35,
+   "correct": "D",
+   "correct_discussion": "Antibody-heparin-PF4 complex activates platelets \u2192 thrombosis and thrombocytopenia",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 36,
+   "correct": "E",
+   "correct_discussion": "Hematuria, gross or microscopic, occurs in the majority of patients with symptomatic nephrolithiasis",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 37,
+   "correct": "C",
+   "correct_discussion": "Obstruction of mitral valve in diastole \u2192 diastolic murmur\nChanging of positions \u2192 movement of tumor \u2192 disappearance of murmur\nCardiac myxoma produce IL-6 \u2192 fever and weight loss",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 38,
+   "correct": "E",
+   "correct_discussion": "This patients has comorbidities due to morbid obesity (she is most likely bed-ridden \u2192 poor personal hygiene)\nBMI > 35 with a major comorbidity (eg, HTN, DM, etc.) qualifies for bariatric surgery; BMI > 40 qualifies without the presence of comorbidities",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 39,
+   "correct": "F",
+   "correct_discussion": "Nulligravid \u2192 uninterrupted menstrual cycles (follicular rupture and tissue damage) \u2192 \u2191 risk of ovarian cancer\nAdvanced ovarian cancer \u2192 peritoneal seeding and inflammation \u2192 ascites\nMeigs syndrome: triad of ovarian fibroma, ascites, and pleural effusion",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 40,
+   "correct": "C",
+   "correct_discussion": "Lymphatic obstruction (eg, neoplasm) \u2192 chylous ascites",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 41,
+   "correct": "D",
+   "correct_discussion": "Immune thrombocytopenia (ITP) causes destruction of platelets in the spleen due to anti- GpIIb/IIIa antibodies\nLabs: \u2191 megakaryocytes, \u2193 platelets\nTreatment: steroids, IVIG, rituximab, splenectomy for refractory cases",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 42,
+   "correct": "A",
+   "correct_discussion": "Location of injury and gross hematuria suggest kidney injury\nContrast is really excreted and is used to visualize the collecting system",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 43,
+   "correct": "D",
+   "correct_discussion": "Hypocalcemia after parathyroidectomy is transient, but IV calcium should be given to protect the heart",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 44,
+   "correct": "D",
+   "correct_discussion": "Classically presents in teens/pre-teens that are obese or above 90th percentile in weight",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 45,
+   "correct": "B",
+   "correct_discussion": "Bilateral carotid bruits indicate stenosis in the carotids \u2192 compromised blood flow \u2192 cerebral ischemia \u2192 TIA\nCarotid U/S should be performed to determine the level of stenosis and the corresponding treatment",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 46,
+   "correct": "A",
+   "correct_discussion": "Legg-Calv\u00e9-Perthes disease\nCommon in males between 5-8 years old",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 47,
+   "correct": "E",
+   "correct_discussion": "Past hx of cancer, respiratory distress, cyanotic, cachectic, decreased breath sounds, dullness to percussion\nPleural friction rub could be due to post-radiation fibrosis of the lungs",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 48,
+   "correct": "D",
+   "correct_discussion": "Charcot's triad: jaundice, fever, RUQ pain\nReynolds pentad: Charcot's triad, altered mental status, hypotension\n\u2191 alkaline phosphatase and \u2191 conjugated bilirubin",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 49,
+   "correct": "A",
+   "correct_discussion": "ABI is the preferred initial step in diagnosis of peripheral arterial disease (PAD)\nArterial U/S of the lower extremities is less sensitive and specific than ABI for the diagnosis",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 50,
+   "correct": "G",
+   "correct_discussion": "Subungual hematoma, unlike melanoma, will gradually clear as the nail heals\nSubungual hematoma will form a transverse groove across the surface as the nail heals",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (1A.pdf, self-titled \"CMS Surgery Form 1 - Answers & Explanations\"; author unknown). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  }
+ ]
+}

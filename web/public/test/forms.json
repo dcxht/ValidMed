@@ -95,7 +95,15 @@
             {
                   "id": "surgery",
                   "name": "Surgery",
-                  "forms": []
+                  "forms": [
+                        {
+                              "n": 1,
+                              "dir": "su-1",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/su1"
+                        }
+                  ]
             },
             {
                   "id": "pediatrics",

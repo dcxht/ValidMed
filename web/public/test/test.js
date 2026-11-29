@@ -137,9 +137,10 @@ function renderStructured(n, container, opts) {
   wrap.className = 'qitem';
   const fig = it.figure;
   const figAbove = fig && /above/i.test(fig.caption || '');
+  const figRight = fig && /right of/i.test(fig.caption || '');
   const addFig = () => {
     const img = document.createElement('img');
-    img.className = 'qfig';
+    img.className = 'qfig' + (figRight ? ' qfig-right' : '');
     img.src = CFG.structured + '/' + fig.file;
     img.alt = fig.caption || ('Figure for item ' + n);
     wrap.appendChild(img);
@@ -188,8 +189,9 @@ function renderStructured(n, container, opts) {
       stem.appendChild(p);
     }
   }
+  if (figRight) addFig();
   wrap.appendChild(stem);
-  if (fig && !figAbove) addFig();
+  if (fig && !figAbove && !figRight) addFig();
   if (it.choice_columns) {
     const c = document.createElement('div');
     c.className = 'qcols';

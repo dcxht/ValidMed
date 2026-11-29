@@ -374,6 +374,8 @@ html.structured #exam .choices { display: none; }
   background: var(--vm-card); color: var(--vm-ink); }
 .qstem p { margin: 0 0 .45em; }
 .qfig { display: block; max-width: 100%; margin: .6em 0; }
+.qfig.qfig-right { float: right; max-width: 42%; margin: 0 0 .8em 16px; }
+.optionOutline { clear: both; }
 /* Structured options use the captured client markup (its-item-table ITSMCOptionTable,
    native ITSMCOptionMarker radios) styled by the captured pool_styles.css /
    itd-inline-styles-all.css. Only adapters live here. */
