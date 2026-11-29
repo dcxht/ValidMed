@@ -234,7 +234,16 @@ pdfjsLib.GlobalWorkerOptions.workerSrc = './vendor/pdf.worker.min.mjs';
 
 const CFG = window.FORM_CONFIG;
 const N = CFG.items;
-const TOTAL_SEC = 5 * 3600; // 5-hour block, matching the source form's window
+// Pacing grounded in NBME self-assessment rules: standard-paced 1h15m per
+// 50-item block; self-paced is 4x standard (5h).
+// https://www.nbme.org/common-questions/examinees-self-assessments/
+const MODES = { timed: 75 * 60, paced: 5 * 3600 };
+// Source pages are app screenshots with their own frozen chrome: navy title
+// bar with a static clock on top, fake nav buttons + watermark on the bottom.
+// Pixel-audited across all 151 pages: top bar = rows 0-49, bottom chrome
+// starts at row 701 of 752; all question/figure/choice pixels sit inside
+// rows 50-700. Crop to that band so only live controls remain.
+const CROP_TOP = 50 / 752, CROP_BOT = 701 / 752;
 const $ = id => document.getElementById(id);
 
 // ---------- storage ----------
@@ -263,7 +272,7 @@ async function idbGet(k) {
 }
 const SKEY = 'vm-test-session-v1';
 function blankSession() {
-  return { status: 'idle', current: 1, answers: {}, marked: [], hl: {},
+  return { status: 'idle', mode: 'timed', current: 1, answers: {}, marked: [], hl: {},
     elapsed: 0, perItem: {}, score: null, submittedAt: null };
 }
 function loadSession() {
@@ -299,11 +308,16 @@ async function renderPages(doc, pageNums, container) {
     const base = page.getViewport({ scale: 1 });
     const scale = (width / base.width) * (window.devicePixelRatio || 1) * 1.5;
     const vp = page.getViewport({ scale });
+    const off = document.createElement('canvas');
+    off.width = vp.width; off.height = vp.height;
+    await page.render({ canvasContext: off.getContext('2d'), viewport: vp }).promise;
+    const sy = Math.round(off.height * CROP_TOP);
+    const sh = Math.round(off.height * CROP_BOT) - sy;
     const c = document.createElement('canvas');
-    c.width = vp.width; c.height = vp.height;
+    c.width = off.width; c.height = sh;
     c.style.width = '100%';
+    c.getContext('2d').drawImage(off, 0, sy, off.width, sh, 0, 0, off.width, sh);
     container.appendChild(c);
-    await page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
   }
 }
 
@@ -324,18 +338,22 @@ function homeView() {
     actions = `<button class="btn small" id="hReview">Review</button>
       <button class="btn small secondary" id="hRetake">Retake (clears answers)</button>`;
   } else if (S.status === 'active' || S.status === 'paused') {
-    status = `In progress - on item ${S.current} of ${N}, ${fmtClock(remaining())} left`;
+    const modeTxt = S.mode === 'paced' ? 'self-paced' : 'timed';
+    status = `In progress (${modeTxt}) - on item ${S.current} of ${N}, ${fmtClock(remaining())} left`;
     actions = `<button class="btn small" id="hResume">Resume</button>`;
   } else {
     status = 'Not started';
-    actions = `<button class="btn small" id="hStart">Start</button>`;
+    actions = `<button class="btn small" id="hStart">Start - timed (1:15:00)</button>
+      <button class="btn small secondary" id="hStartPaced">Start - self-paced (5:00:00)</button>`;
   }
   fc.innerHTML = `<h2>${CFG.name}</h2>
     <p><span class="pill">${N} items</span> <span class="pill">${aDoc ? 'answers loaded' : 'no answers PDF'}</span></p>
     <p class="muted">${status}</p><div class="row">${actions}</div>
+    <p class="fineprint">Timed matches NBME standard-paced (1 hr 15 min per 50-item block). Self-paced is 4x, like NBME's self-paced option.</p>
     <p class="fineprint"><a href="#" id="hClear" style="color:var(--muted)">Clear stored form and session from this device</a></p>`;
   const bind = (id, fn) => { const el = $(id); if (el) el.onclick = fn; };
-  bind('hStart', () => startExam(false));
+  bind('hStart', () => startExam(false, 'timed'));
+  bind('hStartPaced', () => startExam(false, 'paced'));
   bind('hResume', () => startExam(true));
   bind('hReview', () => { doneView(); });
   bind('hRetake', () => {
@@ -355,7 +373,7 @@ function homeView() {
 // ---------- exam ----------
 let ticking = null, itemEnterAt = 0, hlMode = false;
 
-function remaining() { return Math.max(0, TOTAL_SEC - S.elapsed); }
+function remaining() { return Math.max(0, (MODES[S.mode] || MODES.timed) - S.elapsed); }
 function fmtClock(sec) {
   const h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60;
   return `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
@@ -374,8 +392,8 @@ function tick() {
   }
 }
 
-async function startExam(resume) {
-  if (!resume || S.status === 'idle') { S.status = 'active'; S.current = 1; }
+async function startExam(resume, mode) {
+  if (!resume || S.status === 'idle') { S.status = 'active'; S.current = 1; if (mode) S.mode = mode; }
   if (S.status === 'paused') S.status = 'active';
   save();
   show('exam');
