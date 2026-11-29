@@ -5,6 +5,13 @@
       "name": "Family Medicine",
       "forms": [
         {
+          "n": 2,
+          "dir": "fm-2",
+          "items": 50,
+          "loaded": true,
+          "structured": "data/fm2"
+        },
+        {
           "n": 3,
           "dir": "fm-shelf-3",
           "items": 50,
