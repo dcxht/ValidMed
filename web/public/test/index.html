@@ -114,7 +114,7 @@
 <div id="home" class="wrap">
   <div class="card">
     <h2>NBME practice exams</h2>
-    <p class="muted">Load a practice form once. The PDFs stay in this browser on this device; they are never uploaded anywhere.</p>
+    <p class="muted">Family Medicine Shelf - Form 3 loads straight from this site onto your device. Your answers and progress never leave this device.</p>
     <div id="formCard"></div>
   </div>
   <div class="card">
@@ -326,6 +326,43 @@ async function renderPages(doc, pageNums, container) {
   }
 }
 
+// ---------- hosted form preload ----------
+const FORM_MB = 69.7;
+async function fetchForm() {
+  const btn = $('hFetch'); btn.disabled = true;
+  $('fetchProg').classList.remove('hidden');
+  const msg = $('fetchMsg'), bar = $('fetchBar');
+  try {
+    const files = [['qpdf', 'forms/fm-shelf-3/questions.pdf'], ['apdf', 'forms/fm-shelf-3/answers.pdf']];
+    let got = 0;
+    const blobs = [];
+    for (const [key, url] of files) {
+      const r = await fetch(url);
+      if (!r.ok || !r.body) throw new Error('fetch failed: ' + url);
+      const reader = r.body.getReader();
+      const chunks = [];
+      for (;;) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        chunks.push(value); got += value.length;
+        bar.value = Math.min(99, Math.round(100 * got / (FORM_MB * 1e6)));
+        msg.textContent = `Downloading... ${(got / 1e6).toFixed(0)} MB of ~70 MB`;
+      }
+      blobs.push([key, new Blob(chunks, { type: 'application/pdf' })]);
+    }
+    msg.textContent = 'Saving to this device...';
+    for (const [key, blob] of blobs) await idbSet(key, blob);
+    await idbSet('key', null); await idbSet('amap', null);
+    S = blankSession(); save();
+    await openDocs();
+    homeView();
+  } catch (e) {
+    bar.value = 0;
+    msg.textContent = 'Download failed - check your connection and tap Load Form 3 again.';
+    btn.disabled = false;
+  }
+}
+
 // ---------- views ----------
 function show(name) {
   for (const v of ['home', 'exam', 'done', 'review']) $(v).classList.toggle('hidden', v !== name);
@@ -334,7 +371,17 @@ function show(name) {
 function homeView() {
   show('home');
   const fc = $('formCard');
-  if (!qDoc) { fc.innerHTML = '<p class="muted">No form loaded yet.</p>'; $('uploadTitle').textContent = 'Load a form'; return; }
+  if (!qDoc) {
+    $('uploadTitle').textContent = 'Or load a different form from files';
+    fc.innerHTML = `<h2>${CFG.name}</h2>
+      <p><span class="pill">${N} items</span> <span class="pill">answers + explanations included</span></p>
+      <p class="muted">Not loaded on this device yet.</p>
+      <div class="row"><button class="btn" id="hFetch">Load Form 3</button></div>
+      <div id="fetchProg" class="hidden" style="margin-top:10px"><progress id="fetchBar" max="100" value="0" style="width:100%"></progress><p class="muted" id="fetchMsg"></p></div>
+      <p class="fineprint">One download (~70 MB) per device, then it stays on this device. Answer key and explanations are read on this device only after you submit the whole test.</p>`;
+    $('hFetch').onclick = fetchForm;
+    return;
+  }
   $('uploadTitle').textContent = 'Replace the stored form';
   let status, actions;
   if (S.status === 'finished') {

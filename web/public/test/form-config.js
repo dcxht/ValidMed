@@ -2,7 +2,7 @@
 // Contains NO question content and NO answer key: only item counts,
 // which option letters exist per item, and which PDF pages hold each item.
 window.FORM_CONFIG = {
- "name": "Family Medicine Self-Assessment",
+ "name": "Family Medicine Shelf - Form 3",
  "items": 50,
  "options": {
   "1": "ABCDE",
