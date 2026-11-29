@@ -1,108 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="default">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <base href="/test/">
 <title>Practice Exams - ValidMed</title>
-<style>
-  :root {
-    --bg: #f2f2f0; --card: #ffffff; --ink: #1a1a1a; --muted: #6b6b6b;
-    --accent: #e8590c; --line: #e2e2de; --blue: #1c4f8f; --blue-dk: #173f70;
-    --good: #1e7d32; --bad: #c62828;
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-  button { font-family: inherit; cursor: pointer; }
-  .vm-header { background: var(--card); border-bottom: 1px solid var(--line);
-    padding: 10px 16px; display: flex; align-items: baseline; gap: 10px; }
-  .vm-header h1 { font-size: 18px; margin: 0; }
-  .vm-header .tag { color: var(--muted); font-size: 12px; }
-  .vm-header a { margin-left: auto; color: var(--accent); font-size: 13px; text-decoration: none; }
-  .wrap { max-width: 900px; margin: 0 auto; padding: 16px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
-    padding: 16px; margin-bottom: 14px; }
-  .card h2 { margin: 0 0 6px; font-size: 16px; }
-  .muted { color: var(--muted); font-size: 13px; }
-  .btn { background: var(--accent); color: #fff; border: 0; border-radius: 8px;
-    padding: 10px 16px; font-size: 14px; font-weight: 700; }
-  .btn.secondary { background: #fff; color: var(--ink); border: 1px solid var(--line); }
-  .btn.small { padding: 6px 10px; font-size: 13px; }
-  .btn:disabled { opacity: .45; cursor: default; }
-  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
-  input[type=file] { font-size: 12px; max-width: 100%; }
-  label.fld { display: block; font-size: 13px; margin: 8px 0 2px; font-weight: 700; }
-  .pill { display: inline-block; font-size: 11px; border: 1px solid var(--line);
-    border-radius: 99px; padding: 2px 8px; color: var(--muted); }
-
-  /* Exam chrome (NBME-style) */
-  .exam-top { position: sticky; top: 0; z-index: 20; background: var(--blue); color: #fff;
-    padding: 6px 10px; display: flex; align-items: center; gap: 10px; font-size: 13px; }
-  .exam-top .item-ind { font-weight: 700; }
-  .exam-top .spacer { flex: 1; }
-  .exam-top .clock { font-variant-numeric: tabular-nums; font-weight: 700; }
-  .exam-top button { background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.35);
-    border-radius: 6px; padding: 4px 9px; font-size: 12px; }
-  .exam-top button.on { background: #fff; color: var(--blue); font-weight: 700; }
-  .exam-bar2 { background: var(--blue-dk); color: #cfe0f5; font-size: 12px; padding: 4px 10px;
-    display: flex; gap: 8px; align-items: center; position: sticky; top: 33px; z-index: 20; }
-  .exam-bar2 button { background: transparent; color: #cfe0f5; border: 1px solid rgba(255,255,255,.3);
-    border-radius: 6px; padding: 3px 8px; font-size: 12px; }
-  .exam-bar2 button.on { background: #ffd43b; color: #1a1a1a; border-color: #ffd43b; font-weight: 700; }
-  .exam-bar2 .spacer { flex: 1; }
-  #qview { position: relative; max-width: 1000px; margin: 0 auto; background: #fff;
-    overflow: auto; }
-  #zoom { position: relative; }
-  #qview canvas { display: block; width: 100%; height: auto; }
-  #hlayer { position: absolute; inset: 0; touch-action: none; display: none; }
-  #hlayer.on { display: block; cursor: crosshair; }
-  .hlrect { position: absolute; background: rgba(255, 235, 59, .42); border: 1px solid rgba(230,200,0,.7);
-    border-radius: 2px; pointer-events: none; }
-  .choices { max-width: 1000px; margin: 0 auto; padding: 10px; display: flex; flex-wrap: wrap; gap: 8px;
-    background: #fff; border-top: 1px solid var(--line);
-    position: sticky; bottom: 45px; z-index: 19; }
-  .choice { min-width: 46px; padding: 10px 12px; font-size: 16px; font-weight: 700; border-radius: 8px;
-    border: 2px solid var(--line); background: #fff; }
-  .choice.sel { border-color: var(--accent); background: #fff3ea; color: var(--accent); }
-  .exam-nav { position: sticky; bottom: 0; min-height: 45px; background: var(--card); border-top: 1px solid var(--line);
-    padding: 6px 10px; display: flex; gap: 8px; align-items: center; z-index: 20; }
-  .exam-nav .spacer { flex: 1; }
-
-  .overlay { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 50;
-    display: flex; align-items: center; justify-content: center; padding: 14px; }
-  .sheet { background: #fff; border-radius: 12px; max-width: 860px; width: 100%;
-    max-height: 88vh; overflow: auto; padding: 16px; }
-  .sheet h3 { margin: 0 0 8px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(58px, 1fr)); gap: 6px; margin: 10px 0; }
-  .cell { border: 1px solid var(--line); border-radius: 6px; padding: 8px 4px; text-align: center;
-    font-size: 13px; background: #fff; position: relative; }
-  .cell.ans { background: #e6f2e6; border-color: #b9dcc0; }
-  .cell.mark::after { content: ""; position: absolute; top: 3px; right: 3px; width: 8px; height: 8px;
-    background: var(--accent); border-radius: 2px; }
-  .legend { font-size: 12px; color: var(--muted); display: flex; gap: 14px; flex-wrap: wrap; }
-  .warn { background: #fff8e1; border: 1px solid #f0d878; border-radius: 8px; padding: 8px 10px;
-    font-size: 13px; margin: 8px 0; }
-
-  /* Labs panel */
-  #labs input[type=search] { width: 100%; padding: 9px 10px; font-size: 14px; font-family: inherit;
-    border: 1px solid var(--line); border-radius: 8px; margin-bottom: 8px; }
-  #labs table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
-  #labs td, #labs th { border-bottom: 1px solid var(--line); padding: 5px 6px; text-align: left;
-    vertical-align: top; white-space: pre-line; }
-  #labs .sect td { background: #f4f6fb; font-weight: 700; font-size: 12px; }
-
-  .pause-cover { position: fixed; inset: 0; background: #10233c; z-index: 60; color: #fff;
-    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
-
-  .score-big { font-size: 34px; font-weight: 700; }
-  .rev-banner { padding: 8px 10px; border-radius: 8px; font-size: 13px; margin: 8px auto; max-width: 1000px; }
-  .rev-banner.ok { background: #e6f2e6; border: 1px solid #b9dcc0; }
-  .rev-banner.no { background: #fdecea; border: 1px solid #f2b8b0; }
-  .rev-banner.skip { background: #f1f1ef; border: 1px solid var(--line); }
-  .hidden { display: none !important; }
-  .fineprint { font-size: 11px; color: var(--muted); margin-top: 10px; }
-</style>
+<!--
+  Exam chrome is built from the NBME examinee interface source captured from the
+  public sample assessment (starttest.com ITDVersions/25.1.0.0), including its
+  element ids, class names, Bootstrap Icons glyphs, and theme mechanism
+  (html.default / html.white-on-black). Colors taken from that stylesheet:
+  bar and selected item #004976, panel hover #325B77, unanswered even row #e8e7e7,
+  lab table #D7DCED, active lab tab #2D3588, incomplete text #625955.
+-->
+<link rel="stylesheet" href="./nbme.css">
 </head>
 <body>
 <header class="vm-header">
@@ -110,15 +21,23 @@
   <a href="/">Home</a>
 </header>
 
-<!-- ============ EXAM HOME ============ -->
+<!-- ============ EXAM HOME: rotation + form picker ============ -->
 <div id="home" class="wrap">
   <div class="card">
-    <h2>NBME practice exams</h2>
-    <p class="muted">Family Medicine Shelf - Form 3 loads straight from this site onto your device. Your answers and progress never leave this device.</p>
-    <div id="formCard"></div>
+    <h2>Shelf exam practice</h2>
+    <p class="muted">Pick a rotation, then a form. PDFs download once and stay on this device; your answers never leave it.</p>
+    <label class="fld">Rotation</label>
+    <select id="rotSel" style="padding:8px;font-size:14px;font-family:inherit"></select>
+    <label class="fld">Form</label>
+    <div id="formList"></div>
+    <div id="fetchProg" class="hidden" style="margin-top:10px">
+      <progress id="fetchBar" max="100" value="0" style="width:100%"></progress>
+      <p class="muted" id="fetchMsg"></p>
+    </div>
+    <div id="formStatus"></div>
   </div>
   <div class="card">
-    <h2 id="uploadTitle">Load a form</h2>
+    <h2 id="uploadTitle">Or load a form from files</h2>
     <label class="fld">Questions PDF (required)</label>
     <input type="file" id="qFile" accept="application/pdf">
     <label class="fld">Answer + explanations PDF (optional, needed for score and review)</label>
@@ -133,29 +52,155 @@
 
 <!-- ============ EXAM ============ -->
 <div id="exam" class="hidden">
-  <div class="exam-top">
-    <span class="item-ind" id="itemInd">Item 1 of 50</span>
-    <button id="markBtn">Mark</button>
-    <span class="spacer"></span>
-    <span class="clock" id="clock">5:00:00</span>
-    <button id="pauseBtn">Pause</button>
+  <div id="shell">
+
+    <div id="leftnavPanel">
+      <nav>
+        <h2 aria-hidden="true">Question Status</h2>
+        <div id="leftnav"><ol id="navList"></ol></div>
+      </nav>
+    </div>
+
+    <div id="examColumn">
+      <!-- INFO PANEL -->
+      <div id="InfoPanelFrameID" aria-label="Info Panel">
+        <div id="TestInfoDiv" role="button" title="Click for more information..."
+             aria-controls="timeStatusContainer" tabindex="0">
+          <div id="TestInfo">
+            <div class="ItemQuestionNumber"><span id="ItemQuestionNumber">Item: 1 of 50</span></div>
+            <div class="BlockQuestionNumber"><span class="BlockNumber">Block: 1 of 1</span></div>
+          </div>
+        </div>
+        <span class="form-name" id="formName" style="font-size:11px"></span>
+        <span class="spacer"></span>
+
+        <div class="navButtons left">
+          <button class="cpButton Previous" role="button" id="Previous" title="Previous"
+                  tabindex="-1" disabled>
+            <div class="cpButtonIcon"><svg class="bi bi-arrow-left-circle-fill" viewBox="0 0 16 16"><path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0m3.5 7.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z"></path></svg></div>
+            <div class="cpButtonText">Previous</div>
+          </button>
+        </div>
+        <span class="posInd" id="PosInd" style="font-weight:700;min-width:52px;text-align:center">1 / 50</span>
+        <div class="navButtons right">
+          <button class="cpButton Next" role="button" id="Next" title="Next" tabindex="0">
+            <div class="cpButtonIcon"><svg class="bi bi-arrow-right-circle-fill" viewBox="0 0 16 16"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0M4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5z"></path></svg></div>
+            <div class="cpButtonText">Next</div>
+          </button>
+        </div>
+
+        <button class="cpButton Mark" role="button" id="Mark" title="Mark" tabindex="0">
+          <div class="cpButtonIcon"><svg class="bi bi-bookmark-fill" viewBox="0 0 16 16"><path d="M2 1v14.483a.75.75 0 0 0 1.154.646l5.346-3.27a.5.5 0 0 1 .602 0l5.346 3.27a.75.75 0 0 0 1.154-.646V1.5a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 1"></path></svg></div>
+          <div class="cpButtonText">Mark</div>
+        </button>
+        <button class="cpButton LabValues collapse" role="button" id="LabValues" title="Lab Values" tabindex="0">
+          <div class="cpButtonIcon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" style="height:26px;width:26px;fill:currentColor"><path d="M288 0L160 0 128 0C110.3 0 96 14.3 96 32s14.3 32 32 32l0 132.8c0 11.8-3.3 23.5-9.5 33.5L10.3 406.2C3.6 417.2 0 429.7 0 442.6C0 480.9 31.1 512 69.4 512l309.2 0c38.3 0 69.4-31.1 69.4-69.4c0-12.8-3.6-25.4-10.3-36.4L329.5 230.4c-6.2-10.1-9.5-21.7-9.5-33.5L320 64c17.7 0 32-14.3 32-32s-14.3-32-32-32L288 0zM192 196.8L192 64l64 0 0 132.8c0 23.7 6.6 46.9 19 67.1L309.5 320l-171 0L173 263.9c12.4-20.2 19-43.4 19-67.1z"></path></svg></div>
+          <div class="cpButtonText">Lab Values</div>
+        </button>
+        <button class="cpButton Note collapse" role="button" id="Note" title="Notes" tabindex="0">
+          <div class="cpButtonIcon"><svg class="bi bi-pencil-fill" viewBox="0 0 16 16"><path d="M12.854.146a.5.5 0 0 0-.707 0L10.5 1.793 14.207 5.5l1.647-1.646a.5.5 0 0 0 0-.708zm.646 6.061L9.793 2.5 3.293 9H3.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.207zm-7.468 7.468A.5.5 0 0 1 6 13.5V13h-.5a.5.5 0 0 1-.5-.5V12h-.5a.5.5 0 0 1-.5-.5V11h-.5a.5.5 0 0 1-.5-.5V10h-.5a.5.5 0 0 1-.175-.032l-.179.178a.5.5 0 0 0-.11.168l-2 5a.5.5 0 0 0 .65.65l5-2a.5.5 0 0 0 .168-.11z"></path></svg></div>
+          <div class="cpButtonText">Notes</div>
+        </button>
+        <button class="cpButton Calculator collapse" role="button" id="Calculator" title="Calculator" tabindex="0">
+          <div class="cpButtonIcon"><svg class="bi bi-calculator-fill" viewBox="0 0 16 16" style="height:26px;width:26px;fill:currentColor"><path d="M12 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM3 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"></path><path d="M4 6a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zm6 0a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1zM4.5 10.5a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1z"></path></svg></div>
+          <div class="cpButtonText">Calculator</div>
+        </button>
+        <button class="cpButton Tools" id="Tools" type="button" role="button" title="Settings"
+                aria-controls="tools-menu1" aria-expanded="false" aria-haspopup="true" tabindex="0">
+          <div class="cpButtonIcon" style="width:45px">
+            <svg class="bi bi-gear-fill" viewBox="0 0 16 16" style="height:26px;width:26px;fill:currentColor"><path d="M9.405 1.05c-.413-1.4-2.397-1.4-2.81 0l-.1.34a1.464 1.464 0 0 1-2.105.872l-.31-.17c-1.283-.698-2.686.705-1.987 1.987l.169.311c.446.82.023 1.841-.872 2.105l-.34.1c-1.4.413-1.4 2.397 0 2.81l.34.1a1.464 1.464 0 0 1 .872 2.105l-.17.31c-.698 1.283.705 2.686 1.987 1.987l.311-.169a1.464 1.464 0 0 1 2.105.872l.1.34c.413 1.4 2.397 1.4 2.81 0l.1-.34a1.464 1.464 0 0 1 2.105-.872l.31.17c1.283.698 2.686-.705 1.987-1.987l-.169-.311a1.464 1.464 0 0 1 .872-2.105l.34-.1c1.4-.413 1.4-2.397 0-2.81l-.34-.1a1.464 1.464 0 0 1-.872-2.105l.17-.31c.698-1.283-.705-2.686-1.987-1.987l-.311.169a1.464 1.464 0 0 1-2.105-.872zM8 10.93a2.929 2.929 0 1 1 0-5.86 2.929 2.929 0 0 1 0 5.858z"></path></svg>
+            <span aria-hidden="true">&nbsp;|&nbsp;</span>
+            <svg class="bi bi-caret-down-fill" viewBox="0 0 16 16" style="position:absolute;right:1px;top:6px;width:15px;height:15px;fill:currentColor"><path d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592c.86 0 1.319 1.013.753 1.658l-4.796 5.482a1 1 0 0 1-1.506 0z"></path></svg>
+          </div>
+          <div class="cpButtonText">Settings</div>
+        </button>
+
+        <ul class="tools-menu__overlay tools-menu__items hidden" id="tools-menu1" role="menu">
+          <li class="tools-menu__item Zoom" role="menuitem" data-action="zoom"
+              aria-haspopup="true" aria-controls="tools-zoom-menu1" aria-expanded="false" id="tools-zoom">
+            <span>Resize Text</span>
+            <ul id="tools-zoom-menu1" role="menu" class="tools-menu__overlay tools-menu__items">
+              <li class="tools-menu__item active" data-action="zoom100" role="menuitem">100%</li>
+              <li class="tools-menu__item" data-action="zoom125" role="menuitem">125%</li>
+              <li class="tools-menu__item" data-action="zoom150" role="menuitem">150%</li>
+              <li class="tools-menu__item" data-action="zoom200" role="menuitem">200%</li>
+            </ul>
+          </li>
+          <li class="tools-menu__item Colorscheme" role="menuitem" data-action="colorscheme"
+              aria-haspopup="true" aria-controls="tools-colorscheme-menu1" aria-expanded="false" id="tools-colorscheme">
+            <span>Color Theme</span>
+            <ul id="tools-colorscheme-menu1" role="menu" class="tools-menu__overlay tools-menu__items">
+              <li class="tools-menu__item active" data-action="colorscheme-default" role="menuitem">Default</li>
+              <li class="tools-menu__item" data-action="colorscheme-white-on-black" role="menuitem">Dark Theme</li>
+            </ul>
+          </li>
+          <li class="tools-menu__item Strikeout" role="menuitem" data-action="strikeout" id="tools-strikeout">
+            <span>Show/Hide Strikeout</span>
+          </li>
+          <li class="tools-menu__item Help" role="menuitem" data-action="help" id="tools-help">
+            <span>Help</span>
+          </li>
+        </ul>
+      </div>
+
+      <div id="qview"><div id="zoom"><div id="pages"></div><div id="hlayer"></div></div></div>
+      <div class="choices" id="choices"></div>
+
+      <!-- CONTROL PANEL -->
+      <div id="ControlPanelFrameID" aria-label="Info Panel">
+        <div id="TimerDiv" aria-label="Time Remaining">
+          <div id="Clock" role="button" title="Click for more information..." tabindex="0">
+            <div id="block">
+              <span class="text">Block Time Remaining:</span>
+              <span class="timeA" id="timerText">1:15:00</span>
+            </div>
+            <div id="Day">
+              <span class="text">Day Time Remaining:</span>
+              <span class="timeB" id="dayTimerText">1:15:00</span>
+            </div>
+          </div>
+        </div>
+        <div class="ControlPanelSpacer"></div>
+        <div class="lockDiv">
+          <button class="cpButton Pause" role="button" id="Pause" title="Pause" tabindex="0">
+            <div class="cpButtonIcon"><svg class="bi bi-pause-circle-fill" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M6.25 5C5.56 5 5 5.56 5 6.25v3.5a1.25 1.25 0 1 0 2.5 0v-3.5C7.5 5.56 6.94 5 6.25 5m3.5 0c-.69 0-1.25.56-1.25 1.25v3.5a1.25 1.25 0 1 0 2.5 0v-3.5C11 5.56 10.44 5 9.75 5"></path></svg></div>
+            <div class="cpButtonText">Pause</div>
+          </button>
+        </div>
+        <div id="cpRight">
+          <button class="cpButton EndBlockIncomplete hidden" role="button" id="EndBlockIncomplete"
+                  title="End Block" tabindex="-1">
+            <div class="cpButtonIcon"><svg class="bi bi-x-octagon-fill" viewBox="0 0 16 16"><path d="M11.46.146A.5.5 0 0 0 11.107 0H4.893a.5.5 0 0 0-.353.146L.146 4.54A.5.5 0 0 0 0 4.893v6.214a.5.5 0 0 0 .146.353l4.394 4.394a.5.5 0 0 0 .353.146h6.214a.5.5 0 0 0 .353-.146l4.394-4.394a.5.5 0 0 0 .146-.353V4.893a.5.5 0 0 0-.146-.353zm-6.106 4.5L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 1 1 .708-.708"></path></svg></div>
+            <div class="cpButtonText">End Block</div>
+          </button>
+          <button class="cpButton EndBlockComplete" role="button" id="EndBlockComplete"
+                  title="End Block" tabindex="0">
+            <div class="cpButtonIcon"><svg class="bi bi-caret-right-square" viewBox="0 0 16 16"><path d="M14 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"></path><path d="M5.795 12.456A.5.5 0 0 1 5.5 12V4a.5.5 0 0 1 .832-.374l4.5 4a.5.5 0 0 1 0 .748l-4.5 4a.5.5 0 0 1-.537.082"></path></svg></div>
+            <div class="cpButtonText">End Block</div>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="drawer" class="hidden"></div>
   </div>
-  <div class="exam-bar2">
-    <button id="zoomOut" title="Zoom out">&minus;</button>
-    <button id="zoomIn" title="Zoom in">+</button>
-    <button id="labsBtn">Lab Values</button>
-    <button id="hlBtn">Highlight</button>
-    <button id="hlClear" class="hidden">Clear marks</button>
-    <span class="spacer"></span>
-    <span id="saveState">saved</span>
-  </div>
-  <div id="qview"><div id="zoom"><div id="pages"></div><div id="hlayer"></div></div></div>
-  <div class="choices" id="choices"></div>
-  <div class="exam-nav">
-    <button class="btn secondary" id="prevBtn">&larr; Previous</button>
-    <span class="spacer"></span>
-    <button class="btn secondary" id="gridBtn">Review / End</button>
-    <button class="btn" id="nextBtn">Next &rarr;</button>
+</div>
+
+<!-- ============ OVERVIEW ============ -->
+<div id="overview" class="wrap hidden">
+  <div class="card">
+    <h2 id="ovName">Exam overview</h2>
+    <table class="ov-table" id="ovTable"></table>
+    <div class="note-box">
+      <b>Please note:</b> Once a block is closed or its time has expired, the answers in it
+      cannot be reviewed or changed.
+    </div>
+    <div class="row">
+      <button class="btn" id="ovStartTimed">Start - standard-paced (1:15:00)</button>
+      <button class="btn secondary" id="ovStartPaced">Start - self-paced (5:00:00)</button>
+      <button class="btn secondary" id="ovHome">Exam home</button>
+    </div>
+    <p class="fineprint">Standard-paced matches NBME (1 hr 15 min per 50-item block). Self-paced is 4x, as NBME's self-paced option is.</p>
   </div>
 </div>
 
@@ -173,32 +218,38 @@
 </div>
 
 <div id="review" class="hidden">
-  <div class="exam-top">
-    <span class="item-ind" id="revInd">Review 1 of 50</span>
-    <span class="spacer"></span>
-    <button id="revDoneBtn">Back to score</button>
+  <div class="nbme-infopanel">
+    <div class="ItemQuestionNumber"><span id="revInd">Review 1 of 50</span></div>
+    <span class="spacer" style="flex:1"></span>
+    <button class="cpButton" id="revDoneBtn"><div class="cpButtonText">Back to score</div></button>
   </div>
   <div id="revBanner" class="rev-banner"></div>
   <div id="revQ"></div>
   <div class="choices" id="revChoices"></div>
   <h3 style="max-width:1000px;margin:14px auto 4px;padding:0 10px;font-size:14px">Explanation</h3>
   <div id="revExp"></div>
-  <div class="exam-nav">
-    <button class="btn secondary" id="revPrev">&larr; Previous</button>
-    <span class="spacer"></span>
-    <button class="btn" id="revNext">Next &rarr;</button>
+  <div class="nbme-controlpanel">
+    <button class="cpButton Previous" id="revPrev" title="Previous" tabindex="0">
+      <div class="cpButtonIcon"><svg class="bi bi-arrow-left-circle-fill" viewBox="0 0 16 16"><path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0m3.5 7.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z"></path></svg></div>
+      <div class="cpButtonText">Previous</div>
+    </button>
+    <span class="ControlPanelSpacer"></span>
+    <button class="cpButton Next" id="revNext" title="Next" tabindex="0">
+      <div class="cpButtonIcon"><svg class="bi bi-arrow-right-circle-fill" viewBox="0 0 16 16"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0M4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5z"></path></svg></div>
+      <div class="cpButtonText">Next</div>
+    </button>
   </div>
 </div>
 
 <!-- overlays -->
 <div id="gridOverlay" class="overlay hidden">
   <div class="sheet">
-    <h3>Review items</h3>
-    <div class="legend"><span>Green = answered</span><span>Orange square = marked</span><span>Tap a number to jump</span></div>
+    <h3>Question Status</h3>
+    <div class="legend"><span>Shaded = answered</span><span>Red flag = marked</span><span>Tap a number to jump</span></div>
     <div id="gridWarn"></div>
     <div class="grid" id="gridCells"></div>
     <div class="row">
-      <button class="btn" id="endExamBtn">End exam and submit</button>
+      <button class="btn" id="endExamBtn">End Block and submit</button>
       <button class="btn secondary" id="gridClose">Back to exam</button>
     </div>
   </div>
@@ -206,7 +257,7 @@
 
 <div id="confirmOverlay" class="overlay hidden">
   <div class="sheet" style="max-width:480px">
-    <h3>Submit the whole test?</h3>
+    <h3>End Block and submit?</h3>
     <p class="muted" id="confirmText"></p>
     <div class="row">
       <button class="btn" id="confirmYes">Submit</button>
@@ -215,527 +266,14 @@
   </div>
 </div>
 
-<div id="labsOverlay" class="overlay hidden">
-  <div class="sheet" id="labs">
-    <h3>Lab Values</h3>
-    <input type="search" id="labSearch" placeholder="Search labs (e.g. sodium, TSH, hematocrit)">
-    <div style="overflow:auto"><table id="labTable"></table></div>
-    <div class="row" style="margin-top:10px"><button class="btn secondary" id="labsClose">Close</button></div>
-    <p class="fineprint">USMLE Laboratory Values reference table (usmle.org Step 1 sample items).</p>
-  </div>
-</div>
-
 <div id="pauseCover" class="pause-cover hidden">
   <h2>Paused</h2>
-  <p class="muted" style="color:#b9cbe4">Timer stopped. Question hidden.</p>
+  <p class="muted" style="color:#cfe0f5">Timer stopped. Question hidden.</p>
   <button class="btn" id="resumeBtn">Resume</button>
 </div>
 
 <script src="./labs.js"></script>
 <script src="./form-config.js"></script>
-<script type="module">
-import * as pdfjsLib from './vendor/pdf.min.mjs';
-pdfjsLib.GlobalWorkerOptions.workerSrc = './vendor/pdf.worker.min.mjs';
-
-const CFG = window.FORM_CONFIG;
-const N = CFG.items;
-// Pacing grounded in NBME self-assessment rules: standard-paced 1h15m per
-// 50-item block; self-paced is 4x standard (5h).
-// https://www.nbme.org/common-questions/examinees-self-assessments/
-const MODES = { timed: 75 * 60, paced: 5 * 3600 };
-// Source pages are app screenshots with their own frozen chrome: navy title
-// bar with a static clock on top, fake nav buttons + watermark on the bottom.
-// Pixel-audited across all 151 pages: top bar = rows 0-49, bottom chrome
-// starts at row 701 of 752; all question/figure/choice pixels sit inside
-// rows 50-700. Crop to that band so only live controls remain.
-const CROP_TOP = 50 / 752, CROP_BOT = 701 / 752;
-const $ = id => document.getElementById(id);
-
-// ---------- storage ----------
-function idbOpen() {
-  return new Promise((res, rej) => {
-    const r = indexedDB.open('vm-test', 1);
-    r.onupgradeneeded = () => r.result.createObjectStore('kv');
-    r.onsuccess = () => res(r.result);
-    r.onerror = () => rej(r.error);
-  });
-}
-async function idbSet(k, v) {
-  const db = await idbOpen();
-  return new Promise((res, rej) => {
-    const t = db.transaction('kv', 'readwrite');
-    t.objectStore('kv').put(v, k);
-    t.oncomplete = () => res(); t.onerror = () => rej(t.error);
-  });
-}
-async function idbGet(k) {
-  const db = await idbOpen();
-  return new Promise((res, rej) => {
-    const r = db.transaction('kv').objectStore('kv').get(k);
-    r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
-  });
-}
-const SKEY = 'vm-test-session-v1';
-function blankSession() {
-  return { status: 'idle', mode: 'timed', current: 1, answers: {}, marked: [], hl: {},
-    elapsed: 0, perItem: {}, score: null, submittedAt: null };
-}
-function loadSession() {
-  try { return Object.assign(blankSession(), JSON.parse(localStorage.getItem(SKEY) || '{}')); }
-  catch { return blankSession(); }
-}
-let S = loadSession();
-let saveTimer = null;
-function save() {
-  localStorage.setItem(SKEY, JSON.stringify(S));
-  $('saveState').textContent = 'saved';
-  clearTimeout(saveTimer);
-  saveTimer = setTimeout(() => {}, 0);
-}
-function markDirty() { $('saveState').textContent = 'saving...'; save(); }
-
-// ---------- pdf docs ----------
-let qDoc = null, aDoc = null, keyCache = null, aPagesCache = null;
-async function openDocs() {
-  const qb = await idbGet('qpdf');
-  if (qb) qDoc = await pdfjsLib.getDocument({ data: await qb.arrayBuffer() }).promise;
-  const ab = await idbGet('apdf');
-  if (ab) aDoc = await pdfjsLib.getDocument({ data: await ab.arrayBuffer() }).promise;
-  keyCache = await idbGet('key') || null;
-  aPagesCache = await idbGet('amap') || null;
-}
-
-async function renderPages(doc, pageNums, container) {
-  container.innerHTML = '';
-  const width = Math.min(container.clientWidth || container.parentElement.clientWidth || 900, 1000);
-  for (const pn of pageNums) {
-    const page = await doc.getPage(pn);
-    const base = page.getViewport({ scale: 1 });
-    const scale = (width / base.width) * (window.devicePixelRatio || 1) * 1.5;
-    const vp = page.getViewport({ scale });
-    const off = document.createElement('canvas');
-    off.width = vp.width; off.height = vp.height;
-    await page.render({ canvasContext: off.getContext('2d'), viewport: vp }).promise;
-    const sy = Math.round(off.height * CROP_TOP);
-    const sh = Math.round(off.height * CROP_BOT) - sy;
-    const c = document.createElement('canvas');
-    c.width = off.width; c.height = sh;
-    c.style.width = '100%';
-    c.getContext('2d').drawImage(off, 0, sy, off.width, sh, 0, 0, off.width, sh);
-    container.appendChild(c);
-  }
-}
-
-// ---------- hosted form preload ----------
-const FORM_MB = 69.7;
-async function fetchForm() {
-  const btn = $('hFetch'); btn.disabled = true;
-  $('fetchProg').classList.remove('hidden');
-  const msg = $('fetchMsg'), bar = $('fetchBar');
-  try {
-    const files = [['qpdf', 'forms/fm-shelf-3/questions.pdf'], ['apdf', 'forms/fm-shelf-3/answers.pdf']];
-    let got = 0;
-    const blobs = [];
-    for (const [key, url] of files) {
-      const r = await fetch(url);
-      if (!r.ok || !r.body) throw new Error('fetch failed: ' + url);
-      const reader = r.body.getReader();
-      const chunks = [];
-      for (;;) {
-        const { done, value } = await reader.read();
-        if (done) break;
-        chunks.push(value); got += value.length;
-        bar.value = Math.min(99, Math.round(100 * got / (FORM_MB * 1e6)));
-        msg.textContent = `Downloading... ${(got / 1e6).toFixed(0)} MB of ~70 MB`;
-      }
-      blobs.push([key, new Blob(chunks, { type: 'application/pdf' })]);
-    }
-    msg.textContent = 'Saving to this device...';
-    for (const [key, blob] of blobs) await idbSet(key, blob);
-    await idbSet('key', null); await idbSet('amap', null);
-    S = blankSession(); save();
-    await openDocs();
-    homeView();
-  } catch (e) {
-    bar.value = 0;
-    msg.textContent = 'Download failed - check your connection and tap Load Form 3 again.';
-    btn.disabled = false;
-  }
-}
-
-// ---------- views ----------
-function show(name) {
-  for (const v of ['home', 'exam', 'done', 'review']) $(v).classList.toggle('hidden', v !== name);
-}
-
-function homeView() {
-  show('home');
-  const fc = $('formCard');
-  if (!qDoc) {
-    $('uploadTitle').textContent = 'Or load a different form from files';
-    fc.innerHTML = `<h2>${CFG.name}</h2>
-      <p><span class="pill">${N} items</span> <span class="pill">answers + explanations included</span></p>
-      <p class="muted">Not loaded on this device yet.</p>
-      <div class="row"><button class="btn" id="hFetch">Load Form 3</button></div>
-      <div id="fetchProg" class="hidden" style="margin-top:10px"><progress id="fetchBar" max="100" value="0" style="width:100%"></progress><p class="muted" id="fetchMsg"></p></div>
-      <p class="fineprint">One download (~70 MB) per device, then it stays on this device. Answer key and explanations are read on this device only after you submit the whole test.</p>`;
-    $('hFetch').onclick = fetchForm;
-    return;
-  }
-  $('uploadTitle').textContent = 'Replace the stored form';
-  let status, actions;
-  if (S.status === 'finished') {
-    const scoreTxt = S.score ? ` - raw score ${S.score.correct}/${S.score.total} (${S.score.pct}%)` : '';
-    status = `Finished${scoreTxt}`;
-    actions = `<button class="btn small" id="hReview">Review</button>
-      <button class="btn small secondary" id="hRetake">Retake (clears answers)</button>`;
-  } else if (S.status === 'active' || S.status === 'paused') {
-    const modeTxt = S.mode === 'paced' ? 'self-paced' : 'timed';
-    status = `In progress (${modeTxt}) - on item ${S.current} of ${N}, ${fmtClock(remaining())} left`;
-    actions = `<button class="btn small" id="hResume">Resume</button>`;
-  } else {
-    status = 'Not started';
-    actions = `<button class="btn small" id="hStart">Start - timed (1:15:00)</button>
-      <button class="btn small secondary" id="hStartPaced">Start - self-paced (5:00:00)</button>`;
-  }
-  fc.innerHTML = `<h2>${CFG.name}</h2>
-    <p><span class="pill">${N} items</span> <span class="pill">${aDoc ? 'answers loaded' : 'no answers PDF'}</span></p>
-    <p class="muted">${status}</p><div class="row">${actions}</div>
-    <p class="fineprint">Timed matches NBME standard-paced (1 hr 15 min per 50-item block). Self-paced is 4x, like NBME's self-paced option.</p>
-    <p class="fineprint"><a href="#" id="hClear" style="color:var(--muted)">Clear stored form and session from this device</a></p>`;
-  const bind = (id, fn) => { const el = $(id); if (el) el.onclick = fn; };
-  bind('hStart', () => startExam(false, 'timed'));
-  bind('hStartPaced', () => startExam(false, 'paced'));
-  bind('hResume', () => startExam(true));
-  bind('hReview', () => { doneView(); });
-  bind('hRetake', () => {
-    if (confirm('Clear your answers and retake? The stored PDFs stay.')) {
-      S = blankSession(); save(); homeView();
-    }
-  });
-  bind('hClear', () => {
-    if (confirm('Remove the stored PDFs and all exam progress from this device?')) {
-      indexedDB.deleteDatabase('vm-test');
-      localStorage.removeItem(SKEY);
-      location.reload();
-    }
-  });
-}
-
-// ---------- exam ----------
-let ticking = null, itemEnterAt = 0, hlMode = false;
-
-function remaining() { return Math.max(0, (MODES[S.mode] || MODES.timed) - S.elapsed); }
-function fmtClock(sec) {
-  const h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60;
-  return `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
-}
-function tick() {
-  if (S.status !== 'active') return;
-  S.elapsed += 1;
-  const it = S.current;
-  S.perItem[it] = (S.perItem[it] || 0) + 1;
-  $('clock').textContent = fmtClock(remaining());
-  if (S.elapsed % 5 === 0) save();
-  if (remaining() <= 0) {
-    clearInterval(ticking);
-    save();
-    openGrid(true);
-  }
-}
-
-async function startExam(resume, mode) {
-  if (!resume || S.status === 'idle') { S.status = 'active'; S.current = 1; if (mode) S.mode = mode; }
-  if (S.status === 'paused') S.status = 'active';
-  save();
-  show('exam');
-  await showItem(S.current);
-  clearInterval(ticking);
-  ticking = setInterval(tick, 1000);
-}
-
-async function showItem(n) {
-  S.current = n; markDirty();
-  itemEnterAt = Date.now();
-  applyZoom();
-  $('itemInd').textContent = `Item ${n} of ${N}`;
-  $('clock').textContent = fmtClock(remaining());
-  $('markBtn').classList.toggle('on', S.marked.includes(n));
-  $('markBtn').textContent = S.marked.includes(n) ? 'Marked' : 'Mark';
-  const pages = CFG.qpages[String(n)];
-  await renderPages(qDoc, pages, $('pages'));
-  drawHl();
-  renderChoices();
-  $('prevBtn').disabled = n <= 1;
-  $('nextBtn').textContent = n >= N ? 'Review / End' : 'Next \u2192';
-  $('qview').dataset.item = n;
-  window.scrollTo(0, 0);
-}
-
-function renderChoices() {
-  const n = S.current;
-  const letters = (CFG.options[String(n)] || 'ABCDE').split('');
-  const box = $('choices');
-  box.innerHTML = '';
-  for (const L of letters) {
-    const b = document.createElement('button');
-    b.className = 'choice' + (S.answers[n] === L ? ' sel' : '');
-    b.textContent = L;
-    b.onclick = () => {
-      S.answers[n] = S.answers[n] === L ? undefined : L;
-      if (S.answers[n] === undefined) delete S.answers[n];
-      markDirty(); renderChoices();
-    };
-    box.appendChild(b);
-  }
-}
-
-// zoom: fit-width by default on desktop, 2x with pan on small screens
-const ZOOM_LEVELS = [1, 1.5, 2, 2.5, 3];
-let zoom = window.matchMedia('(max-width: 600px)').matches ? 2 : 1;
-function applyZoom() { $('zoom').style.width = (zoom * 100) + '%'; }
-$('zoomIn').onclick = () => {
-  const i = ZOOM_LEVELS.findIndex(z => z > zoom + 0.01);
-  zoom = ZOOM_LEVELS[i === -1 ? ZOOM_LEVELS.length - 1 : i];
-  applyZoom();
-};
-$('zoomOut').onclick = () => {
-  const below = ZOOM_LEVELS.filter(z => z < zoom - 0.01);
-  zoom = below.length ? below[below.length - 1] : ZOOM_LEVELS[0];
-  applyZoom();
-};
-
-// highlighting (area marks on the question image, saved per item)
-function drawHl() {
-  const layer = $('hlayer');
-  layer.innerHTML = '';
-  const rects = S.hl[S.current] || [];
-  const qv = $('qview');
-  for (const r of rects) {
-    const d = document.createElement('div');
-    d.className = 'hlrect';
-    d.style.left = (r.x * 100) + '%'; d.style.top = (r.y * 100) + '%';
-    d.style.width = (r.w * 100) + '%'; d.style.height = (r.h * 100) + '%';
-    layer.appendChild(d);
-  }
-}
-let drag = null;
-$('hlayer').addEventListener('pointerdown', e => {
-  if (!hlMode) return;
-  const b = $('zoom').getBoundingClientRect();
-  drag = { x0: (e.clientX - b.left) / b.width, y0: (e.clientY - b.top) / b.height, el: null };
-  $('hlayer').setPointerCapture(e.pointerId);
-});
-$('hlayer').addEventListener('pointermove', e => {
-  if (!drag) return;
-  const b = $('zoom').getBoundingClientRect();
-  const x1 = (e.clientX - b.left) / b.width, y1 = (e.clientY - b.top) / b.height;
-  if (!drag.el) { drag.el = document.createElement('div'); drag.el.className = 'hlrect'; $('hlayer').appendChild(drag.el); }
-  drag.el.style.left = (Math.min(drag.x0, x1) * 100) + '%';
-  drag.el.style.top = (Math.min(drag.y0, y1) * 100) + '%';
-  drag.el.style.width = (Math.abs(x1 - drag.x0) * 100) + '%';
-  drag.el.style.height = (Math.abs(y1 - drag.y0) * 100) + '%';
-  drag.cur = { x: Math.min(drag.x0, x1), y: Math.min(drag.y0, y1), w: Math.abs(x1 - drag.x0), h: Math.abs(y1 - drag.y0) };
-});
-$('hlayer').addEventListener('pointerup', () => {
-  if (!drag) return;
-  if (drag.cur && drag.cur.w > 0.01 && drag.cur.h > 0.005) {
-    (S.hl[S.current] = S.hl[S.current] || []).push(drag.cur);
-    markDirty();
-  }
-  drag = null; drawHl();
-});
-
-// grid / submit
-function openGrid(timeUp) {
-  $('gridOverlay').classList.remove('hidden');
-  const cells = $('gridCells');
-  cells.innerHTML = '';
-  const unans = [];
-  for (let i = 1; i <= N; i++) {
-    const c = document.createElement('button');
-    c.className = 'cell' + (S.answers[i] ? ' ans' : '') + (S.marked.includes(i) ? ' mark' : '');
-    c.textContent = i;
-    c.onclick = () => { $('gridOverlay').classList.add('hidden'); showItem(i); };
-    if (!S.answers[i]) unans.push(i);
-    cells.appendChild(c);
-  }
-  $('gridWarn').innerHTML = timeUp
-    ? '<div class="warn">Time is up. Submit to see your score, or review what you have.</div>'
-    : (unans.length ? `<div class="warn">${unans.length} unanswered item${unans.length > 1 ? 's' : ''}: ${unans.join(', ')}</div>` : '');
-}
-$('gridBtn').onclick = () => openGrid(false);
-$('gridClose').onclick = () => $('gridOverlay').classList.add('hidden');
-$('endExamBtn').onclick = () => {
-  $('gridOverlay').classList.add('hidden');
-  const unans = [];
-  for (let i = 1; i <= N; i++) if (!S.answers[i]) unans.push(i);
-  $('confirmText').textContent = unans.length
-    ? `You still have ${unans.length} unanswered item${unans.length > 1 ? 's' : ''}. After submitting you cannot change answers, and the key and explanations unlock.`
-    : 'After submitting you cannot change answers, and the key and explanations unlock.';
-  $('confirmOverlay').classList.remove('hidden');
-};
-$('confirmNo').onclick = () => $('confirmOverlay').classList.add('hidden');
-$('confirmYes').onclick = async () => {
-  $('confirmOverlay').classList.add('hidden');
-  clearInterval(ticking);
-  S.status = 'finished';
-  S.submittedAt = new Date().toISOString();
-  save();
-  await scoreNow();
-  doneView();
-};
-
-async function ensureKey() {
-  if (keyCache) return keyCache;
-  if (!aDoc) return null;
-  // Fast text-only pass over the answers PDF; runs only after submit.
-  const map = {}, key = {};
-  let cur = null;
-  for (let p = 1; p <= aDoc.numPages; p++) {
-    const page = await aDoc.getPage(p);
-    const tc = await page.getTextContent();
-    const text = tc.items.map(i => i.str).join(' ');
-    const m = text.match(/Item\s+(\d+)\s+of\s+50/);
-    if (m) cur = parseInt(m[1], 10);
-    if (cur) (map[cur] = map[cur] || []).push(p);
-    const k = text.match(/Correct Answer:\s*([A-H])/);
-    if (k && cur && !key[cur]) key[cur] = k[1];
-  }
-  keyCache = key; aPagesCache = map;
-  await idbSet('key', key); await idbSet('amap', map);
-  return key;
-}
-
-async function scoreNow() {
-  const key = await ensureKey();
-  if (!key) { S.score = null; save(); return; }
-  let correct = 0;
-  for (let i = 1; i <= N; i++) if (S.answers[i] && S.answers[i] === key[String(i)]) correct++;
-  S.score = { correct, total: N, pct: Math.round(1000 * correct / N) / 10 };
-  save();
-}
-
-function doneView() {
-  show('done');
-  const sb = $('scoreBox');
-  if (S.score) {
-    sb.innerHTML = `<div class="score-big">${S.score.correct} / ${S.score.total}</div>
-      <p class="muted">${S.score.pct}% correct (raw)</p>`;
-  } else {
-    sb.innerHTML = '<p class="muted">No answers PDF loaded, so no score. Load one from exam home and it can score retroactively.</p>';
-  }
-  $('reviewBtn').disabled = !S.score;
-}
-
-// review
-let revN = 1;
-async function showReview(n) {
-  revN = n;
-  show('review');
-  $('revInd').textContent = `Review ${n} of ${N}`;
-  const key = await ensureKey();
-  const mine = S.answers[n], right = key && key[String(n)];
-  const banner = $('revBanner');
-  if (!key) { banner.className = 'rev-banner skip'; banner.textContent = 'No answer key loaded.'; }
-  else if (!mine) { banner.className = 'rev-banner skip'; banner.textContent = `Not answered. Correct answer: ${right}`; }
-  else if (mine === right) { banner.className = 'rev-banner ok'; banner.textContent = `Correct - you chose ${mine}.`; }
-  else { banner.className = 'rev-banner no'; banner.textContent = `You chose ${mine}; correct answer: ${right}.`; }
-  await renderPages(qDoc, CFG.qpages[String(n)], $('revQ'));
-  const letters = (CFG.options[String(n)] || 'ABCDE').split('');
-  const rc = $('revChoices');
-  rc.innerHTML = '';
-  for (const L of letters) {
-    const b = document.createElement('button');
-    b.className = 'choice';
-    b.textContent = L;
-    b.disabled = true;
-    if (key && L === right) { b.style.borderColor = 'var(--good)'; b.style.background = '#e6f2e6'; }
-    if (L === mine && mine !== right) { b.style.borderColor = 'var(--bad)'; b.style.background = '#fdecea'; }
-    rc.appendChild(b);
-  }
-  const t = S.perItem[n] || 0;
-  $('revBanner').textContent += `  (${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')} spent)`;
-  if (aDoc && aPagesCache && aPagesCache[n]) await renderPages(aDoc, aPagesCache[n], $('revExp'));
-  else $('revExp').innerHTML = '<p class="muted" style="padding:0 10px">No explanation pages.</p>';
-  $('revPrev').disabled = n <= 1;
-  $('revNext').disabled = n >= N;
-  window.scrollTo(0, 0);
-}
-$('reviewBtn').onclick = () => showReview(1);
-$('revPrev').onclick = () => showReview(revN - 1);
-$('revNext').onclick = () => showReview(revN + 1);
-$('revDoneBtn').onclick = () => doneView();
-$('homeBtn2').onclick = () => homeView();
-
-// exam chrome events
-$('markBtn').onclick = () => {
-  const i = S.marked.indexOf(S.current);
-  if (i >= 0) S.marked.splice(i, 1); else S.marked.push(S.current);
-  markDirty();
-  $('markBtn').classList.toggle('on', i < 0);
-  $('markBtn').textContent = i < 0 ? 'Marked' : 'Mark';
-};
-$('prevBtn').onclick = () => { if (S.current > 1) showItem(S.current - 1); };
-$('nextBtn').onclick = () => { if (S.current >= N) openGrid(false); else showItem(S.current + 1); };
-$('pauseBtn').onclick = () => {
-  S.status = 'paused'; save();
-  clearInterval(ticking);
-  $('pauseCover').classList.remove('hidden');
-};
-$('resumeBtn').onclick = () => {
-  S.status = 'active'; save();
-  $('pauseCover').classList.add('hidden');
-  clearInterval(ticking);
-  ticking = setInterval(tick, 1000);
-};
-$('hlBtn').onclick = () => {
-  hlMode = !hlMode;
-  $('hlBtn').classList.toggle('on', hlMode);
-  $('hlayer').classList.toggle('on', hlMode);
-  $('hlClear').classList.toggle('hidden', !hlMode);
-};
-$('hlClear').onclick = () => { delete S.hl[S.current]; markDirty(); drawHl(); };
-
-// labs
-function renderLabs(filter) {
-  const t = $('labTable');
-  const f = (filter || '').toLowerCase();
-  let html = '<tr><th>Test</th><th>Reference range</th><th>SI</th></tr>';
-  let lastS = null;
-  const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-  for (const r of window.LAB_ROWS) {
-    if (f && !(r.n.toLowerCase().includes(f) || r.s.toLowerCase().includes(f))) continue;
-    if (r.s !== lastS) { lastS = r.s; html += `<tr class="sect"><td colspan="3">${esc(r.s)}</td></tr>`; }
-    html += `<tr><td>${esc(r.n)}</td><td>${esc(r.r)}</td><td>${esc(r.si)}</td></tr>`;
-  }
-  t.innerHTML = html;
-}
-$('labsBtn').onclick = () => { $('labsOverlay').classList.remove('hidden'); renderLabs($('labSearch').value); $('labSearch').focus(); };
-$('labsClose').onclick = () => $('labsOverlay').classList.add('hidden');
-$('labSearch').oninput = e => renderLabs(e.target.value);
-
-// upload
-$('loadBtn').onclick = async () => {
-  const qf = $('qFile').files[0], af = $('aFile').files[0];
-  if (!qf) { $('loadMsg').textContent = 'Pick the questions PDF first.'; return; }
-  $('loadMsg').textContent = 'Saving...';
-  await idbSet('qpdf', qf);
-  if (af) await idbSet('apdf', af);
-  await idbSet('key', null); await idbSet('amap', null);
-  S = blankSession(); save();
-  await openDocs();
-  $('loadMsg').textContent = 'Saved on this device.';
-  homeView();
-};
-
-window.addEventListener('beforeunload', () => { try { save(); } catch {} });
-
-// boot
-(async () => {
-  await openDocs();
-  homeView();
-})();
-</script>
+<script type="module" src="./test.js"></script>
 </body>
 </html>

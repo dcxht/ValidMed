@@ -1,0 +1,256 @@
+/* ---- shared: no text selection on chrome, per NBME ---- */
+  #InfoPanelFrameID, #ControlPanelFrameID, img, .cpButton, .cpButtonText, .tool,
+  #Mark, #TimerDiv, #timerText, nav, h1, h2, h3 {
+    -moz-user-select: none; -webkit-user-select: none; -ms-user-select: none;
+    user-select: none;
+  }
+  * { box-sizing: border-box; }
+
+  /* ---- ValidMed page furniture (not NBME) ---- */
+  :root {
+    --vm-bg: #f2f2f0; --vm-card: #ffffff; --vm-ink: #1a1a1a; --vm-muted: #6b6b6b;
+    --vm-accent: #e8590c; --vm-line: #e2e2de;
+  }
+  html.white-on-black {
+    --vm-bg: #1c1c1c; --vm-card: #262626; --vm-ink: #e8e8e8; --vm-muted: #a5a5a5;
+    --vm-line: #3a3a3a;
+  }
+  body { margin: 0; background: var(--vm-bg); color: var(--vm-ink);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  button { font-family: inherit; cursor: pointer; }
+  .vm-header { background: var(--vm-card); border-bottom: 1px solid var(--vm-line);
+    padding: 10px 16px; display: flex; align-items: baseline; gap: 10px; }
+  .vm-header h1 { font-size: 18px; margin: 0; }
+  .vm-header .tag { color: var(--vm-muted); font-size: 12px; }
+  .vm-header a { margin-left: auto; color: var(--vm-accent); font-size: 13px; text-decoration: none; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 16px; }
+  .card { background: var(--vm-card); border: 1px solid var(--vm-line); border-radius: 10px;
+    padding: 16px; margin-bottom: 14px; }
+  .card h2 { margin: 0 0 6px; font-size: 16px; }
+  .muted { color: var(--vm-muted); font-size: 13px; }
+  .btn { background: var(--vm-accent); color: #fff; border: 0; border-radius: 8px;
+    padding: 10px 16px; font-size: 14px; font-weight: 700; }
+  .btn.secondary { background: var(--vm-card); color: var(--vm-ink); border: 1px solid var(--vm-line); }
+  .btn.small { padding: 6px 10px; font-size: 13px; }
+  .btn:disabled { opacity: .45; cursor: default; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  input[type=file] { font-size: 12px; max-width: 100%; }
+  label.fld { display: block; font-size: 13px; margin: 8px 0 2px; font-weight: 700; }
+  .pill { display: inline-block; font-size: 11px; border: 1px solid var(--vm-line);
+    border-radius: 99px; padding: 2px 8px; color: var(--vm-muted); }
+  .fineprint { font-size: 11px; color: var(--vm-muted); margin-top: 10px; }
+  .hidden { display: none !important; }
+
+  /* ============ NBME INFO PANEL (top bar) ============ */
+  #InfoPanelFrameID { position: sticky; top: 0; z-index: 30; }
+  html.default #InfoPanelFrameID { background: #004976; color: #fff; }
+  html.white-on-black #InfoPanelFrameID { background: #000; color: #fff; }
+  #InfoPanelFrameID { display: flex; align-items: center; gap: 6px; padding: 4px 10px;
+    min-height: 57px; font-size: 12px; }
+
+  #TestInfoDiv { cursor: pointer; margin: 4px 8px; height: 40px; border: 1px solid;
+    box-shadow: 0 1px 1px black; padding: 4px 8px; background: transparent; }
+  html.default #TestInfoDiv:hover, html.default #TestInfoDiv.isToggled { background: #325B77 }
+  html.white-on-black #TestInfoDiv:hover { background: #325B77; border: 1px solid white }
+  #TestInfoDiv:focus { outline: 2px dotted white; outline-offset: 2px }
+  #TestInfo { text-align: center }
+  .ItemQuestionNumber { display: inline-block }
+  #ItemQuestionNumber { margin-bottom: 4px; overflow: hidden; width: 110px; text-overflow: ellipsis }
+  .BlockQuestionNumber { display: block; font-size: 10px }
+
+  .navButtons { display: flex }
+  .navButtons.left { order: 2 }
+  .navButtons.right { order: 3 }
+  #InfoPanelFrameID .spacer { flex: 1; order: 1 }
+
+  /* ============ NBME CONTROL PANEL (bottom bar) ============ */
+  #ControlPanelFrameID { position: sticky; bottom: 0; z-index: 30;
+    display: flex; align-items: center; gap: 6px; padding: 4px 10px; min-height: 57px; font-size: 12px; }
+  html.default #ControlPanelFrameID { background: #004976; color: #fff }
+  html.white-on-black #ControlPanelFrameID { background: #000; color: #fff }
+  #cpLeft, #cpRight { display: flex }
+  #cpLeft { order: 0 } .ControlPanelSpacer { flex: 1; order: 1 } .lockDiv { order: 2 } #cpRight { order: 3 }
+
+  /* Review screen reuses the same panel styling without the exam ids */
+  .nbme-infopanel { position: sticky; top: 0; z-index: 30; display: flex;
+    align-items: center; gap: 6px; padding: 4px 10px; min-height: 57px; font-size: 12px }
+  .nbme-controlpanel { position: sticky; bottom: 0; z-index: 30; display: flex;
+    align-items: center; gap: 6px; padding: 4px 10px; min-height: 57px; font-size: 12px }
+  html.default .nbme-infopanel, html.default .nbme-controlpanel { background: #004976; color: #fff }
+  html.white-on-black .nbme-infopanel, html.white-on-black .nbme-controlpanel { background: #000; color: #fff }
+
+  #TimerDiv { width: fit-content; cursor: pointer }
+  #Clock { margin: 4px 8px; height: 40px; border: 1px solid; box-shadow: 0 1px 1px black;
+    padding: 4px 8px; background: transparent; text-align: left }
+  html.default #Clock:hover, html.default #Clock.isToggled { background: #325B77 }
+  html.white-on-black #Clock:hover { background: #325B77; border: 1px solid white }
+  #Clock:focus { outline: 2px dotted white; outline-offset: 2px }
+  #Clock .text { display: inline-block }
+  #Clock .timeA, #Clock .timeB { display: inline-block; font-variant-numeric: tabular-nums }
+  #Day { display: block }
+  .ITS-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip: rect(0 0 0 0); }
+
+  /* ============ NBME control buttons ============ */
+  button.cpButton { margin: 0 5px; border: none; cursor: pointer; background: transparent;
+    color: inherit; height: 57px; min-width: 46px; }
+  .cpButton:disabled, .cpButton[disabled] { opacity: .5; cursor: default }
+  html.default .cpButton:disabled:hover { outline: none; background: #004976 }
+  html.white-on-black .cpButton:disabled:hover { outline: none; background: #000 }
+  .cpButtonIcon { display: block; height: 30px; line-height: 1 }
+  .cpButtonText { display: block; font-size: 11px; white-space: nowrap }
+  #Previous.cpButton svg, #Next.cpButton svg, #No.cpButton svg, #Yes.cpButton svg,
+  #Pause.cpButton svg, #EndBlockComplete.cpButton svg, #EndBlockIncomplete.cpButton svg {
+    height: 30px; width: 30px; margin-top: -3px; fill: currentColor }
+  .cpButton.on { background: #fff; color: #004976; font-weight: 700;
+    border: 1px dashed #fff; border-radius: 4px }
+  html.white-on-black .cpButton.on { background: #fff; color: #000 }
+
+  /* ============ NBME Settings menu ============ */
+  html.default .tools-menu__overlay { border: 1px solid black; background: #fff; color: #000 }
+  html.white-on-black .tools-menu__overlay { border: 1px solid white; background: #000; color: #fff }
+  .tools-menu__overlay.tools-menu__items { list-style: none; margin: 0; padding: 6px;
+    position: fixed; z-index: 80; width: 175px; top: 64px; right: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,.35) }
+  .tools-menu__item { padding: 6px 8px; cursor: pointer; font-size: 12px }
+  .tools-menu__item:hover { font-weight: 700 }
+  .tools-menu__item.active::after { content: " *"; font-weight: 700 }
+  .tools-menu__item svg { width: 12px; height: 12px; fill: currentColor }
+  .tools-menu__overlay .tools-menu__overlay { position: static; border: 0; box-shadow: none;
+    padding: 4px 0 0 12px; width: auto }
+
+  /* ============ NBME Question Status Panel (left nav) ============ */
+  #shell { display: flex; align-items: stretch; min-height: 100vh }
+  #shell.drawer-open #examColumn { max-width: calc(100% - 360px) }
+  #InfoPanelFrameID, #ControlPanelFrameID { max-width: calc(100% - 360px) }
+  #shell.drawer-open #InfoPanelFrameID, #shell.drawer-open #ControlPanelFrameID {
+    max-width: calc(100% - 360px) }
+  #examColumn { flex: 1; min-width: 0 }
+  #leftnavPanel { width: 168px; flex: 0 0 168px; position: sticky; top: 0;
+    align-self: flex-start; max-height: 100vh; overflow: auto; padding: 6px 4px }
+  html.default #leftnavPanel { background: #fff; border-right: 1px solid #d6d6d6 }
+  html.white-on-black #leftnavPanel { background: #000; border-right: 1px solid #444 }
+  #leftnavPanel nav h2 { font-size: 10pt; margin: 0 0 6px }
+  #leftnavPanel ol { list-style: none; margin: 0; padding: 0 }
+  #leftnavPanel nav div { display: inline-block; width: 100% }
+  #leftnavPanel nav li { cursor: pointer; height: 20px; white-space: nowrap;
+    overflow: hidden; font-size: 12px; display: flex; align-items: center }
+  #leftnavPanel .navseq { width: 27px; text-align: center; margin-left: 5px }
+  #leftnavPanel .navans, #leftnavPanel .navmark { width: 20px; text-align: right }
+  #leftnavPanel .navnotes { width: 20px; text-align: left; padding-left: 4px }
+  #leftnavPanel nav svg { height: 10px; width: 10px }
+  #leftnavPanel .navans svg { height: 7px; width: 7px; vertical-align: middle; margin-top: -2.5px }
+  #leftnavPanel .navmark { fill: red; stroke: black }
+  #leftnavPanel .navmark svg { transform: rotate(-21deg) }
+  #leftnavPanel li.selected { background: #004976; color: #fff; font-weight: 700 }
+  html.default #leftnavPanel li:nth-child(even).itemset.sequential.unanswered:not(.selected) .navseq {
+    background: #e8e7e7 }
+  html.default #leftnavPanel li:nth-child(even).itemset.sequential.unanswered:not(.selected):hover .navseq {
+    background: #004976; color: #fff }
+  #leftnavPanel li:not(.selected).unanswered .navseq { color: #625955 }
+  #leftnavPanel li.tutorial { background: transparent; font-weight: 400 }
+  #leftnavPanel li.tutorial.selected { background: #004976; color: #fff }
+  @media (max-width: 700px) {
+    #shell { flex-direction: column }
+    #leftnavPanel { width: 100%; flex: none; max-height: 26vh; border-right: 0 }
+    #examColumn, #InfoPanelFrameID, #ControlPanelFrameID { max-width: 100% !important }
+  }
+
+  /* ============ question image + zoom + highlight ============ */
+  #qview { position: relative; max-width: 1000px; margin: 0 auto; overflow: auto }
+  html.default #qview { background: #fff }
+  html.white-on-black #qview { background: #000 }
+  #zoom { position: relative }
+  #qview canvas { display: block; width: 100%; height: auto }
+  #hlayer { position: absolute; inset: 0; touch-action: none; display: none }
+  #hlayer.on { display: block; cursor: crosshair }
+  .hlrect { position: absolute; background: rgba(255,235,59,.42);
+    border: 1px solid rgba(230,200,0,.7); border-radius: 2px; cursor: pointer }
+
+  /* ============ answer options ============ */
+  .choices { max-width: 1000px; margin: 0 auto; padding: 10px; display: flex;
+    flex-wrap: wrap; gap: 8px; position: sticky; bottom: 57px; z-index: 19 }
+  html.default .choices { background: #fff; border-top: 1px solid #d6d6d6 }
+  html.white-on-black .choices { background: #000; border-top: 1px solid #444 }
+  .choice { min-width: 46px; padding: 10px 12px; font-size: 16px; font-weight: 700;
+    border-radius: 8px; border: 2px solid #999; background: #fff; color: #000 }
+  html.white-on-black .choice { background: #111; color: #fff; border-color: #555 }
+  .choice.sel { border-color: #004976; background: #d7dcED; color: #004976 }
+  .choice.struck { text-decoration: line-through; opacity: .45 }
+
+  /* ============ right drawer (lab values / notes / calculator) ============ */
+  #drawer { width: 360px; flex: 0 0 360px; padding: 12px; position: sticky; top: 0;
+    align-self: flex-start; max-height: 100vh; overflow: auto }
+  html.default #drawer { background: #fff; border-left: 1px solid #d6d6d6 }
+  html.white-on-black #drawer { background: #000; border-left: 1px solid #444 }
+  #drawer.hidden { display: none }
+  #drawer .top { display: flex; align-items: center; gap: 8px; margin-bottom: 8px }
+  #drawer .top h3 { margin: 0; font-size: 14px }
+  #drawer .closeButton { background: transparent; border: 1px dashed; border-radius: 4px;
+    width: 26px; height: 26px; color: inherit }
+  #drawer .closeButton svg { width: 16px; height: 16px; fill: currentColor }
+  #drawer input[type=search] { width: 100%; padding: 9px 10px; font-size: 14px;
+    font-family: inherit; border: 1px solid #767676; border-radius: 4px; margin-bottom: 8px }
+  html.white-on-black #drawer input[type=search] { background: #111; color: #fff }
+  #drawer label.si { display: flex; align-items: center; gap: 6px; font-size: 12px; margin-bottom: 8px }
+  #drawer .tabs { display: flex; gap: 4px; margin-bottom: 8px; flex-wrap: wrap }
+  #drawer .tabs button { padding: 4px 8px; font-size: 11px; border: 1px solid #767676;
+    background: #F7F7F7; color: #000 }
+  html.white-on-black #drawer .tabs button { background: #111; color: #fff; border-color: #555 }
+  #drawer .tabs button.on { color: #2D3588; background: #F7F7F7;
+    border: 1px solid #767676; text-decoration: underline; font-weight: 700 }
+  html.white-on-black #drawer .tabs button.on { color: #fff }
+  /* Lab table: NBME uses #D7DCED as the table background */
+  #drawer table { width: 100%; border-collapse: collapse; font-size: 12.5px; background: #D7DCED }
+  html.white-on-black #drawer table { background: #222; color: #fff }
+  #drawer td, #drawer th { padding: 5px 6px; text-align: left; vertical-align: top;
+    white-space: pre-line; border-bottom: 1px solid rgba(0,0,0,.15) }
+  #drawer .sect td { font-weight: 700; font-size: 12px }
+  #drawer textarea { width: 100%; min-height: 180px; font-family: inherit; font-size: 13px;
+    padding: 8px; border: 1px solid #767676; background: #fff; color: #000 }
+  html.white-on-black #drawer textarea { background: #111; color: #fff }
+  /* NBME notes dialog is #D6DCEC with a 3px #004976 border */
+  #drawer .notesBox { background: #D6DCEC; border: 3px solid #004976; padding: 8px }
+  html.white-on-black #drawer .notesBox { background: #222; border-color: #fff }
+  #calc .disp { border: 1px solid #767676; padding: 10px; font-size: 20px; text-align: right;
+    font-variant-numeric: tabular-nums; margin-bottom: 8px; min-height: 44px;
+    background: #fff; color: #000; overflow: hidden }
+  html.white-on-black #calc .disp { background: #111; color: #fff }
+  #calc .keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px }
+  #calc .keys button { padding: 10px 0; font-size: 15px; font-weight: 700;
+    background: #fff; color: #000; border: 1px solid #767676 }
+  html.white-on-black #calc .keys button { background: #111; color: #fff; border-color: #555 }
+  #calc .keys button.op { background: #004976; color: #fff; border-color: #004976 }
+
+  /* ============ overlays ============ */
+  .overlay { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 50;
+    display: flex; align-items: center; justify-content: center; padding: 14px }
+  .sheet { background: #fff; color: #000; border: 3px solid #004976; border-radius: 6px;
+    max-width: 860px; width: 100%; max-height: 88vh; overflow: auto; padding: 16px }
+  html.white-on-black .sheet { background: #000; color: #fff; border-color: #fff }
+  .sheet h3 { margin: 0 0 8px }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(58px, 1fr)); gap: 6px; margin: 10px 0 }
+  .cell { border: 1px solid #767676; padding: 8px 4px; text-align: center; font-size: 13px;
+    background: #fff; color: #000; position: relative }
+  html.white-on-black .cell { background: #111; color: #fff; border-color: #555 }
+  .cell.ans { background: #d7dcED; color: #004976 }
+  .cell.mark::after { content: ""; position: absolute; top: 3px; right: 3px; width: 8px;
+    height: 8px; background: red; border-radius: 2px }
+  .legend { font-size: 12px; color: #6b6b6b; display: flex; gap: 14px; flex-wrap: wrap }
+  /* NBME overview note box: cream fill, bordered */
+  .note-box { background: #fff8e1; border: 1px solid #d9b84e; padding: 10px 12px;
+    font-size: 13px; margin: 10px 0 }
+  html.white-on-black .note-box { background: #3a3320; border-color: #6a5a2a; color: #fff }
+  .ov-table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 8px 0 }
+  .ov-table th { background: #004976; color: #fff; text-align: left; padding: 7px 8px }
+  .ov-table td { border: 1px solid #767676; padding: 7px 8px }
+  .ov-table tbody tr:nth-child(even) { background: #e8e7e7 }
+  html.white-on-black .ov-table tbody tr:nth-child(even) { background: #222 }
+  .pause-cover { position: fixed; inset: 0; background: #004976; z-index: 60; color: #fff;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px }
+  .score-big { font-size: 34px; font-weight: 700 }
+  .rev-banner { padding: 8px 10px; border: 1px solid; font-size: 13px; margin: 8px auto; max-width: 1000px }
+  .rev-banner.ok { background: #d7dcED; border-color: #004976; color: #004976 }
+  .rev-banner.no { background: #fdecea; border-color: #c62828; color: #c62828 }
+  .rev-banner.skip { background: #e8e7e7; border-color: #767676 }
+  html.white-on-black .rev-banner { color: #fff }
