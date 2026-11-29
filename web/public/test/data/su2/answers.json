@@ -1,0 +1,461 @@
+{
+ "form": "SU2",
+ "answers": [
+  {
+   "number": 1,
+   "correct": "D",
+   "correct_discussion": "Explanation is that severe thrombocytopenia + local skin necrosis = Dx of HIT. This is an old question so D might be the right answer here, but this question isn't compatible with the new guidelines of HIT. We use the 4T score to assess for HIT, Thrombocytopenia, Thrombosis, Timing and Other causes more likely. The timing itself is off as HIT occurs within 5-10 days and carries a 95% sensitivity and a 97% specificity for that timeframe. Secondly, if we look at the case clinically, we see multiple ecchymoses along with a cyanotic toe. A cyanotic toe is a thromboembolic phenomenon, the ecchymoses aren't - that's livedo reticularis. Given the presentation, the cause of livedo reticularis is cholesterol embolism. Lastly, Heparin doesn't reduce the PTT time, it increases it. Besides, what role does Heparin play in a CABG patient?",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - summary-flagged item, printed key confirmed against current references",
+   "key_note": "The user-supplied answer summary (2A.pdf, self-titled \"CMS - Surgery - Form 2\", author unknown) prints \"D) Heparin-induced thrombocytopenia\" and flags this item \"BAD QUESTION\", questioning the 4T timing. The printed key was checked against current references (4T timing table consulted Nov 29, 2026: https://www.merckmanuals.com/professional/multimedia/clinical-calculator/pretest-probability-of-heparin-induced-thrombocytopenia-4-ts-score): a clear platelet fall 5-10 days after heparin exposure scores the full 2 timing points - heparin exposure on days 1-3 with the platelet fall beginning day 10 sits inside that window, and the fall exceeds 50% (165 to 60), fitting HIT. The printed key D stands; the summary's flag and its own notes are preserved below as printed. This item's vignette is the same scenario as Surgery Form 1 item 35. Not an official NBME key."
+  },
+  {
+   "number": 2,
+   "correct": "C",
+   "correct_discussion": "Duodenal hematomas most commonly occur following blunt abdominal trauma and are more commonly seen in children due to minor anatomic differences including thinner abdominal wall musculature and less adipose tissue. They generally occur when a blunt force rapidly compresses the duodenum against the vertebral column. Blood collects between the submucosal and muscular layers of the duodenum causing partial or complete obstruction. Patients classically present 24-36 hours after the trauma with epigastric pain and bilious vomiting. Diagnosis is confirmed by CT. Most will resolve in 1-2 weeks. Management involves decompression by NGT and often with parenteral nutrition. Surgery or percutaneous drainage may be considered to evacuate the hematoma if nonoperative management fails.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 3,
+   "correct": "E",
+   "correct_discussion": "Surgical excision of the cyst is indicated. Choledochal cysts (a.k.a. bile duct cyst) are congenital conditions involving cystic dilatation of bile ducts. They are uncommon in western countries but not as rare in East Asian nations like Japan and China. Most patients have symptoms in the first year of life. It is less common (20% of cases) for symptoms to be undetected until adulthood, and usually adults have associated complications. The classic triad of intermittent abdominal pain, jaundice, and a right upper quadrant abdominal mass is found only in a minority of patients. In infants, choledochal cysts usually lead to obstruction of the bile ducts and retention of bile. This leads to jaundice and an enlarged liver. If the obstruction is not relieved, permanent damage may occur to the liver (scarring and cirrhosis) with signs of portal hypertension (due to obstruction of blood flow through the liver) and ascites (fluid accumulation in the abdomen). There is an increased risk of cancer in the wall of the cyst. In older individuals, choledochal cysts are more likely to cause abdominal pain and intermittent episodes of jaundice and occasionally cholangitis (inflammation within the bile ducts caused by the spread of bacteria from the intestine into the bile ducts). Pancreatitis also may occur. The cause of these complications may be related to either abnormal flow of bile within the ducts or the presence of gallstones. They are classified into 5 types but that information is not contained here. The surgical treatment of choledochal cysts depends on the type of cyst. This is a \"type 1\" meaning that it is a cystic dilation of the common duct, which is treated with cystectomy > PCT drainage. For \"type 4 (or 5)\" meaning that there is cystic dilation of the intrahepatic ducts, the treatment is transplant +/- Kasai procedure).",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 4,
+   "correct": "E",
+   "correct_discussion": "This patient likely has rupture of the thoracic aorta. Patients with rapid deceleration injury can have aortic injury which can lead to sudden death due to aortic rupture and exsanguination. Very few patients will have an incomplete or contained rupture. Hypotension (or hypertension), external trauma, and altered mental status are often found. These patients require chest x-ray, CT, and possibly transesophageal echo as well. Radiographic findings may include widened mediastinum, large left-sided hemothorax, deviation of the mediastinum to the right, and disruption of the normal aortic contour. Management includes antihypertensive therapy and immediate operative repair.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 5,
+   "correct": "E",
+   "correct_discussion": "Thyroidectomy is indicated as FNA is not reliable for follicular cancers due to the high probability of false negatives and because FNA cytology cannot distinguish between follicular adenoma and carcinoma since histology showing capsular invasion is required. Thus thyroidectomy is indicated for follicular cytology.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 6,
+   "correct": "C",
+   "correct_discussion": "The barium x-ray shows a stricture in the terminal ileum, which is the most commonly affected area in Crohn's disease. Crohn's causes serpiginous ulceration leading to strictures, which is what has happened here. Colon cancer may also cause strictures (the \"string sign\"), but this stricture is not in the colon. His age as well as his history of mild abdominal pain and diarrhea along with his weight loss and low grade temperature elevation also point to Crohn's.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 7,
+   "correct": "E",
+   "correct_discussion": "A Dipyridamole-Thallium scan is a myocardial perfusion study; it looks at blood supply to the heart muscle while under the relative stress of dipyridamole, which causes the coronary arteries to slightly and temporarily constrict (become narrower). Thallium is the radio-isotope used to 'light up' the blood cells. This patient has an abdominal aortic aneurysm and cannot undergo the typical stress tests. Preoperative planar dipyridamole-thallium scanning (DTS) is most useful to stratify selected nonvascular surgery patients at intermediate or high risk by clinical assessment.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 8,
+   "correct": "E",
+   "correct_discussion": "Venous valvular insufficiency leads to pooling. Previous leg injury increases risk. Venus stasis ulcers are classically found above the medial malleolus.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 9,
+   "correct": "F",
+   "correct_discussion": "Retrograde urethrography is faster and has largely replaced IVP (choice E) for diagnosis of urethral injury.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 10,
+   "correct": "E",
+   "correct_discussion": "This patient has a varicocele. Dilated veins in the pampiniform plexus occur as a result of increased venous pressure, usually on the left (due to increased resistance from left gonadal vein drainage). If there is a thrombus or a tumor on the right, treat with varicocelectomy, if on the left, treat with embolization by interventional radiology. The stasis raises the scrotal temperature causing damage to sperm, which require slightly cooler temperatures.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 11,
+   "correct": "B",
+   "correct_discussion": "Indomethacin closes the PDA via cyclooxygenase inhibition with increased norepinephrine release. Indomethacin is a potent prostaglandin inhibitor and is the mainstay treatment to close a patent ductus arteriosus. Prostaglandin E1 acts as a vasodilator and can prevent the PDA from closing if necessary (e.g. if required for life due to another congenital abnormality such as transposition of the great vessels).",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 12,
+   "correct": "E",
+   "correct_discussion": "Secondary hyperparathyroidism occurs in renal failure when the kidneys both cannot excrete sufficient phosphate and cannot produce enough vitamin D. Both lead to decreased serum calcium, triggering increased PTH release from the parathyroid glands. Untreated patients present with bone demineralization, calcification of soft tissues, accelerated vascular calcification, pruritus, and painful skin ulcerations from subcutaneous Ca\u00b2\u207a deposits. Remember, in primary hyperparathyroidism, calcium is and PTH are high (calcium is high because PTH is being produced excessively and without appropriate regulation); in secondary hyperparathyroidism, calcium is low and PTH is high (PTH is high because calcium is low).",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 13,
+   "correct": "A",
+   "correct_discussion": "This woman has choledocholithiasis, likely due to an undiagnosed common bile duct stone. Negatives that are obviously pointed out in a stem are there for a reason. The stem says intra-operative cholangiography was not performed. There is such a thing as primary biliary cirrhosis/cholangitis, but primary biliary sclerosis (choice E) does not exist.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 14,
+   "correct": "E",
+   "correct_discussion": "This is ovarian torsion until proven otherwise. Exploratory laparotomy is the next step. Management of a ruptured cyst would be admission and observation as most have an uncomplicated course, but if the cyst had ruptured, fluid would have been detected and the mass would not remain 10 cm.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 15,
+   "correct": "E",
+   "correct_discussion": "Normal Anion Gap has two major differentials: GI loss and renal tubular acidosis. This patient had a pancreaticoduodenectomy (Whipple procedure) connecting the pancreas directly to the GI tract, which has resulted in loss of bicarbonate and elevated amylase as one of the specific complications of this procedure is an anastomotic leak.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 16,
+   "correct": "E",
+   "correct_discussion": "This patient has a toxic thyroid adenoma as indicated by her hyperthyroid state and solitary nodule with focal RAUI uptake (Graves\u2019 disease produces diffuse RAIU uptake). Treatment is lobectomy with administration of beta blocker and antithyroid drugs to induce euthyroid state prior to surgery.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 17,
+   "correct": "E",
+   "correct_discussion": "This patient has Fournier\u2019s gangrene, treatment is urgent (minutes count), surgical debridement is indicated.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 18,
+   "correct": "A",
+   "correct_discussion": "[The source summary prints no explanation text for this item - only the table image shown below.]",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes.",
+   "explanation_images": [
+    {
+     "title": "Table from the source summary (2A.pdf, not NBME material): Table 2. Onset, Maximum Dose, and Duration of Anesthetics",
+     "file": "figures/su2_a18_explanation_table.png"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "correct": "C",
+   "correct_discussion": "This is a benign lesion found in the tail of the pancreas. There is no need to take out the entire pancreas if you can avoid it. A distal pancreatomy will get rid of the mass and retain a functioning pancreas.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 20,
+   "correct": "E",
+   "correct_discussion": "The in\ufb02ammatory cytokines involved in wasting diseases are interleukin 6, TNF-alpha, IL1B, and interferon-gamma. TNF-alpha has been shown to have direct catabolic effect on skeletal muscle and adipose tissue and produces muscle atrophy through the ubiquitin\u2013proteasome proteolytic pathway. The mechanism involves the formation of reactive oxygen species leading to upregulation of the transcription factor NF-\u03baB. NF-\u03baB is a known regulator of the genes that encode cytokines, and cytokine receptors. The increased production of cytokines induces proteolysis and breakdown of myofibrillar proteins.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 21,
+   "correct": "A",
+   "correct_discussion": "Cancel the operation. There is no reason to believe that this patient is not competent. Fear is all the reason she needs. Autonomy must be respected.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 22,
+   "correct": "B",
+   "correct_discussion": "HTN is a likely cause for intraparenchymal hemorrhage, along with amyloid deposition and tumors.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 23,
+   "correct": "D",
+   "correct_discussion": "Lower GI bleed in a patient 40 or older is cancer until proven otherwise even in the presence of other known causes of bleeding such as internal hemorrhoids. Do a colonoscopy to rule out cancer.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 24,
+   "correct": "B",
+   "correct_discussion": "No trachea shift means Choice E is out. Choice A would not completely do away with all breath sounds on the right. Pulmonary embolism wouldn't do away with breath sounds at all at first and is usually the result of a DVT and not of a puncture wound. Ruptured bronchus would cause crepitus and lots of other things not seen here. The low BP suggests hemorrhage. Hemothorax may or may not cause tracheal deviation. Even when it does, it isn't usually significant. This is because unlike air, it doesn't cause the \"tension\" that tension pneumothorax causes.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 25,
+   "correct": "H",
+   "correct_discussion": "Tenderness to palpation along the medial joint line with effusion should raise suspicion for a meniscal tear. Getting up from a low position is a classic presentation. Ligament stability is normal which rules out Choices A, D, F, and G.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 26,
+   "correct": "C",
+   "correct_discussion": "The diagnosis of acute diverticulitis should be suspected in a patient with lower abdominal pain and abdominal tenderness on physical examination. The pain is usually in the left lower quadrant in Western populations but may be suprapubic or in the right lower quadrant, particularly in Asians. Laboratory findings of leukocytosis, while not sensitive or specific for acute diverticulitis, can support the diagnosis. Imaging (preferably computed tomography scan) is required to establish the diagnosis of acute diverticulitis.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 27,
+   "correct": "G",
+   "correct_discussion": "Vesicular lesions in eye make herpes simplex conjunctivitis the likely diagnosis.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 28,
+   "correct": "A",
+   "correct_discussion": "Central retinal artery occlusion presents with acute painless monocular vision loss. The retina is cloudy with attenuated vessels and cherry red spot at fovea, in contrast to central vein occlusion which presents as retinal hemorrhage.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 29,
+   "correct": "D",
+   "correct_discussion": "The tumor has likely returned. Maintaining an endotracheal airway will be very problematic. A tracheostomy would be below the lesion and maintain airway.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 30,
+   "correct": "E",
+   "correct_discussion": "Nerve conduction study is first line for evaluating carpal tunnel syndrome. EMG would be supporting but not definitively confirm the diagnosis as the muscle wasting could theoretically be from another cause.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 31,
+   "correct": "E",
+   "correct_discussion": "Pharyngoesophageal (Zenker) diverticulum commonly presents with halitosis and recurrent aspiration pneumonia.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 32,
+   "correct": "E",
+   "correct_discussion": "This patient has a ruptured diaphragm with the GI tract where it shouldn't be well above the level of the right diaphragm.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 33,
+   "correct": "C",
+   "correct_discussion": "Insulinoma produces many of the same symptoms as hypoglycemia. Insulinomas are tumors of the pancreas that produce excessive amounts of insulin leading to low blood sugar (<50). They are more common in women, are usually small (<2 cm), and more than 90% are benign (non-cancerous).",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 34,
+   "correct": "B",
+   "correct_discussion": "This patient has cholecystoduodenal fistula with an impacted gallstone, i.e. gallstone ileus. Pneumobilia usually can be distinguished from air in the portal venous system by its appearance on computed tomography (CT) scan. The most common conditions associated with pneumobilia include a biliary-enteric surgical anastomosis, an incompetent sphincter of Oddi, or a spontaneous biliary-enteric fistula, which is what we see here. The stone has become impacted at the ileocecal valve, resulting in the obstruction.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 35,
+   "correct": "E",
+   "correct_discussion": "Esophagogastroduodenoscopy is indicated. When solids get \"stuck\" more so than liquids, we should look for cancer. When liquids are more difficult to swallow than solids, look for other etiologies. This patient has several risk factors for squamous cell cancer of the esophagus and EGD to investigate/biopsy is warranted.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 36,
+   "correct": "B",
+   "correct_discussion": "Very high WBC count in the presence of silent bowel is very concerning for acute mesenteric ischemia. A patient with a history of AFIB is likely to throw an embolism occluding the SMA. The metabolic acidosis is consistent with this theory. Exploratory celiotomy (i.e. exploratory laparotomy) is warranted immediately.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 37,
+   "correct": "D",
+   "correct_discussion": "Repeat typing and crossmatching of the transfused blood is indicated. The patient is having an acute hemolytic reaction to the infused blood products due to ABO incompatibility. A Coombs test will confirm diagnosis.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 38,
+   "correct": "D",
+   "correct_discussion": "Mid-systolic click at the apex indicates mitral valve prolapse (MVP). The rest of the stem is just supporting this diagnosis.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 39,
+   "correct": "A",
+   "correct_discussion": "Antibiotic coverage for asplenic patients with sepsis should cover encapsulated bacteria (Ceftriaxone). Vancomycin should be administered for all the regular players as well. Her immunizations need updated.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 40,
+   "correct": "B",
+   "correct_discussion": "Carotid duplex ultrasonography is indicated to confirm TIA from carotid artery atherosclerosis.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - summary-flagged item, printed key still supported by current guidance",
+   "key_note": "The user-supplied answer summary (2A.pdf, self-titled \"CMS - Surgery - Form 2\", author unknown) prints \"B) Carotid duplex ultrasonography\" and flags this item \"REMOVED QUESTION\" (removed from its own current forms). Current guidance still supports the printed answer for evaluating carotid stenosis after TIA: the 2021 AHA/ASA guideline for prevention of stroke in patients with stroke and TIA states that initial testing for carotid stenosis should be a noninvasive test such as CTA, MRA, or ultrasonography rather than digital subtraction angiography (source consulted Nov 29, 2026: https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000375). The printed key B stands; the summary's flag and its own notes are preserved below as printed. Not an official NBME key."
+  },
+  {
+   "number": 41,
+   "correct": "D",
+   "correct_discussion": "Urine output is one of the best indications of adequate resuscitation. The average male should put out a total of 0.5 to 1.0 mL of urine per kg per hour. For a 70 kg male that will be 35-70 mL/hr. Pulse is not as reliable because it may be elevated for reasons other than hypovolemia.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 42,
+   "correct": "A",
+   "correct_discussion": "Obesity is a risk for cholecystitis. Remember the F's: Female, Fat, Forties, Fertile. This is an obese female.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 43,
+   "correct": "C",
+   "correct_discussion": "Intubation and hyperventilation are indicated. Remember the rhyme: If GCS is less than 8, first thing you do is intubate. Hyperventilate to decrease ICP via intracerebral vasoconstriction due to decreased PaCO\u2082.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 44,
+   "correct": "C",
+   "correct_discussion": "[Researched correction - this item is scored C (hair follicles), not the printed A (apocrine glands); the basis is the key note above. The summary's own printed notes are preserved below as printed: they describe the older apocrine-gland view and are source content, not the basis of the scored answer.]\n\nThe pathogenesis of hidradenitis suppurativa is not fully understood. However, an explosion of research has led to greater understanding of the processes involved. As opposed to early theories that implicated apocrine glands as the primary contributors to HS/AI, most authors now support follicle-centered theories for the pathogenesis of HS/AI. Follicular occlusion, follicular rupture, and an associated immune response appear to be important events in the development of the clinical manifestations of HS/AI (UTD).",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed summary key superseded by current evidence",
+   "key_note": "The user-supplied answer summary (2A.pdf, self-titled \"CMS - Surgery - Form 2\", author unknown) prints \"A) Apocrine glands\" and itself flags this item \"BAD QUESTION (based on outdated information)\". Current evidence supports C (hair follicles), and the item is scored C: hidradenitis suppurativa is a chronic inflammatory skin condition of follicular occlusion, and its pathophysiologic mechanism starts with occlusion and rupture of a defective hair follicle (source consulted Nov 29, 2026: https://www.ncbi.nlm.nih.gov/books/NBK534867/, last update May 6, 2024). The older apocrine-gland theory the disease was once named for is not the current understanding. Scored with the conflict visible per the user's instruction to find the answer rather than leave the item unscored; not an official key."
+  },
+  {
+   "number": 45,
+   "correct": "E",
+   "correct_discussion": "This patient has a Cushing ulcer from increased intracranial pressure. This is caused by direct stimulation of vagal nuclei from increased intracranial pressure (cerebral edema in this patient). Since it seems like the ulcer has perforated (free air under the diaphragm), laparotomy is indicated.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 46,
+   "correct": "A",
+   "correct_discussion": "This is a basal cell carcinoma. \"Pearly\" is usually enough to suspect basal cell. Squamous cell is usually seen below the mouth (classically on the bottom lip), while basal cell is seen on the head at the level above the mouth. Mnemonic: Basal Nasal, Squamous Squats (lower lip)",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 47,
+   "correct": "A",
+   "correct_discussion": "Observation is warranted. Tall, skinny boys are particularly susceptible to spontaneous pneumothorax. But it typically resolves on its own in 3-5 days.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 48,
+   "correct": "B",
+   "correct_discussion": "This patient likely has hypovolemia due to dehydration as she was found 48 hours after her accident. Signs of hypovolemia include hypotension, tachycardia, diaphoresis, cool, clammy extremities, decreased right atrial pressure and PCWP, increased SVR, decreased cardiac output (due to loss of circulating blood volume from hemorrhage or interstitial from bowel obstruction), excessive vomiting or diarrhea, and polyuria.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 49,
+   "correct": "C",
+   "correct_discussion": "This patient likely has collapse of the right middle lobe of the lung from decreased inspiratory effort. Atelectasis is a complication most often found in the first post-operative day. The x-ray is consistent with this diagnosis as well.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  },
+  {
+   "number": 50,
+   "correct": "H",
+   "correct_discussion": "[Source note: this item's page capture is a different screenshot (a browser window showing \"Item 25 of 50\") than the standard captures; the stem and choices were read from it as printed.]\n\nThis patient has developed toxic megacolon (diameter >6 cm) as a complication of ulcerative colitis, which is one of the few diseases that can cause diarrhea for 6 weeks in an immunocompetent patient. In next pages, you will find the answers made by someone else but the order of answers is not same. I have left it there in case it helps you better understand the answers.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key from a third-party answer summary",
+   "key_note": "The key for this item is printed in the user-supplied answer-summary document (2A.pdf, self-titled \"CMS - Surgery - Form 2\"; author unknown; its pages 6-8 carry an NBME-style title in their own header, which is unverified third-party branding). This summary is a third-party companion to the question captures, and its authorship and accuracy are unverified: the printed key is not established as an official NBME key. The notes below are the summary's own printed notes."
+  }
+ ]
+}
