@@ -143,6 +143,11 @@ function renderStructured(n, container, opts) {
     img.className = 'qfig' + (figRight ? ' qfig-right' : '');
     img.src = CFG.structured + '/' + fig.file;
     img.alt = fig.caption || ('Figure for item ' + n);
+    img.title = 'Click to view full size';
+    img.addEventListener('click', () => {
+      const zoomed = img.classList.toggle('qfig-zoom');
+      img.title = zoomed ? 'Click to return to fit size' : 'Click to view full size';
+    });
     wrap.appendChild(img);
   };
   if (it.linked_set && it.linked_set.header) {

@@ -373,8 +373,10 @@ html.structured #exam .choices { display: none; }
   font-size: calc(12pt * var(--zf, 1)); line-height: 1.45;
   background: var(--vm-card); color: var(--vm-ink); }
 .qstem p { margin: 0 0 .45em; }
-.qfig { display: block; max-width: 100%; margin: .6em 0; }
-.qfig.qfig-right { float: right; max-width: 42%; margin: 0 0 .8em 16px; }
+.qfig { display: block; max-width: 100%; max-height: 320px; width: auto; height: auto;
+  object-fit: contain; margin: .6em 0; cursor: zoom-in; }
+.qfig.qfig-right { float: right; max-width: 42%; max-height: none; margin: 0 0 .8em 16px; }
+.qfig.qfig-zoom { max-width: 100%; max-height: none; cursor: zoom-out; }
 .optionOutline { clear: both; }
 /* Structured options use the captured client markup (its-item-table ITSMCOptionTable,
    native ITSMCOptionMarker radios) styled by the captured pool_styles.css /
