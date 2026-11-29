@@ -421,3 +421,19 @@ html.white-on-black .ITSMCOptionTable:hover, html.white-on-black .ITSMCOptionTab
 html.white-on-black .ITSMCOptionMarker { accent-color: #5ea9dd; }
 html.white-on-black #review .ITSMCOptionTable.rev-correct .ITSMCOptionMarker { accent-color: #6fcf82; }
 html.white-on-black #review .ITSMCOptionTable.rev-wrong .ITSMCOptionMarker { accent-color: #e57373; }
+
+  /* ---- Adapter: page scroll + question-text highlight (Chet, item 8) ----
+     Captured body{overflow:hidden;height:100%} assumes the client's JS sizes
+     inner scroll frames; we don't run it, so structured items taller than the
+     viewport were clipped behind the fixed control bar with no way to scroll.
+     Let the page scroll naturally; the top bar is already sticky, and the
+     padding keeps the last answer choice clear of the fixed bottom bar. */
+  body { overflow: auto !important; height: auto !important; }
+  #exam { padding-bottom: 72px; }
+
+  /* Selection-based highlighting on structured question text: drag-select
+     paints persistent NBME yellow; single click on a highlight removes it.
+     Stem text must stay selectable (chrome keeps user-select:none). */
+  .qstem, .qstem p { -moz-user-select: text; -webkit-user-select: text; user-select: text; }
+  .hltext { background: rgba(255,235,59,.5); border-radius: 2px; cursor: pointer; }
+  html.white-on-black .hltext { background: rgba(255,235,59,.42); }

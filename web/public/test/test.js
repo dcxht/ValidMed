@@ -46,7 +46,7 @@ const SKEY = 'vm-test-session-v3';
 function blankSession() {
   return {
     status: 'idle', mode: 'timed', dir: null, current: 1,
-    answers: {}, marked: [], notes: {}, struck: {}, hl: {},
+    answers: {}, marked: [], notes: {}, struck: {}, hl: {}, thl: {},
     elapsed: 0, perItem: {}, score: null, submittedAt: null,
     settings: { zoom: 100, theme: 'default', showStrikeout: false }
   };
@@ -109,6 +109,7 @@ async function loadStructured(entry) {
 function renderStructured(n, container, opts) {
   const it = QJ.items[n - 1];
   container.innerHTML = '';
+  container.dataset.item = n;
   const wrap = document.createElement('div');
   wrap.className = 'qitem';
   const fig = it.figure;
@@ -197,6 +198,7 @@ function renderStructured(n, container, opts) {
   }
   wrap.appendChild(ol);
   container.appendChild(wrap);
+  paintTextHl(container, n);
 }
 function paintStructured() {
   const n = S.current;
@@ -632,7 +634,7 @@ async function showItem(n) {
   paintClocks(); paintNav();
   $('Mark').classList.toggle('on', S.marked.includes(n));
   $('Previous').disabled = n <= 1;
-  if (CFG.structured) renderStructured(n, $('pages'), { interactive: true });
+  if (CFG.structured) { renderStructured(n, $('pages'), { interactive: true }); paintTextHl($('pages'), n); }
   else await renderPages(qDoc, CFG.qpages[String(n)], $('pages'), { interactive: true });
   drawHl();
   renderChoices();
@@ -693,6 +695,102 @@ function strikeFocused() {
   S.struck[n] = arr;
   markDirty(); renderChoices();
 }
+
+
+// ---------- selection-based highlighting on structured question text ----------
+// Select text in the stem to paint persistent NBME yellow; single click on a
+// highlight removes it. Stored per item in S.thl as paragraph char offsets, so
+// highlights survive reload and re-render (renderStructured rebuilds the stem).
+function charOffsetInP(p, node, off) {
+  let acc = 0;
+  for (const child of p.childNodes) {
+    if (child === node) return acc + off;
+    if (child.nodeType === 1 && child.contains(node)) {
+      for (const inner of child.childNodes) {
+        if (inner === node) return acc + off;
+        acc += inner.textContent.length;
+      }
+      return acc;
+    }
+    acc += child.textContent.length;
+  }
+  return acc;
+}
+function paintTextHl(container, n) {
+  const ranges = (S.thl && S.thl[n]) || [];
+  const stem = container.querySelector('.qstem');
+  if (!stem) return;
+  [...stem.querySelectorAll('p')].forEach((p, pi) => {
+    const marks = ranges.map((r, i) => ({ ...r, i })).filter(r => r.p === pi).sort((a, b) => a.s - b.s);
+    if (!marks.length) return;
+    const full = p.textContent;
+    const frag = document.createDocumentFragment();
+    let pos = 0;
+    for (const m of marks) {
+      const s = Math.max(pos, Math.min(m.s, full.length)), e = Math.max(s, Math.min(m.e, full.length));
+      if (s > pos) frag.appendChild(document.createTextNode(full.slice(pos, s)));
+      if (e > s) {
+        const sp = document.createElement('span');
+        sp.className = 'hltext'; sp.dataset.hl = m.i;
+        sp.textContent = full.slice(s, e);
+        frag.appendChild(sp);
+      }
+      pos = e;
+    }
+    if (pos < full.length) frag.appendChild(document.createTextNode(full.slice(pos)));
+    p.textContent = ''; p.appendChild(frag);
+  });
+}
+function addTextHlFromSelection(container, n) {
+  const sel = window.getSelection();
+  if (!sel || sel.isCollapsed || !sel.rangeCount) return false;
+  const range = sel.getRangeAt(0);
+  const stem = container.querySelector('.qstem');
+  if (!stem || !stem.contains(range.commonAncestorContainer)) return false;
+  const added = [];
+  [...stem.querySelectorAll('p')].forEach((p, pi) => {
+    if (!range.intersectsNode(p)) return;
+    const s = p.contains(range.startContainer) ? charOffsetInP(p, range.startContainer, range.startOffset) : 0;
+    const e = p.contains(range.endContainer) ? charOffsetInP(p, range.endContainer, range.endOffset) : p.textContent.length;
+    if (e > s) added.push({ p: pi, s, e });
+  });
+  if (!added.length) return false;
+  S.thl = S.thl || {};
+  S.thl[n] = (S.thl[n] || []).concat(added);
+  markDirty();
+  sel.removeAllRanges();
+  return true;
+}
+function repaintStructuredItem(container) {
+  if (container.id === 'pages') {
+    renderStructured(S.current, container, { interactive: true });
+    paintStructured();
+  } else {
+    showReview(revN);
+  }
+}
+function hlSelectionEnd() {
+  if (!CFG || !CFG.structured) return;
+  if (!$('exam').classList.contains('hidden')) {
+    if (addTextHlFromSelection($('pages'), S.current)) repaintStructuredItem($('pages'));
+  } else if (!$('review').classList.contains('hidden')) {
+    if (addTextHlFromSelection($('revQ'), revN)) repaintStructuredItem($('revQ'));
+  }
+}
+document.addEventListener('mouseup', () => setTimeout(hlSelectionEnd, 0));
+document.addEventListener('touchend', () => setTimeout(hlSelectionEnd, 350));
+document.addEventListener('click', e => {
+  const sp = e.target && e.target.closest ? e.target.closest('.hltext') : null;
+  if (!sp) return;
+  const container = sp.closest('#pages, #revQ');
+  if (!container || !CFG || !CFG.structured) return;
+  const n = +container.dataset.item, idx = +sp.dataset.hl;
+  if (S.thl && S.thl[n] && S.thl[n][idx]) {
+    S.thl[n].splice(idx, 1);
+    markDirty();
+    repaintStructuredItem(container);
+  }
+});
 
 // ---------- highlighting on the question image ----------
 function drawHl() {
@@ -1087,6 +1185,7 @@ async function showReview(n) {
   else { banner.className = 'rev-banner no'; banner.textContent = 'You chose ' + mine + '; correct answer: ' + right + '.' + timeTxt; }
   if (CFG.structured) {
     renderStructured(n, $('revQ'), { interactive: false });
+    paintTextHl($('revQ'), n);
     // Grading marks only - no background washes. Post-submit by call path.
     if (key) {
       for (const b of $('revQ').querySelectorAll('.ITSMCOptionTable')) {
