@@ -394,14 +394,9 @@ function renderForms() {
   }
   for (const f of rot.forms) {
     const active = S.dir === f.dir;
-    const status = S.status === 'finished'
-      ? 'Finished' + (S.score ? ` - ${S.score.correct}/${S.score.total} (${S.score.pct}%)` : '')
-      : (S.status === 'active' || S.status === 'paused')
-        ? `In progress (${S.mode === 'paced' ? 'self-paced' : 'standard-paced'}) - item ${S.current} of ${N}, ${fmtClock(remaining())} left`
-        : (active ? 'On this device - not started' : 'Not on this device');
     const btn = document.createElement('button');
     btn.className = 'btn' + (active && S.status !== 'idle' ? ' secondary' : '');
-    btn.textContent = active && S.status !== 'idle' ? 'Resume' : `Form ${f.n} - load on this device`;
+    btn.textContent = active && (S.status === 'active' || S.status === 'paused') ? 'Resume' : `Form ${f.n}`;
     btn.onclick = () => {
       if (S.dir === f.dir && (qDoc || QJ) && (S.status === 'active' || S.status === 'paused')) { startExam(true); return; }
       loadForm(f);
@@ -409,18 +404,18 @@ function renderForms() {
     const wrap = document.createElement('div');
     wrap.className = 'row';
     wrap.style.marginBottom = '8px';
-    wrap.innerHTML = `<span class="pill">${f.items} items</span> <span class="muted">${status}</span>`;
+    wrap.innerHTML = `<span class="pill">${f.items} items</span>`;
     wrap.prepend(btn);
     list.appendChild(wrap);
-    if (active) {
+    if (active && (S.status === 'active' || S.status === 'paused' || S.status === 'finished')) {
       const extra = document.createElement('div');
       extra.className = 'row';
-      extra.innerHTML = `<button class="btn small secondary" id="hRetake">Retake (clears answers)</button>
-        <button class="btn small secondary" id="hReview">Review</button>`;
+      extra.innerHTML = (S.status === 'finished' ? `<button class="btn small secondary" id="hReview">Review</button> ` : '')
+        + `<button class="btn small secondary" id="hClearAns">Clear answers</button>`;
       list.appendChild(extra);
       const bind = (id, fn) => { const el = $(id); if (el) el.onclick = fn; };
-      bind('hRetake', () => {
-        if (confirm('Clear your answers and retake? The stored PDFs stay.')) {
+      bind('hClearAns', () => {
+        if (confirm('Clear your saved answers on this device? The stored form stays.')) {
           S = blankSession(); S.dir = f.dir; save(); homeView();
         }
       });
