@@ -409,7 +409,7 @@ function renderForms() {
     const wrap = document.createElement('div');
     wrap.className = 'row';
     wrap.style.marginBottom = '8px';
-    wrap.innerHTML = `<span class="pill">${f.items} items</span> <span class="pill">~${f.size_mb} MB</span> <span class="muted">${status}</span>`;
+    wrap.innerHTML = `<span class="pill">${f.items} items</span> <span class="pill">~${f.structured ? f.structured_mb : f.size_mb} MB</span> <span class="muted">${status}</span>`;
     wrap.prepend(btn);
     list.appendChild(wrap);
     if (active) {
