@@ -144,16 +144,58 @@ function renderStructured(n, container, opts) {
     img.alt = fig.caption || ('Figure for item ' + n);
     wrap.appendChild(img);
   };
+  if (it.linked_set && it.linked_set.header) {
+    const h = document.createElement('div');
+    h.className = 'qset';
+    for (const line of it.linked_set.header) {
+      const p = document.createElement('p');
+      p.textContent = line;
+      h.appendChild(p);
+    }
+    wrap.appendChild(h);
+  }
   if (figAbove) addFig();
   const stem = document.createElement('div');
   stem.className = 'qstem';
-  for (const para of String(it.stem).split(/\n+/)) {
-    const p = document.createElement('p');
-    p.textContent = para;
-    stem.appendChild(p);
+  if (it.blocks) {
+    // Structured stem blocks (paragraphs and typed tables, e.g. lab panels).
+    for (const b of it.blocks) {
+      if (b.type === 'table') {
+        const t = document.createElement('table');
+        for (const row of b.rows) {
+          const tr = document.createElement('tr');
+          const sub = typeof row[row.length - 1] === 'number';
+          for (const cell of row) {
+            if (typeof cell !== 'string') continue;
+            const td = document.createElement('td');
+            if (sub && tr.childNodes.length === 0) td.className = 'sub';
+            td.textContent = cell;
+            tr.appendChild(td);
+          }
+          t.appendChild(tr);
+        }
+        stem.appendChild(t);
+      } else {
+        const p = document.createElement('p');
+        p.textContent = b.text;
+        stem.appendChild(p);
+      }
+    }
+  } else {
+    for (const para of String(it.stem).split(/\n+/)) {
+      const p = document.createElement('p');
+      p.textContent = para;
+      stem.appendChild(p);
+    }
   }
   wrap.appendChild(stem);
   if (fig && !figAbove) addFig();
+  if (it.choice_columns) {
+    const c = document.createElement('div');
+    c.className = 'qcols';
+    c.textContent = it.choice_columns.join('  |  ');
+    wrap.appendChild(c);
+  }
   // Captured client option markup (question-frame-live.html): its-item-table >
   // ITSMCOptionMarkerCell(native radio) + label-box > ITSMCOptionACCLabel(letter/sep/text cells).
   // pool_styles.css / itd-inline-styles-all.css drive the look; radios stay native (dot-in-ring).
@@ -1186,7 +1228,7 @@ async function scoreNow() {
   S.score = { correct, total, pct: total ? Math.round(1000 * correct / total) / 10 : 0,
              unscored, note: unscored.length
                ? unscored.length + ' item' + (unscored.length > 1 ? 's' : '') +
-                 ' (#' + unscored.join(', #') + ') excluded - no answer key in the answer PDF'
+                 ' (#' + unscored.join(', #') + ') excluded - no official answer key in the source'
                : '' };
   save();
 }
@@ -1220,7 +1262,7 @@ async function showReview(n) {
   if (!key) { banner.className = 'rev-banner skip'; banner.textContent = 'No answer key loaded.'; }
   else if (!right) {
     banner.className = 'rev-banner skip';
-    banner.textContent = 'Not scored - no answer key for this item in the answer PDF. '
+    banner.textContent = 'Not scored - no official answer key for this item in the source. '
       + (mine ? 'You chose ' + mine + '.' : 'Not answered.') + timeTxt;
   }
   else if (!mine) { banner.className = 'rev-banner skip'; banner.textContent = 'Not answered. Correct answer: ' + right + '.' + timeTxt; }
@@ -1230,7 +1272,7 @@ async function showReview(n) {
     renderStructured(n, $('revQ'), { interactive: false });
     paintTextHl($('revQ'), n);
     // Grading marks only - no background washes. Post-submit by call path.
-    if (key) {
+    if (key && right) {
       for (const b of $('revQ').querySelectorAll('.ITSMCOptionTable')) {
         const L = b.dataset.letter;
         if (L === right) b.classList.add('rev-correct');
@@ -1251,7 +1293,7 @@ async function showReview(n) {
         }
         exp.appendChild(h); exp.appendChild(d);
       };
-      mk('Correct Answer: ' + (ans.correct || ''), ans.correct_discussion);
+      mk(ans.correct ? 'Correct Answer: ' + ans.correct : 'Explanation', ans.correct_discussion);
       mk('Incorrect Options', ans.incorrect_discussion);
       mk('Educational Objective', ans.educational_objective);
     } else exp.innerHTML = '<p class="muted" style="padding:0 10px">No explanation.</p>';

@@ -437,3 +437,11 @@ html.white-on-black #review .ITSMCOptionTable.rev-wrong .ITSMCOptionMarker { acc
   .qstem, .qstem p { -moz-user-select: text; -webkit-user-select: text; user-select: text; }
   .hltext { background: rgba(255,235,59,.5); border-radius: 2px; cursor: pointer; }
   html.white-on-black .hltext { background: rgba(255,235,59,.42); }
+
+  /* ---- structured stems: linked-set header, lab tables, choice matrix ---- */
+  .qset { margin: 0 0 .7em; font-style: italic; opacity: .85 }
+  .qset p { margin: 0 0 .25em; }
+  .qstem table { border-collapse: collapse; margin: .45em 0 .7em; font-size: .95em }
+  .qstem td { padding: 1px 16px 1px 0; vertical-align: top }
+  .qstem td.sub { padding-left: 24px }
+  .qcols { margin: .5em 0 .1em; font-weight: 700; font-size: .92em; opacity: .75 }

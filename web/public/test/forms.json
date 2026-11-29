@@ -29,7 +29,15 @@
     {
       "id": "pediatrics",
       "name": "Pediatrics",
-      "forms": []
+      "forms": [
+        {
+          "n": 3,
+          "dir": "peds-3",
+          "items": 50,
+          "loaded": true,
+          "structured": "data/peds3"
+        }
+      ]
     },
     {
       "id": "obgyn",
