@@ -35,6 +35,13 @@
                   "name": "Internal Medicine",
                   "forms": [
                         {
+                              "n": 3,
+                              "dir": "im-3",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/im3"
+                        },
+                        {
                               "n": 8,
                               "dir": "im-8",
                               "items": 50,
