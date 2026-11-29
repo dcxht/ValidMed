@@ -78,6 +78,13 @@
           "items": 50,
           "loaded": true,
           "structured": "data/p8"
+        },
+        {
+          "n": 9,
+          "dir": "peds-9",
+          "items": 50,
+          "loaded": true,
+          "structured": "data/p9"
         }
       ]
     },
