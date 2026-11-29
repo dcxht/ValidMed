@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<base href="/test/">
+<title>Practice Exams - ValidMed</title>
+<style>
+  :root {
+    --bg: #f2f2f0; --card: #ffffff; --ink: #1a1a1a; --muted: #6b6b6b;
+    --accent: #e8590c; --line: #e2e2de; --blue: #1c4f8f; --blue-dk: #173f70;
+    --good: #1e7d32; --bad: #c62828;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  button { font-family: inherit; cursor: pointer; }
+  .vm-header { background: var(--card); border-bottom: 1px solid var(--line);
+    padding: 10px 16px; display: flex; align-items: baseline; gap: 10px; }
+  .vm-header h1 { font-size: 18px; margin: 0; }
+  .vm-header .tag { color: var(--muted); font-size: 12px; }
+  .vm-header a { margin-left: auto; color: var(--accent); font-size: 13px; text-decoration: none; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px; margin-bottom: 14px; }
+  .card h2 { margin: 0 0 6px; font-size: 16px; }
+  .muted { color: var(--muted); font-size: 13px; }
+  .btn { background: var(--accent); color: #fff; border: 0; border-radius: 8px;
+    padding: 10px 16px; font-size: 14px; font-weight: 700; }
+  .btn.secondary { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+  .btn.small { padding: 6px 10px; font-size: 13px; }
+  .btn:disabled { opacity: .45; cursor: default; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  input[type=file] { font-size: 12px; max-width: 100%; }
+  label.fld { display: block; font-size: 13px; margin: 8px 0 2px; font-weight: 700; }
+  .pill { display: inline-block; font-size: 11px; border: 1px solid var(--line);
+    border-radius: 99px; padding: 2px 8px; color: var(--muted); }
+
+  /* Exam chrome (NBME-style) */
+  .exam-top { position: sticky; top: 0; z-index: 20; background: var(--blue); color: #fff;
+    padding: 6px 10px; display: flex; align-items: center; gap: 10px; font-size: 13px; }
+  .exam-top .item-ind { font-weight: 700; }
+  .exam-top .spacer { flex: 1; }
+  .exam-top .clock { font-variant-numeric: tabular-nums; font-weight: 700; }
+  .exam-top button { background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.35);
+    border-radius: 6px; padding: 4px 9px; font-size: 12px; }
+  .exam-top button.on { background: #fff; color: var(--blue); font-weight: 700; }
+  .exam-bar2 { background: var(--blue-dk); color: #cfe0f5; font-size: 12px; padding: 4px 10px;
+    display: flex; gap: 8px; align-items: center; position: sticky; top: 33px; z-index: 20; }
+  .exam-bar2 button { background: transparent; color: #cfe0f5; border: 1px solid rgba(255,255,255,.3);
+    border-radius: 6px; padding: 3px 8px; font-size: 12px; }
+  .exam-bar2 button.on { background: #ffd43b; color: #1a1a1a; border-color: #ffd43b; font-weight: 700; }
+  .exam-bar2 .spacer { flex: 1; }
+  #qview { position: relative; max-width: 1000px; margin: 0 auto; background: #fff; }
+  #qview canvas { display: block; width: 100%; height: auto; }
+  #hlayer { position: absolute; inset: 0; touch-action: none; display: none; }
+  #hlayer.on { display: block; cursor: crosshair; }
+  .hlrect { position: absolute; background: rgba(255, 235, 59, .42); border: 1px solid rgba(230,200,0,.7);
+    border-radius: 2px; pointer-events: none; }
+  .choices { max-width: 1000px; margin: 0 auto; padding: 10px; display: flex; flex-wrap: wrap; gap: 8px;
+    background: #fff; border-top: 1px solid var(--line); }
+  .choice { min-width: 46px; padding: 10px 12px; font-size: 16px; font-weight: 700; border-radius: 8px;
+    border: 2px solid var(--line); background: #fff; }
+  .choice.sel { border-color: var(--accent); background: #fff3ea; color: var(--accent); }
+  .exam-nav { position: sticky; bottom: 0; background: var(--card); border-top: 1px solid var(--line);
+    padding: 8px 10px; display: flex; gap: 8px; align-items: center; z-index: 20; }
+  .exam-nav .spacer { flex: 1; }
+
+  .overlay { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 50;
+    display: flex; align-items: center; justify-content: center; padding: 14px; }
+  .sheet { background: #fff; border-radius: 12px; max-width: 860px; width: 100%;
+    max-height: 88vh; overflow: auto; padding: 16px; }
+  .sheet h3 { margin: 0 0 8px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(58px, 1fr)); gap: 6px; margin: 10px 0; }
+  .cell { border: 1px solid var(--line); border-radius: 6px; padding: 8px 4px; text-align: center;
+    font-size: 13px; background: #fff; position: relative; }
+  .cell.ans { background: #e6f2e6; border-color: #b9dcc0; }
+  .cell.mark::after { content: ""; position: absolute; top: 3px; right: 3px; width: 8px; height: 8px;
+    background: var(--accent); border-radius: 2px; }
+  .legend { font-size: 12px; color: var(--muted); display: flex; gap: 14px; flex-wrap: wrap; }
+  .warn { background: #fff8e1; border: 1px solid #f0d878; border-radius: 8px; padding: 8px 10px;
+    font-size: 13px; margin: 8px 0; }
+
+  /* Labs panel */
+  #labs input[type=search] { width: 100%; padding: 9px 10px; font-size: 14px; font-family: inherit;
+    border: 1px solid var(--line); border-radius: 8px; margin-bottom: 8px; }
+  #labs table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  #labs td, #labs th { border-bottom: 1px solid var(--line); padding: 5px 6px; text-align: left;
+    vertical-align: top; white-space: pre-line; }
+  #labs .sect td { background: #f4f6fb; font-weight: 700; font-size: 12px; }
+
+  .pause-cover { position: fixed; inset: 0; background: #10233c; z-index: 60; color: #fff;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+
+  .score-big { font-size: 34px; font-weight: 700; }
+  .rev-banner { padding: 8px 10px; border-radius: 8px; font-size: 13px; margin: 8px auto; max-width: 1000px; }
+  .rev-banner.ok { background: #e6f2e6; border: 1px solid #b9dcc0; }
+  .rev-banner.no { background: #fdecea; border: 1px solid #f2b8b0; }
+  .rev-banner.skip { background: #f1f1ef; border: 1px solid var(--line); }
+  .hidden { display: none !important; }
+  .fineprint { font-size: 11px; color: var(--muted); margin-top: 10px; }
+</style>
+</head>
+<body>
+<header class="vm-header">
+  <h1>ValidMed</h1><span class="tag">practice exams</span>
+  <a href="/">Home</a>
+</header>
+
+<!-- ============ EXAM HOME ============ -->
+<div id="home" class="wrap">
+  <div class="card">
+    <h2>NBME practice exams</h2>
+    <p class="muted">Load a practice form once. The PDFs stay in this browser on this device; they are never uploaded anywhere.</p>
+    <div id="formCard"></div>
+  </div>
+  <div class="card">
+    <h2 id="uploadTitle">Load a form</h2>
+    <label class="fld">Questions PDF (required)</label>
+    <input type="file" id="qFile" accept="application/pdf">
+    <label class="fld">Answer + explanations PDF (optional, needed for score and review)</label>
+    <input type="file" id="aFile" accept="application/pdf">
+    <div class="row" style="margin-top:10px">
+      <button class="btn" id="loadBtn">Save to this device</button>
+      <span class="muted" id="loadMsg"></span>
+    </div>
+    <p class="fineprint">Answer key and explanations are read on this device only after you submit the whole test.</p>
+  </div>
+</div>
+
+<!-- ============ EXAM ============ -->
+<div id="exam" class="hidden">
+  <div class="exam-top">
+    <span class="item-ind" id="itemInd">Item 1 of 50</span>
+    <button id="markBtn">Mark</button>
+    <span class="spacer"></span>
+    <span class="clock" id="clock">5:00:00</span>
+    <button id="pauseBtn">Pause</button>
+  </div>
+  <div class="exam-bar2">
+    <button id="labsBtn">Lab Values</button>
+    <button id="hlBtn">Highlight</button>
+    <button id="hlClear" class="hidden">Clear marks</button>
+    <span class="spacer"></span>
+    <span id="saveState">saved</span>
+  </div>
+  <div id="qview"><div id="pages"></div><div id="hlayer"></div></div>
+  <div class="choices" id="choices"></div>
+  <div class="exam-nav">
+    <button class="btn secondary" id="prevBtn">&larr; Previous</button>
+    <span class="spacer"></span>
+    <button class="btn secondary" id="gridBtn">Review / End</button>
+    <button class="btn" id="nextBtn">Next &rarr;</button>
+  </div>
+</div>
+
+<!-- ============ SCORE / REVIEW ============ -->
+<div id="done" class="wrap hidden">
+  <div class="card">
+    <h2>Test submitted</h2>
+    <div id="scoreBox"></div>
+    <div class="row" style="margin-top:10px">
+      <button class="btn" id="reviewBtn">Review questions</button>
+      <button class="btn secondary" id="homeBtn2">Exam home</button>
+    </div>
+    <p class="fineprint">Raw percent correct on this practice form. Not an official NBME score and not a predicted scaled score.</p>
+  </div>
+</div>
+
+<div id="review" class="hidden">
+  <div class="exam-top">
+    <span class="item-ind" id="revInd">Review 1 of 50</span>
+    <span class="spacer"></span>
+    <button id="revDoneBtn">Back to score</button>
+  </div>
+  <div id="revBanner" class="rev-banner"></div>
+  <div id="revQ"></div>
+  <div class="choices" id="revChoices"></div>
+  <h3 style="max-width:1000px;margin:14px auto 4px;padding:0 10px;font-size:14px">Explanation</h3>
+  <div id="revExp"></div>
+  <div class="exam-nav">
+    <button class="btn secondary" id="revPrev">&larr; Previous</button>
+    <span class="spacer"></span>
+    <button class="btn" id="revNext">Next &rarr;</button>
+  </div>
+</div>
+
+<!-- overlays -->
+<div id="gridOverlay" class="overlay hidden">
+  <div class="sheet">
+    <h3>Review items</h3>
+    <div class="legend"><span>Green = answered</span><span>Orange square = marked</span><span>Tap a number to jump</span></div>
+    <div id="gridWarn"></div>
+    <div class="grid" id="gridCells"></div>
+    <div class="row">
+      <button class="btn" id="endExamBtn">End exam and submit</button>
+      <button class="btn secondary" id="gridClose">Back to exam</button>
+    </div>
+  </div>
+</div>
+
+<div id="confirmOverlay" class="overlay hidden">
+  <div class="sheet" style="max-width:480px">
+    <h3>Submit the whole test?</h3>
+    <p class="muted" id="confirmText"></p>
+    <div class="row">
+      <button class="btn" id="confirmYes">Submit</button>
+      <button class="btn secondary" id="confirmNo">Keep working</button>
+    </div>
+  </div>
+</div>
+
+<div id="labsOverlay" class="overlay hidden">
+  <div class="sheet" id="labs">
+    <h3>Lab Values</h3>
+    <input type="search" id="labSearch" placeholder="Search labs (e.g. sodium, TSH, hematocrit)">
+    <div style="overflow:auto"><table id="labTable"></table></div>
+    <div class="row" style="margin-top:10px"><button class="btn secondary" id="labsClose">Close</button></div>
+    <p class="fineprint">USMLE Laboratory Values reference table (usmle.org Step 1 sample items).</p>
+  </div>
+</div>
+
+<div id="pauseCover" class="pause-cover hidden">
+  <h2>Paused</h2>
+  <p class="muted" style="color:#b9cbe4">Timer stopped. Question hidden.</p>
+  <button class="btn" id="resumeBtn">Resume</button>
+</div>
+
+<script src="./labs.js"></script>
+<script src="./form-config.js"></script>
+<script type="module">
+import * as pdfjsLib from './vendor/pdf.min.mjs';
+pdfjsLib.GlobalWorkerOptions.workerSrc = './vendor/pdf.worker.min.mjs';
+
+const CFG = window.FORM_CONFIG;
+const N = CFG.items;
+const TOTAL_SEC = 5 * 3600; // 5-hour block, matching the source form's window
+const $ = id => document.getElementById(id);
+
+// ---------- storage ----------
+function idbOpen() {
+  return new Promise((res, rej) => {
+    const r = indexedDB.open('vm-test', 1);
+    r.onupgradeneeded = () => r.result.createObjectStore('kv');
+    r.onsuccess = () => res(r.result);
+    r.onerror = () => rej(r.error);
+  });
+}
+async function idbSet(k, v) {
+  const db = await idbOpen();
+  return new Promise((res, rej) => {
+    const t = db.transaction('kv', 'readwrite');
+    t.objectStore('kv').put(v, k);
+    t.oncomplete = () => res(); t.onerror = () => rej(t.error);
+  });
+}
+async function idbGet(k) {
+  const db = await idbOpen();
+  return new Promise((res, rej) => {
+    const r = db.transaction('kv').objectStore('kv').get(k);
+    r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
+  });
+}
+const SKEY = 'vm-test-session-v1';
+function blankSession() {
+  return { status: 'idle', current: 1, answers: {}, marked: [], hl: {},
+    elapsed: 0, perItem: {}, score: null, submittedAt: null };
+}
+function loadSession() {
+  try { return Object.assign(blankSession(), JSON.parse(localStorage.getItem(SKEY) || '{}')); }
+  catch { return blankSession(); }
+}
+let S = loadSession();
+let saveTimer = null;
+function save() {
+  localStorage.setItem(SKEY, JSON.stringify(S));
+  $('saveState').textContent = 'saved';
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => {}, 0);
+}
+function markDirty() { $('saveState').textContent = 'saving...'; save(); }
+
+// ---------- pdf docs ----------
+let qDoc = null, aDoc = null, keyCache = null, aPagesCache = null;
+async function openDocs() {
+  const qb = await idbGet('qpdf');
+  if (qb) qDoc = await pdfjsLib.getDocument({ data: await qb.arrayBuffer() }).promise;
+  const ab = await idbGet('apdf');
+  if (ab) aDoc = await pdfjsLib.getDocument({ data: await ab.arrayBuffer() }).promise;
+  keyCache = await idbGet('key') || null;
+  aPagesCache = await idbGet('amap') || null;
+}
+
+async function renderPages(doc, pageNums, container) {
+  container.innerHTML = '';
+  const width = Math.min(container.clientWidth || container.parentElement.clientWidth || 900, 1000);
+  for (const pn of pageNums) {
+    const page = await doc.getPage(pn);
+    const base = page.getViewport({ scale: 1 });
+    const scale = (width / base.width) * (window.devicePixelRatio || 1) * 1.5;
+    const vp = page.getViewport({ scale });
+    const c = document.createElement('canvas');
+    c.width = vp.width; c.height = vp.height;
+    c.style.width = '100%';
+    container.appendChild(c);
+    await page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+  }
+}
+
+// ---------- views ----------
+function show(name) {
+  for (const v of ['home', 'exam', 'done', 'review']) $(v).classList.toggle('hidden', v !== name);
+}
+
+function homeView() {
+  show('home');
+  const fc = $('formCard');
+  if (!qDoc) { fc.innerHTML = '<p class="muted">No form loaded yet.</p>'; $('uploadTitle').textContent = 'Load a form'; return; }
+  $('uploadTitle').textContent = 'Replace the stored form';
+  let status, actions;
+  if (S.status === 'finished') {
+    const scoreTxt = S.score ? ` - raw score ${S.score.correct}/${S.score.total} (${S.score.pct}%)` : '';
+    status = `Finished${scoreTxt}`;
+    actions = `<button class="btn small" id="hReview">Review</button>
+      <button class="btn small secondary" id="hRetake">Retake (clears answers)</button>`;
+  } else if (S.status === 'active' || S.status === 'paused') {
+    status = `In progress - on item ${S.current} of ${N}, ${fmtClock(remaining())} left`;
+    actions = `<button class="btn small" id="hResume">Resume</button>`;
+  } else {
+    status = 'Not started';
+    actions = `<button class="btn small" id="hStart">Start</button>`;
+  }
+  fc.innerHTML = `<h2>${CFG.name}</h2>
+    <p><span class="pill">${N} items</span> <span class="pill">${aDoc ? 'answers loaded' : 'no answers PDF'}</span></p>
+    <p class="muted">${status}</p><div class="row">${actions}</div>
+    <p class="fineprint"><a href="#" id="hClear" style="color:var(--muted)">Clear stored form and session from this device</a></p>`;
+  const bind = (id, fn) => { const el = $(id); if (el) el.onclick = fn; };
+  bind('hStart', () => startExam(false));
+  bind('hResume', () => startExam(true));
+  bind('hReview', () => { doneView(); });
+  bind('hRetake', () => {
+    if (confirm('Clear your answers and retake? The stored PDFs stay.')) {
+      S = blankSession(); save(); homeView();
+    }
+  });
+  bind('hClear', () => {
+    if (confirm('Remove the stored PDFs and all exam progress from this device?')) {
+      indexedDB.deleteDatabase('vm-test');
+      localStorage.removeItem(SKEY);
+      location.reload();
+    }
+  });
+}
+
+// ---------- exam ----------
+let ticking = null, itemEnterAt = 0, hlMode = false;
+
+function remaining() { return Math.max(0, TOTAL_SEC - S.elapsed); }
+function fmtClock(sec) {
+  const h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60;
+  return `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+}
+function tick() {
+  if (S.status !== 'active') return;
+  S.elapsed += 1;
+  const it = S.current;
+  S.perItem[it] = (S.perItem[it] || 0) + 1;
+  $('clock').textContent = fmtClock(remaining());
+  if (S.elapsed % 5 === 0) save();
+  if (remaining() <= 0) {
+    clearInterval(ticking);
+    save();
+    openGrid(true);
+  }
+}
+
+async function startExam(resume) {
+  if (!resume || S.status === 'idle') { S.status = 'active'; S.current = 1; }
+  if (S.status === 'paused') S.status = 'active';
+  save();
+  show('exam');
+  await showItem(S.current);
+  clearInterval(ticking);
+  ticking = setInterval(tick, 1000);
+}
+
+async function showItem(n) {
+  S.current = n; markDirty();
+  itemEnterAt = Date.now();
+  $('itemInd').textContent = `Item ${n} of ${N}`;
+  $('clock').textContent = fmtClock(remaining());
+  $('markBtn').classList.toggle('on', S.marked.includes(n));
+  $('markBtn').textContent = S.marked.includes(n) ? 'Marked' : 'Mark';
+  const pages = CFG.qpages[String(n)];
+  await renderPages(qDoc, pages, $('pages'));
+  drawHl();
+  renderChoices();
+  $('prevBtn').disabled = n <= 1;
+  $('nextBtn').textContent = n >= N ? 'Review / End' : 'Next \u2192';
+  $('qview').dataset.item = n;
+  window.scrollTo(0, 0);
+}
+
+function renderChoices() {
+  const n = S.current;
+  const letters = (CFG.options[String(n)] || 'ABCDE').split('');
+  const box = $('choices');
+  box.innerHTML = '';
+  for (const L of letters) {
+    const b = document.createElement('button');
+    b.className = 'choice' + (S.answers[n] === L ? ' sel' : '');
+    b.textContent = L;
+    b.onclick = () => {
+      S.answers[n] = S.answers[n] === L ? undefined : L;
+      if (S.answers[n] === undefined) delete S.answers[n];
+      markDirty(); renderChoices();
+    };
+    box.appendChild(b);
+  }
+}
+
+// highlighting (area marks on the question image, saved per item)
+function drawHl() {
+  const layer = $('hlayer');
+  layer.innerHTML = '';
+  const rects = S.hl[S.current] || [];
+  const qv = $('qview');
+  for (const r of rects) {
+    const d = document.createElement('div');
+    d.className = 'hlrect';
+    d.style.left = (r.x * 100) + '%'; d.style.top = (r.y * 100) + '%';
+    d.style.width = (r.w * 100) + '%'; d.style.height = (r.h * 100) + '%';
+    layer.appendChild(d);
+  }
+}
+let drag = null;
+$('hlayer').addEventListener('pointerdown', e => {
+  if (!hlMode) return;
+  const b = $('qview').getBoundingClientRect();
+  drag = { x0: (e.clientX - b.left) / b.width, y0: (e.clientY - b.top) / b.height, el: null };
+  $('hlayer').setPointerCapture(e.pointerId);
+});
+$('hlayer').addEventListener('pointermove', e => {
+  if (!drag) return;
+  const b = $('qview').getBoundingClientRect();
+  const x1 = (e.clientX - b.left) / b.width, y1 = (e.clientY - b.top) / b.height;
+  if (!drag.el) { drag.el = document.createElement('div'); drag.el.className = 'hlrect'; $('hlayer').appendChild(drag.el); }
+  drag.el.style.left = (Math.min(drag.x0, x1) * 100) + '%';
+  drag.el.style.top = (Math.min(drag.y0, y1) * 100) + '%';
+  drag.el.style.width = (Math.abs(x1 - drag.x0) * 100) + '%';
+  drag.el.style.height = (Math.abs(y1 - drag.y0) * 100) + '%';
+  drag.cur = { x: Math.min(drag.x0, x1), y: Math.min(drag.y0, y1), w: Math.abs(x1 - drag.x0), h: Math.abs(y1 - drag.y0) };
+});
+$('hlayer').addEventListener('pointerup', () => {
+  if (!drag) return;
+  if (drag.cur && drag.cur.w > 0.01 && drag.cur.h > 0.005) {
+    (S.hl[S.current] = S.hl[S.current] || []).push(drag.cur);
+    markDirty();
+  }
+  drag = null; drawHl();
+});
+
+// grid / submit
+function openGrid(timeUp) {
+  $('gridOverlay').classList.remove('hidden');
+  const cells = $('gridCells');
+  cells.innerHTML = '';
+  const unans = [];
+  for (let i = 1; i <= N; i++) {
+    const c = document.createElement('button');
+    c.className = 'cell' + (S.answers[i] ? ' ans' : '') + (S.marked.includes(i) ? ' mark' : '');
+    c.textContent = i;
+    c.onclick = () => { $('gridOverlay').classList.add('hidden'); showItem(i); };
+    if (!S.answers[i]) unans.push(i);
+    cells.appendChild(c);
+  }
+  $('gridWarn').innerHTML = timeUp
+    ? '<div class="warn">Time is up. Submit to see your score, or review what you have.</div>'
+    : (unans.length ? `<div class="warn">${unans.length} unanswered item${unans.length > 1 ? 's' : ''}: ${unans.join(', ')}</div>` : '');
+}
+$('gridBtn').onclick = () => openGrid(false);
+$('gridClose').onclick = () => $('gridOverlay').classList.add('hidden');
+$('endExamBtn').onclick = () => {
+  $('gridOverlay').classList.add('hidden');
+  const unans = [];
+  for (let i = 1; i <= N; i++) if (!S.answers[i]) unans.push(i);
+  $('confirmText').textContent = unans.length
+    ? `You still have ${unans.length} unanswered item${unans.length > 1 ? 's' : ''}. After submitting you cannot change answers, and the key and explanations unlock.`
+    : 'After submitting you cannot change answers, and the key and explanations unlock.';
+  $('confirmOverlay').classList.remove('hidden');
+};
+$('confirmNo').onclick = () => $('confirmOverlay').classList.add('hidden');
+$('confirmYes').onclick = async () => {
+  $('confirmOverlay').classList.add('hidden');
+  clearInterval(ticking);
+  S.status = 'finished';
+  S.submittedAt = new Date().toISOString();
+  save();
+  await scoreNow();
+  doneView();
+};
+
+async function ensureKey() {
+  if (keyCache) return keyCache;
+  if (!aDoc) return null;
+  // Fast text-only pass over the answers PDF; runs only after submit.
+  const map = {}, key = {};
+  let cur = null;
+  for (let p = 1; p <= aDoc.numPages; p++) {
+    const page = await aDoc.getPage(p);
+    const tc = await page.getTextContent();
+    const text = tc.items.map(i => i.str).join(' ');
+    const m = text.match(/Item\s+(\d+)\s+of\s+50/);
+    if (m) cur = parseInt(m[1], 10);
+    if (cur) (map[cur] = map[cur] || []).push(p);
+    const k = text.match(/Correct Answer:\s*([A-H])/);
+    if (k && cur && !key[cur]) key[cur] = k[1];
+  }
+  keyCache = key; aPagesCache = map;
+  await idbSet('key', key); await idbSet('amap', map);
+  return key;
+}
+
+async function scoreNow() {
+  const key = await ensureKey();
+  if (!key) { S.score = null; save(); return; }
+  let correct = 0;
+  for (let i = 1; i <= N; i++) if (S.answers[i] && S.answers[i] === key[String(i)]) correct++;
+  S.score = { correct, total: N, pct: Math.round(1000 * correct / N) / 10 };
+  save();
+}
+
+function doneView() {
+  show('done');
+  const sb = $('scoreBox');
+  if (S.score) {
+    sb.innerHTML = `<div class="score-big">${S.score.correct} / ${S.score.total}</div>
+      <p class="muted">${S.score.pct}% correct (raw)</p>`;
+  } else {
+    sb.innerHTML = '<p class="muted">No answers PDF loaded, so no score. Load one from exam home and it can score retroactively.</p>';
+  }
+  $('reviewBtn').disabled = !S.score;
+}
+
+// review
+let revN = 1;
+async function showReview(n) {
+  revN = n;
+  show('review');
+  $('revInd').textContent = `Review ${n} of ${N}`;
+  const key = await ensureKey();
+  const mine = S.answers[n], right = key && key[String(n)];
+  const banner = $('revBanner');
+  if (!key) { banner.className = 'rev-banner skip'; banner.textContent = 'No answer key loaded.'; }
+  else if (!mine) { banner.className = 'rev-banner skip'; banner.textContent = `Not answered. Correct answer: ${right}`; }
+  else if (mine === right) { banner.className = 'rev-banner ok'; banner.textContent = `Correct - you chose ${mine}.`; }
+  else { banner.className = 'rev-banner no'; banner.textContent = `You chose ${mine}; correct answer: ${right}.`; }
+  await renderPages(qDoc, CFG.qpages[String(n)], $('revQ'));
+  const letters = (CFG.options[String(n)] || 'ABCDE').split('');
+  const rc = $('revChoices');
+  rc.innerHTML = '';
+  for (const L of letters) {
+    const b = document.createElement('button');
+    b.className = 'choice';
+    b.textContent = L;
+    b.disabled = true;
+    if (key && L === right) { b.style.borderColor = 'var(--good)'; b.style.background = '#e6f2e6'; }
+    if (L === mine && mine !== right) { b.style.borderColor = 'var(--bad)'; b.style.background = '#fdecea'; }
+    rc.appendChild(b);
+  }
+  const t = S.perItem[n] || 0;
+  $('revBanner').textContent += `  (${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')} spent)`;
+  if (aDoc && aPagesCache && aPagesCache[n]) await renderPages(aDoc, aPagesCache[n], $('revExp'));
+  else $('revExp').innerHTML = '<p class="muted" style="padding:0 10px">No explanation pages.</p>';
+  $('revPrev').disabled = n <= 1;
+  $('revNext').disabled = n >= N;
+  window.scrollTo(0, 0);
+}
+$('reviewBtn').onclick = () => showReview(1);
+$('revPrev').onclick = () => showReview(revN - 1);
+$('revNext').onclick = () => showReview(revN + 1);
+$('revDoneBtn').onclick = () => doneView();
+$('homeBtn2').onclick = () => homeView();
+
+// exam chrome events
+$('markBtn').onclick = () => {
+  const i = S.marked.indexOf(S.current);
+  if (i >= 0) S.marked.splice(i, 1); else S.marked.push(S.current);
+  markDirty();
+  $('markBtn').classList.toggle('on', i < 0);
+  $('markBtn').textContent = i < 0 ? 'Marked' : 'Mark';
+};
+$('prevBtn').onclick = () => { if (S.current > 1) showItem(S.current - 1); };
+$('nextBtn').onclick = () => { if (S.current >= N) openGrid(false); else showItem(S.current + 1); };
+$('pauseBtn').onclick = () => {
+  S.status = 'paused'; save();
+  clearInterval(ticking);
+  $('pauseCover').classList.remove('hidden');
+};
+$('resumeBtn').onclick = () => {
+  S.status = 'active'; save();
+  $('pauseCover').classList.add('hidden');
+  clearInterval(ticking);
+  ticking = setInterval(tick, 1000);
+};
+$('hlBtn').onclick = () => {
+  hlMode = !hlMode;
+  $('hlBtn').classList.toggle('on', hlMode);
+  $('hlayer').classList.toggle('on', hlMode);
+  $('hlClear').classList.toggle('hidden', !hlMode);
+};
+$('hlClear').onclick = () => { delete S.hl[S.current]; markDirty(); drawHl(); };
+
+// labs
+function renderLabs(filter) {
+  const t = $('labTable');
+  const f = (filter || '').toLowerCase();
+  let html = '<tr><th>Test</th><th>Reference range</th><th>SI</th></tr>';
+  let lastS = null;
+  const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  for (const r of window.LAB_ROWS) {
+    if (f && !(r.n.toLowerCase().includes(f) || r.s.toLowerCase().includes(f))) continue;
+    if (r.s !== lastS) { lastS = r.s; html += `<tr class="sect"><td colspan="3">${esc(r.s)}</td></tr>`; }
+    html += `<tr><td>${esc(r.n)}</td><td>${esc(r.r)}</td><td>${esc(r.si)}</td></tr>`;
+  }
+  t.innerHTML = html;
+}
+$('labsBtn').onclick = () => { $('labsOverlay').classList.remove('hidden'); renderLabs($('labSearch').value); $('labSearch').focus(); };
+$('labsClose').onclick = () => $('labsOverlay').classList.add('hidden');
+$('labSearch').oninput = e => renderLabs(e.target.value);
+
+// upload
+$('loadBtn').onclick = async () => {
+  const qf = $('qFile').files[0], af = $('aFile').files[0];
+  if (!qf) { $('loadMsg').textContent = 'Pick the questions PDF first.'; return; }
+  $('loadMsg').textContent = 'Saving...';
+  await idbSet('qpdf', qf);
+  if (af) await idbSet('apdf', af);
+  await idbSet('key', null); await idbSet('amap', null);
+  S = blankSession(); save();
+  await openDocs();
+  $('loadMsg').textContent = 'Saved on this device.';
+  homeView();
+};
+
+window.addEventListener('beforeunload', () => { try { save(); } catch {} });
+
+// boot
+(async () => {
+  await openDocs();
+  homeView();
+})();
+</script>
+</body>
+</html>
