@@ -42,6 +42,13 @@
                               "structured": "data/im3"
                         },
                         {
+                              "n": 4,
+                              "dir": "im-4",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/im4"
+                        },
+                        {
                               "n": 8,
                               "dir": "im-8",
                               "items": 50,
