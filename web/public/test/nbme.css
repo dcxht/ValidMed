@@ -347,3 +347,49 @@
       flex: none; z-index: 80; overflow: auto; box-shadow: 0 4px 16px rgba(0,0,0,.35) }
     #shell.drawer-open #examColumn { max-width: 100% !important }
   }
+
+/* ---------- structured (JSON-rendered) exam ---------- */
+/* Testing-surface font in structured mode follows the NBME client rule
+   (live capture): Open Sans, Verdana, sans-serif; question text at 12pt,
+   scaled by the Resize Text setting via --zf. */
+html.structured #exam, html.structured #overview, html.structured #done,
+html.structured #review { font-family: "Open Sans", Verdana, sans-serif; }
+html.structured #exam .choices { display: none; }
+
+.qitem { max-width: 1000px; margin: 0 auto; padding: 18px 24px 28px;
+  font-size: calc(12pt * var(--zf, 1)); line-height: 1.45;
+  background: var(--vm-card); color: var(--vm-ink); }
+.qstem p { margin: 0 0 .7em; }
+.qfig { display: block; max-width: 100%; margin: .6em 0; }
+.qopts { margin-top: .8em; }
+.qopt { display: flex; align-items: flex-start; gap: .55em; width: 100%;
+  text-align: left; background: none; border: 0; border-radius: 0;
+  padding: .3em .4em; margin: 0; cursor: pointer; font: inherit; color: inherit; }
+/* Zero answer-choice highlighting: no background change in any state.
+   Selection shows only as the filled radio dot. */
+.qopt:hover, .qopt:active, .qopt:focus, .qopt.sel, .qopt.sel:hover { background: none; }
+.qopt:focus-visible { outline: 1px dotted currentColor; outline-offset: 1px; }
+.qopt:disabled { cursor: default; color: inherit; }
+.qradio { flex: 0 0 auto; width: .85em; height: .85em; margin-top: .22em;
+  border: 1.5px solid #004976; border-radius: 50%; position: relative; box-sizing: border-box; }
+.qopt.sel .qradio::after { content: ''; position: absolute; left: 50%; top: 50%;
+  width: .45em; height: .45em; border-radius: 50%; background: #004976;
+  transform: translate(-50%, -50%); }
+.qletter { flex: 0 0 auto; }
+.qtext { flex: 1 1 auto; }
+.qopt.struck .qletter, .qopt.struck .qtext { text-decoration: line-through; }
+
+/* Review: grading marks post-submit - colored radio + weight, no washes. */
+#review .qopt.rev-correct .qradio { border-color: #1e7d32; }
+#review .qopt.rev-correct .qradio::after { content: ''; position: absolute;
+  left: 50%; top: 50%; width: .45em; height: .45em; border-radius: 50%;
+  background: #1e7d32; transform: translate(-50%, -50%); }
+#review .qopt.rev-correct .qletter, #review .qopt.rev-correct .qtext { font-weight: 700; }
+#review .qopt.rev-wrong .qradio { border-color: #c62828; }
+#review .qopt.rev-wrong .qradio::after { content: ''; position: absolute;
+  left: 50%; top: 50%; width: .45em; height: .45em; border-radius: 50%;
+  background: #c62828; transform: translate(-50%, -50%); }
+#review .qopt.rev-wrong .qletter, #review .qopt.rev-wrong .qtext { text-decoration: line-through; }
+.rev-exp-h { max-width: 1000px; margin: 14px auto 4px; padding: 0 10px; font-size: 14px; }
+.rev-exp-text { max-width: 1000px; margin: 0 auto; padding: 0 10px; }
+.rev-exp-text p { margin: 0 0 8px; font-size: 13px; line-height: 1.5; }

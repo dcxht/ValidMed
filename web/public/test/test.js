@@ -76,6 +76,93 @@ function markDirty() { save(); }
 
 // ---------- pdf docs ----------
 let qDoc = null, aDoc = null, keyCache = null, aPagesCache = null;
+
+// ---------- structured (JSON-rendered) forms ----------
+// A catalog form with "structured": "data/<key>" renders questions from
+// extracted JSON instead of hosted PDF pages. The answers JSON carries the
+// key and explanations and is fetched ONLY after the whole test is submitted.
+let QJ = null, AJ = null;
+function structuredCfg(entry, qj) {
+  const options = {};
+  for (const it of qj.items) options[String(it.number)] = it.choices.map(c => c.letter).join('');
+  return { name: entry.name || qj.title, items: qj.items.length, options,
+           structured: entry.structured, blocks: [{ name: 'Block 1', items: qj.items.length }] };
+}
+async function loadStructured(entry) {
+  if (QJ && CFG && CFG.structured === entry.structured) return;
+  let qj = await idbGet('sqjson:' + entry.dir);
+  if (!qj || !qj.items) {
+    const r = await fetch(entry.structured + '/questions.json');
+    if (!r.ok) throw new Error('fetch failed: questions.json');
+    qj = await r.json();
+    await idbSet('sqjson:' + entry.dir, qj);
+  }
+  QJ = qj;
+  CFG = structuredCfg(entry, qj);
+  N = CFG.items;
+  S.dir = entry.dir;
+}
+
+// Renders one item as structured content: stem, optional figure, and inline
+// option rows. Selection shows ONLY as the filled radio - no row tinting in
+// any state, before or after submission (review adds marks, never washes).
+function renderStructured(n, container, opts) {
+  const it = QJ.items[n - 1];
+  container.innerHTML = '';
+  const wrap = document.createElement('div');
+  wrap.className = 'qitem';
+  const fig = it.figure;
+  const figAbove = fig && /above/i.test(fig.caption || '');
+  const addFig = () => {
+    const img = document.createElement('img');
+    img.className = 'qfig';
+    img.src = CFG.structured + '/' + fig.file;
+    img.alt = fig.caption || ('Figure for item ' + n);
+    wrap.appendChild(img);
+  };
+  if (figAbove) addFig();
+  const stem = document.createElement('div');
+  stem.className = 'qstem';
+  for (const para of String(it.stem).split(/\n+/)) {
+    const p = document.createElement('p');
+    p.textContent = para;
+    stem.appendChild(p);
+  }
+  wrap.appendChild(stem);
+  if (fig && !figAbove) addFig();
+  const ol = document.createElement('div');
+  ol.className = 'qopts';
+  for (const c of it.choices) {
+    const L = c.letter;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'qopt'
+      + (S.answers[n] === L ? ' sel' : '')
+      + ((S.struck[n] || []).includes(L) ? ' struck' : '');
+    b.dataset.letter = L;
+    b.setAttribute('aria-label', 'Choice ' + L);
+    b.title = 'Choice ' + L + ' - right-click to strike out';
+    b.innerHTML = '<span class="qradio" aria-hidden="true"></span><span class="qletter"></span><span class="qtext"></span>';
+    b.querySelector('.qletter').textContent = L + '.';
+    b.querySelector('.qtext').textContent = c.text;
+    if (opts && opts.interactive) {
+      b.onclick = () => selectAnswer(L);
+      b.oncontextmenu = (e) => { e.preventDefault(); toggleStrike(L); };
+      b.onfocus = () => { lastFocusedOption = L; };
+    } else b.disabled = true;
+    ol.appendChild(b);
+  }
+  wrap.appendChild(ol);
+  container.appendChild(wrap);
+}
+function paintStructured() {
+  const n = S.current;
+  for (const b of document.querySelectorAll('#pages .qopt')) {
+    const L = b.dataset.letter;
+    b.classList.toggle('sel', S.answers[n] === L);
+    b.classList.toggle('struck', (S.struck[n] || []).includes(L));
+  }
+}
 async function openDocs() {
   const qb = await idbGet('qpdf');
   if (qb) qDoc = await pdfjsLib.getDocument({ data: await qb.arrayBuffer() }).promise;
@@ -205,12 +292,19 @@ function applyTheme() {
   const el = document.documentElement;
   el.classList.toggle('default', S.settings.theme === 'default');
   el.classList.toggle('white-on-black', S.settings.theme !== 'default');
+  el.classList.toggle('structured', !!(CFG && CFG.structured));
 }
 function applyResize() {
-  // The stem is a rendered PDF image, so text resize is applied by widening the
-  // zoom container rather than changing font-size.
-  $('zoom').style.width = S.settings.zoom + '%';
   const f = S.settings.zoom / 100;
+  document.documentElement.style.setProperty('--zf', f);
+  if (CFG && CFG.structured) {
+    // Structured content is real text: zoom scales the type itself.
+    $('zoom').style.width = '100%';
+  } else {
+    // The stem is a rendered PDF image, so text resize is applied by widening the
+    // zoom container rather than changing font-size.
+    $('zoom').style.width = S.settings.zoom + '%';
+  }
   for (const b of document.querySelectorAll('#choices .choice')) b.style.fontSize = (16 * f) + 'px';
   // NBME hides the Question Status rail at 300% and 400% zoom.
   const ex = $('exam');
@@ -263,7 +357,7 @@ function renderForms() {
     btn.className = 'btn' + (active && S.status !== 'idle' ? ' secondary' : '');
     btn.textContent = active && S.status !== 'idle' ? 'Resume' : `Form ${f.n} - load on this device`;
     btn.onclick = () => {
-      if (S.dir === f.dir && qDoc && (S.status === 'active' || S.status === 'paused')) { startExam(true); return; }
+      if (S.dir === f.dir && (qDoc || QJ) && (S.status === 'active' || S.status === 'paused')) { startExam(true); return; }
       loadForm(f);
     };
     const wrap = document.createElement('div');
@@ -298,6 +392,25 @@ function renderForms() {
 }
 
 async function loadForm(f) {
+  if (f.structured) {
+    if (S.dir === f.dir && QJ) { showOverview(); return; }
+    $('fetchProg').classList.remove('hidden');
+    const msg = $('fetchMsg');
+    try {
+      msg.textContent = 'Loading questions...';
+      const fresh = S.dir !== f.dir;
+      await loadStructured(f);
+      await idbSet('apdf', null); await idbSet('key', null); await idbSet('amap', null);
+      if (fresh) { S = blankSession(); S.dir = f.dir; }
+      save();
+      msg.textContent = '';
+      $('fetchProg').classList.add('hidden');
+      showOverview();
+    } catch (e) {
+      msg.textContent = 'Download failed - check your connection and try again.';
+    }
+    return;
+  }
   if (S.dir === f.dir && qDoc) { showOverview(); return; }
   const cfg = FORMS[f.dir];
   if (!cfg) {
@@ -345,7 +458,7 @@ async function loadForm(f) {
 function homeView() {
   show('home');
   applyTheme();
-  if (qDoc && CFG) {
+  if ((qDoc || QJ) && CFG) {
     $('uploadTitle').textContent = 'Replace the stored form';
     renderPicker();
   } else {
@@ -478,8 +591,8 @@ async function showItem(n) {
   paintClocks(); paintNav();
   $('Mark').classList.toggle('on', S.marked.includes(n));
   $('Previous').disabled = n <= 1;
-  const pages = CFG.qpages[String(n)];
-  await renderPages(qDoc, pages, $('pages'), { interactive: true });
+  if (CFG.structured) renderStructured(n, $('pages'), { interactive: true });
+  else await renderPages(qDoc, CFG.qpages[String(n)], $('pages'), { interactive: true });
   drawHl();
   renderChoices();
   applyResize();
@@ -510,8 +623,9 @@ function toggleStrike(L) {
 
 function renderChoices() {
   const n = S.current;
-  const letters = (CFG.options[String(n)] || 'ABCDE').split('');
   const box = $('choices');
+  if (CFG.structured) { box.innerHTML = ''; paintStructured(); return; }
+  const letters = (CFG.options[String(n)] || 'ABCDE').split('');
   box.innerHTML = '';
   for (const L of letters) {
     const b = document.createElement('button');
@@ -828,6 +942,32 @@ async function fetchAnswers() {
 
 async function ensureKey() {
   if (keyCache) return keyCache;
+  if (CFG.structured) {
+    if (!AJ) {
+      let aj = await idbGet('sajson:' + S.dir);
+      if (!aj) {
+        const prog = $('ansProg'), msg = $('ansMsg');
+        if (prog) prog.classList.remove('hidden');
+        try {
+          const r = await fetch(CFG.structured + '/answers.json');
+          if (!r.ok) throw new Error('fetch failed: answers.json');
+          aj = await r.json();
+          await idbSet('sajson:' + S.dir, aj);
+        } catch (e) {
+          if (msg) msg.textContent = 'Answers could not be loaded - check your connection, then open Review again.';
+          return null;
+        } finally {
+          if (prog) prog.classList.add('hidden');
+        }
+      }
+      AJ = aj;
+    }
+    const key = {};
+    for (const a of AJ.answers) if (a.correct) key[String(a.number)] = a.correct;
+    keyCache = key;
+    await idbSet('key', key);
+    return key;
+  }
   if (!aDoc) { const d = await fetchAnswers(); if (!d) return null; }
   const map = {}, key = {};
   let cur = null;
@@ -904,19 +1044,49 @@ async function showReview(n) {
   else if (!mine) { banner.className = 'rev-banner skip'; banner.textContent = 'Not answered. Correct answer: ' + right + '.' + timeTxt; }
   else if (mine === right) { banner.className = 'rev-banner ok'; banner.textContent = 'Correct - you chose ' + mine + '.' + timeTxt; }
   else { banner.className = 'rev-banner no'; banner.textContent = 'You chose ' + mine + '; correct answer: ' + right + '.' + timeTxt; }
-  await renderPages(qDoc, CFG.qpages[String(n)], $('revQ'));
-  const letters = (CFG.options[String(n)] || 'ABCDE').split('');
-  const rc = $('revChoices');
-  rc.innerHTML = '';
-  for (const L of letters) {
-    const b = document.createElement('button');
-    b.className = 'choice'; b.textContent = L; b.disabled = true;
-    if (key && L === right) { b.style.borderColor = '#1e7d32'; b.style.background = '#d7dcED'; }
-    if (right && L === mine && mine !== right) { b.style.borderColor = '#c62828'; b.style.background = '#fdecea'; }
-    rc.appendChild(b);
+  if (CFG.structured) {
+    renderStructured(n, $('revQ'), { interactive: false });
+    // Grading marks only - no background washes. Post-submit by call path.
+    if (key) {
+      for (const b of $('revQ').querySelectorAll('.qopt')) {
+        const L = b.dataset.letter;
+        if (L === right) b.classList.add('rev-correct');
+        else if (L === mine && mine) b.classList.add('rev-wrong');
+      }
+    }
+    $('revChoices').innerHTML = '';
+    const ans = AJ && AJ.answers.find(a => String(a.number) === String(n));
+    const exp = $('revExp');
+    exp.innerHTML = '';
+    if (ans) {
+      const mk = (title, text) => {
+        if (!text) return;
+        const h = document.createElement('h3'); h.className = 'rev-exp-h'; h.textContent = title;
+        const d = document.createElement('div'); d.className = 'rev-exp-text';
+        for (const para of String(text).split(/\n+/)) {
+          const p = document.createElement('p'); p.textContent = para; d.appendChild(p);
+        }
+        exp.appendChild(h); exp.appendChild(d);
+      };
+      mk('Correct Answer: ' + (ans.correct || ''), ans.correct_discussion);
+      mk('Incorrect Options', ans.incorrect_discussion);
+      mk('Educational Objective', ans.educational_objective);
+    } else exp.innerHTML = '<p class="muted" style="padding:0 10px">No explanation.</p>';
+  } else {
+    await renderPages(qDoc, CFG.qpages[String(n)], $('revQ'));
+    const letters = (CFG.options[String(n)] || 'ABCDE').split('');
+    const rc = $('revChoices');
+    rc.innerHTML = '';
+    for (const L of letters) {
+      const b = document.createElement('button');
+      b.className = 'choice'; b.textContent = L; b.disabled = true;
+      if (key && L === right) { b.style.borderColor = '#1e7d32'; b.style.background = '#d7dcED'; }
+      if (right && L === mine && mine !== right) { b.style.borderColor = '#c62828'; b.style.background = '#fdecea'; }
+      rc.appendChild(b);
+    }
+    if (aDoc && aPagesCache && aPagesCache[n]) await renderPages(aDoc, aPagesCache[n], $('revExp'));
+    else $('revExp').innerHTML = '<p class="muted" style="padding:0 10px">No explanation pages.</p>';
   }
-  if (aDoc && aPagesCache && aPagesCache[n]) await renderPages(aDoc, aPagesCache[n], $('revExp'));
-  else $('revExp').innerHTML = '<p class="muted" style="padding:0 10px">No explanation pages.</p>';
   $('revPrev').disabled = n <= 1;
   $('revNext').disabled = n >= N;
   window.scrollTo(0, 0);
@@ -996,7 +1166,11 @@ window.addEventListener('beforeunload', () => { try { save(); } catch {} });
   await loadCatalog();
   await openDocs();
   const dir = S.dir || 'fm-shelf-3';
-  if (FORMS[dir]) { CFG = FORMS[dir]; N = CFG.items; S.dir = dir; }
+  const bootEntry = CATALOG.rotations.flatMap(r => r.forms || []).find(f => f.dir === dir);
+  if (bootEntry && bootEntry.structured) {
+    try { await loadStructured(bootEntry); } catch (e) { /* offline without cache: picker still renders */ }
+  }
+  if (!CFG && FORMS[dir]) { CFG = FORMS[dir]; N = CFG.items; S.dir = dir; }
   applyTheme();
   syncStrikeout();
   homeView();
