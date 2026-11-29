@@ -1302,6 +1302,18 @@ async function showReview(n) {
       if (ans.key_note) mk(ans.key_note_title || 'Key note - independently researched, not from the printed source', ans.key_note);
       mk(ans.correct ? 'Correct Answer: ' + ans.correct : 'Explanation', ans.correct_discussion);
       mk('Incorrect Options', ans.incorrect_discussion);
+      // Reference images embedded in the source notes (e.g. teaching tables);
+      // rendered only here, post-submission, never in the question view.
+      if (ans.explanation_images) {
+        for (const im of ans.explanation_images) {
+          const h = document.createElement('h3'); h.className = 'rev-exp-h';
+          h.textContent = im.title || 'Reference image from the source notes';
+          const img = document.createElement('img'); img.className = 'rev-exp-img';
+          img.src = CFG.structured + '/' + im.file;
+          img.alt = im.title || ('Reference image for item ' + n);
+          exp.appendChild(h); exp.appendChild(img);
+        }
+      }
       mk('Educational Objective', ans.educational_objective);
     } else exp.innerHTML = '<p class="muted" style="padding:0 10px">No explanation.</p>';
   } else {

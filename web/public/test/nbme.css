@@ -407,6 +407,7 @@ html.white-on-black .ITSMCOptionTable:hover, html.white-on-black .ITSMCOptionTab
 #review .ITSMCOptionTable.rev-wrong .ITSMCOptionText { text-decoration: line-through; }
 .rev-exp-h { max-width: 1000px; margin: 14px auto 4px; padding: 0 10px; font-size: 14px; }
 .rev-exp-text { max-width: 1000px; margin: 0 auto; padding: 0 10px; }
+.rev-exp-img { display: block; max-width: min(100%, 900px); margin: .3em auto 1em; border: 1px solid #bbb; }
 .rev-exp-text p { margin: 0 0 8px; font-size: 13px; line-height: 1.5; }
 
 /* Structured-mode layout fixes (parallel build) */
