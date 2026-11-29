@@ -169,6 +169,13 @@
                               "items": 50,
                               "loaded": true,
                               "structured": "data/ob8"
+                        },
+                        {
+                              "n": 10,
+                              "dir": "ob-10",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/ob10"
                         }
                   ]
             },
