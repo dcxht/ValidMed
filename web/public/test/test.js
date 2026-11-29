@@ -130,37 +130,83 @@ function renderStructured(n, container, opts) {
   }
   wrap.appendChild(stem);
   if (fig && !figAbove) addFig();
+  // Captured client option markup (question-frame-live.html): its-item-table >
+  // ITSMCOptionMarkerCell(native radio) + label-box > ITSMCOptionACCLabel(letter/sep/text cells).
+  // pool_styles.css / itd-inline-styles-all.css drive the look; radios stay native (dot-in-ring).
   const ol = document.createElement('div');
-  ol.className = 'qopts';
+  ol.className = 'optionOutline';
+  let seq = 0;
   for (const c of it.choices) {
+    seq++;
     const L = c.letter;
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'qopt'
-      + (S.answers[n] === L ? ' sel' : '')
+    const k = seq;
+    const tbl = document.createElement('div');
+    tbl.id = 'mctbl' + n + k;
+    tbl.className = 'its-item-table ITSMCOptionTable'
+      + (S.answers[n] === L ? ' ITSMCOptionTableOn' : '')
       + ((S.struck[n] || []).includes(L) ? ' struck' : '');
-    b.dataset.letter = L;
-    b.setAttribute('aria-label', 'Choice ' + L);
-    b.title = 'Choice ' + L + ' - right-click to strike out';
-    b.innerHTML = '<span class="qradio" aria-hidden="true"></span><span class="qletter"></span><span class="qtext"></span>';
-    b.querySelector('.qletter').textContent = L + '.';
-    b.querySelector('.qtext').textContent = c.text;
+    tbl.setAttribute('itemSeq', n);
+    tbl.setAttribute('keySeq', k);
+    tbl.dataset.letter = L;
+    tbl.title = 'Choice ' + L + ' - right-click to strike out';
+    const tr = document.createElement('div');
+    tr.id = 'mctr' + n + k;
+    tr.className = 'its-item-tr';
+    const markerCell = document.createElement('span');
+    markerCell.className = 'its-item-td ITSMCOptionMarkerCell';
+    const radio = document.createElement('input');
+    radio.id = 'chk' + n + k;
+    radio.className = 'ITSMCOptionMarker';
+    radio.type = 'radio';
+    radio.name = 'I' + n;
+    radio.value = k;
+    radio.setAttribute('seq', k);
+    radio.setAttribute('itemSeq', n);
+    radio.checked = S.answers[n] === L;
+    if (!(opts && opts.interactive)) radio.disabled = true;
+    markerCell.appendChild(radio);
+    const labelBox = document.createElement('div');
+    labelBox.className = 'label-box';
+    const label = document.createElement('label');
+    label.htmlFor = radio.id;
+    label.className = 'ITSMCOptionACCLabel';
+    label.id = 'itdacc' + n + k;
+    const cell = (cellCls, innerCls, text) => {
+      const s = document.createElement('span');
+      s.className = 'its-item-td ' + cellCls;
+      const i2 = document.createElement('span');
+      i2.className = innerCls;
+      i2.textContent = text;
+      s.appendChild(i2);
+      return s;
+    };
+    label.appendChild(cell('ITSMCOptionLabelTextCell', 'ITSMCOptionLabelText', L));
+    label.appendChild(cell('ITSMCOptionLabelSeparatorCell', 'ITSMCOptionLabelSeparator', '.'));
+    label.appendChild(cell('ITSMCOptionTextCell', 'ITSMCOptionText', c.text));
+    labelBox.appendChild(label);
+    tr.appendChild(markerCell);
+    tr.appendChild(labelBox);
+    tbl.appendChild(tr);
     if (opts && opts.interactive) {
-      b.onclick = () => selectAnswer(L);
-      b.oncontextmenu = (e) => { e.preventDefault(); toggleStrike(L); };
-      b.onfocus = () => { lastFocusedOption = L; };
-    } else b.disabled = true;
-    ol.appendChild(b);
+      tbl.onclick = (e) => { if (e.target !== radio) radio.checked = true; selectAnswer(L); };
+      radio.onchange = () => selectAnswer(L);
+      tbl.oncontextmenu = (e) => { e.preventDefault(); toggleStrike(L); };
+      radio.onfocus = () => { lastFocusedOption = L; };
+    }
+    ol.appendChild(tbl);
   }
   wrap.appendChild(ol);
   container.appendChild(wrap);
 }
 function paintStructured() {
   const n = S.current;
-  for (const b of document.querySelectorAll('#pages .qopt')) {
-    const L = b.dataset.letter;
-    b.classList.toggle('sel', S.answers[n] === L);
-    b.classList.toggle('struck', (S.struck[n] || []).includes(L));
+  for (const t of document.querySelectorAll('#pages .ITSMCOptionTable')) {
+    const L = t.dataset.letter;
+    const on = S.answers[n] === L;
+    t.classList.toggle('ITSMCOptionTableOn', on);
+    t.classList.toggle('struck', (S.struck[n] || []).includes(L));
+    const r = t.querySelector('.ITSMCOptionMarker');
+    if (r) r.checked = on;
   }
 }
 async function openDocs() {
@@ -1048,7 +1094,7 @@ async function showReview(n) {
     renderStructured(n, $('revQ'), { interactive: false });
     // Grading marks only - no background washes. Post-submit by call path.
     if (key) {
-      for (const b of $('revQ').querySelectorAll('.qopt')) {
+      for (const b of $('revQ').querySelectorAll('.ITSMCOptionTable')) {
         const L = b.dataset.letter;
         if (L === right) b.classList.add('rev-correct');
         else if (L === mine && mine) b.classList.add('rev-wrong');
@@ -1130,7 +1176,8 @@ $('ovHome').onclick = () => homeView();
 document.addEventListener('keydown', e => {
   if (S.status !== 'active') return;
   const t = e.target;
-  if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA')) return;
+  // Native option radios keep letter-key answering working while focused (arrow keys move within the group).
+  if (t && (t.tagName === 'TEXTAREA' || (t.tagName === 'INPUT' && !(t.classList && t.classList.contains('ITSMCOptionMarker'))))) return;
   if (e.key === 'Escape') { closeDrawer(); $('tools-menu1').classList.add('hidden'); return; }
   if (/^[A-Ma-m]$/.test(e.key)) {
     const L = e.key.toUpperCase();

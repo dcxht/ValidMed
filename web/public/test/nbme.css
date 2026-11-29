@@ -46,6 +46,9 @@
   html.default #InfoPanelFrameID { background: #004976; color: #fff; }
   html.white-on-black #InfoPanelFrameID { background: #000; color: #fff; }
   #InfoPanelFrameID { display: flex; align-items: center; gap: 6px; padding: 4px 10px;
+    /* Adapter: captured css pins the bar to height:61px + overflow:hidden (client JS sizes it);
+       ours wraps on narrow screens, so let it grow. */
+    height: auto; overflow: visible;
     min-height: 57px; font-size: 12px; flex-wrap: wrap; row-gap: 2px; }
 
   #TestInfoDiv { cursor: pointer; margin: 4px 8px; height: 40px; border: 1px solid;
@@ -58,7 +61,10 @@
   #ItemQuestionNumber { margin-bottom: 4px }
   .BlockQuestionNumber { display: block; font-size: 10px }
 
-  .navButtons { display: flex; flex-wrap: wrap }
+  .navButtons { display: flex; flex-wrap: wrap;
+    /* Adapter: captured css positions .navButtons absolute for its own navContainer;
+       ours flank PosInd inside the info panel, so keep them in flow. */
+    position: static; width: auto; }
   .navButtons.left { order: 2 }
   .navButtons.right { order: 3 }
   #InfoPanelFrameID .spacer { flex: 1; order: 1 }
@@ -88,12 +94,15 @@
   #Clock:focus { outline: 2px dotted white; outline-offset: 2px }
   #Clock .text { display: inline-block }
   #Clock .timeA, #Clock .timeB { display: inline-block; font-variant-numeric: tabular-nums }
-  #Day { display: block }
+  #Day { display: none } /* Adapter: single-block exam - day timer duplicates the block timer */
   .ITS-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden;
     clip: rect(0 0 0 0); }
 
   /* ============ NBME control buttons ============ */
   button.cpButton { margin: 0 5px; border: none; cursor: pointer; background: transparent;
+    /* Adapter: the captured stylesheet hides .cpButton (the client reveals them from
+       JS toolbar config); ours are static, so reveal them. */
+    display: inline-block; visibility: visible; }
     color: inherit; height: 57px; min-width: 46px; }
   .cpButton:disabled, .cpButton[disabled] { opacity: .5; cursor: default }
   html.default .cpButton:disabled:hover { outline: none; background: #004976 }
@@ -346,6 +355,10 @@
     #drawer { position: fixed; left: 0; top: 0; bottom: 0; width: 100%;
       flex: none; z-index: 80; overflow: auto; box-shadow: 0 4px 16px rgba(0,0,0,.35) }
     #shell.drawer-open #examColumn { max-width: 100% !important }
+    /* Adapter: captured css hides .collapse buttons at zoom150 on narrow screens
+       (desktop-client behavior). Phones default to zoom150 here and Lab Values /
+       Notes / Calculator must stay reachable, so keep them. Deliberate divergence. */
+    .zoom150 .cpButton.collapse { display: inline-block !important }
   }
 
 /* ---------- structured (JSON-rendered) exam ---------- */
@@ -361,35 +374,37 @@ html.structured #exam .choices { display: none; }
   background: var(--vm-card); color: var(--vm-ink); }
 .qstem p { margin: 0 0 .45em; }
 .qfig { display: block; max-width: 100%; margin: .6em 0; }
-.qopts { margin-top: .8em; }
-.qopt { display: flex; align-items: flex-start; gap: .55em; width: 100%;
-  text-align: left; background: none; border: 0; border-radius: 0;
-  padding: .3em .4em; margin: 0; cursor: pointer; font: inherit; color: inherit; }
-/* Zero answer-choice highlighting: no background change in any state.
-   Selection shows only as the filled radio dot. */
-.qopt:hover, .qopt:active, .qopt:focus, .qopt.sel, .qopt.sel:hover { background: none; }
-.qopt:focus-visible { outline: 1px dotted currentColor; outline-offset: 1px; }
-.qopt:disabled { cursor: default; color: inherit; }
-.qradio { flex: 0 0 auto; width: .85em; height: .85em; margin-top: .22em;
-  border: 1.5px solid #004976; border-radius: 50%; position: relative; box-sizing: border-box; }
-.qopt.sel .qradio::after { content: ''; position: absolute; left: 50%; top: 50%;
-  width: .45em; height: .45em; border-radius: 50%; background: #004976;
-  transform: translate(-50%, -50%); }
-.qletter { flex: 0 0 auto; }
-.qtext { flex: 1 1 auto; }
-.qopt.struck .qletter, .qopt.struck .qtext { text-decoration: line-through; }
+/* Structured options use the captured client markup (its-item-table ITSMCOptionTable,
+   native ITSMCOptionMarker radios) styled by the captured pool_styles.css /
+   itd-inline-styles-all.css. Only adapters live here. */
+.optionOutline { margin-top: .8em; }
+.ITSMCOptionTable { cursor: pointer; }
+/* Adapter: gap between the "A." separator and option text (client pipeline prefixes an nbsp) */
+.ITSMCOptionTextCell { padding-left: 4px; }
+/* Adapter: captured margin-left:-5px hides the separator under the letter without the
+   client's fixed-width letter column; keep it visible. */
+.ITSMCOptionLabelSeparatorCell { margin-left: 0; }
+/* Adapter - Chet's rule: ZERO answer-choice highlighting, selection shows only as
+   the radio dot. The real client tints rows on hover (#D7DCED / #222, pool_styles.css:290);
+   deliberately overridden. */
+html.default .ITSMCOptionTable:hover, html.default .ITSMCOptionTableOn:hover,
+html.white-on-black .ITSMCOptionTable:hover, html.white-on-black .ITSMCOptionTableOn:hover {
+  background: transparent !important; }
+.ITSMCOptionTable:hover p, .ITSMCOptionTable:hover font { color: inherit !important; }
+.ITSMCOptionTable:focus-within { outline: 1px dotted currentColor; outline-offset: 1px; }
+/* Adapter - right-click strikeout (client uses a per-option button; ours keeps the
+   established right-click gesture) */
+.ITSMCOptionTable.struck .ITSMCOptionLabelText,
+.ITSMCOptionTable.struck .ITSMCOptionLabelSeparator,
+.ITSMCOptionTable.struck .ITSMCOptionText { text-decoration: line-through; }
 
-/* Review: grading marks post-submit - colored radio + weight, no washes. */
-#review .qopt.rev-correct .qradio { border-color: #1e7d32; }
-#review .qopt.rev-correct .qradio::after { content: ''; position: absolute;
-  left: 50%; top: 50%; width: .45em; height: .45em; border-radius: 50%;
-  background: #1e7d32; transform: translate(-50%, -50%); }
-#review .qopt.rev-correct .qletter, #review .qopt.rev-correct .qtext { font-weight: 700; }
-#review .qopt.rev-wrong .qradio { border-color: #c62828; }
-#review .qopt.rev-wrong .qradio::after { content: ''; position: absolute;
-  left: 50%; top: 50%; width: .45em; height: .45em; border-radius: 50%;
-  background: #c62828; transform: translate(-50%, -50%); }
-#review .qopt.rev-wrong .qletter, #review .qopt.rev-wrong .qtext { text-decoration: line-through; }
+/* Review: grading marks post-submit - colored native radio + weight, no washes. */
+#review .ITSMCOptionTable.rev-correct .ITSMCOptionMarker { accent-color: #1e7d32; }
+#review .ITSMCOptionTable.rev-correct .ITSMCOptionLabelText,
+#review .ITSMCOptionTable.rev-correct .ITSMCOptionText { font-weight: 700; }
+#review .ITSMCOptionTable.rev-wrong .ITSMCOptionMarker { accent-color: #c62828; }
+#review .ITSMCOptionTable.rev-wrong .ITSMCOptionLabelText,
+#review .ITSMCOptionTable.rev-wrong .ITSMCOptionText { text-decoration: line-through; }
 .rev-exp-h { max-width: 1000px; margin: 14px auto 4px; padding: 0 10px; font-size: 14px; }
 .rev-exp-text { max-width: 1000px; margin: 0 auto; padding: 0 10px; }
 .rev-exp-text p { margin: 0 0 8px; font-size: 13px; line-height: 1.5; }
@@ -402,10 +417,7 @@ html.structured #exam .choices { display: none; }
 #InfoPanelFrameID .cpButtonIcon svg, #ControlPanelFrameID .cpButtonIcon svg { fill: currentColor; }
 /* Settings gear+caret: drop the stray separator bar. */
 #Tools .cpButtonIcon span[aria-hidden="true"] { display: none; }
-/* Dark theme: selection affordance needs a lighter blue to stay visible. */
-html.white-on-black .qradio { border-color: #5ea9dd; }
-html.white-on-black .qopt.sel .qradio::after { background: #5ea9dd; }
-html.white-on-black #review .qopt.rev-correct .qradio { border-color: #6fcf82; }
-html.white-on-black #review .qopt.rev-correct .qradio::after { background: #6fcf82; }
-html.white-on-black #review .qopt.rev-wrong .qradio { border-color: #e57373; }
-html.white-on-black #review .qopt.rev-wrong .qradio::after { background: #e57373; }
+/* Dark theme: native radio needs a lighter accent to stay visible. */
+html.white-on-black .ITSMCOptionMarker { accent-color: #5ea9dd; }
+html.white-on-black #review .ITSMCOptionTable.rev-correct .ITSMCOptionMarker { accent-color: #6fcf82; }
+html.white-on-black #review .ITSMCOptionTable.rev-wrong .ITSMCOptionMarker { accent-color: #e57373; }

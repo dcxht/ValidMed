@@ -1,0 +1,329 @@
+/* (captured <style> block)/* remove, just needed to override TM style whiel debugging */
+html:not(.nsas):not(.hasGallery):not(.zoom200) .shell, html:not(.nsas):not(.hasGallery):not(.zoom200) .shellFocus{max-width:initial}
+
+html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth):not(.ftype) .its-item-td.s-ques,
+html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth):not(.ftype) .its-item-td.s-ques #box-g,
+html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth):not(.ftype).previewpool .ITSItemHeader,
+html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth):not(.ftype).previewpool .ITSItemFooter{width:51rem}
+
+
+/*html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth).labActive .its-item-td.s-ques{width:71rem}*/
+
+html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth).ftype .its-item-td.s-ques #box-g,
+html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth).ftype:not(.previewpool) .its-item-td.s-ques,
+{width:51rem}
+
+
+html:not(.nsas).zoom100:not(.forceWidth):not(.ftype) .ITSItemContainer ,
+html:not(.nsas).zoom100.ftype .ITSItemContainer,
+html:not(.nsas).zoom100.ftype .ITSItemHeader,
+html:not(.nsas).zoom100.ftype .ITSItemFooter {width:51rem}
+
+html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth):not(.ftype).previewpool .ITSStemText{width: 51rem;}
+
+html:not(.nsas).zoom125:not(.forceWidth) .ITSItemFooter,
+html:not(.nsas).zoom125:not(.forceWidth) .ITSItemContainer,
+html:not(.nsas).zoom125:not(.forceWidth) .IntroContent,
+html:not(.nsas):not(.hasGallery):not(.hasViewer):not(.forceWidth).zoom125 .ITSItemHeader,
+html:not(.nsas):not(.hasGallery):not(.hasViewer):not(.forceWidth).zoom125 .ITSItemFooter {max-width:66vw}
+html:not(.nsas).zoom150:not(.forceWidth) .ITSItemFooter,
+html:not(.nsas).zoom150:not(.forceWidth) .ITSItemContainer,
+html:not(.nsas).zoom150:not(.forceWidth) .IntroContent,
+html:not(.nsas):not(.hasGallery):not(.hasViewer):not(.forceWidth).zoom150 .ITSItemHeader,
+html:not(.nsas):not(.hasGallery):not(.hasViewer):not(.forceWidth).zoom150 .ITSItemFooter {max-width:80vw}
+html:not(.nsas).zoom200:not(.forceWidth) .ITSItemFooter,
+html:not(.nsas).zoom200:not(.forceWidth) .ITSItemContainer,
+html:not(.nsas).zoom200:not(.forceWidth) .IntroContent,
+html:not(.hasGallery):not(.hasViewer):not(.forceWidth).zoom200 .ITSItemHeader,
+html:not(.hasGallery):not(.hasViewer):not(.forceWidth).zoom200 .ITSItemFooter {max-width:93vw}
+
+html:not(.nsas).default .ITSStemText table[align="center"] tr:hover,
+html:not(.nsas).default .ITSStemText table[align="left"] tr:hover,
+html:not(.nsas).default .its-mrow-selector:hover, 
+html:not(.nsas).default .its-mrow-selector-on:hover,
+html:not(.nsas).default .ITSReadingPassage table[align="left"] tr:hover,
+html:not(.nsas).default .ITSReadingPassage table[border="0"] tr:hover,
+html:not(.nsas).default .ITSReadingPassage table tr:hover,
+html:not(.nsas).default .IntroContent table tr:hover,
+html:not(.nsas).default instruction table tr:hover,
+html:not(.nsas).default .ITSItemHeader .ITSIntroLeft table[align="left"] tr:hover{background-color: #D7DCED}
+ 
+html:not(.nsas).white-on-black .ITSStemText table[align="center"] tr:hover,
+html:not(.nsas).white-on-black .ITSStemText table[align="left"] tr:hover, 
+html:not(.nsas).white-on-black .its-mrow-selector:hover, 
+html:not(.nsas).white-on-black .its-mrow-selector-on:hover,
+html:not(.nsas).white-on-black table tr[align="left"]:hover,
+html:not(.nsas).white-on-black .ITSReadingPassage table[align="left"] tr:hover,
+html:not(.nsas).white-on-black .ITSReadingPassage table[border="0"] tr:hover,
+html:not(.nsas).white-on-black .ITSReadingPassage table tr:hover,
+html:not(.nsas).white-on-black instruction table tr:hover,
+html:not(.nsas).white-on-black .ITSItemHeader .ITSIntroLeft table[align="left"] tr:hover{background-color: #222}
+
+
+  html:not(.nsas) .ITSStemText table[align="left"],
+  html:not(.nsas) .IntroContent table[align="left"],
+  html:not(.nsas) .ITSItemHeader .ITSIntroLeft table[align="left"]{ float: none !important;
+		  display: block;
+		   clear: both;
+		}
+	
+	 
+		
+
+			html:not(.nsas) .ITSStemText table[align="center"] td,
+	 	html:not(.nsas) .IntroContent table[align="center"] td,
+	 	html:not(.nsas) .ITSItemHeader .ITSIntroLeft table[align="center"] td{width:fit-content !important}
+	 	
+	 		html:not(.nsas) .ITSStemText table[align="left"] td span,
+	 		html:not(.nsas) .ITSStemText table[align="left"] td{ white-space: nowrap !Important;}
+		
+
+	html:not(.nsas) .ITSReadingPassage table{border-spacing:0;}
+
+	html:not(.nsas) .ITSStemText td, html:not(.nsas) .ITSStemText th,
+	html:not(.nsas) .IntroContent td, html:not(.nsas) .IntroContent th,
+	html:not(.nsas) .ITSItemHeader td,	html:not(.nsas) .ITSItemHeader th{
+	    padding: 2px 0.5em 1px 2px;
+	    white-space: initial;
+
+	    min-width: max-content !important;
+	}
+ 
+	
+html:not(.nsas).default .its-mrow-selector:hover td.its-mcol:not(:first-child) label::before, 
+html:not(.nsas).default .its-mrow-selector-on:hover td.its-mcol:not(:first-child) label::before,
+html:not(.nsas).default .its-mrow-selector:hover td.its-mcol:not(:first-child) label::after, 
+html:not(.nsas).default .its-mrow-selector-on:hover td.its-mcol:not(:first-child) label::after{color: #D7DCED}
+
+html:not(.nsas).white-on-black .its-mrow-selector:hover td.its-mcol:not(:first-child) label::before, 
+html:not(.nsas).white-on-black .its-mrow-selector-on:hover td.its-mcol:not(:first-child) label::before,
+html:not(.nsas).white-on-black .its-mrow-selector:hover td.its-mcol:not(:first-child) label::after, 
+html:not(.nsas).white-on-black .its-mrow-selector-on:hover td.its-mcol:not(:first-child) label::after{color: #222}
+
+html:not(.nsas).white-on-black.hasGallery .ITSItemHeader #box-g{    background: black !important;
+    border: 2px solid white !important;color:white}
+
+
+html:not(.nsas) .resultTable{		padding: 0px;
+		margin: 1em auto;
+		border-collapse: collapse;}
+html:not(.nsas) .ITSStemText table{	padding: 0px;
+	
+		border-collapse: collapse;}
+html:not(.nsas) .IntroContent table{padding:0px;	
+		border-collapse: collapse;}
+    
+html:not(.nsas) .ITSStemText td{white-space:initial}
+html:not(.nsas) .ITSStemText table[align="center"] td[style*="text-align:center"],
+html:not(.nsas) .IntroContent table[align="center"] td[style*="text-align:center"]{white-space:nowrap}
+		
+.ITSItemHeader instruction #item-number{width: 100%;
+    display: inline-block;}
+    
+html:not(.nsas) .ITSStemText table[cellpadding="1"] td[style*="text-align:center"]{white-space:initial !important}
+
+html:not(.nsas) .ITSStemText table[align="center"] td[style*="text-align:center"],
+html:not(.nsas) .IntroContent table[align="center"] td[style*="text-align:center"],
+html:not(.nsas) .ITSIntroLeft table[align="center"] td[style*="text-align:center"]{white-space:nowrap}
+
+hr{width:100%}
+
+html:not(.nsas) .its-mrow-header, html:not(.nsas) .its-mrow-subheader,html:not(.nsas) .its-mcol,
+html:not(.nsas) .its-mrow-header span, html:not(.nsas) .its-mrow-subheader span,html:not(.nsas) .its-mcol span{font-size:12pt !important}
+
+html:not(.nsas) .its-mrow-header b, html:not(.nsas) .its-mrow-subheader b {font-weight:bold !important}
+
+
+
+html.hasGallery.hasViewer .ITSStemLeft{    
+    float: initial;
+    margin-right: 0;}
+    
+   
+html:not(.nsas).hasViewer:not(hasGallery):not(.zoom100) .shell {
+    display: flex;
+    flex-direction: column;
+}
+
+html:not(.nsas).hasViewer:not(.hasGallery).zoom100 .ITSStemLeft{
+	float:initial;
+}
+html:not(.nsas).hasViewer:not(.hasGallery).zoom100 .ITSStemRight{
+	text-align:center;
+	max-width:46vw;
+	float:initial;
+	width:initial;
+}
+
+
+html:not(.nsas):not(.labActive).zoom100 .ITSItemHeader instruction{display:inline-block}
+html:not(.nsas):not(.zoom100).hasGallery .ITSItemContainer .nextBtnContainer{position:initial}
+
+html:not(.nsas) #itmshl1 .optionOutline, 
+html:not(.nsas) #itmshl2 .optionOutline, 
+html:not(.nsas) #itmshl3 .optionOutline{    margin-bottom: 60px;}
+
+html:not(.nsas):not(.hasGallery) .shell, html:not(.nsas):not(.hasGallery) .shellFocus{padding:5px 5px 10px 10px}
+
+html:not(.nsas) .its-item-td.s-ques{padding:initial}
+
+html:not(.nsas) #itmshl2, html:not(.nsas) #itmshl3{    padding-top: 40px;}
+
+html:not(.nsas) .ITSItemHeader #box-g{margin-top: 40px;}
+
+/*html:not(.nsas):not(.hasGallery) body{padding-top: 40px;}*/
+
+html:not(.nsas).forceWidth.zoom100 .ITSItemHeader instruction{width:100%}
+
+html:not(.nsas) .ITSItemHeader instruction .IntroContent table[align="left"]:first-of-type,
+html:not(.nsas) .ITSItemHeader instruction .ITSIntroLeft table[align="left"]:first-of-type,
+html:not(.nsas) .ITSItemHeader instruction .ITSIntroLeft table[align="center"]:first-of-type,
+html:not(.nsas) .its-item-td.ITSStemText table[align="left"]:first-of-type{    padding: 21px 0;}
+
+html:not(.nsas) .showAnswer {
+cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    display: inline-block;
+    position: static;
+    margin-left:5px;
+    padding:5px;
+  }
+
+html:not(.nsas).default .showAnswer {color:black}
+html:not(.nsas).white-on-black .showAnswer {background-color:black;color:white;border-color:white}
+
+html:not(.nsas):not(.zoom100).hasGallery .ITSItemContainer{padding:0 !important}
+
+	html:not(.nsas) .ITSStemText table[align="center"],
+	 	html:not(.nsas) .IntroContent table[align="center"],
+	 	html:not(.nsas) .ITSItemHeader .ITSIntroLeft table[align="center"]{
+		padding: 0px;
+	/*	width: 80% !important;*/
+		margin: 1em auto;
+		}
+html.white-on-black .correctOption p{    background-color: #037C03 !important;
+    color: white;}
+    
+html.default.forceWidth .shell{background-color:transparent !important;color:black !important}
+html.white-on-black.forceWidth .shell{}
+
+.itdstrikeout td.its-mcol:not(:first-child) label::before, .itdstrikeout td.its-mcol:not(:first-child) label::after, html.default td.its-mcol:not(:first-child) label::before, html.default td.its-mcol:not(:first-child) label::after{content: '' !important;}
+
+html.white-on-black #box-g{    background: black !important;
+    border: 2px solid white !important;
+}
+html.default #box-g{ background:#ecf2f9 !important}
+
+html:not(.nsas).orientation.tutorial .s-ques .ITSInstruction{margin-top:40px}
+html:not(.nsas).orientation.tutorial .nextBtnContainer ~ directions{margin-top:20px;display:block}
+html:not(.nsas).orientation.tutorial .ITSInstruction{max-width:98vw}
+
+.ITSMCOptionTableOn .strikeout-yes,
+.its-mrow-selector-on .strikeout-yes{display:none !important}
+
+.ITSMCOptionTableOn .strikeout-no,
+.its-mrow-selector-on .strikeout-no{opacity:.9}
+
+
+/*Joanne added to increase column width */
+html.zoom100 td.its-mcol,html.zoom125 td.its-mcol {
+    display: table-cell;
+    width: fit-content;
+}
+
+html.zoom100 td.its-mcol span,html.zoom125 td.its-mcol span {
+    display: inline-block;
+}
+
+html:not(.zoom100).labActive .its-mrow-selector .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), 
+html:not(.zoom100).labActive .its-mrow-selector-on .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), 
+html:not(.zoom100).labActive .its-mrow-header .its-mcol, 
+html:not(.zoom100).labActive .its-mrow-subheader .its-mcol{padding:0 .25rem} /* add tiny bit of padding */
+
+
+html.zoom100:not(.forceWidth) .ITSItemHeader + .ITSItemContainer .ITSStemText {
+    width: 46vw;
+}
+
+html.zoom100:not(.forceWidth).labActive .ITSItemHeader + .ITSItemContainer .ITSStemText{width:66vw}
+
+html.forceWidth .nextBtnContainer{width:initial}
+
+html.forceWidth .its-mtable{margin-bottom:40px}
+html.forceWidth .its-mrow-selector .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout){padding:0}
+html.zoom100.forceWidth td.its-mcol, html.zoom125.forceWidth td.its-mcol{display:revert}
+html.zoom100.forceWidth td.its-mcol span, html.zoom125.forceWidth td.its-mcol span{display:revert}
+html.forceWidth .its-mcol-selectorcells{width:52px}
+
+html.zoom200 .its-mcol.ITSMCOptionStrikeout{width:26px}
+html.zoom200 .its-mcol.ITSMCOptionStrikeout .strikeout-btn{width:4px}
+
+html.zoom200 .its-mrow-selector .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), html.zoom200 .its-mrow-selector-on .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), html.zoom200 .its-mrow-header .its-mcol{padding:0 2px}
+
+#introcontainer #startBtn:hover,#introcontainer #startBtn:focus{
+    background: linear-gradient(#BBB 44%, #EEE);
+      
+}
+
+#introcontainer #startBtn:focus{
+  outline: 1px dotted;
+    outline-offset: 3px;
+}
+
+
+/*ftype #160*/
+.s-ques .ITSItemHeader ~ .its-mtable{
+	margin-bottom: 40px;
+}
+
+object{ pointer-events: none;}
+
+
+html.zoom200.ftype .shell{    border: 2px dotted transparent;}
+html.zoom200.ftype .shellFocus{    border: 2px dotted;outline:none;border-right:none}
+html.zoom200.ftype body{margin-right:25px;}
+
+.nextBtn{white-space: nowrap;padding:5px}
+
+
+html.default .ITSMCOptionTableOn:hover,html.default .ITSMCOptionTable:hover {
+    background-color: #D7DCED;
+    outline: none;
+}
+
+
+html.white-on-black .ITSMCOptionTableOn:hover,html.white-on-black .ITSMCOptionTable:hover {
+    background-color: #222;
+    outline: none;
+}
+
+
+
+.label-box > label{margin-top:7px}
+
+.ITSMCOptionMarkerCell {
+    PADDING-TOP: 4px;
+}
+.ITSMCOptionStrikeout span{margin-top: -14px !important;}
+
+html.white-on-black .ITSMCOptionStrikeout .strikeout-yes{margin-top: -8px !important;}
+html.white-on-black body, html.white-on-black p, html.white-on-black font{background-color:transparent}
+.ITSMCOptionTableOn:hover p, .ITSMCOptionTable:hover font{color:black}
+
+
+
+html:not(.nsas).default instruction table:not(#box-g) tr:hover{background-color: #D7DCED}
+ 
+
+html:not(.nsas).white-on-black instruction table:not(#box-g) tr:hover{background-color: #222}
+
+/* For the up button */
+html.default::-webkit-scrollbar-button:single-button:decrement {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"><path fill="grey" d="M12 8l-6 6h12z"/></svg>') no-repeat center center;
+}
+
+/* For the down button */
+html.default::-webkit-scrollbar-button:single-button:increment {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"><path fill="grey" d="M12 16l6-6H6z"/></svg>') no-repeat center center;
+}*/

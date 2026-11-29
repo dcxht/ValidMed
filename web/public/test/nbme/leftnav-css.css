@@ -1,0 +1,202 @@
+/* CAPTURE PROVENANCE (from NBME capture tool export):
+   Stylesheet URLs:
+     https://www.starttest.com/ITDVersions/25.1.0.0/itdmedia.aspx?data=NjUzNjYyNDY1LDI1LjEuMC4wLDE3MjkwOTA2LDMwLDIxMDcsRU5VLDk5NEYwRkUzLTk0NUUtNEFDMy1BMUUzLUQxNDZDNzZFQTg1RCwsMzIsNCwwLCwsNDEsMSxlZGdlLDAsMCwwLDQsMSwwLDE%3d-WyrILoC2R3Q%3d&cv=&programid=30&formid=2107&language=ENU&ck=32_OVR4&urid=NBMEUSMLEReplacementUIv2_stableForClient/TW_MG_styles.css
+   
+   Stylesheet sources inspected:
+     main document inline style 1
+     main document inline style 2
+     main document inline style 3
+     question frame inline style 1
+     question frame inline style 2
+     https://www.starttest.com/ITDVersions/25.1.0.0/itdmedia.aspx?data=NjUzNjYyNDY1LDI1LjEuMC4wLDE3MjkwOTA2LDMwLDIxMDcsRU5VLDk5NEYwRkUzLTk0NUUtNEFDMy1BMUUzLUQxNDZDNzZFQTg1RCwsMzIsNCwwLCwsNDEsMSxlZGdlLDAsMCwwLDQsMSwwLDE%3d-WyrILoC2R3Q%3d&cv=&programid=30&formid=2107&language=ENU&ck=32_OVR4&urid=NBMEUSMLEReplacementUIv2_stableForClient/TW_MG_styles.css
+   
+   Per-rule source labels (main document/question frame inline style N, URLs)
+   interleaved by the capture tool were removed for parsing.
+*/
+#InfoPanelFrameID, #ControlPanelFrameID, img, .cpButton, .cpButtonText, .tool, #Mark, #TimerDiv, #timerText, nav, h1, h2, h3 { user-select: none; -webkit-user-drag: none; }
+html.primum.active #ElementDisplayFrame, html.primum.active .eframeScrollWrapper, html.primum.active .eframeWrapper { height: 100vh !important; }
+html.fullScreen #ElementDisplayFrameID, html.fullScreen #ElementDisplayFrame { height: 100vh !important; }
+html.fullScreen #ControlPanelFrameID, html.fullScreen #InfoPanelFrameID, html.fullScreen nav, html.fullScreen .skipLink { display: none !important; }
+.navButtons { display: inline-block; position: absolute; width: 50px; }
+html.default nav { background-color: white; }
+html.white-on-black nav { background-color: black; color: white; border-right-color: rgb(148, 234, 255); }
+nav { width: 104px; display: inline-block; position: absolute; top: 0px; height: calc(100%); border-right: 1px solid black; overflow: auto; }
+html.isTimeout nav, html.break nav, html.primum.active nav, html.primum:not(.tutorial) nav, html.end nav { display: none; }
+nav ol { margin-left: 0px; padding: 0px; margin-top: 5px; }
+nav h2 { font-size: 10pt; margin: 0px; text-align: center; }
+nav div { display: inline-block; width: 100%; }
+.navans, .navmark { width: 20px; text-align: right; }
+.navnotes { width: 20px; text-align: left; padding-left: 4px; }
+.navans { text-align: center; vertical-align: baseline; }
+.navseq { width: 27px; text-align: center; margin-left: 5px; }
+nav svg { height: 10px; width: 10px; }
+nav .navans svg { height: 7px; width: 7px; vertical-align: middle; margin-top: -2.5px; }
+nav .navmark { fill: red; stroke: black; }
+nav .navmark svg { transform: rotate(-21deg); }
+nav li { cursor: pointer; height: 20px; white-space: nowrap; overflow: hidden; }
+nav li.key { padding-left: 30px; }
+nav li.start.sequential.unanswered { font-weight: bold; }
+html.default nav li:nth-child(2n).itemset.sequential.unanswered:not(.selected) .navseq { background-color: rgb(232, 231, 231); }
+html.default nav li:nth-child(2n).itemset.sequential.unanswered:not(.selected):hover .navseq { background-color: rgb(0, 73, 118); color: white; }
+nav li.itemset.start .navseq, nav li.itemset.middle .navseq, nav li.itemset.end .navseq { border-right-width: 1px; border-right-style: solid; border-left-width: 1px; border-left-style: solid; opacity: 1 !important; }
+nav li.itemset.middle .navseq { border-bottom: 1px solid transparent !important; }
+nav li:not(.selected).incomplete.itemset.middle.unanswered .navans, nav li:not(.selected).incomplete.itemset.end.unanswered .navans, nav li:not(.selected).incomplete.itemset.middle.unanswered .navseq, nav li:not(.selected).incomplete.itemset.end.unanswered .navseq { color: rgb(98, 89, 85) !important; }
+html.default nav li:not(.selected).incomplete.itemset.end.unanswered:hover .navseq { color: rgb(169, 187, 198) !important; }
+li.incomplete.unanswered.locked .navans svg { margin-top: -5px; width: 9px; height: 9px; }
+html.default li.incomplete .navans svg { fill: rgb(98, 89, 85) !important; stroke: rgb(98, 89, 85) !important; }
+html.default li.incomplete:hover .navans svg, html.default li.incomplete:focus .navans svg { fill: rgb(169, 187, 198) !important; stroke: rgb(169, 187, 198) !important; }
+html.default nav li:nth-child(2n).incomplete.locked .navans svg { fill: black; stroke: black; }
+html.default nav li:nth-child(2n+1).incomplete.locked .navans svg { fill: black; stroke: black; }
+html.default nav li:nth-child(2n).incomplete.locked:hover .navans svg { fill: white; stroke: white; }
+html.default nav li:nth-child(2n+1).incomplete.locked:hover .navans svg { fill: white; stroke: white; }
+html.white-on-black nav li:not(.selected).incomplete.itemset.end.unanswered .navseq { color: rgb(214, 214, 214) !important; }
+html.white-on-black nav li:not(.selected).incomplete.itemset.end.unanswered:hover .navseq { color: white !important; }
+html.white-on-black nav li:hover .navans svg { fill: black; }
+html.white-on-black li.incomplete .navans svg { fill: rgb(214, 214, 214); }
+html.white-on-black li.incomplete.locked .navans svg { fill: white; stroke: white; }
+html.white-on-black nav li.locked:hover .navans svg { stroke: black; fill: black; }
+html.white-on-black li.incomplete.selected .navans svg { stroke: black; fill: black; }
+html.white-on-black nav li:nth-child(2n).incomplete.locked .navans svg {  }
+html.white-on-black nav li:nth-child(2n+1).incomplete.locked .navans svg {  }
+html.white-on-black nav li:nth-child(2n).itemset.sequential.unanswered:not(.selected) .navseq { color: white; }
+html.white-on-black nav li:nth-child(2n).itemset.sequential.unanswered:not(.selected):hover .navseq { background-color: rgb(148, 234, 255); color: black !important; }
+nav li.itemset.start .navseq { border-top-width: 1px; border-top-style: solid; }
+nav li.itemset.end .navseq { border-bottom-width: 1px; border-bottom-style: solid; }
+html.default nav .itemset .navseq { border-color: black; }
+html.white-on-black nav .itemset .navseq { border-color: white; }
+html.default nav li:nth-child(2n) { background-color: lightgray; }
+html.white-on-black nav li:nth-child(2n) { background-color: rgb(68, 68, 68); }
+html.white-on-black nav li .navmark svg { stroke: white; }
+html.white-on-black nav li.selected .navmark svg, html.white-on-black nav li.selected .navmark svg, html.white-on-black nav li:hover .navmark svg { stroke: black; }
+html.white-on-black nav li .navnotes svg { fill: white; }
+html.white-on-black nav li.selected .navnotes svg { fill: black; }
+html.white-on-black nav li.selected .navnotes svg, html.white-on-black nav li:hover .navnotes svg { fill: black; }
+html.default nav li.selected .navnotes svg { fill: white; }
+html.default nav li:hover .ans svg, html.default nav li:hover .navnotes svg { fill: black; }
+html.defult nav li:focus { outline: black solid 2px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; }
+html.white-on-black nav li:focus { outline: white solid 2px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; }
+html.default nav li.selected, html.default nav li:hover { outline: rgb(0, 73, 118) solid 1px; background-color: rgb(0, 73, 118) !important; color: white !important; }
+html.white-on-black nav li.selected, html.white-on-black nav li:hover { outline: rgb(148, 234, 255) solid 1px; background-color: rgb(148, 234, 255) !important; color: black !important; }
+html.default nav .selected .navans svg { fill: white; stroke: white; }
+nav li.tutorial div { font-size: 12px; padding-left: 7px; }
+#ElementDisplayFrameID { width: calc(100% - 2px); margin: 0px auto 0px 0px; padding: 0px; }
+.eframeWrapper { position: relative; overflow-y: hidden; z-index: 0; }
+html.uiCollapsed #ElementDisplayFrameID { display: none; }
+.navContainer { position: absolute; margin-top: 0px; display: inline-block; top: 0px; text-align: center; width: 187px; margin-left: -45px; left: 50%; }
+html.isTimeout .navContainer { margin-left: -90px; }
+#navMsg div { width: 340px; font-weight: 600; border-radius: 10px; padding: 10px 10px 7px; margin: 0px auto; display: table; text-align: center; position: relative; }
+nav h2 { position: absolute; }
+#leftnav { margin-top: 33px; }
+li.tools-menu__item[aria-selected="true"] { font-weight: bold; }
+li.tools-menu__item[aria-selected="false"] > span.selected-arrow-right, li.tools-menu__item[aria-selected="false"] > span.selected-arrow-left { display: none; }
+li.tools-menu__item[aria-selected="true"] > span.selected-arrow-left { display: inline-block; vertical-align: middle; width: 0px; height: 0px; border-top: 4px solid transparent; border-bottom: 4px solid transparent; border-right: 4px solid; }
+li.tools-menu__item[aria-selected="true"] > span.selected-arrow-right { position: relative; left: -0.58rem; top: 0.84rem; display: inline-block; vertical-align: middle; width: 0px; height: 0px; border-top: 4px solid transparent; border-bottom: 4px solid transparent; border-left: 4px solid; }
+#navMsg div { width: 340px; font-weight: 600; border-radius: 10px; padding: 10px 10px 7px; margin: 0px auto; display: table; text-align: center; position: relative; }
+#navMsg div.a11y-notice { clip: rect(1px, 1px, 1px, 1px); overflow: hidden; position: absolute !important; padding: 0px !important; margin: 0px !important; border: 0px !important; height: 1px !important; width: 1px !important; display: block !important; }
+#navMsg div.dual-language-disclaimer { direction: ltr; position: absolute; width: 400px; left: calc(50% - 200px); font-family: "Segoe UI", sans-serif; font-weight: normal; font-size: 0.8333rem; padding: 0.5rem; text-align: left; border-radius: 0px; }
+.splitter_panel, .eframeWrapper, #ElementDisplayFrame { height: calc(-130px + 100vh); }
+html.break #ElementDisplayFrameID { width: calc(96%); }
+html.break.default #ElementDisplayFrameID { margin: 0px auto; border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important; }
+html.break.white-on-black #ElementDisplayFrameID { margin: 0px auto; outline: rgb(148, 234, 255) solid 1px; }
+html.break #ElementDisplayFrame { margin-top: 10px; }
+html.break.zoom100 .eframeWrapper { height: calc(-82px + 100vh) !important; margin-top: 10px; }
+html.default #ElementDisplayFrameID { background-color: white; border-top: 1px solid black; border-bottom: 1px solid black; }
+html.default #navMsg div { background-color: darkred; color: white; border: 2px solid white; padding-top: 20px; }
+html.white-on-black #ElementDisplayFrameID, html.white-on-black .exhibitScrollWrapper { background-color: black; border-top: 1px solid rgb(148, 234, 255); border-bottom: 1px solid rgb(148, 234, 255); }
+html.white-on-black #navMsg div { background-color: darkred; color: white; border: 2px solid white; }
+html.white-on-black nav li .navans svg { fill: white; }
+html.white-on-black nav li:not(.incomplete):hover .navans svg, html.white-on-black nav li:not(.incomplete):focus .navans svg, html.white-on-black nav li.selected .navans svg, html.white-on-black nav li.selected:hover .navans svg, html.white-on-black nav li.selected:focus .navans svg { fill: black !important; }
+.zoom400 nav, .zoom300 nav { display: none; }
+.zoom300 .navContainer, .zoom400 .navContainer { width: 160px; margin-left: -90px; }
+.zoom300 #collapsedNav, .zoom300 #collapsedNav {  }
+html.fullscreenad #TopControlPanelFrameID, html.fullscreenad #ControlPanelFrameID, html.fullscreenad nav, html.fullscreenad #InfoPanelFrameID { display: none !important; }
+html.fullscreenad .splitter_panel, html.fullscreenad .eframeWrapper, html.fullscreenad #ElementDisplayFrame { height: 100vh !important; }
+.ITSMCOptionLabelText { text-align: right; padding: 0px; width: 5px; vertical-align: top; }
+.ITSMCOptionLabelTextOn { text-align: right; padding: 0px; width: 5px; vertical-align: top; }
+.ITSMCOptionLabelSeparator { padding: 0px; width: 5px; vertical-align: top; }
+.ITSMCOptionLabelSeparatorOn { padding: 0px; width: 5px; vertical-align: top; }
+.ITSMCOptionText { padding: 0px; vertical-align: top; }
+.ITSMCOptionTextOn { padding: 0px; vertical-align: top; }
+.ITSMCOptionText p, .ITSMCOptionText span, .ITSMCOptionTextOn p, .ITSMCOptionTextOn span, .ITSMCOptionTextOn div { display: inline; }
+.ITSMCOptionTableOn, .ITSMCOptionTable { cursor: pointer; }
+.ITSMCOptionLabelSeparatorCell { margin-left: -5px; }
+.ITSMCOptionMarkerCell { padding-top: 0px; }
+.ITSMCOptionMarkerCellOn { padding-top: 2px; }
+.itdstrikeout span, .itdstrikeout .ITSMCOptionText div, .itdstrikeout table[frame="void"] tr { opacity: 0.9; text-decoration: line-through; }
+.itdstrikeout .ITSMCOptionTextCell {  }
+.itdstrikeout .ITSMCOptionTextCell::before {  }
+.ITSMCOptionStrikeout { border: 0px; background-color: transparent; width: 3rem; height: 100%; display: inline-block; }
+html.white-on-black .ITSMCOptionStrikeout .strikeout-yes img { visibility: hidden; }
+html.white-on-black .ITSMCOptionStrikeout .strikeout-yes { background: url("its://NBMEUSMLEReplacementUIv2_stableForClient/strikeout-icon-hi-contrast-white.svg") -4px -5px / 29px 23px no-repeat; height: 27px; margin-left: 2px; margin-top: -15px; }
+.ITSMCOptionStrikeout .strikeout-btn { height: 19px; margin-top: 9px; }
+ul.itdtabnav { font-size: 1rem; }
+ul.itdtabnav li a { border-radius: 6px 6px 0px 0px; }
+ul.itdtabnav li a:link { background-color: rgb(119, 119, 119); color: rgb(238, 238, 238); border-bottom: 1px solid rgb(119, 119, 119); }
+ul.itdtabnav li a:hover { color: rgb(45, 53, 136); background-color: transparent; border-bottom: 1px solid transparent; }
+ul.itdtabnav li.itdtabactive a:link { color: rgb(45, 53, 136); background-color: transparent; border-bottom: 2px solid rgb(247, 247, 247); }
+ul.itdtabnav li.itdtabactive a:hover { color: rgb(45, 53, 136); background-color: transparent; border-bottom: 2px solid rgb(247, 247, 247); }
+.its-item-table { display: block; margin: 0px; border: 0px; }
+.shell.its-item-table { position: relative; }
+.ITSMCOptionTable > .its-item-tr, .ITSMCOptionTableOn > .its-item-tr, .label-box { display: flex; flex-flow: row; place-content: stretch flex-start; align-items: flex-start; }
+.ITSMCOptionTable > .its-item-tr > .its-item-td, .ITSMCOptionTableOn > .its-item-tr > .its-item-td, .label-box > .its-item-td { order: 0; flex: 0 1 auto; align-self: auto; }
+.ITSMCOptionTable > .its-item-tr > .its-item-td.ITSMCStatistics, .ITSMCOptionTableOn > .its-item-tr > .its-item-td.ITSMCStatistics { flex-basis: 31%; }
+.ITSHotAreaSelected { background-image: url("images/HotArea/selected.png"); background-position: right top; background-repeat: no-repeat; border: 2px solid rgb(46, 177, 92); }
+.ITSHotAreaSelected:hover, .ITSHotAreaSelected:focus { background-image: url("images/HotArea/selected.png"); background-color: yellow; opacity: 0.5; background-position: right top; background-repeat: no-repeat; border: 2px solid rgb(46, 177, 92); }
+.ITSHotAreaSelectedFocus {  }
+.jqx-combobox-state-selected { outline: rgb(0, 150, 214) solid 2px; }
+.ITSMCOptionLabelText .itdhilite, .ITSMCOptionLabelTextOn .itdhilite, .ITSMCOptionLabelSeparator .itdhilite, .ITSMCOptionLabelSeparatorOn .itdhilite, .ITSMCOptionText .itdhilite, .ITSMCOptionTextOn .itdhilite { background-color: white; }
+.ITSMCOptionMarker, .ITSMCOptionMarkerOn, .ITSMCOptionMarkerCell, .ITSMCOptionMarkerCellOn { cursor: pointer; }
+.ITSMCOptionMarker, .ITSMCOptionMarkerOn { margin-top: 5px; }
+.ITSMCOptionTextCell, .ITSMCOptionTextCellOn { text-align: left; display: inline; }
+html.nsas .ITSMCOptionTextCell, html.nsas .ITSMCOptionTextCellOn { text-align: left; display: inline; }
+.ITSMCOptionTextCell.ITSMCOptionTextCellFocus { outline: none; }
+.ITSMCOptionTextCellOn.ITSMCOptionTextCellFocus { outline: none; }
+.viewer-navbar img:focus + span.viewer-expanded-thumb-focus { pointer-events: none; position: absolute; display: block; top: 1px; left: 1px; width: 48px; height: 48px; border: 2px solid rgb(4, 123, 189); border-radius: 6px; z-index: 99999; }
+.viewer-navbar { position: absolute; bottom: 0px; width: 100%; margin: 0px 0px 0px 1rem; background-color: rgba(0, 0, 0, 0.5); overflow: hidden; }
+.ITSWordSelected, itswordselected:hover { border-color: rgb(0, 136, 0); }
+.ITSWordSelectable.ITSWordSelected {  }
+.ITSWordSelected:hover { cursor: pointer; }
+.ITSWordSelected { background-color: rgb(178, 232, 178); }
+.ITSMCOptionText div { display: inline; }
+.its-mrow-selector .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), .its-mrow-selector-on .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), .its-mrow-header .its-mcol, .its-mrow-subheader .its-mcol { padding: 0px 0.4rem; text-align: center; }
+.its-mtable .ITSMCOptionACCLabel { margin-left: -5px; }
+.correctOption .its-mcol-label-text, .correctOption .its-mcol-label-text-on, .correctOption .its-mcol-separator-text, .correctOption .its-mcol-separator-text-on, .its-mcol-label-text[style="background-color:yellow"], .its-mcol-label-text-on[style="background-color:yellow"], .its-mcol-separator-text[style="background-color:yellow"], .its-mcol-separator-text-on[style="background-color:yellow"], .correctOption .ITSMCOptionACCLabel, .ITSMCOptionText[style="background-color:yellow;"], .ITSMCOptionTextOn[style="background-color:yellow;"], .ITSMCOptionLabelText[style="background-color:yellow;"], .ITSMCOptionLabelTextOn[style="background-color:yellow;"], .ITSMCOptionLabelSeparator[style="background-color:yellow;"], .ITSMCOptionLabelSeparatorOn[style="background-color:yellow;"], .correctOption .ITSMCOptionText, .correctOption .ITSMCOptionTextOn, .correctOption .ITSMCOptionLabelSeparator, .correctOption .ITSMCOptionLabelSeparatorOn, .correctOption .ITSMCOptionLabelTextOn, .correctOption .ITSMCOptionLabelText { background-color: rgb(3, 124, 3) !important; color: white; }
+.correctOption td.its-mcol:not(.ITSMCOptionStrikeout) { background-color: rgb(3, 124, 3) !important; outline: rgb(3, 124, 3) solid 1px !important; }
+.its-mcol.ITSMCOptionStrikeout { margin-top: 4px; }
+html.zoom200 .its-mrow-selector .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), html.zoom200 .its-mrow-selector-on .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), html.zoom200 .its-mrow-header .its-mcol { padding: 0px; }
+html.white-on-black .ITSMCOptionMarkerOn:disabled::after, html.white-on-black .its-mcol-option-on:disabled::after { position: absolute; content: ""; display: block; height: 13px; border-radius: 50%; background-color: dimgrey; width: 13px; box-sizing: border-box; margin: 0px; border: 2px solid white; }
+.ITSMCOptionStrikeout span { position: absolute; margin-top: -20px; }
+.ITSMCOptionText table[frame="void"], .ITSMCOptionTextOn table[frame="void"] { max-width: 95%; display: inline-block; }
+.ITSHorizontalOptions .ITSMCOptionText { padding: 0px; vertical-align: top; visibility: hidden; }
+.ITSHorizontalOptions .ITSMCOptionTextOn { padding: 0px; vertical-align: top; visibility: hidden; }
+.ITSHorizontalOptions .ITSMCOptionStrikeout span { margin-left: -16px; }
+.ITSMCOptionTableOn .strikeout-yes, .its-mrow-selector-on .strikeout-yes { display: none !important; }
+.ITSMCOptionTableOn .strikeout-no, .its-mrow-selector-on .strikeout-no { opacity: 0.9; }
+html:not(.zoom100).labActive .its-mrow-selector .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), html:not(.zoom100).labActive .its-mrow-selector-on .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), html:not(.zoom100).labActive .its-mrow-header .its-mcol, html:not(.zoom100).labActive .its-mrow-subheader .its-mcol { padding: 0px 0.25rem; }
+html.forceWidth .its-mrow-selector .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout) { padding: 0px; }
+html.zoom200 .its-mcol.ITSMCOptionStrikeout { width: 26px; }
+html.zoom200 .its-mcol.ITSMCOptionStrikeout .strikeout-btn { width: 4px; }
+html.zoom200 .its-mrow-selector .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), html.zoom200 .its-mrow-selector-on .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), html.zoom200 .its-mrow-header .its-mcol { padding: 0px 2px; }
+html.default .ITSMCOptionTableOn:hover, html.default .ITSMCOptionTable:hover { background-color: rgb(215, 220, 237); outline: none; }
+html.white-on-black .ITSMCOptionTableOn:hover, html.white-on-black .ITSMCOptionTable:hover { background-color: rgb(34, 34, 34); outline: none; }
+.ITSMCOptionMarkerCell { padding-top: 4px; }
+.ITSMCOptionStrikeout span { margin-top: -14px !important; }
+html.white-on-black .ITSMCOptionStrikeout .strikeout-yes { margin-top: -8px !important; }
+.ITSMCOptionTableOn:hover p, .ITSMCOptionTable:hover font { color: black; }
+.mg-parent .viewer-navbar img:focus + span.viewer-expanded-thumb-focus { pointer-events: none; position: absolute; display: block; top: 1px; left: 1px; width: 48px; height: 48px; border: 2px solid rgb(4, 123, 189); border-radius: 6px; z-index: 99999; }
+.mg-parent .viewer-navbar { position: absolute; top: 74px; max-width: 190px; margin: 0px 0px 0px 1rem; background-color: rgb(0, 0, 0); overflow: auto; z-index: 999; height: calc(100% - 220px); }
+ul.mg-tabs.itdtabnav li a:link[aria-selected="true"], a[role="tab"][aria-selected="true"] { color: rgb(0, 76, 117); }
+a[role="tab"][aria-selected="true"]::after { content: " "; position: absolute; bottom: 0px; left: 0px; height: 3px; background-color: rgb(0, 103, 160); width: 100%; }
+ul.mg-tabs.itdtabnav li a:link { background-color: transparent; color: rgb(143, 166, 181); border-bottom: 0px; }
+ul.mg-tabs.itdtabnav li a:hover { color: rgb(0, 103, 160); background-color: transparent; border-bottom: 0px; }
+ul.mg-tabs.itdtabnav li a { border-radius: 0px; }
+https://www.starttest.com/ITDVersions/25.1.0.0/itdmedia.aspx?data=NjUzNjYyNDY1LDI1LjEuMC4wLDE3MjkwOTA2LDMwLDIxMDcsRU5VLDk5NEYwRkUzLTk0NUUtNEFDMy1BMUUzLUQxNDZDNzZFQTg1RCwsMzIsNCwwLCwsNDEsMSxlZGdlLDAsMCwwLDQsMSwwLDE%3d-WyrILoC2R3Q%3d&cv=&programid=30&formid=2107&language=ENU&ck=32_OVR4&urid=NBMEUSMLEReplacementUIv2_stableForClient/TW_MG_styles.css [(max-width: 735px)]
+.its-item-td .ITSMCOptionTextCell { width: 100%; }
+html.hasGallery.stack .shell.its-item-table { display: grid; }
+html:not(.nsas).hasGallery:not(.hasViewer).zoom100 .its-item-tr .its-item-td.s-ques { max-width: 100vw; }
+html:not(.nsas).hasGallery:not(.hasViewer):not(.zoom100).stack .its-item-tr .its-item-td.s-ques, html:not(.nsas).hasGallery:not(.hasViewer).labActive .its-item-tr .its-item-td.s-ques { display: grid; }
+html:not(.nsas).hasGallery:not(.hasViewer):not(.forceWidth).zoom100 .its-item-tr .its-item-td.s-ques .ITSItemContainer .ITSStem { max-width: initial !important; }
+html:not(.nsas).hasGallery:not(.hasViewer).zoom100 .its-item-tr .its-item-td.s-ques .ITSItemHeader .ITSIntroRight { float: initial; }
+
+Inspection errors:
+  none
