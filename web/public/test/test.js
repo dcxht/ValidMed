@@ -1225,10 +1225,12 @@ async function scoreNow() {
     if (S.answers[i] && S.answers[i] === key[String(i)]) correct++;
   }
   const total = N - unscored.length;
+  const uReasons = unscored.map(i => ((AJ && AJ.answers.find(a => String(a.number) === String(i))) || {}).unscored_reason || 'no official answer key in the source');
+  const uSame = uReasons.every(r => r === uReasons[0]);
   S.score = { correct, total, pct: total ? Math.round(1000 * correct / total) / 10 : 0,
              unscored, note: unscored.length
                ? unscored.length + ' item' + (unscored.length > 1 ? 's' : '') +
-                 ' (#' + unscored.join(', #') + ') excluded - no official answer key in the source'
+                 ' (#' + unscored.join(', #') + ') excluded - ' + (uSame ? uReasons[0] : 'see item review for details')
                : '' };
   save();
 }
@@ -1262,7 +1264,8 @@ async function showReview(n) {
   if (!key) { banner.className = 'rev-banner skip'; banner.textContent = 'No answer key loaded.'; }
   else if (!right) {
     banner.className = 'rev-banner skip';
-    banner.textContent = 'Not scored - no official answer key for this item in the source. '
+    const ar = AJ && AJ.answers.find(a => String(a.number) === String(n));
+    banner.textContent = 'Not scored - ' + ((ar && ar.unscored_reason) || 'no official answer key for this item in the source') + '. '
       + (mine ? 'You chose ' + mine + '.' : 'Not answered.') + timeTxt;
   }
   else if (!mine) { banner.className = 'rev-banner skip'; banner.textContent = 'Not answered. Correct answer: ' + right + '.' + timeTxt; }

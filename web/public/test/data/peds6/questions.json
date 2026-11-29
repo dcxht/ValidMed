@@ -1,0 +1,1868 @@
+{
+ "form": "P6",
+ "title": "Pediatrics Self-Assessment, Form 6",
+ "item_count": 50,
+ "items": [
+  {
+   "number": 1,
+   "stem": "A 20-year-old woman, gravida 1, para 0, at 36 weeks' gestation delivers a stillborn infant. She had no prenatal care, and the prenatal course was complicated by maternal cocaine and alcohol use. She also was seen in the emergency department at 20 weeks' gestation after being assaulted by her boyfriend. Examination at the time showed scalp and forearm lacerations and bruising of the abdomen and face. She took phenytoin during the pregnancy for a seizure disorder; she had no seizures during the pregnancy. An autopsy of the fetus shows multiple fractures of thin ribs and multiple fractures of the rather broad and ribbon-shaped tubular bones. Examination of the fetus shows blue sclerae, soft calvaria, a small chest, and bent short extremities. Which of the following is the most likely underlying cause of this condition?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Abnormality in type I collagen"
+    },
+    {
+     "letter": "B",
+     "text": "Alcohol-induced fetal abnormalities"
+    },
+    {
+     "letter": "C",
+     "text": "Intrauterine trauma resulting from abuse to the mother"
+    },
+    {
+     "letter": "D",
+     "text": "Placental insufficiency from cocaine use"
+    },
+    {
+     "letter": "E",
+     "text": "Teratogenicity of phenytoin"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "stem": "A previously healthy 1-year-old boy is brought to the physician because of a 2-month history of increasing weakness and difficulty feeding. He is alert. Examination shows tongue fasciculations and profound hypotonia. Deep tendon reflexes are absent. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Botulism"
+    },
+    {
+     "letter": "B",
+     "text": "Guillain-Barr\u00e9 syndrome"
+    },
+    {
+     "letter": "C",
+     "text": "Myasthenia gravis"
+    },
+    {
+     "letter": "D",
+     "text": "Progressive infantile spinal muscular atrophy"
+    },
+    {
+     "letter": "E",
+     "text": "Transverse myelitis"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "stem": "An asymptomatic 10-year-old boy is brought to the physician for a well-child examination. He has no history of serious illness and takes no medications. His parents both have essential hypertension and hyperlipidemia. He has an active lifestyle and plays several sports. He consumes a wide variety of foods, including meat, fruit, and vegetables, and drinks two to three glasses each of whole milk and fruit juice daily. He is currently at the 75th percentile for height and above the 97th percentile for weight and BMI. Vital signs are within normal limits. The remainder of the examination shows no abnormalities. Which of the following is the most likely cause of this patient's current weight?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Excessive intake of carbohydrates"
+    },
+    {
+     "letter": "B",
+     "text": "Excessive intake of fat"
+    },
+    {
+     "letter": "C",
+     "text": "Excessive intake of total calories"
+    },
+    {
+     "letter": "D",
+     "text": "Inadequate intake of fruits and vegetables"
+    },
+    {
+     "letter": "E",
+     "text": "Inadequate physical activity"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "stem": "A 10-month-old girl is brought to the physician because of a 5-day history of a rash over the cheeks and diaper area that she constantly rubs. Her mother says that for the past 24 hours, she has been unwilling to stand. She is afebrile and otherwise healthy. Her mother and 6-year-old brother have asthma. Examination shows erythematous lichenified papules and plaques, and excoriations on the diaper area. She has red lichenified plaques on the cheek and chin. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Atopic dermatitis"
+    },
+    {
+     "letter": "B",
+     "text": "Candidiasis"
+    },
+    {
+     "letter": "C",
+     "text": "Food allergy"
+    },
+    {
+     "letter": "D",
+     "text": "Tinea corporis"
+    },
+    {
+     "letter": "E",
+     "text": "Toxic epidermal necrolysis"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "stem": "An otherwise healthy 6-year-old boy is brought to the physician because of the growth of pubic hair over the past 2 years. He is 157 cm (5 ft 2 in) tall and weighs 50 kg (110 lb). He appears muscular. Pubic hair development is Tanner stage 5. Examination shows a mature penis. Testicular volume is normal for age. Which of the following is the most likely site of excessive hormonal production?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Adrenal cortex"
+    },
+    {
+     "letter": "B",
+     "text": "Hypothalamus"
+    },
+    {
+     "letter": "C",
+     "text": "Liver"
+    },
+    {
+     "letter": "D",
+     "text": "Pituitary gland"
+    },
+    {
+     "letter": "E",
+     "text": "Testes"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "stem": "A 3-week-old boy is brought to the physician 4 hours after the onset of vomiting watery, green material. His mother says that he has been drawing up his legs as if in pain while vomiting. He appears uncomfortable. He is afebrile. The abdomen is tender but not distended. An abdominal x-ray shows dilated loops of small bowel and air-fluid levels. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Appendicitis"
+    },
+    {
+     "letter": "B",
+     "text": "Congenital megacolon (Hirschsprung disease)"
+    },
+    {
+     "letter": "C",
+     "text": "Duodenal atresia"
+    },
+    {
+     "letter": "D",
+     "text": "Foreign body ingestion"
+    },
+    {
+     "letter": "E",
+     "text": "Gastroesophageal reflux disease"
+    },
+    {
+     "letter": "F",
+     "text": "Hepatitis"
+    },
+    {
+     "letter": "G",
+     "text": "Intussusception"
+    },
+    {
+     "letter": "H",
+     "text": "Pancreatitis"
+    },
+    {
+     "letter": "I",
+     "text": "Pyloric stenosis"
+    },
+    {
+     "letter": "J",
+     "text": "Volvulus"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "stem": "A previously healthy 6-month-old boy is admitted to the hospital because of a 1-day history of fever, lethargy, and vomiting. His temperature is 39\u00b0C (102.2\u00b0F), pulse is 160/min, and respirations are 34/min. Examination shows nuchal rigidity and a bulging anterior fontanel. The remainder of the examination shows no abnormalities. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Excessive intake of free water"
+    },
+    {
+     "letter": "B",
+     "text": "Factitious hyponatremia due to hyperglycemia"
+    },
+    {
+     "letter": "C",
+     "text": "Increased loss of chloride in the kidneys"
+    },
+    {
+     "letter": "D",
+     "text": "Increased secretion of ADH (vasopressin)"
+    },
+    {
+     "letter": "E",
+     "text": "Insufficient intake of sodium chloride"
+    },
+    {
+     "letter": "F",
+     "text": "Intravascular volume depletion"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A previously healthy 6-month-old boy is admitted to the hospital because of a 1-day history of fever, lethargy, and vomiting. His temperature is 39\u00b0C (102.2\u00b0F), pulse is 160/min, and respirations are 34/min. Examination shows nuchal rigidity and a bulging anterior fontanel. The remainder of the examination shows no abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "12.2 g/dL"
+      ],
+      [
+       "Leukocyte count",
+       "17,300/mm\u00b3"
+      ],
+      [
+       "Platelet count",
+       "262,000/mm\u00b3"
+      ],
+      [
+       "Serum",
+       ""
+      ],
+      [
+       "  Na\u207a",
+       "121 mEq/L"
+      ],
+      [
+       "  K\u207a",
+       "4.2 mEq/L"
+      ],
+      [
+       "  Cl\u207b",
+       "105 mEq/L"
+      ],
+      [
+       "  HCO\u2083\u207b",
+       "16 mEq/L"
+      ],
+      [
+       "  Glucose",
+       "150 mg/dL"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely explanation for this patient's serum sodium concentration?"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "stem": "A 2-month-old boy is brought to the physician for a well-child examination. Pregnancy was uncomplicated. He was born at term following forceps delivery for fetal heart rate decelerations. Apgar scores were 4 and 8 at 1 and 5 minutes, respectively. He is at the 50th percentile for length and 75th percentile for weight. He keeps his head turned to the right and cries when it is moved toward the left. Examination shows flattening of the right posterior part of the skull. A 1.5-cm mass is palpated in the left side of the neck. Which of the following is the most likely cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cervical spine hemivertebrae"
+    },
+    {
+     "letter": "B",
+     "text": "Craniosynostosis"
+    },
+    {
+     "letter": "C",
+     "text": "Hypoxic-ischemic encephalopathy"
+    },
+    {
+     "letter": "D",
+     "text": "Left clavicle fracture"
+    },
+    {
+     "letter": "E",
+     "text": "Prenatal stroke"
+    },
+    {
+     "letter": "F",
+     "text": "Right clavicle fracture"
+    },
+    {
+     "letter": "G",
+     "text": "Sternomastoid injury"
+    },
+    {
+     "letter": "H",
+     "text": "Syringobulbia"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "stem": "A previously healthy 7-year-old girl is admitted to the hospital because of an 11-day history of fever, fatigue, and progressive nonproductive cough. During the past 2 weeks, she has had a decreased appetite, resulting in a 1.4-kg (3-lb) weight loss. The family lives on a farm in Missouri, and the patient often plays in an abandoned chicken coop. Her direct contact to animals is limited to a pet dog and turtle. She has not travelled outside of the state during the past 9 months and has never been out of the USA. She appears alert. She is at the 50th percentile for height and weight. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 110/min, respirations are 34/min, and blood pressure is 96/57 mm Hg. Mild wheezes are heard bilaterally. The remainder of the examination shows no abnormalities. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute lymphocytic leukemia"
+    },
+    {
+     "letter": "B",
+     "text": "Acute myelocytic leukemia"
+    },
+    {
+     "letter": "C",
+     "text": "Chlamydia trachomatis infection"
+    },
+    {
+     "letter": "D",
+     "text": "Histoplasmosis"
+    },
+    {
+     "letter": "E",
+     "text": "Q fever"
+    },
+    {
+     "letter": "F",
+     "text": "Salmonella enteritidis infection"
+    },
+    {
+     "letter": "G",
+     "text": "Tuberculosis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A previously healthy 7-year-old girl is admitted to the hospital because of an 11-day history of fever, fatigue, and progressive nonproductive cough. During the past 2 weeks, she has had a decreased appetite, resulting in a 1.4-kg (3-lb) weight loss. The family lives on a farm in Missouri, and the patient often plays in an abandoned chicken coop. Her direct contact to animals is limited to a pet dog and turtle. She has not travelled outside of the state during the past 9 months and has never been out of the USA. She appears alert. She is at the 50th percentile for height and weight. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 110/min, respirations are 34/min, and blood pressure is 96/57 mm Hg. Mild wheezes are heard bilaterally. The remainder of the examination shows no abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "12.3 g/dL"
+      ],
+      [
+       "Leukocyte count",
+       "11,300/mm\u00b3"
+      ],
+      [
+       "  Segmented neutrophils",
+       "48%"
+      ],
+      [
+       "  Bands",
+       "2%"
+      ],
+      [
+       "  Lymphocytes",
+       "46%"
+      ],
+      [
+       "  Monocytes",
+       "4%"
+      ],
+      [
+       "Platelet count",
+       "210,000/mm\u00b3"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "An x-ray and CT scan of the chest are shown. A blood culture obtained 4 days ago shows no growth. A PPD skin test performed 3 days ago shows no induration; a mumps control skin test shows 8 mm of induration. A biopsy specimen of a mediastinal lymph node shows necrotizing granulomas. Which of the following is the most likely diagnosis?"
+    }
+   ],
+   "figure": {
+    "file": "figures/p6_q09.png",
+    "caption": "chest x-ray and CT scan of the chest (above stem)"
+   }
+  },
+  {
+   "number": 10,
+   "stem": "A 25-year-old woman, gravida 2, para 1, at 20 weeks' gestation comes to the physician for a routine prenatal visit. She feels well, and her pregnancy has been uncomplicated. Examination shows a uterus consistent in size with a 20-week gestation. She reports that her first child had bloody diarrhea as an infant when he was fed cow milk-based formula. The diarrhea resolved when the formula was changed to a hypoallergenic type. She states that she avoids dairy products because they upset her stomach. She asks how she can prevent food allergies in her next child. Which of the following is the most appropriate recommendation?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Delay the introduction of solid food until the age of 9 months"
+    },
+    {
+     "letter": "B",
+     "text": "Do not feed the infant eggs or peanut-based products until the age of 9 months"
+    },
+    {
+     "letter": "C",
+     "text": "Exclusively breast-feed for at least 6 months"
+    },
+    {
+     "letter": "D",
+     "text": "Use a hypoallergenic formula for at least 6 months"
+    },
+    {
+     "letter": "E",
+     "text": "Use a lactose-free formula exclusively for at least 9 months"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "stem": "A 2-month-old boy is brought to the physician because of a 2-week history of sweating and fatigue during feedings. His mother has also noticed that he seems to breathe fast and has a pounding heart rate at rest. He was born at term following an uncomplicated pregnancy and delivery. He is at the 50th percentile for length and 5th percentile for weight. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 145/min, respirations are 70/min, and blood pressure is 92/40 mm Hg. Examination shows prominence of the left precordium and a palpable parasternal lift. A blowing holosystolic murmur is heard best over the lower left sternal border. A chest x-ray shows cardiomegaly and increased pulmonary vascular markings. Which of the following is the most likely explanation for this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Anomalous pulmonary blood return"
+    },
+    {
+     "letter": "B",
+     "text": "Increased peripheral vascular resistance"
+    },
+    {
+     "letter": "C",
+     "text": "Increased systemic vascular resistance"
+    },
+    {
+     "letter": "D",
+     "text": "Intermittent supraventricular tachycardia"
+    },
+    {
+     "letter": "E",
+     "text": "Left-to-right shunt"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "stem": "A 15-year-old girl is brought to the physician because of a 3-day history of severe pain and swelling in her right sternoclavicular joint. Ten days ago, the patient had a sore throat. She has no history of serious illness and takes no medications. Her temperature is 40\u00b0C (104\u00b0F). Examination shows erythema, swelling, and tenderness of the right sternoclavicular joint. Aspiration of the affected joint yields thick, yellow, purulent fluid. A Gram stain of the fluid shows numerous segmented neutrophils and numerous gram-negative diplococci. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Culture of the aspirate fluid"
+    },
+    {
+     "letter": "B",
+     "text": "Chest x-ray"
+    },
+    {
+     "letter": "C",
+     "text": "Echocardiography"
+    },
+    {
+     "letter": "D",
+     "text": "CT scan of the left sternoclavicular joint"
+    },
+    {
+     "letter": "E",
+     "text": "Indium-labeled leukocyte scan"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "stem": "A 5000-g (11-lb 1-oz) male infant is born at term to a 35-year-old woman following an uncomplicated pregnancy and delivery. Initial examination shows that he is large for gestational age and has macroglossia, visceromegaly, and an omphalocele. This infant most likely has which of the following associated conditions?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Congenital heart disease"
+    },
+    {
+     "letter": "B",
+     "text": "Hypoglycemia"
+    },
+    {
+     "letter": "C",
+     "text": "Imperforate anus"
+    },
+    {
+     "letter": "D",
+     "text": "Polycythemia"
+    },
+    {
+     "letter": "E",
+     "text": "Renal tubular acidosis"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "stem": "A 9-year-old girl is brought to the physician because of headache and dizziness for the past week. She has a history of recurrent urinary tract infections. At the age of 2 years, she received the diagnosis of vesicoureteral reflux and was treated with prophylactic amoxicillin until the age of 6 years. She has been admitted to the hospital twice for treatment of pyelonephritis. Development is appropriate for age, and her immunizations are up-to-date. Her height and weight are below the 5th percentile. Her temperature is 37.2\u00b0C (99\u00b0F), pulse is 80/min, respirations are 16/min, and blood pressure is 160/100 mm Hg in all four extremities. Funduscopic examination shows narrowing of the retinal arteries. Cardiopulmonary examination shows no abnormalities. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Follow-up blood pressure measurement in 1 week"
+    },
+    {
+     "letter": "B",
+     "text": "Blood culture"
+    },
+    {
+     "letter": "C",
+     "text": "Measurement of serum urea nitrogen and creatinine concentrations"
+    },
+    {
+     "letter": "D",
+     "text": "Thyroid function tests"
+    },
+    {
+     "letter": "E",
+     "text": "CT scan of the head"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "stem": "An 8-year-old boy is brought to the physician because of a 4-day history of pallor. He has not had cough, rash, abdominal pain, vomiting, or diarrhea. He is alert but pale. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 150/min, respirations are 36/min, and blood pressure is 90/72 mm Hg. Examination shows no abnormalities. The stool is maroon, and test for occult blood is positive. His hemoglobin concentration is 8 g/dL. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "X-ray of the abdomen"
+    },
+    {
+     "letter": "B",
+     "text": "Upper gastrointestinal series"
+    },
+    {
+     "letter": "C",
+     "text": "HIDA scan"
+    },
+    {
+     "letter": "D",
+     "text": "Meckel scan"
+    },
+    {
+     "letter": "E",
+     "text": "Anoscopy"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "stem": "A 7-year-old boy is brought to the emergency department 30 minutes after the onset of confusion, decreased awareness, headache, weakness, and dyspnea. When his mother returned home from work, she found him sitting in front of the television with the space heater on and an open package of cookies and glass of milk nearby. The most appropriate treatment is administration of which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acetylcysteine"
+    },
+    {
+     "letter": "B",
+     "text": "Amyl nitrite"
+    },
+    {
+     "letter": "C",
+     "text": "Atropine"
+    },
+    {
+     "letter": "D",
+     "text": "Deferoxamine"
+    },
+    {
+     "letter": "E",
+     "text": "Dimercaprol (BAL)"
+    },
+    {
+     "letter": "F",
+     "text": "Methylene blue"
+    },
+    {
+     "letter": "G",
+     "text": "Naloxone"
+    },
+    {
+     "letter": "H",
+     "text": "Oxygen"
+    },
+    {
+     "letter": "I",
+     "text": "Vitamin K"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "stem": "A previously healthy 16-year-old girl is brought to the physician because of a 4-month history of progressive fatigue and nervousness, intermittent blurred vision, and declining school performance. She has had a 3-kg (6.6-lb) weight loss during this period despite an increased appetite. Her sister has hypothyroidism treated with levothyroxine. The patient's temperature is 37.5\u00b0C (99.5\u00b0F), pulse is 120/min, respirations are 18/min, and blood pressure is 110/80 mm Hg. Examination shows warm flushed skin and fine soft hair. There is mild exophthalmos and lid lag. Funduscopic examination and visual fields show no abnormalities. Examination of the neck shows an enlarged thyroid gland with a bruit. There is a fine tremor when her upper extremities are outstretched. Which of the following is the most likely cause of this patient's findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Levothyroxine overdose"
+    },
+    {
+     "letter": "B",
+     "text": "Lymphocytic infiltration of the thyroid gland"
+    },
+    {
+     "letter": "C",
+     "text": "Malignant infiltration of the thyroid gland"
+    },
+    {
+     "letter": "D",
+     "text": "Thyroid-stimulating hormone (TSH)-producing pituitary tumor"
+    },
+    {
+     "letter": "E",
+     "text": "TSH receptor autoantibodies"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "stem": "A 2807-g (6-lb 3-oz) newborn has a strong cry immediately after delivery. She was born at term following an uncomplicated pregnancy and a spontaneous vaginal delivery complicated by a few decelerations. The newborn was suctioned at the perineum and placed on the warmer/resuscitation table. After 10 seconds of warming, the newborn's pulse is greater than 100/min, and respirations are 20/min. Examination shows peripheral cyanosis and minimal movement of the upper and lower extremities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Tactile stimulation and oxygen therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Naloxone therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Subcutaneous epinephrine therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Positive-pressure ventilation via face mask"
+    },
+    {
+     "letter": "E",
+     "text": "Immediate intubation"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "stem": "A 2-week-old female newborn is brought to the physician because of bruising on her arms and legs for 2 days. She was born at term following an uncomplicated pregnancy. The delivery was precipitous, but the newborn fed well soon after birth. Examination shows petechiae over the face and trunk, scattered ecchymoses over the extremities, and an erythematous, fleshy irregular mass on the thigh. A bruit is heard over the hepatic area. Laboratory studies show a hemoglobin concentration of 13 g/dL, leukocyte count of 5000/mm\u00b3, and platelet count of 15,000/mm\u00b3. Which of the following is the most likely underlying cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cutaneous lymphoma"
+    },
+    {
+     "letter": "B",
+     "text": "Cystic hygroma"
+    },
+    {
+     "letter": "C",
+     "text": "Hemangioma"
+    },
+    {
+     "letter": "D",
+     "text": "Juvenile xanthogranuloma"
+    },
+    {
+     "letter": "E",
+     "text": "Lymphangioma"
+    },
+    {
+     "letter": "F",
+     "text": "Mastocytoma"
+    },
+    {
+     "letter": "G",
+     "text": "Neurofibroma"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "stem": "A previously healthy 6-year-old boy is brought to the physician because of progressive hair loss over the past 4 weeks. Examination shows a swollen and purulent area on the scalp. A photograph is shown. The remainder of the examination shows no abnormalities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Topical corticosteroid therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Oral antibacterial therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Oral antifungal therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Surgical excision"
+    },
+    {
+     "letter": "E",
+     "text": "No intervention necessary"
+    }
+   ],
+   "figure": {
+    "file": "figures/p6_q20.png",
+    "caption": "photograph of a child's head in profile showing the scalp (right of stem)"
+   }
+  },
+  {
+   "number": 21,
+   "stem": "A 3-year-old boy is brought to the emergency department because of a 1-day history of increasingly severe abdominal pain. His parents say that he injured his stomach when he ran into the corner of a table 4 days ago. He cried immediately after the injury but then seemed to feel better. His temperature is 37\u00b0C (98.6\u00b0F). Abdominal examination shows a 2 x 2-cm mass at the midline. Serum studies show increased amylase and lipase activities. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "X-ray of the abdomen"
+    },
+    {
+     "letter": "B",
+     "text": "Barium enema"
+    },
+    {
+     "letter": "C",
+     "text": "Barium swallow"
+    },
+    {
+     "letter": "D",
+     "text": "CT scan of the abdomen"
+    },
+    {
+     "letter": "E",
+     "text": "Endoscopy"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "stem": "A full-term 24-hour-old newborn has respiratory distress and seizures. Apgar scores were 8 and 9 at 1 and 5 minutes, respectively. An x-ray of the chest shows diffuse hazy infiltrates bilaterally. Leukocyte count is 12,500/mm\u00b3 (65% segmented neutrophils and 10% bands). Examination of cerebrospinal fluid shows 4 leukocytes/mm\u00b3 (90% lymphocytes), a glucose concentration of 75 mg/dL, and a protein concentration of 25 mg/dL. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Group B streptococcal sepsis"
+    },
+    {
+     "letter": "B",
+     "text": "Meconium aspiration"
+    },
+    {
+     "letter": "C",
+     "text": "Pneumococcal meningitis"
+    },
+    {
+     "letter": "D",
+     "text": "Pneumocystis jiroveci (formerly P. carinii) pneumonia"
+    },
+    {
+     "letter": "E",
+     "text": "Respiratory syncytial virus pneumonia"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "stem": "An 18-month-old boy has had cough, coryza, vomiting, and diarrhea for 5 days and pallor and lethargy for 1 day. His mother states that his urine output has decreased, and the urine is now dark red. He responds poorly to stimuli. He has a grade 3/6 systolic murmur with a gallop and diffuse abdominal tenderness. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Goodpasture syndrome"
+    },
+    {
+     "letter": "B",
+     "text": "Hemolytic uremic syndrome"
+    },
+    {
+     "letter": "C",
+     "text": "Henoch-Sch\u00f6nlein nephritis"
+    },
+    {
+     "letter": "D",
+     "text": "Postinfectious glomerulonephritis"
+    },
+    {
+     "letter": "E",
+     "text": "Systemic vasculitis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "An 18-month-old boy has had cough, coryza, vomiting, and diarrhea for 5 days and pallor and lethargy for 1 day. His mother states that his urine output has decreased, and the urine is now dark red. He responds poorly to stimuli. He has a grade 3/6 systolic murmur with a gallop and diffuse abdominal tenderness. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hematocrit",
+       "24%"
+      ],
+      [
+       "Platelet count",
+       "30,000/mm\u00b3"
+      ],
+      [
+       "Serum",
+       ""
+      ],
+      [
+       "  Na\u207a",
+       "138 mEq/L"
+      ],
+      [
+       "  Cl\u207b",
+       "118 mEq/L"
+      ],
+      [
+       "  K\u207a",
+       "6.5 mEq/L"
+      ],
+      [
+       "  HCO\u2083\u207b",
+       "15 mEq/L"
+      ],
+      [
+       "  Creatinine",
+       "2.6 mg/dL"
+      ],
+      [
+       "  Urea nitrogen",
+       "60 mg/dL"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "stem": "A 5-year-old boy is brought to the physician for a well-child examination. He is active and has been healthy except for an episode of otitis media 3 weeks ago treated with amoxicillin. His parents emigrated from Vietnam. His diet consists mainly of fruits and vegetables; he occasionally eats fish and chicken but no red meat. Examination shows no abnormalities. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Antibiotic-induced autoimmune hemolysis"
+    },
+    {
+     "letter": "B",
+     "text": "Iron deficiency"
+    },
+    {
+     "letter": "C",
+     "text": "Thalassemia minor"
+    },
+    {
+     "letter": "D",
+     "text": "Transient postinfectious bone marrow suppression"
+    },
+    {
+     "letter": "E",
+     "text": "Vitamin B\u2081\u2082 (cobalamin) deficiency"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 5-year-old boy is brought to the physician for a well-child examination. He is active and has been healthy except for an episode of otitis media 3 weeks ago treated with amoxicillin. His parents emigrated from Vietnam. His diet consists mainly of fruits and vegetables; he occasionally eats fish and chicken but no red meat. Examination shows no abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "10 g/dL"
+      ],
+      [
+       "Mean corpuscular volume",
+       "64 \u00b5m\u00b3"
+      ],
+      [
+       "Leukocyte count",
+       "6100/mm\u00b3"
+      ],
+      [
+       "Platelet count",
+       "225,000/mm\u00b3"
+      ],
+      [
+       "Red cell distribution width",
+       "10% (N=13%\u201315%)"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "A blood smear is shown. Which of the following is the most likely explanation for this patient's anemia?"
+    }
+   ],
+   "figure": {
+    "file": "figures/p6_q24.png",
+    "caption": "peripheral blood smear photomicrograph with a target cell (right of stem)"
+   }
+  },
+  {
+   "number": 25,
+   "stem": "A 17-year-old girl comes to the physician for a routine health maintenance examination prior to beginning college. She has had intermittent urinary frequency over the past 6 months without urgency or pain with urination. She feels otherwise well and has no history of serious illness. Menarche was at the age of 14 years. Menses occur every 3 to 4 months and last 3 to 8 days. Her last menstrual period was 3 weeks ago. She is not sexually active. She is 165 cm (5 ft 5 in) tall and weighs 80 kg (177 lb); BMI is 30 kg/m\u00b2. Vital signs are within normal limits. Examination shows a mild increase in hair growth over the upper lip and upper extremities. There are hyperpigmented, velvety, hyperkeratotic plaques on the neck, axillae, and groin. The remainder of the examination shows no abnormalities. Urinalysis shows no abnormalities. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cushing syndrome"
+    },
+    {
+     "letter": "B",
+     "text": "Hypothyroidism"
+    },
+    {
+     "letter": "C",
+     "text": "Ovarian neoplasm"
+    },
+    {
+     "letter": "D",
+     "text": "Type 2 diabetes mellitus"
+    },
+    {
+     "letter": "E",
+     "text": "Urinary tract infection"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "stem": "A 7-month-old girl is brought to the physician because of a 3-day history of fever and cough. She was born at term following an uncomplicated delivery. She was treated for acute otitis media at 5 months of age. She takes no medications. Immunizations are up-to-date. She appears ill. She is at the 50th percentile for length and 25th percentile for weight. Her temperature is 38.5\u00b0C (101.3\u00b0F), pulse is 140/min, respirations are 80/min, and blood pressure is 90/60 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 80%. Several 0.5- to 1.5-cm, mobile lymph nodes are palpated in the anterior cervical chain, axillae, and groin. Examination shows white plaques on the buccal mucosa. Diffuse crackles are heard bilaterally. The spleen tip is palpated 2 cm below the left costal margin. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Ch\u00e9diak-Higashi syndrome"
+    },
+    {
+     "letter": "B",
+     "text": "Chronic granulomatous disease"
+    },
+    {
+     "letter": "C",
+     "text": "Complement deficiency"
+    },
+    {
+     "letter": "D",
+     "text": "HIV infection"
+    },
+    {
+     "letter": "E",
+     "text": "Hyperimmunoglobulinemia E syndrome"
+    },
+    {
+     "letter": "F",
+     "text": "Severe combined immunodeficiency (SCID)"
+    },
+    {
+     "letter": "G",
+     "text": "Thymic-parathyroid dysplasia (DiGeorge syndrome)"
+    },
+    {
+     "letter": "H",
+     "text": "Wiskott-Aldrich syndrome"
+    },
+    {
+     "letter": "I",
+     "text": "X-linked agammaglobulinemia"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 7-month-old girl is brought to the physician because of a 3-day history of fever and cough. She was born at term following an uncomplicated delivery. She was treated for acute otitis media at 5 months of age. She takes no medications. Immunizations are up-to-date. She appears ill. She is at the 50th percentile for length and 25th percentile for weight. Her temperature is 38.5\u00b0C (101.3\u00b0F), pulse is 140/min, respirations are 80/min, and blood pressure is 90/60 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 80%. Several 0.5- to 1.5-cm, mobile lymph nodes are palpated in the anterior cervical chain, axillae, and groin. Examination shows white plaques on the buccal mucosa. Diffuse crackles are heard bilaterally. The spleen tip is palpated 2 cm below the left costal margin. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Leukocyte count",
+       "10,500/mm\u00b3"
+      ],
+      [
+       "  Segmented neutrophils",
+       "66%"
+      ],
+      [
+       "  Lymphocytes",
+       "30%"
+      ],
+      [
+       "  Monocytes",
+       "4%"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Bronchoalveolar lavage shows Pneumocystis jiroveci (formerly P. carinii). Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "stem": "A previously healthy 16-year-old girl is brought to the physician by her parents 1 day after she fainted during soccer practice. Her teammates said that she fell to the ground while running and appeared to be unconscious for approximately 15 seconds; no abnormal movements were noted. There is no prior history of syncope, palpitations, or murmurs. Her parents are concerned because a maternal cousin died suddenly at the age of 22 years of an unknown cause. The patient is alert and oriented. Her vital signs are within normal limits. Examination shows no abnormalities. Which of the following is the most appropriate next step?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Reassurance"
+    },
+    {
+     "letter": "B",
+     "text": "Chest x-ray"
+    },
+    {
+     "letter": "C",
+     "text": "ECG"
+    },
+    {
+     "letter": "D",
+     "text": "EEG"
+    },
+    {
+     "letter": "E",
+     "text": "Admission to the hospital for observation"
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "stem": "A previously healthy 16-year-old girl is brought to the emergency department by friends after they found her unresponsive at a party. There is no history of trauma. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 80/min, respirations are 6/min, and blood pressure is 95/55 mm Hg. Physical examination shows constricted pupils. The abdomen is slightly distended, and bowel sounds are decreased. Neurologic examination shows a diminished gag reflex and generalized hypertonia. The most appropriate next step in management is administration of which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Activated charcoal"
+    },
+    {
+     "letter": "B",
+     "text": "5% Glucose"
+    },
+    {
+     "letter": "C",
+     "text": "Methadone"
+    },
+    {
+     "letter": "D",
+     "text": "Naloxone"
+    },
+    {
+     "letter": "E",
+     "text": "0.9% Saline"
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "stem": "A previously healthy 14-year-old girl is brought to the physician because of a 6-week history of right knee pain. She plays volleyball for her school, and the pain is worse after jumping or running. There is no history of trauma. She appears well. Examination shows a tender right knee; there is crepitance with flexion. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Conversion disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Dermatomyositis"
+    },
+    {
+     "letter": "C",
+     "text": "Growing pains"
+    },
+    {
+     "letter": "D",
+     "text": "Juvenile rheumatoid arthritis"
+    },
+    {
+     "letter": "E",
+     "text": "Legg-Calv\u00e9-Perthes disease"
+    },
+    {
+     "letter": "F",
+     "text": "Neuroblastoma with bone marrow metastases"
+    },
+    {
+     "letter": "G",
+     "text": "Patellofemoral instability"
+    },
+    {
+     "letter": "H",
+     "text": "Septic arthritis"
+    },
+    {
+     "letter": "I",
+     "text": "Transient synovitis"
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "stem": "A 1-day-old, 1400-g (3-lb 2-oz) newborn has tachypnea, expiratory grunting, flaring of the alae nasi, and peripheral edema. He is cyanotic while breathing room air. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Lactic acidosis with respiratory compensation"
+    },
+    {
+     "letter": "B",
+     "text": "Pure metabolic acidosis"
+    },
+    {
+     "letter": "C",
+     "text": "Respiratory acidosis and metabolic compensation"
+    },
+    {
+     "letter": "D",
+     "text": "Respiratory acidosis complicated by renal failure"
+    },
+    {
+     "letter": "E",
+     "text": "Respiratory and metabolic acidosis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 1-day-old, 1400-g (3-lb 2-oz) newborn has tachypnea, expiratory grunting, flaring of the alae nasi, and peripheral edema. He is cyanotic while breathing room air. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Serum",
+       ""
+      ],
+      [
+       "  Na\u207a",
+       "138 mEq/L"
+      ],
+      [
+       "  Cl\u207b",
+       "100 mEq/L"
+      ],
+      [
+       "  K\u207a",
+       "4.2 mEq/L"
+      ],
+      [
+       "  HCO\u2083\u207b",
+       "14 mEq/L"
+      ],
+      [
+       "  Urea nitrogen",
+       "12 mg/dL"
+      ],
+      [
+       "Urine",
+       ""
+      ],
+      [
+       "  pH",
+       "6.2"
+      ],
+      [
+       "  Protein",
+       "1+"
+      ],
+      [
+       "  RBC",
+       "0\u20131/hpf"
+      ],
+      [
+       "  WBC",
+       "0\u20131/hpf"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Arterial blood gas analysis on room air shows:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "pH",
+       "7.17"
+      ],
+      [
+       "Pco\u2082",
+       "50 mm Hg"
+      ],
+      [
+       "Po\u2082",
+       "40 mm Hg"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely acid-base disorder?"
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "stem": "A 17-year-old girl comes to the physician because of a 2-day history of pain in the right lower quadrant of her abdomen. She has had no loss of appetite. She was able to attend school today. Her last menstrual period was 24 days ago. She is not sexually active. Her temperature is 36.5\u00b0C (97.7\u00b0F), pulse is 88/min, respirations are 16/min, and blood pressure is 110/70 mm Hg. Abdominal examination shows no rebound tenderness. Pelvic examination is difficult to perform because of discomfort but shows a tender right adnexa. A pregnancy test is negative. Ultrasonography shows a 3.5-cm right ovarian cyst that appears to be filled with fluid. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Observation"
+    },
+    {
+     "letter": "B",
+     "text": "Intravenous antibiotic therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Diagnostic laparoscopy"
+    },
+    {
+     "letter": "D",
+     "text": "Ovarian biopsy"
+    },
+    {
+     "letter": "E",
+     "text": "Appendectomy"
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "stem": "A 2-year-old girl is brought to the emergency department 30 minutes after a syncopal episode. At the time of the episode, she turned blue around the mouth while having a temper tantrum; she then fell down and became unresponsive. Her extremities became rigid and shook and then became limp. After a few seconds, she resumed normal activity. She currently is alert, active, and well hydrated. Her temperature is 37.1\u00b0C (98.8\u00b0F), pulse is 110/min, respirations are 22/min, and blood pressure is 94/52 mm Hg. The lungs are clear to auscultation. A grade 1/6, systolic ejection murmur is heard at the lower left sternal border with no gallops or rubs. The cranial nerves are intact. Muscle tone is normal, and deep tendon reflexes are 2+ bilaterally. Which of the following is the most likely cause of this patient's syncopal episode?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Atonic seizure"
+    },
+    {
+     "letter": "B",
+     "text": "Breath holding"
+    },
+    {
+     "letter": "C",
+     "text": "Hypochondriasis"
+    },
+    {
+     "letter": "D",
+     "text": "Low cardiac output"
+    },
+    {
+     "letter": "E",
+     "text": "Complex partial seizure"
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "stem": "A 6-year-old boy is brought to the emergency department 10 minutes after a firecracker accident; he has pain and tearing of the right eye. The right eye appears normal. Both pupils are equally round and accommodate to light. His visual acuity is 20/20. Ocular movements are full. Which of the following is the most likely cause of the eye pain?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Increased intraocular pressure"
+    },
+    {
+     "letter": "B",
+     "text": "Inflammation of periorbital tissues"
+    },
+    {
+     "letter": "C",
+     "text": "Loss of corneal epithelium"
+    },
+    {
+     "letter": "D",
+     "text": "Obstruction of the lacrimal duct"
+    },
+    {
+     "letter": "E",
+     "text": "Retinal detachment"
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "stem": "A previously healthy 1-month-old girl is brought to the emergency department because of a 3-day history of cough and difficulty breast-feeding. Her mother is concerned because the patient's face turns red when she coughs. She was born at term following an uncomplicated pregnancy, labor, and delivery. She is otherwise healthy. Her mother has had a similar cough for 3 weeks. The patient appears thin. Her temperature is 37.8\u00b0C (100\u00b0F), pulse is 110/min, and respirations are 45/min. Examination shows moist mucous membranes and clear rhinorrhea. During the examination, she has a long series of single coughs ending with a loud, high-pitched inhalation. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute bronchiolitis"
+    },
+    {
+     "letter": "B",
+     "text": "Chlamydial pneumonia"
+    },
+    {
+     "letter": "C",
+     "text": "Foreign body aspiration"
+    },
+    {
+     "letter": "D",
+     "text": "Pertussis"
+    },
+    {
+     "letter": "E",
+     "text": "Viral laryngotracheobronchitis"
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "stem": "A 12-year-old girl is brought to the physician for a well-child examination. She has no history of serious illness. Immunizations are up-to-date. Menarche has not occurred. She is not sexually active. Her mother asks if her daughter should receive the human papillomavirus (HPV) vaccine. She is reluctant to give permission to administer the vaccine if her daughter is not at risk for infection. The patient and her mother should be advised that which of the following is the most appropriate timing for the patient to receive the HPV vaccine?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Within the next year"
+    },
+    {
+     "letter": "B",
+     "text": "Within 1 year after menarche"
+    },
+    {
+     "letter": "C",
+     "text": "Immediately after she becomes sexually active"
+    },
+    {
+     "letter": "D",
+     "text": "At the time of her first Pap smear"
+    },
+    {
+     "letter": "E",
+     "text": "The vaccine is not indicated if she and her future sexual partners use condoms"
+    }
+   ]
+  },
+  {
+   "number": 36,
+   "stem": "A 10-year-old boy with sickle cell disease is brought to the physician because of a 2-day history of increasing fatigue and shortness of breath. He has had a persistent upper respiratory tract infection for 5 days that has been unresponsive to over-the-counter medications. His temperature is 39.5\u00b0C (103.1\u00b0F), pulse is 120/min, respirations are 28/min, and blood pressure is 80/55 mm Hg. Examination shows pale conjunctivae and dry mucous membranes. Cardiac examination shows an active precordium; a grade 3/6, systolic ejection murmur is heard along the left sternal border. His hematocrit is 16%. Which of the following is most likely to be increased in this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cardiac output"
+    },
+    {
+     "letter": "B",
+     "text": "Central venous pressure"
+    },
+    {
+     "letter": "C",
+     "text": "Peripheral tissue oxygenation"
+    },
+    {
+     "letter": "D",
+     "text": "Pulmonary vascular resistance"
+    },
+    {
+     "letter": "E",
+     "text": "Systemic afterload"
+    }
+   ]
+  },
+  {
+   "number": 37,
+   "stem": "A previously healthy 8-year-old girl is brought to the emergency department because of fever, rash, and lethargy for 4 hours. She has had one previous episode of similar symptoms. Her brother died of fulminant meningococcemia 4 years ago. Her temperature is 38.6\u00b0C (101.5\u00b0F), pulse is 128/min, respirations are 32/min, and blood pressure is 95/42 mm Hg. There are scattered purpuric lesions over the trunk and extremities. Her capillary refill time is 4 seconds. Which of the following is the most likely cause?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "AIDS"
+    },
+    {
+     "letter": "B",
+     "text": "Child abuse"
+    },
+    {
+     "letter": "C",
+     "text": "Complement system immunodeficiency"
+    },
+    {
+     "letter": "D",
+     "text": "Congenital humoral system immunodeficiency"
+    },
+    {
+     "letter": "E",
+     "text": "Frequent exposure to multiple pathogens"
+    },
+    {
+     "letter": "F",
+     "text": "Vitamin A deficiency"
+    }
+   ]
+  },
+  {
+   "number": 38,
+   "stem": "A 4-month-old female infant is brought to the physician by her mother for a routine examination. The patient was born at 27 weeks' gestation to a 26-year-old multiparous woman after premature rupture of the membranes and premature labor. The patient's birth weight was 1200 g (2 lb 10 oz), and she spent the first 3 months of her life in the hospital. During hospitalization, she was treated for sepsis and respiratory distress syndrome that required intubation, mechanical ventilation, and umbilical artery catheterization. She is currently receiving oxygen and diuretic therapy at home. She is at the 5th percentile for length and weight. Her temperature is 37.2\u00b0C (99\u00b0F), pulse is 104/min, respirations are 32/min, and blood pressure is 78/45 mm Hg. Breath sounds are decreased bilaterally, and wheezing is heard occasionally. Cardiac examination shows a pronounced S\u2082 and a precordial heave. Abdominal examination shows hepatomegaly. An ECG shows right axis deviation and right ventricular hypertrophy. Which of the following is the most likely cause of these cardiac findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cardiomyopathy"
+    },
+    {
+     "letter": "B",
+     "text": "Intracardiac left-to-right shunting"
+    },
+    {
+     "letter": "C",
+     "text": "Peripheral pulmonary stenosis"
+    },
+    {
+     "letter": "D",
+     "text": "Pulmonary hypertension"
+    },
+    {
+     "letter": "E",
+     "text": "Pulmonary outlet obstruction"
+    }
+   ]
+  },
+  {
+   "number": 39,
+   "stem": "A previously healthy 16-year-old girl comes to the physician because of heavy vaginal bleeding for 5 weeks. Menarche was at the age of 12 years. Menses occur at irregular 30- to 45-day intervals. Examination shows no abnormalities except for blood at the cervical os. On day 21 of her menstrual cycle, her serum progesterone concentration is 0.5 ng/mL (follicular N<3; luteal N>3\u20135). Which of the following is the most likely underlying cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Anovulation"
+    },
+    {
+     "letter": "B",
+     "text": "Gonadal dysgenesis 45,X (Turner syndrome)"
+    },
+    {
+     "letter": "C",
+     "text": "Pituitary tumor"
+    },
+    {
+     "letter": "D",
+     "text": "Sexual abuse"
+    },
+    {
+     "letter": "E",
+     "text": "von Willebrand disease"
+    }
+   ]
+  },
+  {
+   "number": 40,
+   "stem": "A 9-year-old boy with chronic renal failure is brought to the physician for a follow-up examination 2 days after he began enalapril therapy for hypertension. He feels well. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 92/min, respirations are 18/min, and blood pressure is 130/70 mm Hg. Cardiac examination shows a normal S\u2081 and S\u2082. No murmurs are heard. There is no peripheral edema. Serum studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute progression of chronic renal failure"
+    },
+    {
+     "letter": "B",
+     "text": "Decreased glomerular perfusion"
+    },
+    {
+     "letter": "C",
+     "text": "Metabolic acidosis"
+    },
+    {
+     "letter": "D",
+     "text": "Primary adrenal insufficiency"
+    },
+    {
+     "letter": "E",
+     "text": "Suppression of aldosterone"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 9-year-old boy with chronic renal failure is brought to the physician for a follow-up examination 2 days after he began enalapril therapy for hypertension. He feels well. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 92/min, respirations are 18/min, and blood pressure is 130/70 mm Hg. Cardiac examination shows a normal S\u2081 and S\u2082. No murmurs are heard. There is no peripheral edema. Serum studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "",
+       "Before Treatment",
+       "After Treatment"
+      ],
+      [
+       "Na\u207a (mEq/L)",
+       "141",
+       "136"
+      ],
+      [
+       "K\u207a (mEq/L)",
+       "4.5",
+       "5.4"
+      ],
+      [
+       "Cl\u207b (mEq/L)",
+       "102",
+       "100"
+      ],
+      [
+       "HCO\u2083\u207b (mEq/L)",
+       "18",
+       "17"
+      ],
+      [
+       "Urea nitrogen (mg/dL)",
+       "55",
+       "57"
+      ],
+      [
+       "Creatinine (mg/dL)",
+       "3.1",
+       "3.1"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely cause of this patient's hyperkalemia?"
+    }
+   ]
+  },
+  {
+   "number": 41,
+   "stem": "A female newborn has mild cyanosis and a cardiac murmur 4 hours after an uncomplicated vaginal delivery. Heart sounds are heard best on the right. A chest x-ray shows dextrocardia with no evidence of pulmonary disease. Echocardiography shows a complex congenital heart defect with a regurgitant atrioventricular valve. Abdominal ultrasonography shows no evidence of a spleen. A blood smear shows Howell-Jolly bodies. This newborn is at greatest risk for which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Anemia"
+    },
+    {
+     "letter": "B",
+     "text": "Bleeding disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Cerebral infarction"
+    },
+    {
+     "letter": "D",
+     "text": "Sepsis"
+    },
+    {
+     "letter": "E",
+     "text": "Thrombocytosis"
+    }
+   ]
+  },
+  {
+   "number": 42,
+   "stem": "Four days after admission to the hospital for evaluation of a high-grade fever, a 12-year-old girl has decreased urine output. Her urine output has been 2 mL/h during the past 12 hours. She has a 4-week history of temperatures to 40.6\u00b0C (105\u00b0F), facial rash, and diffuse joint pain. On admission, a diagnosis of hypertensive encephalopathy was made, and antihypertensive therapy was begun. Her current temperature is 39.8\u00b0C (103.6\u00b0F), pulse is 110/min, respirations are 45/min, and blood pressure is 168/98 mm Hg. The remainder of the examination shows no abnormalities. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bolus of methylprednisolone"
+    },
+    {
+     "letter": "B",
+     "text": "Intravenous administration of calcium chloride"
+    },
+    {
+     "letter": "C",
+     "text": "Intravenous administration of 0.9% sodium chloride"
+    },
+    {
+     "letter": "D",
+     "text": "Plasmapheresis"
+    },
+    {
+     "letter": "E",
+     "text": "Hemodialysis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Four days after admission to the hospital for evaluation of a high-grade fever, a 12-year-old girl has decreased urine output. Her urine output has been 2 mL/h during the past 12 hours. She has a 4-week history of temperatures to 40.6\u00b0C (105\u00b0F), facial rash, and diffuse joint pain. On admission, a diagnosis of hypertensive encephalopathy was made, and antihypertensive therapy was begun. Her current temperature is 39.8\u00b0C (103.6\u00b0F), pulse is 110/min, respirations are 45/min, and blood pressure is 168/98 mm Hg. The remainder of the examination shows no abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Serum",
+       ""
+      ],
+      [
+       "  Na\u207a",
+       "129 mEq/L"
+      ],
+      [
+       "  K\u207a",
+       "9 mEq/L"
+      ],
+      [
+       "  Urea nitrogen",
+       "130 mg/dL"
+      ],
+      [
+       "  Creatinine",
+       "10.2 mg/dL"
+      ],
+      [
+       "Urine",
+       ""
+      ],
+      [
+       "  RBC",
+       ">100/hpf"
+      ],
+      [
+       "  RBC casts",
+       "occasional"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "An ECG is shown. Which of the following is the most appropriate next step in management?"
+    }
+   ],
+   "figure": {
+    "file": "figures/p6_q42.png",
+    "caption": "12-lead ECG with V1, II and V5 rhythm strip (above the stem)"
+   }
+  },
+  {
+   "number": 43,
+   "stem": "A 15-year-old girl is brought to the emergency department 2 hours after she attempted suicide by taking an overdose of aspirin. On arrival, she appears slightly agitated. Her temperature is 38\u00b0C (100.4\u00b0F), pulse is 112/min, respirations are 34/min, and blood pressure is 118/72 mm Hg. Examination shows \"sigh-like\" respirations and diffuse mild abdominal tenderness. This patient is most likely to have which of the following sets of electrolyte findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "129 | 5.3 | 104 | 21"
+    },
+    {
+     "letter": "B",
+     "text": "136 | 5.4 | 112 | 13"
+    },
+    {
+     "letter": "C",
+     "text": "141 | 4.2 | 102 | 8"
+    },
+    {
+     "letter": "D",
+     "text": "148 | 4.1 | 98 | 28"
+    },
+    {
+     "letter": "E",
+     "text": "154 | 4.6 | 102 | 34"
+    }
+   ],
+   "choice_columns": [
+    "Na\u207a (mEq/L)",
+    "K\u207a (mEq/L)",
+    "Cl\u207b (mEq/L)",
+    "HCO\u2083\u207b (mEq/L)"
+   ]
+  },
+  {
+   "number": 44,
+   "stem": "A previously healthy 10-year-old boy is brought to the emergency department 1 hour after falling against the crossbar of his bicycle in a straddle position. He has not voided since that time. He appears to be in severe pain. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 120/min, respirations are 25/min, and blood pressure is 105/75 mm Hg. Examination shows a large perineal hematoma and blood at the urethral meatus. No other abnormalities are noted. X-ray of the pelvis shows no abnormalities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Renal ultrasonography"
+    },
+    {
+     "letter": "B",
+     "text": "Retrograde urethrography"
+    },
+    {
+     "letter": "C",
+     "text": "CT scan of the abdomen"
+    },
+    {
+     "letter": "D",
+     "text": "Intravenous pyelography"
+    },
+    {
+     "letter": "E",
+     "text": "Insertion of a urinary catheter"
+    }
+   ]
+  },
+  {
+   "number": 45,
+   "stem": "A 7-year-old Hispanic girl with a 1-year history of acute lymphocytic leukemia is brought to the physician for a routine examination 6 weeks after starting treatment with two new chemotherapeutic medications. She has had decreased appetite, nausea, and increasing hair loss since starting treatment. She was in remission until 2 months ago. The child's parents state that there is an herbal remedy in Mexico that is believed to be a cure for their daughter's condition with few side effects. They ask for the physician's help in obtaining the herbal remedy so they can discontinue their daughter's current medications. Which of the following is the most appropriate response to the parents' request?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Advise them to continue her medications while investigating the information further"
+    },
+    {
+     "letter": "B",
+     "text": "Contact child protective services"
+    },
+    {
+     "letter": "C",
+     "text": "Dismiss the idea because it is unproven"
+    },
+    {
+     "letter": "D",
+     "text": "Offer to add the herbal remedy to the patient's current regimen"
+    },
+    {
+     "letter": "E",
+     "text": "Offer to transfer the daughter to a hospital in Mexico"
+    },
+    {
+     "letter": "F",
+     "text": "Psychiatric assessment of parents"
+    },
+    {
+     "letter": "G",
+     "text": "Recommend they find another physician if alternative medications are used"
+    }
+   ]
+  },
+  {
+   "number": 46,
+   "stem": "A 6-year-old girl with nephrotic syndrome is brought to the physician because of a 2-day history of fever, abdominal swelling, and loose stools. Her temperature is 39.4\u00b0C (103\u00b0F). Abdominal examination shows distention, diffuse tenderness, and generalized rebound tenderness in all quadrants. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Celiac disease"
+    },
+    {
+     "letter": "B",
+     "text": "Congenital megacolon (Hirschsprung disease)"
+    },
+    {
+     "letter": "C",
+     "text": "Inflammatory bowel disease"
+    },
+    {
+     "letter": "D",
+     "text": "Intussusception"
+    },
+    {
+     "letter": "E",
+     "text": "Necrotizing enterocolitis"
+    },
+    {
+     "letter": "F",
+     "text": "Spontaneous bacterial peritonitis"
+    }
+   ]
+  },
+  {
+   "number": 47,
+   "stem": "A 2-week-old girl is brought for her first well-child examination. Newborn screening showed an increased thyroid-stimulating hormone (TSH) concentration. Her mother takes propylthiouracil for hyperthyroidism. The patient is active and eating well. Examination shows no abnormalities. Which of the following is the most appropriate management of this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Reassurance and follow-up examination in 1 month"
+    },
+    {
+     "letter": "B",
+     "text": "Measurement of serum growth hormone concentration"
+    },
+    {
+     "letter": "C",
+     "text": "Measurement of serum thyroid-binding globulin concentration"
+    },
+    {
+     "letter": "D",
+     "text": "Measurement of serum thyroxine (T\u2084) and TSH concentrations"
+    },
+    {
+     "letter": "E",
+     "text": "Thyroid scan"
+    },
+    {
+     "letter": "F",
+     "text": "Levothyroxine therapy"
+    }
+   ]
+  },
+  {
+   "number": 48,
+   "stem": "A female newborn is found to have mild cyanosis periorally and of the hands and feet 4 hours after birth. She was born at 37 weeks' gestation following an uncomplicated pregnancy and spontaneous vaginal delivery. Apgar scores were 9 and 9 at 1 and 5 minutes, respectively. She weighs 3600 g (7 lb 15 oz). Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 160/min, respirations are 60/min, and blood pressure is 90/40 mm Hg. The remainder of the examination shows no abnormalities. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acrocyanosis"
+    },
+    {
+     "letter": "B",
+     "text": "Addison disease"
+    },
+    {
+     "letter": "C",
+     "text": "Methemoglobinemia"
+    },
+    {
+     "letter": "D",
+     "text": "Sickle cell disease"
+    },
+    {
+     "letter": "E",
+     "text": "Tetralogy of Fallot"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A female newborn is found to have mild cyanosis periorally and of the hands and feet 4 hours after birth. She was born at 37 weeks' gestation following an uncomplicated pregnancy and spontaneous vaginal delivery. Apgar scores were 9 and 9 at 1 and 5 minutes, respectively. She weighs 3600 g (7 lb 15 oz). Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 160/min, respirations are 60/min, and blood pressure is 90/40 mm Hg. The remainder of the examination shows no abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "15 g/dL"
+      ],
+      [
+       "Hematocrit",
+       "45%"
+      ],
+      [
+       "Leukocyte count",
+       "15,000/mm\u00b3"
+      ],
+      [
+       "Platelet count",
+       "290,000/mm\u00b3"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 49,
+   "stem": "A 9-year-old boy is admitted to the hospital for treatment of status asthmaticus. He is intubated and mechanically ventilated. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 145/min, respirations are 40/min, and blood pressure is 90/60 mm Hg. Examination shows decreased breath sounds over the right upper lobe. A chest x-ray shows the tip of the endotracheal tube in the right main stem bronchus and haziness in the right upper lobe. Which of the following is the most likely explanation for the x-ray findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Air trapping"
+    },
+    {
+     "letter": "B",
+     "text": "Alveolar collapse"
+    },
+    {
+     "letter": "C",
+     "text": "Bronchial dilation"
+    },
+    {
+     "letter": "D",
+     "text": "Interstitial edema"
+    },
+    {
+     "letter": "E",
+     "text": "Pleural effusion"
+    }
+   ]
+  },
+  {
+   "number": 50,
+   "stem": "A 3-year-old girl is brought to the physician by her mother, who is concerned that her daughter might have been abused. The mother states that her daughter has been touching her genital area since she began attending day care 6 weeks ago. The mother says, \"I've heard about bad things happening to kids in day care.\" The patient is a picky eater and is occasionally defiant. She has had intermittent nighttime awakening. She interacts well with other children but sometimes does not want to share her toys. She separates from her mother after initial hesitation when dropped off at the preschool. Her teacher reports no behavior problems. Today, the patient appears mildly anxious. Physical examination shows no abnormalities. Which of the following is the most appropriate next step?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Reassure the mother that this is normal behavior"
+    },
+    {
+     "letter": "B",
+     "text": "Interview the patient for suspected sexual abuse"
+    },
+    {
+     "letter": "C",
+     "text": "Recommend parent management training"
+    },
+    {
+     "letter": "D",
+     "text": "Recommend individual psychotherapy"
+    },
+    {
+     "letter": "E",
+     "text": "Schedule an appointment with child protective services"
+    }
+   ]
+  }
+ ]
+}
