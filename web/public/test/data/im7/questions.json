@@ -1,0 +1,2059 @@
+{
+ "form": "IM7",
+ "title": "Internal Medicine Self-Assessment, Form 7",
+ "item_count": 50,
+ "items": [
+  {
+   "number": 1,
+   "stem": "A 42-year-old man who is HIV positive comes to the physician for immunizations prior to a trip to Mexico. He is leaving in 6 weeks during autumn. He plans to engage in typical tourist activities in metropolitan areas. He takes highly active antiretroviral therapy. Three years ago, he had pneumococcal pneumonia and received the pneumococcal polysaccharide vaccine, 23-valent, at that time. He received a tetanus booster 5 years ago and the hepatitis A and B vaccines 3 years ago. He had all appropriate childhood vaccinations. His vital signs are within normal limits. Examination shows no abnormalities. Laboratory studies show a CD4+ T-lymphocyte count of 643/mm\u00b3 (Normal\u2265500) and an undetectable plasma HIV viral load. Which of the following vaccinations is most appropriate at this time?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Human papillomavirus"
+    },
+    {
+     "letter": "B",
+     "text": "Inactivated influenza virus"
+    },
+    {
+     "letter": "C",
+     "text": "Measles-mumps-rubella virus"
+    },
+    {
+     "letter": "D",
+     "text": "Meningococcal"
+    },
+    {
+     "letter": "E",
+     "text": "Rabies"
+    },
+    {
+     "letter": "F",
+     "text": "No vaccines are indicated at this time"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "stem": "A 92-year-old woman is brought to the emergency department 30 minutes after she was found confused in her home. The weather has been extremely hot, and the temperature in her room was 97\u00b0F. She has multi-infarct (vascular) dementia and had a myocardial infarction 30 years ago. She is stuporous. Her temperature is 39\u00b0C (102.2\u00b0F), pulse is 130/min and regular, respirations are 18/min, and blood pressure is 80/60 mm Hg. Examination shows dry mucous membranes. There is no jugular venous distention. The lungs are clear on auscultation. A grade 2/6 holosystolic murmur is heard at the lower left sternal border. The remainder of the examination shows no abnormalities. Test of the stool for occult blood is negative. Which of the following age-related changes is the most likely explanation for the findings in this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Decreased airway elasticity"
+    },
+    {
+     "letter": "B",
+     "text": "Decreased baroreflex"
+    },
+    {
+     "letter": "C",
+     "text": "Decreased mucociliary clearance"
+    },
+    {
+     "letter": "D",
+     "text": "Decreased thyroid function"
+    },
+    {
+     "letter": "E",
+     "text": "Diastolic cardiac dysfunction"
+    },
+    {
+     "letter": "F",
+     "text": "Impaired cardiac response to exercise"
+    },
+    {
+     "letter": "G",
+     "text": "Impaired T-lymphocyte function"
+    },
+    {
+     "letter": "H",
+     "text": "Impaired thirst"
+    },
+    {
+     "letter": "I",
+     "text": "Increased lung compliance"
+    },
+    {
+     "letter": "J",
+     "text": "Renal salt wasting"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "stem": "A 32-year-old woman is brought to the emergency department because of fever and confusion for 4 hours. She has a 5-year history of systemic lupus erythematosus. She had Neisseria meningitidis meningitis 3 years ago. Current medications include hydroxychloroquine. Her temperature is 40\u00b0C (104\u00b0F). Examination shows nuchal rigidity. Kernig sign is present. Cerebrospinal fluid analysis shows cloudiness. A Gram stain shows gram-negative diplococci. Which of the following mechanisms is the most likely cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Common variable immunodeficiency"
+    },
+    {
+     "letter": "B",
+     "text": "Deficiency of terminal components of complement"
+    },
+    {
+     "letter": "C",
+     "text": "Impaired cell-mediated immunity"
+    },
+    {
+     "letter": "D",
+     "text": "Leukocyte adhesion deficiency"
+    },
+    {
+     "letter": "E",
+     "text": "Phagocytic cell oxidative metabolism deficiency"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "stem": "A previously healthy 25-year-old man comes to the physician because of a 10-day history of fever, sore throat, and generalized fatigue. He takes no medications. He became sexually active with a new female partner 6 weeks ago and does not use condoms. He does not use intravenous drugs. His temperature is 37.8\u00b0C (100\u00b0F), pulse is 84/min, respirations are 14/min, and blood pressure is 126/76 mm Hg. There are numerous erythematous macules over the upper chest. Examination shows multiple, less than 1-cm, cervical, occipital, and axillary lymphadenopathy. There is a 1-cm tender oral ulcer with no exudates or thrush. The throat is injected. The remainder of the examination shows no abnormalities. Monospot and rapid streptococcal tests are negative. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Measurement of plasma HIV viral load"
+    },
+    {
+     "letter": "B",
+     "text": "Serology for herpes simplex virus"
+    },
+    {
+     "letter": "C",
+     "text": "Throat swab culture for influenza"
+    },
+    {
+     "letter": "D",
+     "text": "Acyclovir therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Azithromycin therapy"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "stem": "An asymptomatic 67-year-old man comes for a routine health maintenance examination. His last visit was 2 years ago, and he has been healthy since then. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 65/min, respirations are 16/min, and blood pressure is 150/90 mm Hg. Examination shows mild splenomegaly. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Chronic lymphocytic leukemia"
+    },
+    {
+     "letter": "B",
+     "text": "Chronic myelogenous leukemia"
+    },
+    {
+     "letter": "C",
+     "text": "Chronic myelomonocytic leukemia"
+    },
+    {
+     "letter": "D",
+     "text": "Plasma cell myeloma"
+    },
+    {
+     "letter": "E",
+     "text": "Reactive leukocytosis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "An asymptomatic 67-year-old man comes for a routine health maintenance examination. His last visit was 2 years ago, and he has been healthy since then. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 65/min, respirations are 16/min, and blood pressure is 150/90 mm Hg. Examination shows mild splenomegaly. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hematocrit",
+       "35%"
+      ],
+      [
+       "Leukocyte count",
+       "20,000/mm\u00b3"
+      ],
+      [
+       "Segmented neutrophils",
+       "50%",
+       1
+      ],
+      [
+       "Bands",
+       "10%",
+       1
+      ],
+      [
+       "Eosinophils",
+       "5%",
+       1
+      ],
+      [
+       "Basophils",
+       "5%",
+       1
+      ],
+      [
+       "Lymphocytes",
+       "20%",
+       1
+      ],
+      [
+       "Metamyelocytes",
+       "5%",
+       1
+      ],
+      [
+       "Myelocytes",
+       "5%",
+       1
+      ],
+      [
+       "Platelet count",
+       "700,000/mm\u00b3"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "stem": "A 47-year-old woman with a 5-year history of rheumatoid arthritis comes to the physician for a follow-up examination. She has morning stiffness in her hands but otherwise feels well. Medications are prednisone and methotrexate. Vital signs are within normal limits. Examination shows mild swelling of the metacarpophalangeal and proximal interphalangeal joints of both hands. The remainder of the examination shows no abnormalities. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Oral iron therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Subcutaneous erythropoietin therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Transfusion of packed red blood cells"
+    },
+    {
+     "letter": "D",
+     "text": "Colonoscopy"
+    },
+    {
+     "letter": "E",
+     "text": "Bone marrow biopsy"
+    },
+    {
+     "letter": "F",
+     "text": "No further evaluation or treatment is indicated at this time"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 47-year-old woman with a 5-year history of rheumatoid arthritis comes to the physician for a follow-up examination. She has morning stiffness in her hands but otherwise feels well. Medications are prednisone and methotrexate. Vital signs are within normal limits. Examination shows mild swelling of the metacarpophalangeal and proximal interphalangeal joints of both hands. The remainder of the examination shows no abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hematocrit",
+       "32%"
+      ],
+      [
+       "Mean corpuscular volume",
+       "75 \u00b5m\u00b3"
+      ],
+      [
+       "Erythrocyte sedimentation rate",
+       "50 mm/h"
+      ],
+      [
+       "Serum",
+       ""
+      ],
+      [
+       "Total iron-binding capacity",
+       "150 \u00b5g/dL (N=250\u2013400)",
+       1
+      ],
+      [
+       "Ferritin",
+       "300 ng/mL",
+       1
+      ],
+      [
+       "Iron",
+       "30 \u00b5g/dL",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most appropriate next step in management of this patient's anemia?"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "stem": "Direct Antiglobulin Serum Bilirubin (Coombs) Test Concentration",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "\u2212 | increased direct"
+    },
+    {
+     "letter": "B",
+     "text": "\u2212 | increased indirect"
+    },
+    {
+     "letter": "C",
+     "text": "\u2212 | normal"
+    },
+    {
+     "letter": "D",
+     "text": "+ | increased direct"
+    },
+    {
+     "letter": "E",
+     "text": "+ | increased indirect"
+    },
+    {
+     "letter": "F",
+     "text": "Normal | normal"
+    }
+   ],
+   "choice_columns": [
+    "Direct Antiglobulin (Coombs) Test",
+    "Serum Bilirubin Concentration"
+   ]
+  },
+  {
+   "number": 8,
+   "stem": "A 52-year-old man is brought to the emergency department 1 hour after a 30-minute episode of weakness in the right arm and leg and difficulty speaking. The symptoms resolved spontaneously. His last visit to a physician was 35 years ago. His pulse is 82/min, and blood pressure is 160/96 mm Hg. Cardiac examination shows a diffuse point of maximal impulse and an S\u2084 gallop. A left femoral bruit is heard. Neurologic examination shows no focal findings. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Congestive heart failure"
+    },
+    {
+     "letter": "B",
+     "text": "Hypercholesterolemia"
+    },
+    {
+     "letter": "C",
+     "text": "Hypertension"
+    },
+    {
+     "letter": "D",
+     "text": "Renal insufficiency"
+    },
+    {
+     "letter": "E",
+     "text": "Type 2 diabetes mellitus"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 52-year-old man is brought to the emergency department 1 hour after a 30-minute episode of weakness in the right arm and leg and difficulty speaking. The symptoms resolved spontaneously. His last visit to a physician was 35 years ago. His pulse is 82/min, and blood pressure is 160/96 mm Hg. Cardiac examination shows a diffuse point of maximal impulse and an S\u2084 gallop. A left femoral bruit is heard. Neurologic examination shows no focal findings. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "9.7 g/dL"
+      ],
+      [
+       "Serum",
+       ""
+      ],
+      [
+       "Glucose (nonfasting)",
+       "156 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "3.2 mg/dL",
+       1
+      ],
+      [
+       "Total cholesterol",
+       "210 mg/dL",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "An ECG shows left ventricular hypertrophy. Treatment of which of the following is most likely to have prevented these findings?"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "stem": "An otherwise healthy 92-year-old woman is brought to the physician by her family because of a 1-year history of cognitive decline. Her daughter reports that the patient seems to \"fish for words\" and often repeats questions. The patient's 94-year-old husband has not noticed a problem. Twenty years ago, she sustained a concussion after falling off a horse. She is a high school graduate. Her 90-year-old sister has significant memory problems; her two younger brothers have no memory problems. The patient takes no medications. On examination, she is pleasant and cooperative. She knows the year, but not the month or date. She can recall a recent holiday. She has no difficulty naming objects by sight, but when asked to name as many animals as she can in 1 minute, she can only name five. She recalls one of three items after 5 minutes. Which of the following is the strongest predisposing factor for this patient's condition?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Age"
+    },
+    {
+     "letter": "B",
+     "text": "Education level"
+    },
+    {
+     "letter": "C",
+     "text": "Family history"
+    },
+    {
+     "letter": "D",
+     "text": "Gender"
+    },
+    {
+     "letter": "E",
+     "text": "History of head trauma"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "stem": "A previously healthy 42-year-old man comes to the office because of severe right-sided headaches for the past 3 weeks. He says that he awakens every night at 3 AM with a sharp stabbing pain behind the right eye that usually lasts about 30 minutes. There is no associated nausea. He has smoked two packs of cigarettes daily for 25 years and drinks a six-pack of beer daily. His vital signs are within normal limits. Examination during an episode shows ptosis on the right and tearing and conjunctival injection; the right pupil is 2 mm, and the left is 4 mm. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cluster headache"
+    },
+    {
+     "letter": "B",
+     "text": "Idiopathic intracranial hypertension"
+    },
+    {
+     "letter": "C",
+     "text": "Migraine"
+    },
+    {
+     "letter": "D",
+     "text": "Subdural hematoma"
+    },
+    {
+     "letter": "E",
+     "text": "Temporal lobe glioma"
+    },
+    {
+     "letter": "F",
+     "text": "Tension-type headache"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "stem": "A 58-year-old man comes to the office because of a 1-year history of a slowly enlarging, painless, non-itchy lesion on his right inner thigh. He notices the lesion only when he bathes and believes he might be developing a similar one on his right forearm. He has HIV infection well controlled with antiretroviral therapy. He also takes a daily multivitamin. He does not smoke cigarettes or drink alcohol. He used illicit intravenous heroin for 5 years but stopped 35 years ago. He has worked on a farm for 40 years. Vital signs are within normal limits. A photograph of the lesion over the right thigh is shown. Examination of the right forearm shows a 3-cm, raised lesion with well-demarcated borders and dark pigmentation. The remainder of the examination shows no abnormalities. Which of the following historical factors most likely increased this patient's risk for developing these lesions?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Age"
+    },
+    {
+     "letter": "B",
+     "text": "Gender"
+    },
+    {
+     "letter": "C",
+     "text": "Medical history"
+    },
+    {
+     "letter": "D",
+     "text": "Medication history"
+    },
+    {
+     "letter": "E",
+     "text": "Occupation"
+    }
+   ],
+   "figure": {
+    "file": "figures/im7_q11.png",
+    "caption": "photograph of lesion on right thigh (above stem)"
+   }
+  },
+  {
+   "number": 12,
+   "stem": "A 67-year-old woman comes to the physician because of persistent actinic keratosis despite treatment with 5-fluorouracil. Examination shows a 0.5 x 0.5-cm lesion. A photograph of the lesion is shown. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Observation only"
+    },
+    {
+     "letter": "B",
+     "text": "Excisional biopsy"
+    },
+    {
+     "letter": "C",
+     "text": "Punch biopsy"
+    },
+    {
+     "letter": "D",
+     "text": "Radiation therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Systemic chemotherapy followed by surgical excision"
+    }
+   ],
+   "figure": {
+    "file": "figures/im7_q12.png",
+    "caption": "photograph of lesion"
+   }
+  },
+  {
+   "number": 13,
+   "stem": "A 47-year-old woman with a 9-year history of rheumatoid arthritis comes to the physician because of a 10-day history of increasing right knee pain and fatigue. She now rates the pain as a 10 on a 10-point scale. She has not had sore throat, cough, shaking chills, or rash. Her temperature is 39.9\u00b0C (103.8\u00b0F), pulse is 82/min, and blood pressure is 130/80 mm Hg. The right knee is warm to touch with a tense effusion. Arthrocentesis is performed; analysis shows turbid fluid with a poor mucin clot and a leukocyte count of 75,000/mm\u00b3 (85% segmented neutrophils). Which of the following is the most likely causal organism?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Neisseria gonorrhoeae"
+    },
+    {
+     "letter": "B",
+     "text": "Pseudomonas aeruginosa"
+    },
+    {
+     "letter": "C",
+     "text": "Staphylococcus aureus"
+    },
+    {
+     "letter": "D",
+     "text": "Streptococcus agalactiae (group B)"
+    },
+    {
+     "letter": "E",
+     "text": "Yersinia enterocolitica"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "stem": "A 42-year-old man comes to the physician because of right shoulder pain for 24 hours. The pain began 8 hours after he spent the day painting his house. The pain increases when he raises his right arm; he is unable to actively abduct the shoulder beyond 60 degrees. Passive range of motion of the shoulder is full and causes only mild discomfort. An x-ray of the shoulder is shown. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Biceps tendon rupture"
+    },
+    {
+     "letter": "B",
+     "text": "Cervical nerve root compression"
+    },
+    {
+     "letter": "C",
+     "text": "Glenohumeral subluxation"
+    },
+    {
+     "letter": "D",
+     "text": "Rotator cuff tendinitis"
+    },
+    {
+     "letter": "E",
+     "text": "Torn glenoid labrum"
+    }
+   ],
+   "figure": {
+    "file": "figures/im7_q14.png",
+    "caption": "x-ray of the shoulder"
+   }
+  },
+  {
+   "number": 15,
+   "stem": "A 68-year-old woman is evaluated in the hospital because of right foot pain 1 day after laparoscopic cholecystectomy. She says the pain is sharp and intense, and she has never felt anything like this before. She has no history of trauma to the area. Her temperature is 37.0\u00b0C (98.6\u00b0F), pulse is 100/min, respirations are 15/min, and blood pressure is 140/70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 96%. Physical examination shows Heberden nodes of the fingers and crepitus of the knees. The right foot is erythematous, extremely tender to palpation, and warm to touch. Joint aspiration is performed. A photograph of the feet and photomicrograph of the synovial fluid are shown. Administration of which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acetaminophen"
+    },
+    {
+     "letter": "B",
+     "text": "Allopurinol"
+    },
+    {
+     "letter": "C",
+     "text": "Colchicine"
+    },
+    {
+     "letter": "D",
+     "text": "Hydroxychloroquine"
+    },
+    {
+     "letter": "E",
+     "text": "Methotrexate"
+    }
+   ],
+   "figure": {
+    "file": "figures/im7_q15_combined.png",
+    "caption": "photograph of the feet and photomicrograph of synovial fluid (above stem)"
+   }
+  },
+  {
+   "number": 16,
+   "stem": "An asymptomatic 47-year-old woman comes to the physician for a routine examination. She has hypertension and hypothyroidism. During childhood, she was told she had a heart murmur. Current medications include lisinopril, hydrochlorothiazide, and levothyroxine. She does not smoke cigarettes or drink alcohol. She is 168 cm (5 ft 6 in) tall and weighs 62 kg (136 lb); BMI is 22 kg/m\u00b2. Her pulse is 70/min, and blood pressure is 120/70 mm Hg. Oral examination shows a dark, cracked, right lower molar with swelling, erythema, and tenderness of the gum. The lungs are clear to auscultation. Cardiac examination shows a normal S\u2081 and S\u2082 with variation of S\u2082 on respiration. The patient is scheduled to undergo a root canal at the dentist next week. Which of the following is the most appropriate recommendation for antibiotic prophylaxis prior to the scheduled dental procedure?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Oral amoxicillin 1 hour before the dental procedure"
+    },
+    {
+     "letter": "B",
+     "text": "Oral amoxicillin 24 hours before the procedure"
+    },
+    {
+     "letter": "C",
+     "text": "Intravenous vancomycin 1 hour before the dental procedure"
+    },
+    {
+     "letter": "D",
+     "text": "Intravenous vancomycin 24 hours before the dental procedure"
+    },
+    {
+     "letter": "E",
+     "text": "No antibiotic prophylaxis is indicated"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "stem": "A 48-year-old man has a 6-month history of pain in both buttocks when he walks and erectile dysfunction. He has been a heavy smoker for 20 years. His blood pressure in the lower extremities is less than half of that in his arms. His serum cholesterol concentration is 286 mg/dL. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Aortic aneurysm"
+    },
+    {
+     "letter": "B",
+     "text": "Aortic dissection"
+    },
+    {
+     "letter": "C",
+     "text": "Atherosclerotic narrowing of the distal aorta"
+    },
+    {
+     "letter": "D",
+     "text": "Coarctation of the aorta"
+    },
+    {
+     "letter": "E",
+     "text": "Thromboangiitis obliterans (Buerger disease)"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "stem": "A 62-year-old man comes to the emergency department because of a 3-day history of progressive shortness of breath. He has not had chest pain, orthopnea, or paroxysmal nocturnal dyspnea. He completed chemotherapy for small cell carcinoma of the lung 10 months ago. He has a long-term history of nocturia twice nightly that resolved over the past 3 days. He smoked two packs of cigarettes daily for 30 years but quit 1 year ago. His pulse is 116/min, and blood pressure is 96/60 mm Hg. There is jugular venous distention to the angle of the jaw. The lungs are clear to auscultation. Heart sounds are distant. The liver is tender and has a span of 12 cm. There is no pedal edema. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Aorta"
+    },
+    {
+     "letter": "B",
+     "text": "Endocardium"
+    },
+    {
+     "letter": "C",
+     "text": "Myocardium"
+    },
+    {
+     "letter": "D",
+     "text": "Pericardium"
+    },
+    {
+     "letter": "E",
+     "text": "Pulmonary artery"
+    },
+    {
+     "letter": "F",
+     "text": "Pulmonary veins"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 62-year-old man comes to the emergency department because of a 3-day history of progressive shortness of breath. He has not had chest pain, orthopnea, or paroxysmal nocturnal dyspnea. He completed chemotherapy for small cell carcinoma of the lung 10 months ago. He has a long-term history of nocturia twice nightly that resolved over the past 3 days. He smoked two packs of cigarettes daily for 30 years but quit 1 year ago. His pulse is 116/min, and blood pressure is 96/60 mm Hg. There is jugular venous distention to the angle of the jaw. The lungs are clear to auscultation. Heart sounds are distant. The liver is tender and has a span of 12 cm. There is no pedal edema. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "10 g/dL"
+      ],
+      [
+       "Serum",
+       ""
+      ],
+      [
+       "Na\u207a",
+       "135 mEq/L",
+       1
+      ],
+      [
+       "Cl\u207b",
+       "110 mEq/L",
+       1
+      ],
+      [
+       "K\u207a",
+       "4.2 mEq/L",
+       1
+      ],
+      [
+       "HCO\u2083\u207b",
+       "22 mEq/L",
+       1
+      ],
+      [
+       "Urea nitrogen",
+       "40 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "1.6 mg/dL",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "An ECG shows decreased QRS voltage. An x-ray of the chest shows an enlarged cardiac silhouette. The most likely cause of these findings is an abnormality of which of the following?"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "stem": "A 52-year-old woman comes to the emergency department because of a 1-day history of progressive shortness of breath and right upper abdominal pain. She has been unable to sleep while supine because of difficulty breathing. She underwent chemotherapy 1 year ago for breast cancer. She has chronic obstructive pulmonary disease. She has smoked two packs of cigarettes daily for 30 years. Her temperature is 37.2\u00b0C (99\u00b0F), pulse is 110/min, respirations are 24/min, and blood pressure is 104/80 mm Hg. Examination shows jugular venous pulsations at the angle of the jaw with the patient sitting upright. The lungs are clear to auscultation. Heart sounds are distant. A grade 2/6 systolic murmur is heard. Abdominal examination shows diffuse hepatomegaly. There is 2+ pedal edema. Her serum urea nitrogen concentration is 42 mg/dL, and serum creatinine concentration is 1.6 mg/dL. An ECG is shown. Which of the following is the most likely explanation for these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Anterior myocardial infarct"
+    },
+    {
+     "letter": "B",
+     "text": "Cor pulmonale"
+    },
+    {
+     "letter": "C",
+     "text": "Pericardial effusion"
+    },
+    {
+     "letter": "D",
+     "text": "Pulmonary emboli"
+    },
+    {
+     "letter": "E",
+     "text": "Right ventricular myocardial infarct"
+    }
+   ],
+   "figure": {
+    "file": "figures/im7_q19.png",
+    "caption": "12-lead ECG (above stem)"
+   }
+  },
+  {
+   "number": 20,
+   "stem": "A previously healthy 42-year-old man is brought to the emergency department because of a 2-hour history of severe abdominal and back pain. His temperature is 37.8\u00b0C (100\u00b0F), pulse is 120/min and regular, respirations are 22/min, and blood pressure is 160/105 mm Hg in the right arm and 80/50 mm Hg in the left arm. Breath sounds are normal. Cardiac examination shows a normal S\u2081 and S\u2082. Femoral pulses are normal on the right and absent on the left. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Iliac occlusive disease (Leriche syndrome)"
+    },
+    {
+     "letter": "B",
+     "text": "Renal artery embolus"
+    },
+    {
+     "letter": "C",
+     "text": "Ruptured abdominal aortic aneurysm"
+    },
+    {
+     "letter": "D",
+     "text": "Ruptured thoracic aneurysm"
+    },
+    {
+     "letter": "E",
+     "text": "Thoracic aortic dissection"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A previously healthy 42-year-old man is brought to the emergency department because of a 2-hour history of severe abdominal and back pain. His temperature is 37.8\u00b0C (100\u00b0F), pulse is 120/min and regular, respirations are 22/min, and blood pressure is 160/105 mm Hg in the right arm and 80/50 mm Hg in the left arm. Breath sounds are normal. Cardiac examination shows a normal S\u2081 and S\u2082. Femoral pulses are normal on the right and absent on the left. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hematocrit",
+       "39%"
+      ],
+      [
+       "Leukocyte count",
+       "10,500/mm\u00b3"
+      ],
+      [
+       "Serum",
+       ""
+      ],
+      [
+       "Urea nitrogen",
+       "32 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "1.5 mg/dL",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Liver function tests are within the reference range. An x-ray of the chest shows no abnormalities. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "stem": "A 67-year-old woman is admitted to the hospital 2 hours after the acute onset of pain in the left lower extremity. She has mild mitral insufficiency and chronic atrial fibrillation. She takes no medications. Examination shows a cool left lower extremity and mottling of the skin to the knee. Sensation is absent below the midthigh. She is unable to move her left foot. After undergoing left femoral embolectomy, sensorimotor function is intact, and left femoral, popliteal, dorsalis pedis, and posterior tibial pulses are palpable. Transesophageal echocardiography shows a dilated left atrium without a patent foramen ovale or atrioventricular thrombus. Which of the following is the most appropriate next step to prevent further embolization in this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Aspirin therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Digoxin therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Verapamil therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Warfarin therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Mitral valve replacement"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "stem": "One week after undergoing appendectomy and peritoneal lavage for ruptured appendicitis, a previously healthy 61-year-old man is evaluated because of fever, chills, cough, and mild shortness of breath. During the procedure, a peritoneal drain was placed. Postoperatively, intravenous ciprofloxacin and metronidazole therapy was begun. A persistent ileus was diagnosed on postoperative day 2, and a nasogastric tube was inserted. Yesterday, the nasogastric tube was removed, and he was advanced to a regular diet. Today, his temperature is 38.1\u00b0C (100.6\u00b0F), pulse is 110/min, respirations are 22/min, and blood pressure is 110/60 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 94%. Crackles are heard at the mid left lung field. Abdominal examination shows a clean, dry surgical incision. The peritoneal drain is mostly clear of fluid. Leukocyte count is 15,100/mm\u00b3 (65% segmented neutrophils, 10% bands, 25% lymphocytes). Chest x-rays are shown. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Administration of ceftriaxone and azithromycin"
+    },
+    {
+     "letter": "B",
+     "text": "Administration of sulfamethoxazole and cefuroxime"
+    },
+    {
+     "letter": "C",
+     "text": "Administration of vancomycin and ceftazidime"
+    },
+    {
+     "letter": "D",
+     "text": "Bronchoscopy for microbiologic assessment"
+    },
+    {
+     "letter": "E",
+     "text": "CT scan of the chest with pulmonary embolism protocol"
+    }
+   ],
+   "figure": {
+    "file": "figures/im7_q22.png",
+    "caption": "chest x-rays, frontal and lateral (above stem)"
+   }
+  },
+  {
+   "number": 23,
+   "stem": "A 67-year-old man comes to the physician because of nonproductive cough, hemoptysis, and a 9-kg (20-lb) weight loss over the past month. He has smoked two packs of cigarettes daily for 50 years. Breath sounds are decreased over the right posterior hemithorax. Laboratory studies show no abnormalities. An x-ray of the chest shows collapse of the right lower lobe of the lung. Which of the following is the most likely pathophysiology of this patient's condition?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Endobronchial obstruction"
+    },
+    {
+     "letter": "B",
+     "text": "Increased pulmonary capillary wedge pressure"
+    },
+    {
+     "letter": "C",
+     "text": "Pleural inflammation with fluid formation"
+    },
+    {
+     "letter": "D",
+     "text": "Proximal airway inflammation"
+    },
+    {
+     "letter": "E",
+     "text": "Pulmonary parenchymal necrosis"
+    },
+    {
+     "letter": "F",
+     "text": "Pulmonary vascular obstruction"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "stem": "A previously healthy 32-year-old man comes to the physician because of a 6-month history of shortness of breath and dry cough with exercise. He has smoked one pack of cigarettes weekly for 5 years. Vital signs are within normal limits. Faint bilateral expiratory wheezes are heard. Pulmonary function tests show a decreased FEV\u2081, a normal FVC, and a decreased FEV\u2081:FVC ratio (45% of predicted). The flow volume loop is shown. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Ankylosing spondylitis"
+    },
+    {
+     "letter": "B",
+     "text": "Asthma"
+    },
+    {
+     "letter": "C",
+     "text": "Cystic fibrosis"
+    },
+    {
+     "letter": "D",
+     "text": "Emphysema"
+    },
+    {
+     "letter": "E",
+     "text": "Extrathoracic airway obstruction"
+    },
+    {
+     "letter": "F",
+     "text": "Idiopathic pulmonary fibrosis"
+    }
+   ],
+   "figure": {
+    "file": "figures/im7_q24.png",
+    "caption": "flow volume loop"
+   }
+  },
+  {
+   "number": 25,
+   "stem": "A 70-year-old man comes to the office because of a 6-month history of progressive shortness of breath with exertion. Six months ago, he was able to walk five blocks before having shortness of breath. He now has shortness of breath after walking one block. He has not had chest pain, palpitations, swelling of his legs, or shortness of breath at night. He has hypertension. His medications are lisinopril and aspirin. He does not smoke cigarettes. He is a retired foundry worker. He is 183 cm (6 ft) tall and weighs 82 kg (180 lb); BMI is 24 kg/m\u00b2. His pulse is 88/min, respirations are 18/min, and blood pressure is 130/85 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 94%. Diffuse crackles are heard bilaterally. Cardiac examination shows no other abnormalities. There is no edema of the extremities. Results of pulmonary function testing show an FVC of 65% of predicted and an FEV\u2081:FVC ratio of 70%. A chest x-ray is shown. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Asbestosis"
+    },
+    {
+     "letter": "B",
+     "text": "Aspergillosis"
+    },
+    {
+     "letter": "C",
+     "text": "Asthma"
+    },
+    {
+     "letter": "D",
+     "text": "Bronchiectasis"
+    },
+    {
+     "letter": "E",
+     "text": "Chronic bronchitis"
+    },
+    {
+     "letter": "F",
+     "text": "Silicosis"
+    }
+   ],
+   "figure": {
+    "file": "figures/im7_q25.png",
+    "caption": "chest x-ray (above stem)"
+   }
+  },
+  {
+   "number": 26,
+   "stem": "A 68-year-old woman is brought to the emergency department because of progressively severe cough, fever, and lethargy over the past 5 days. She has a 30-year history of type 2 diabetes mellitus and a 20-year history of rheumatoid arthritis. Her temperature is 38.4\u00b0C (101.1\u00b0F), pulse is 120/min, respirations are 28/min, and blood pressure is 128/78 mm Hg. She is lethargic. Crackles are heard at the left lung base, and there is dullness to percussion. An x-ray of the chest shows a left lower lobe infiltrate with an adjacent effusion. Pleural fluid analysis shows:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Empyema"
+    },
+    {
+     "letter": "B",
+     "text": "Malignancy"
+    },
+    {
+     "letter": "C",
+     "text": "Rheumatoid arthritis"
+    },
+    {
+     "letter": "D",
+     "text": "Tuberculosis"
+    },
+    {
+     "letter": "E",
+     "text": "Viral infection"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 68-year-old woman is brought to the emergency department because of progressively severe cough, fever, and lethargy over the past 5 days. She has a 30-year history of type 2 diabetes mellitus and a 20-year history of rheumatoid arthritis. Her temperature is 38.4\u00b0C (101.1\u00b0F), pulse is 120/min, respirations are 28/min, and blood pressure is 128/78 mm Hg. She is lethargic. Crackles are heard at the left lung base, and there is dullness to percussion. An x-ray of the chest shows a left lower lobe infiltrate with an adjacent effusion. Pleural fluid analysis shows:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Leukocyte count",
+       "50,000/mm\u00b3"
+      ],
+      [
+       "Segmented neutrophils",
+       "90%",
+       1
+      ],
+      [
+       "Lymphocytes",
+       "10%",
+       1
+      ],
+      [
+       "Glucose",
+       "50 mg/dL"
+      ],
+      [
+       "pH",
+       "6.99"
+      ],
+      [
+       "Lactate dehydrogenase",
+       "212 U/L"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely underlying cause of these findings?"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "stem": "A previously healthy 37-year-old woman comes to the physician because of a 4-month history of abdominal cramps and diarrhea. During this period, she has had a 9-kg (20-lb) weight loss and 8 to 10 loose stools daily that contain a small amount of mucus. Abdominal examination shows mild tenderness of the right lower quadrant. A Sudan black B fat stain of the stool is positive. Colonoscopy with biopsy of the terminal ileum shows inflammation with granuloma formation. Which of the following is the most likely mechanism of this patient's steatorrhea?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bacterial overgrowth"
+    },
+    {
+     "letter": "B",
+     "text": "Coexisting pancreatic exocrine dysfunction"
+    },
+    {
+     "letter": "C",
+     "text": "Defective release of secretin"
+    },
+    {
+     "letter": "D",
+     "text": "Ineffective reabsorption of bile salts"
+    },
+    {
+     "letter": "E",
+     "text": "Poor mixing of bile salts with dietary lipids"
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "stem": "A 37-year-old man comes to the physician because of a 1-week history of progressive left-sided facial pain and swelling. Initially, the pain was only precipitated by eating, but now it has been constant for the past 3 days. He has no history of serious illness and takes no medications. His temperature is 37.3\u00b0C (99.2\u00b0F), pulse is 88/min, respirations are 16/min, and blood pressure is 136/80 mm Hg. Examination shows an area of edema over the lateral left face that is warm, tender, and erythematous. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Mumps"
+    },
+    {
+     "letter": "B",
+     "text": "Sarcoidosis"
+    },
+    {
+     "letter": "C",
+     "text": "Sialadenitis"
+    },
+    {
+     "letter": "D",
+     "text": "Sj\u00f6gren syndrome"
+    },
+    {
+     "letter": "E",
+     "text": "Temporomandibular joint dysfunction"
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "stem": "An obese 42-year-old woman has an episode of colicky pain in the right upper quadrant of the abdomen that lasts 2 hours and subsides spontaneously. She has no fever or leukocytosis and no signs of peritoneal irritation in the right upper quadrant. Liver function tests show no abnormalities. Ultrasonography shows gallstones. Which of the following is the most likely cause of the abdominal pain?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bacterial growth in bile within the common hepatic duct"
+    },
+    {
+     "letter": "B",
+     "text": "Bacterial invasion of the gallbladder wall"
+    },
+    {
+     "letter": "C",
+     "text": "Transitory chemical irritation of the gallbladder wall"
+    },
+    {
+     "letter": "D",
+     "text": "Transitory obstruction of the common hepatic duct by gallstones"
+    },
+    {
+     "letter": "E",
+     "text": "Transitory obstruction of the cystic duct by gallstones"
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "stem": "A 52-year-old man comes to the physician because of a 4-month history of loose, foul-smelling stools; during this period, he has had a 6.3-kg (14-lb) weight loss despite a good appetite. He also has had urinary frequency and urgency for 3 weeks. He has not had fever, chills, nausea, or vomiting. He has a 10-year history of recurrent alcoholic pancreatitis that required hospitalization once or twice each year because of severe abdominal pain. He has not been hospitalized since he abstained from drinking alcohol 2 years ago, but he has had chronic mild midepigastric pain since that time. During his last hospitalization 2 years ago, an x-ray of the abdomen showed calcifications in the pancreas. He is 175 cm (5 ft 9 in) tall and weighs 69 kg (153 lb); BMI is 23 kg/m\u00b2. Examination shows temporal wasting. Cardiopulmonary examination shows no abnormalities. Abdominal examination shows midepigastric tenderness with no masses or hepatosplenomegaly; bowel sounds are normal. There is no peripheral edema. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Decreased | decreased | normal"
+    },
+    {
+     "letter": "B",
+     "text": "Decreased | increased | normal"
+    },
+    {
+     "letter": "C",
+     "text": "Increased | decreased | decreased"
+    },
+    {
+     "letter": "D",
+     "text": "Increased | increased | decreased"
+    },
+    {
+     "letter": "E",
+     "text": "Increased | normal | decreased"
+    },
+    {
+     "letter": "F",
+     "text": "Normal | normal | decreased"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 52-year-old man comes to the physician because of a 4-month history of loose, foul-smelling stools; during this period, he has had a 6.3-kg (14-lb) weight loss despite a good appetite. He also has had urinary frequency and urgency for 3 weeks. He has not had fever, chills, nausea, or vomiting. He has a 10-year history of recurrent alcoholic pancreatitis that required hospitalization once or twice each year because of severe abdominal pain. He has not been hospitalized since he abstained from drinking alcohol 2 years ago, but he has had chronic mild midepigastric pain since that time. During his last hospitalization 2 years ago, an x-ray of the abdomen showed calcifications in the pancreas. He is 175 cm (5 ft 9 in) tall and weighs 69 kg (153 lb); BMI is 23 kg/m\u00b2. Examination shows temporal wasting. Cardiopulmonary examination shows no abnormalities. Abdominal examination shows midepigastric tenderness with no masses or hepatosplenomegaly; bowel sounds are normal. There is no peripheral edema. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hematocrit",
+       "39%"
+      ],
+      [
+       "Mean corpuscular volume",
+       "84 \u00b5m\u00b3"
+      ],
+      [
+       "Leukocyte count",
+       "9000/mm\u00b3"
+      ],
+      [
+       "Segmented neutrophils",
+       "72%",
+       1
+      ],
+      [
+       "Lymphocytes",
+       "18%",
+       1
+      ],
+      [
+       "Monocytes",
+       "10%",
+       1
+      ],
+      [
+       "Platelet count",
+       "230,000/mm\u00b3"
+      ],
+      [
+       "Serum",
+       ""
+      ],
+      [
+       "Urea nitrogen",
+       "17 mg/dL",
+       1
+      ],
+      [
+       "Glucose",
+       "280 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "1.2 mg/dL",
+       1
+      ],
+      [
+       "Protein, total",
+       "5.8 g/dL",
+       1
+      ],
+      [
+       "Albumin",
+       "2.7 g/dL",
+       2
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following sets of findings is the most likely explanation for this patient's increased serum glucose concentration?"
+    }
+   ],
+   "choice_columns": [
+    "Insulin Production",
+    "Glucagon Production",
+    "Peripheral Insulin Response"
+   ]
+  },
+  {
+   "number": 31,
+   "stem": "A 23-year-old woman comes to the office because of a 6-week history of fatigue and swelling of her eyelids, ankles, and feet. She has no history of serious illness and takes no medications. She is 163 cm (5 ft 4 in) tall and weighs 54 kg (120 lb); BMI is 21 kg/m\u00b2. Vital signs are within normal limits. Examination shows 2+ periorbital edema and 3+ pedal edema. No other abnormalities are noted. Fasting serum studies show a total cholesterol concentration of 348 mg/dL and triglyceride concentration of greater than 400 mg/dL. This patient is at greatest risk for which of the following complications?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Deep venous thrombosis"
+    },
+    {
+     "letter": "B",
+     "text": "Hypothyroidism"
+    },
+    {
+     "letter": "C",
+     "text": "Nephrolithiasis"
+    },
+    {
+     "letter": "D",
+     "text": "Peripheral vascular disease"
+    },
+    {
+     "letter": "E",
+     "text": "Stasis dermatitis"
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "stem": "A 20-year-old man is brought to the emergency department unconscious 30 minutes after a motor vehicle collision. His temperature is 36.2\u00b0C (97.2\u00b0F), pulse is 150/min, respirations are 18/min, and palpable systolic blood pressure is 60 mm Hg. Examination shows multiple lacerations and contusions over the trunk and upper and lower extremities and abdominal distention. After administration of intravenous fluids, splenectomy, and transfusion of 4 units of packed red blood cells, his condition stabilizes. Twenty-four hours later, his pulse is 88/min, and blood pressure is 120/70 mm Hg. Abdominal examination shows a normal-appearing surgical incision. Over the past 12 hours, his urine output has been 100 mL. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute tubular necrosis"
+    },
+    {
+     "letter": "B",
+     "text": "Hypovolemia"
+    },
+    {
+     "letter": "C",
+     "text": "Interstitial nephritis"
+    },
+    {
+     "letter": "D",
+     "text": "Transfusion reaction"
+    },
+    {
+     "letter": "E",
+     "text": "Urinary tract obstruction"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 20-year-old man is brought to the emergency department unconscious 30 minutes after a motor vehicle collision. His temperature is 36.2\u00b0C (97.2\u00b0F), pulse is 150/min, respirations are 18/min, and palpable systolic blood pressure is 60 mm Hg. Examination shows multiple lacerations and contusions over the trunk and upper and lower extremities and abdominal distention. After administration of intravenous fluids, splenectomy, and transfusion of 4 units of packed red blood cells, his condition stabilizes. Twenty-four hours later, his pulse is 88/min, and blood pressure is 120/70 mm Hg. Abdominal examination shows a normal-appearing surgical incision. Over the past 12 hours, his urine output has been 100 mL. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Serum",
+       ""
+      ],
+      [
+       "Na\u207a",
+       "140 mEq/L",
+       1
+      ],
+      [
+       "K\u207a",
+       "4.2 mEq/L",
+       1
+      ],
+      [
+       "Urea nitrogen",
+       "30 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "2.2 mg/dL",
+       1
+      ],
+      [
+       "Urine",
+       ""
+      ],
+      [
+       "Na\u207a",
+       "70 mEq/L",
+       1
+      ],
+      [
+       "Osmolality",
+       "280 mOsmol/kg",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "stem": "A 77-year-old man with osteoarthritis comes to the office because of a 2-week history of increasing right knee pain. He was diagnosed with osteoarthritis 5 years ago. Last year, an x-ray of the right knee showed mild degenerative changes. He has been treated with increasing doses of ibuprofen and now takes 800 mg of ibuprofen three times daily. He tries to avoid walking because of the pain. He has not had abdominal pain, change in appetite, or any other symptoms. His temperature is 37.0\u00b0C (98.6\u00b0F). On examination, flexion of the right knee is limited to 20 degrees. There are no effusions. The remainder of the examination shows no abnormalities. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Continue ibuprofen at the current dose and repeat the laboratory studies in 2 weeks"
+    },
+    {
+     "letter": "B",
+     "text": "Continue ibuprofen at the current dose and begin oral hydrocortisone"
+    },
+    {
+     "letter": "C",
+     "text": "Decrease the dose of ibuprofen and begin oral prednisone"
+    },
+    {
+     "letter": "D",
+     "text": "Discontinue ibuprofen and administer an intra-articular injection of triamcinolone"
+    },
+    {
+     "letter": "E",
+     "text": "Switch from ibuprofen to oral celecoxib"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 77-year-old man with osteoarthritis comes to the office because of a 2-week history of increasing right knee pain. He was diagnosed with osteoarthritis 5 years ago. Last year, an x-ray of the right knee showed mild degenerative changes. He has been treated with increasing doses of ibuprofen and now takes 800 mg of ibuprofen three times daily. He tries to avoid walking because of the pain. He has not had abdominal pain, change in appetite, or any other symptoms. His temperature is 37.0\u00b0C (98.6\u00b0F). On examination, flexion of the right knee is limited to 20 degrees. There are no effusions. The remainder of the examination shows no abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "13.6 g/dL"
+      ],
+      [
+       "Leukocyte count",
+       "8500/mm\u00b3"
+      ],
+      [
+       "Serum",
+       ""
+      ],
+      [
+       "Urea nitrogen",
+       "32 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "3 mg/dL",
+       1
+      ],
+      [
+       "Urine",
+       ""
+      ],
+      [
+       "Blood",
+       "negative",
+       1
+      ],
+      [
+       "Protein",
+       "negative",
+       1
+      ],
+      [
+       "RBC",
+       "none",
+       1
+      ],
+      [
+       "WBC",
+       "none",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most appropriate next step in management?"
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "stem": "An 82-year-old man comes to the physician because of a 1-month history of urinary frequency and dribbling of small amounts of urine. He has not had pain on urination or fever. He is alert and oriented. His temperature is 36.7\u00b0C (98\u00b0F), pulse is 86/min, respirations are 16/min, and blood pressure is 145/90 mm Hg. Rectal examination shows an enlarged, smooth, nontender prostate. The remainder of the examination shows no abnormalities. Bladder catheterization shows a postvoid residual volume of 750 mL. Urinalysis is within normal limits. Which of the following is the most likely cause of this patient's incontinence?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bladder neck obstruction"
+    },
+    {
+     "letter": "B",
+     "text": "Detrusor hyperactivity"
+    },
+    {
+     "letter": "C",
+     "text": "Neurogenic bladder"
+    },
+    {
+     "letter": "D",
+     "text": "Prostatic infection"
+    },
+    {
+     "letter": "E",
+     "text": "Urethral hypermobility"
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "stem": "A 67-year-old man comes to the physician because of a 2-day history of fever, nausea, a continuous urge to void, and progressive difficulty with urination. Every 30 minutes, he passes a small amount of urine and has an uncomfortable burning sensation. He says he has slept poorly during this period. Prior to the onset of his current symptoms, he had a 12-week history of difficulty initiating a urine stream and of awakening two to three times nightly to urinate. He has no history of serious illness and takes no medications. His temperature is 38.2\u00b0C (100.8\u00b0F), pulse is 74/min, and blood pressure is 170/90 mm Hg. Cardiac examination shows no abnormalities. Abdominal examination shows suprapubic fullness. Rectal examination shows a symmetrically enlarged prostate with no tenderness or masses. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Ultrasonography of the kidneys"
+    },
+    {
+     "letter": "B",
+     "text": "CT scan of the pelvis"
+    },
+    {
+     "letter": "C",
+     "text": "Furosemide therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Levofloxacin therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Placement of a urinary catheter"
+    },
+    {
+     "letter": "F",
+     "text": "Hemodialysis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 67-year-old man comes to the physician because of a 2-day history of fever, nausea, a continuous urge to void, and progressive difficulty with urination. Every 30 minutes, he passes a small amount of urine and has an uncomfortable burning sensation. He says he has slept poorly during this period. Prior to the onset of his current symptoms, he had a 12-week history of difficulty initiating a urine stream and of awakening two to three times nightly to urinate. He has no history of serious illness and takes no medications. His temperature is 38.2\u00b0C (100.8\u00b0F), pulse is 74/min, and blood pressure is 170/90 mm Hg. Cardiac examination shows no abnormalities. Abdominal examination shows suprapubic fullness. Rectal examination shows a symmetrically enlarged prostate with no tenderness or masses. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hematocrit",
+       "45%"
+      ],
+      [
+       "Leukocyte count",
+       "18,300/mm\u00b3"
+      ],
+      [
+       "Platelet count",
+       "230,000/mm\u00b3"
+      ],
+      [
+       "Serum",
+       ""
+      ],
+      [
+       "Na\u207a",
+       "132 mEq/L",
+       1
+      ],
+      [
+       "K\u207a",
+       "5.3 mEq/L",
+       1
+      ],
+      [
+       "Cl\u207b",
+       "103 mEq/L",
+       1
+      ],
+      [
+       "HCO\u2083\u207b",
+       "21 mEq/L",
+       1
+      ],
+      [
+       "Urea nitrogen",
+       "78 mg/dL",
+       1
+      ],
+      [
+       "Glucose",
+       "134 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "4.8 mg/dL",
+       1
+      ],
+      [
+       "Urine",
+       ""
+      ],
+      [
+       "Glucose",
+       "negative",
+       1
+      ],
+      [
+       "Protein",
+       "1+",
+       1
+      ],
+      [
+       "RBC",
+       "30/hpf",
+       1
+      ],
+      [
+       "WBC",
+       "50/hpf",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most appropriate initial step in management?"
+    }
+   ]
+  },
+  {
+   "number": 36,
+   "stem": "A previously healthy 22-year-old woman comes to the emergency department because of a 7-day history of vaginal discharge and a 3-day history of pustular lesions over her chest and arms. She has been sexually active with a new male partner for 2 weeks; they do not use condoms. Her only medication is an oral contraceptive. On arrival, her temperature is 38.3\u00b0C (101\u00b0F), pulse is 90/min, and blood pressure is 100/70 mm Hg. Examination shows approximately 10 pustular lesions over the thorax and upper extremities. Which of the following is the most appropriate pharmacotherapy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Azithromycin"
+    },
+    {
+     "letter": "B",
+     "text": "Ceftriaxone"
+    },
+    {
+     "letter": "C",
+     "text": "Nafcillin"
+    },
+    {
+     "letter": "D",
+     "text": "Penicillin"
+    },
+    {
+     "letter": "E",
+     "text": "Vancomycin"
+    }
+   ]
+  },
+  {
+   "number": 37,
+   "stem": "A 28-year-old woman comes to the office because of an 8-week history of fatigue and cold intolerance. She has a 2-year history of bipolar disorder. At the age of 4 years, she was hospitalized for 2 days for treatment of meningitis. At the age of 16 years, she had loss of consciousness after a motor vehicle collision. Her medications are divalproex, an oral contraceptive, and a daily multivitamin. Her brother has type 1 diabetes mellitus. The patient does not smoke cigarettes. She drinks two 12-oz beers daily and smokes marijuana four times monthly. She appears well developed and well nourished. Her temperature is 36.4\u00b0C (97.5\u00b0F), pulse is 54/min, respirations are 14/min, and blood pressure is 120/74 mm Hg. The thyroid gland is nontender and cannot be palpated. Deep tendon reflexes are 2+. The remainder of the examination, including cardiac examination, shows no abnormalities. Serum studies show a thyroid-stimulating hormone concentration of 23 \u00b5U/mL and free thyroxine concentration of 0.5 ng/dL (N=0.8\u20132.4). Which of the following historical factors has most likely increased this patient's risk for her current condition?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol consumption"
+    },
+    {
+     "letter": "B",
+     "text": "Childhood illness"
+    },
+    {
+     "letter": "C",
+     "text": "Current medications"
+    },
+    {
+     "letter": "D",
+     "text": "Family history"
+    },
+    {
+     "letter": "E",
+     "text": "History of motor vehicle collision"
+    },
+    {
+     "letter": "F",
+     "text": "Illicit drug use"
+    }
+   ]
+  },
+  {
+   "number": 38,
+   "stem": "A 42-year-old woman is admitted to the hospital because of a 1-month history of burning and tingling of the skin over all the extremities and fatigue. She has hypertension and chronic low back pain. Her only medication is hydrochlorothiazide. She appears tired but is not in acute distress. Her temperature is 37.2\u00b0C (99\u00b0F), pulse is 88/min, respirations are 14/min, and blood pressure is 110/80 mm Hg. Tapping over the facial nerve produces an involuntary contraction of the ipsilateral muscles. The remainder of the examination shows no abnormalities. Serum studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Autonomous secretion of aldosterone"
+    },
+    {
+     "letter": "B",
+     "text": "Autonomous secretion of parathyroid hormone"
+    },
+    {
+     "letter": "C",
+     "text": "Deficiency of parathyroid hormone"
+    },
+    {
+     "letter": "D",
+     "text": "Deficiency of vitamin B\u2081\u2082 (cobalamin)"
+    },
+    {
+     "letter": "E",
+     "text": "Excess secretion of 25-hydroxyvitamin D"
+    },
+    {
+     "letter": "F",
+     "text": "Excess secretion of magnesium"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 42-year-old woman is admitted to the hospital because of a 1-month history of burning and tingling of the skin over all the extremities and fatigue. She has hypertension and chronic low back pain. Her only medication is hydrochlorothiazide. She appears tired but is not in acute distress. Her temperature is 37.2\u00b0C (99\u00b0F), pulse is 88/min, respirations are 14/min, and blood pressure is 110/80 mm Hg. Tapping over the facial nerve produces an involuntary contraction of the ipsilateral muscles. The remainder of the examination shows no abnormalities. Serum studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Na\u207a",
+       "138 mEq/L"
+      ],
+      [
+       "K\u207a",
+       "4.1 mEq/L"
+      ],
+      [
+       "Cl\u207b",
+       "100 mEq/L"
+      ],
+      [
+       "Ca\u00b2\u207a",
+       "7.1 mg/dL"
+      ],
+      [
+       "Phosphate",
+       "6 mg/dL"
+      ],
+      [
+       "Protein, total",
+       "9 g/dL"
+      ],
+      [
+       "Albumin",
+       "5 g/dL",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely explanation for this patient's condition?"
+    }
+   ]
+  },
+  {
+   "number": 39,
+   "stem": "A 32-year-old woman, gravida 1, para 1, comes to the physician because she has not been able to conceive for 12 months. Her son was born 4 years ago. Her menses were normal until 1 year ago when they became irregular. She has not had a menstrual period for the past 6 months. She has also had a small amount of milky secretion from her breasts. She does not take medications. Her vital signs are within normal limits. Examination shows no abnormalities except for galactorrhea. Her serum prolactin concentration is 200 ng/mL. A pregnancy test is negative. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cytologic examination of breast secretions"
+    },
+    {
+     "letter": "B",
+     "text": "Measurement of serum estradiol concentration"
+    },
+    {
+     "letter": "C",
+     "text": "Measurement of serum follicle-stimulating and luteinizing hormone concentrations"
+    },
+    {
+     "letter": "D",
+     "text": "Mammography"
+    },
+    {
+     "letter": "E",
+     "text": "MRI of the pituitary gland"
+    }
+   ]
+  },
+  {
+   "number": 40,
+   "stem": "A 32-year-old woman comes to the emergency department 12 hours after the sudden onset of fever, diffuse muscle and bone pain, and dizziness. She has no history of serious illness and takes no medications. Her temperature is 39\u00b0C (102.2\u00b0F), pulse is 100/min, and blood pressure is 90/50 mm Hg while supine. Her palpable systolic blood pressure is 70 mm Hg while sitting. Examination shows a diffuse, erythematous, macular rash over the face, trunk, hands, and feet. There is desquamation over the palms of the hands. The lungs are clear to auscultation. Cardiac examination shows no murmurs or gallops. There is 1+ peripheral edema bilaterally. Pelvic and neurologic examinations show no abnormalities. Which of the following is the most appropriate next step in treatment?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Oral prednisone"
+    },
+    {
+     "letter": "B",
+     "text": "Intravenous dopamine"
+    },
+    {
+     "letter": "C",
+     "text": "Intravenous fluids"
+    },
+    {
+     "letter": "D",
+     "text": "Intravenous metronidazole"
+    },
+    {
+     "letter": "E",
+     "text": "Intravenous penicillin"
+    }
+   ]
+  },
+  {
+   "number": 41,
+   "stem": "An 82-year-old woman comes to the office because of a 3-week history of bilateral frontal headaches and a 3-day history of pain over the parietal skull regions. She also has claudication of the jaw and tongue after she chews vigorously. Examination and complete blood count 6 months ago showed no abnormalities. Today, her temperature is 38.5\u00b0C (101.3\u00b0F), pulse is 90/min and regular, respirations are 20/min, and blood pressure is 160/85 mm Hg. On physical examination, there is tenderness of the temporal regions bilaterally with the left more tender than the right. Results of laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Dendritic corneal ulceration"
+    },
+    {
+     "letter": "B",
+     "text": "Hyperviscosity of the retinal veins"
+    },
+    {
+     "letter": "C",
+     "text": "Ischemic optic neuropathy"
+    },
+    {
+     "letter": "D",
+     "text": "Scleromalacia perforans"
+    },
+    {
+     "letter": "E",
+     "text": "Uveitis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "An 82-year-old woman comes to the office because of a 3-week history of bilateral frontal headaches and a 3-day history of pain over the parietal skull regions. She also has claudication of the jaw and tongue after she chews vigorously. Examination and complete blood count 6 months ago showed no abnormalities. Today, her temperature is 38.5\u00b0C (101.3\u00b0F), pulse is 90/min and regular, respirations are 20/min, and blood pressure is 160/85 mm Hg. On physical examination, there is tenderness of the temporal regions bilaterally with the left more tender than the right. Results of laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hematocrit",
+       "27%"
+      ],
+      [
+       "Mean corpuscular volume",
+       "87 \u00b5m\u00b3"
+      ],
+      [
+       "Leukocyte count",
+       "5800/mm\u00b3 with a normal differential"
+      ],
+      [
+       "Platelet count",
+       "450,000/mm\u00b3"
+      ],
+      [
+       "Erythrocyte sedimentation rate",
+       "78 mm/h"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely ophthalmic complication of this disorder?"
+    }
+   ]
+  },
+  {
+   "number": 42,
+   "stem": "A 27-year-old woman comes to the physician because of a 6-month history of her hands and fingers becoming tender and turning white on exposure to cold. The symptoms occur four times monthly. She has not had any other symptoms. She has no history of serious illness and takes no medications. She has smoked one pack of cigarettes daily for 8 years. Examination shows no abnormalities. Results of laboratory studies are within the reference range. In addition to smoking cessation, which of the following is the most appropriate recommendation?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Dressing warmly in cold weather"
+    },
+    {
+     "letter": "B",
+     "text": "Doxazosin therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Prednisone therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Propranolol therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Sympathectomy"
+    }
+   ]
+  },
+  {
+   "number": 43,
+   "stem": "A 27-year-old man, who works for a lawn maintenance service, is brought to the emergency department by his supervisor 10 minutes after he was found incoherent and wandering around the neighborhood where they were working in the late afternoon. His supervisor reports that the patient was fine when he arrived at work at 6:30 AM, but no one could locate him after they took a lunch break at noon. The temperature outside is 103\u00b0F. He takes an over-the-counter antihistamine for severe allergies. His father died of a myocardial infarction at the age of 39 years. His mother and sister have autoimmune thyroiditis. He is alert but not oriented to person, place, or time. His temperature is 39.4\u00b0C (103\u00b0F), pulse is 100/min, respirations are 18/min, and blood pressure is 120/68 mm Hg. Examination shows warm, dry skin. The pupils are 4 mm and sluggishly reactive. Neurologic examination shows no muscle rigidity. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Heat stroke"
+    },
+    {
+     "letter": "B",
+     "text": "Malignant hyperthermia"
+    },
+    {
+     "letter": "C",
+     "text": "Myocardial ischemia"
+    },
+    {
+     "letter": "D",
+     "text": "Neuroleptic malignant syndrome"
+    },
+    {
+     "letter": "E",
+     "text": "Thyroid storm"
+    }
+   ]
+  },
+  {
+   "number": 44,
+   "stem": "A 24-year-old man who is employed as a landscaper is brought to the emergency department by a coworker 20 minutes after he collapsed while working in a garden; he had light-headedness just before he lost consciousness. On arrival, he is responsive but is unable to give a medical history. His temperature is 37.2\u00b0C (99\u00b0F), pulse is 125/min, respirations are 28/min, and palpable systolic blood pressure is 70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 92%. Wheezes are heard bilaterally. Which of the following is the most appropriate immediate step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Arterial blood gas analysis"
+    },
+    {
+     "letter": "B",
+     "text": "Determination of eosinophil count"
+    },
+    {
+     "letter": "C",
+     "text": "Determination of peak expiratory flow rate"
+    },
+    {
+     "letter": "D",
+     "text": "Measurement of plasma histamine concentration"
+    },
+    {
+     "letter": "E",
+     "text": "Toxicology screening"
+    },
+    {
+     "letter": "F",
+     "text": "Administration of corticosteroids"
+    },
+    {
+     "letter": "G",
+     "text": "Administration of diphenhydramine"
+    },
+    {
+     "letter": "H",
+     "text": "Administration of epinephrine"
+    }
+   ]
+  },
+  {
+   "number": 45,
+   "stem": "A 74-year-old woman is admitted to the hospital following a myocardial infarction. She is confused and has cool, clammy skin. Over the next hour, her blood pressure decreases from 148/74 mm Hg to 80/40 mm Hg. Arterial blood gas analysis is most likely to show which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Hypoxemia with normal pH"
+    },
+    {
+     "letter": "B",
+     "text": "Metabolic acidosis"
+    },
+    {
+     "letter": "C",
+     "text": "Metabolic alkalosis"
+    },
+    {
+     "letter": "D",
+     "text": "Respiratory acidosis"
+    },
+    {
+     "letter": "E",
+     "text": "Respiratory alkalosis"
+    }
+   ]
+  },
+  {
+   "number": 46,
+   "stem": "A 52-year-old man is brought to the emergency department because of a 1-day history of fever and chills. He received the diagnosis of small cell carcinoma of the lung 1 month ago and is undergoing chemotherapy. A right subclavian central venous catheter is in place. His temperature is 38.9\u00b0C (102.1\u00b0F), pulse is 124/min, respirations are 24/min, and blood pressure is 104/68 mm Hg. Examination shows warm, flushed skin. The catheter site is slightly erythematous, and there is tenderness over the subcutaneous pocket. His leukocyte count is 12,300/mm\u00b3. A chest x-ray shows a nodule in the right upper lobe. Which of the following is the most likely causal organism?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Candida albicans"
+    },
+    {
+     "letter": "B",
+     "text": "Clostridium perfringens"
+    },
+    {
+     "letter": "C",
+     "text": "Escherichia coli"
+    },
+    {
+     "letter": "D",
+     "text": "Pseudomonas aeruginosa"
+    },
+    {
+     "letter": "E",
+     "text": "Staphylococcus epidermidis"
+    }
+   ]
+  },
+  {
+   "number": 47,
+   "stem": "A 37-year-old woman comes to the physician for HIV screening. She is asymptomatic. She has no history of serious illness and takes no medications. She does not drink alcohol or use illicit drugs. She has had two lifetime male sexual partners, and they used condoms consistently. Examination shows no abnormalities. An ELISA is positive for HIV; the sensitivity of the ELISA is 95%, and the specificity is 90%. Which of the following represents the most appropriate sensitivity and specificity of an additional test to confirm this patient's diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "95% | 35%"
+    },
+    {
+     "letter": "B",
+     "text": "99% | 90%"
+    },
+    {
+     "letter": "C",
+     "text": "99% | 95%"
+    },
+    {
+     "letter": "D",
+     "text": "99% | 99%"
+    }
+   ],
+   "choice_columns": [
+    "Sensitivity",
+    "Specificity"
+   ]
+  },
+  {
+   "number": 48,
+   "stem": "A study is conducted to assess a possible association between regular use of alcohol and colon cancer. Cases consist of patients hospitalized with colon cancer; controls consist of age- and gender-matched patients admitted to the same hospital for treatment of an acute injury. Cases and controls are interviewed after their conditions stabilize. The researchers conclude that regular use of alcohol reduced the risk of colon cancer. Which of the following is the most important reason to be concerned about the authors' conclusion?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Confounding by age"
+    },
+    {
+     "letter": "B",
+     "text": "Inappropriate case group"
+    },
+    {
+     "letter": "C",
+     "text": "Inappropriate control group"
+    },
+    {
+     "letter": "D",
+     "text": "Lack of incidence rates for alcohol users and nonusers"
+    }
+   ]
+  },
+  {
+   "number": 49,
+   "stem": "A 77-year-old man has had intermittent confusion since transfer from the hospital to hospice care 6 days ago. His blood pressure has ranged between 90/45 mm Hg and 70/20 mm Hg during this period. He was treated in the hospital for a myocardial infarction sustained 3 weeks ago. During the past 8 years, he has been admitted to the hospital four times for myocardial infarction. He has been treated unsuccessfully for atrial and ventricular arrhythmias and has been unable to tolerate inotropic agents. He has had left hemiparesis since he sustained a stroke 30 years ago. His physician has explained to him and his family that he is not a candidate for cardiac transplant or implant of a left ventricular assistance device. The patient has severe chronic back pain. His only medication is morphine. The patient's advance directive designates his daughter as his health care proxy, and the patient has explained that he wants his daughter to make medical decisions for him. The daughter says that the hospice care is insufficient in controlling her father's pain and asks that he be admitted to the hospital. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Discuss the patient's pain control with the hospice staff"
+    },
+    {
+     "letter": "B",
+     "text": "Spiritual counseling"
+    },
+    {
+     "letter": "C",
+     "text": "Psychiatric assessment"
+    },
+    {
+     "letter": "D",
+     "text": "Admission to the hospital"
+    },
+    {
+     "letter": "E",
+     "text": "Echocardiography and feeding tube placement"
+    }
+   ]
+  },
+  {
+   "number": 50,
+   "stem": "A 54-year-old man is hospitalized because of a 5-day history of chills and moderate pain, edema, and erythema of the right foot. His symptoms began 2 days after he stepped on a nail. He has coronary artery disease, type 2 diabetes mellitus, hypertension, and hyperlipidemia. He has no known drug allergies. His medications are metformin, insulin, lisinopril, metoprolol, atorvastatin, and aspirin. His temperature is 38.5\u00b0C (101.3\u00b0F), pulse is 110/min, respirations are 16/min, and blood pressure is 145/92 mm Hg. Examination of the right lower extremity shows erythema, warmth, and tenderness to palpation from the proximal aspect of the ankle to the dorsum of the foot. The remainder of the examination shows no abnormalities. Intravenous vancomycin and piperacillin-tazobactam therapy is begun, and the patient's home medication regimen is continued. While filling the prescription, the pharmacist notices a problem in the medication order. Investigation shows that the physician wrote the prescription in an immediate-release formulation instead of an extended-release formulation. Which of the following best characterizes this type of medical error?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Active failure"
+    },
+    {
+     "letter": "B",
+     "text": "Adverse event"
+    },
+    {
+     "letter": "C",
+     "text": "Latent condition"
+    },
+    {
+     "letter": "D",
+     "text": "Near miss"
+    },
+    {
+     "letter": "E",
+     "text": "Sentinel event"
+    }
+   ]
+  }
+ ]
+}
