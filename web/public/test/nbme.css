@@ -449,4 +449,5 @@ html.white-on-black #review .ITSMCOptionTable.rev-wrong .ITSMCOptionMarker { acc
   .qstem table { border-collapse: collapse; margin: .45em 0 .7em; font-size: .95em }
   .qstem td { padding: 1px 16px 1px 0; vertical-align: top }
   .qstem td.sub { padding-left: 24px }
+  .qstem td.sub2 { padding-left: 48px }
   .qcols { margin: .5em 0 .1em; font-weight: 700; font-size: .92em; opacity: .75 }

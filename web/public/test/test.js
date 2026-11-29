@@ -170,11 +170,12 @@ function renderStructured(n, container, opts) {
         const t = document.createElement('table');
         for (const row of b.rows) {
           const tr = document.createElement('tr');
-          const sub = typeof row[row.length - 1] === 'number';
+          const last = row[row.length - 1];
+          const sub = typeof last === 'number' ? last : 0;
           for (const cell of row) {
             if (typeof cell !== 'string') continue;
             const td = document.createElement('td');
-            if (sub && tr.childNodes.length === 0) td.className = 'sub';
+            if (sub && tr.childNodes.length === 0) td.className = sub >= 2 ? 'sub2' : 'sub';
             td.textContent = cell;
             tr.appendChild(td);
           }
