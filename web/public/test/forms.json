@@ -12,8 +12,7 @@
           "size_mb": 69.7,
           "q_mb": 20.1,
           "a_mb": 49.6,
-          "structured": "data/fm3",
-          "structured_mb": 2.8
+          "structured": "data/fm3"
         }
       ]
     },
@@ -48,5 +47,5 @@
       "forms": []
     }
   ],
-  "note": "Add a form by placing questions.pdf and answers.pdf in test/forms/<dir>/ and adding an entry here. form-config.js must carry the item count, option letters and page map for that form. q_mb and a_mb are the separate question and answer PDF sizes: questions download up front, answers only after the block is submitted. A form with \"structured\" renders from extracted JSON (questions.json up front; answers.json only after whole-test submit) instead of hosted PDFs; structured_mb is that JSON+figure payload size shown in place of size_mb."
+  "note": "Add a form by placing questions.pdf and answers.pdf in test/forms/<dir>/ and adding an entry here. form-config.js must carry the item count, option letters and page map for that form. q_mb and a_mb are the separate question and answer PDF sizes: questions download up front, answers only after the block is submitted. A form with \"structured\" renders from extracted JSON (questions.json up front; answers.json only after whole-test submit) instead of hosted PDFs."
 }
