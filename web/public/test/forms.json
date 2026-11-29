@@ -148,6 +148,13 @@
                               "items": 50,
                               "loaded": true,
                               "structured": "data/ob5"
+                        },
+                        {
+                              "n": 6,
+                              "dir": "ob-6",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/ob6"
                         }
                   ]
             },
