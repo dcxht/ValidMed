@@ -1235,9 +1235,12 @@ async function scoreNow() {
   save();
 }
 
-function doneView() {
+async function doneView() {
   show('done');
   applyTheme();
+  // Re-grade finished structured sessions against the current key data, so
+  // attempts completed before a key correction show a consistent score.
+  if (S.status === 'finished' && CFG.structured && S.score) await scoreNow();
   const sb = $('scoreBox');
   if (S.score) {
     sb.innerHTML = `<div class="score-big">${S.score.correct} / ${S.score.total}</div>
@@ -1296,6 +1299,7 @@ async function showReview(n) {
         }
         exp.appendChild(h); exp.appendChild(d);
       };
+      if (ans.key_note) mk(ans.key_note_title || 'Key note - independently researched, not from the printed source', ans.key_note);
       mk(ans.correct ? 'Correct Answer: ' + ans.correct : 'Explanation', ans.correct_discussion);
       mk('Incorrect Options', ans.incorrect_discussion);
       mk('Educational Objective', ans.educational_objective);
