@@ -82,6 +82,13 @@
                               "items": 50,
                               "loaded": true,
                               "structured": "data/im8"
+                        },
+                        {
+                              "n": 10,
+                              "dir": "im-10",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/im10"
                         }
                   ]
             },
