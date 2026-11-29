@@ -51,19 +51,22 @@
     border-radius: 6px; padding: 3px 8px; font-size: 12px; }
   .exam-bar2 button.on { background: #ffd43b; color: #1a1a1a; border-color: #ffd43b; font-weight: 700; }
   .exam-bar2 .spacer { flex: 1; }
-  #qview { position: relative; max-width: 1000px; margin: 0 auto; background: #fff; }
+  #qview { position: relative; max-width: 1000px; margin: 0 auto; background: #fff;
+    overflow: auto; }
+  #zoom { position: relative; }
   #qview canvas { display: block; width: 100%; height: auto; }
   #hlayer { position: absolute; inset: 0; touch-action: none; display: none; }
   #hlayer.on { display: block; cursor: crosshair; }
   .hlrect { position: absolute; background: rgba(255, 235, 59, .42); border: 1px solid rgba(230,200,0,.7);
     border-radius: 2px; pointer-events: none; }
   .choices { max-width: 1000px; margin: 0 auto; padding: 10px; display: flex; flex-wrap: wrap; gap: 8px;
-    background: #fff; border-top: 1px solid var(--line); }
+    background: #fff; border-top: 1px solid var(--line);
+    position: sticky; bottom: 45px; z-index: 19; }
   .choice { min-width: 46px; padding: 10px 12px; font-size: 16px; font-weight: 700; border-radius: 8px;
     border: 2px solid var(--line); background: #fff; }
   .choice.sel { border-color: var(--accent); background: #fff3ea; color: var(--accent); }
-  .exam-nav { position: sticky; bottom: 0; background: var(--card); border-top: 1px solid var(--line);
-    padding: 8px 10px; display: flex; gap: 8px; align-items: center; z-index: 20; }
+  .exam-nav { position: sticky; bottom: 0; min-height: 45px; background: var(--card); border-top: 1px solid var(--line);
+    padding: 6px 10px; display: flex; gap: 8px; align-items: center; z-index: 20; }
   .exam-nav .spacer { flex: 1; }
 
   .overlay { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 50;
@@ -138,13 +141,15 @@
     <button id="pauseBtn">Pause</button>
   </div>
   <div class="exam-bar2">
+    <button id="zoomOut" title="Zoom out">&minus;</button>
+    <button id="zoomIn" title="Zoom in">+</button>
     <button id="labsBtn">Lab Values</button>
     <button id="hlBtn">Highlight</button>
     <button id="hlClear" class="hidden">Clear marks</button>
     <span class="spacer"></span>
     <span id="saveState">saved</span>
   </div>
-  <div id="qview"><div id="pages"></div><div id="hlayer"></div></div>
+  <div id="qview"><div id="zoom"><div id="pages"></div><div id="hlayer"></div></div></div>
   <div class="choices" id="choices"></div>
   <div class="exam-nav">
     <button class="btn secondary" id="prevBtn">&larr; Previous</button>
@@ -405,6 +410,7 @@ async function startExam(resume, mode) {
 async function showItem(n) {
   S.current = n; markDirty();
   itemEnterAt = Date.now();
+  applyZoom();
   $('itemInd').textContent = `Item ${n} of ${N}`;
   $('clock').textContent = fmtClock(remaining());
   $('markBtn').classList.toggle('on', S.marked.includes(n));
@@ -437,6 +443,21 @@ function renderChoices() {
   }
 }
 
+// zoom: fit-width by default on desktop, 2x with pan on small screens
+const ZOOM_LEVELS = [1, 1.5, 2, 2.5, 3];
+let zoom = window.matchMedia('(max-width: 600px)').matches ? 2 : 1;
+function applyZoom() { $('zoom').style.width = (zoom * 100) + '%'; }
+$('zoomIn').onclick = () => {
+  const i = ZOOM_LEVELS.findIndex(z => z > zoom + 0.01);
+  zoom = ZOOM_LEVELS[i === -1 ? ZOOM_LEVELS.length - 1 : i];
+  applyZoom();
+};
+$('zoomOut').onclick = () => {
+  const below = ZOOM_LEVELS.filter(z => z < zoom - 0.01);
+  zoom = below.length ? below[below.length - 1] : ZOOM_LEVELS[0];
+  applyZoom();
+};
+
 // highlighting (area marks on the question image, saved per item)
 function drawHl() {
   const layer = $('hlayer');
@@ -454,13 +475,13 @@ function drawHl() {
 let drag = null;
 $('hlayer').addEventListener('pointerdown', e => {
   if (!hlMode) return;
-  const b = $('qview').getBoundingClientRect();
+  const b = $('zoom').getBoundingClientRect();
   drag = { x0: (e.clientX - b.left) / b.width, y0: (e.clientY - b.top) / b.height, el: null };
   $('hlayer').setPointerCapture(e.pointerId);
 });
 $('hlayer').addEventListener('pointermove', e => {
   if (!drag) return;
-  const b = $('qview').getBoundingClientRect();
+  const b = $('zoom').getBoundingClientRect();
   const x1 = (e.clientX - b.left) / b.width, y1 = (e.clientY - b.top) / b.height;
   if (!drag.el) { drag.el = document.createElement('div'); drag.el.className = 'hlrect'; $('hlayer').appendChild(drag.el); }
   drag.el.style.left = (Math.min(drag.x0, x1) * 100) + '%';
