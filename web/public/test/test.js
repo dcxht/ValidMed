@@ -73,6 +73,29 @@ function loadSession() {
 let S = loadSession();
 function save() { localStorage.setItem(SKEY, JSON.stringify(S)); }
 function markDirty() { save(); }
+// Sessions are per form: SKEY always holds the ACTIVE form's session (boot
+// continuity, and where an in-progress attempt lives), and switching forms
+// stashes the current one under SKEY:dir so a paused or finished attempt on
+// another form survives. v3 sessions saved before this split load exactly as
+// before - the active form's slot is created on the first switch.
+function sessionKey(dir) { return SKEY + ':' + dir; }
+function readSessionSlot(dir) {
+  try {
+    const raw = localStorage.getItem(sessionKey(dir));
+    if (!raw) return null;
+    const s = Object.assign(blankSession(), JSON.parse(raw));
+    s.settings = Object.assign(blankSession().settings, (JSON.parse(raw)).settings || {});
+    return s.status && s.status !== 'idle' ? s : null;
+  } catch { return null; }
+}
+function switchSessionTo(dir) {
+  if (S.dir && S.dir !== dir && S.status !== 'idle') {
+    localStorage.setItem(sessionKey(S.dir), JSON.stringify(S));
+  }
+  S = readSessionSlot(dir) || (() => { const b = blankSession(); b.dir = dir; return b; })();
+  S.dir = dir;
+  save();
+}
 
 // ---------- pdf docs ----------
 let qDoc = null, aDoc = null, keyCache = null, aPagesCache = null;
@@ -395,12 +418,13 @@ function renderForms() {
     return;
   }
   for (const f of rot.forms) {
-    const active = S.dir === f.dir;
+    const isCur = S.dir === f.dir;
+    const sess = (isCur && S.status !== 'idle') ? S : readSessionSlot(f.dir);
     const btn = document.createElement('button');
-    btn.className = 'btn' + (active && S.status !== 'idle' ? ' secondary' : '');
-    btn.textContent = active && (S.status === 'active' || S.status === 'paused') ? 'Resume' : `Form ${f.n}`;
+    btn.className = 'btn' + (sess ? ' secondary' : '');
+    btn.textContent = (sess && (sess.status === 'active' || sess.status === 'paused')) ? 'Resume' : `Form ${f.n}`;
     btn.onclick = () => {
-      if (S.dir === f.dir && (qDoc || QJ) && (S.status === 'active' || S.status === 'paused')) { startExam(true); return; }
+      if (isCur && (qDoc || QJ) && (S.status === 'active' || S.status === 'paused')) { startExam(true); return; }
       loadForm(f);
     };
     const wrap = document.createElement('div');
@@ -409,58 +433,78 @@ function renderForms() {
     wrap.innerHTML = `<span class="pill">${f.items} items</span>`;
     wrap.prepend(btn);
     list.appendChild(wrap);
-    if (active && (S.status === 'active' || S.status === 'paused' || S.status === 'finished')) {
+    if (sess) {
       const extra = document.createElement('div');
       extra.className = 'row';
-      extra.innerHTML = (S.status === 'finished' ? `<button class="btn small secondary" id="hReview">Review</button> ` : '')
-        + `<button class="btn small secondary" id="hClearAns">Clear answers</button>`;
+      extra.innerHTML = (sess.status === 'finished' ? `<button class="btn small secondary" data-act="review">Review</button> ` : '')
+        + `<button class="btn small secondary" data-act="clear">Clear answers</button>`;
       list.appendChild(extra);
-      const bind = (id, fn) => { const el = $(id); if (el) el.onclick = fn; };
-      bind('hClearAns', () => {
-        if (confirm('Clear your saved answers on this device? The stored form stays.')) {
-          S = blankSession(); S.dir = f.dir; save(); homeView();
+      const q = (a) => extra.querySelector(`[data-act="${a}"]`);
+      const clr = q('clear');
+      if (clr) clr.onclick = () => {
+        if (confirm('Clear your saved answers for Form ' + f.n + ' on this device? The stored form stays.')) {
+          if (isCur) { S = blankSession(); S.dir = f.dir; save(); }
+          else localStorage.removeItem(sessionKey(f.dir));
+          homeView();
         }
-      });
-      bind('hReview', () => doneView());
+      };
+      const rev = q('review');
+      if (rev) rev.onclick = async () => {
+        if (!isCur) {
+          switchSessionTo(f.dir);
+          if (f.structured && (!QJ || !CFG || CFG.structured !== f.structured)) {
+            try { await loadStructured(f); } catch (e) { return; }
+          }
+        }
+        doneView();
+      };
     }
   }
   $('formStatus').innerHTML = `<p class="fineprint"><a href="#" id="hClear" style="color:var(--vm-muted)">Clear stored form and session from this device</a></p>`;
   $('hClear').onclick = () => {
-    if (confirm('Remove the stored PDFs and all exam progress from this device?')) {
+    if (confirm('Remove the stored forms and all exam progress from this device?')) {
       indexedDB.deleteDatabase('vm-test');
-      localStorage.removeItem(SKEY);
+      for (const k of Object.keys(localStorage)) {
+        if (k === SKEY || k.startsWith(SKEY + ':')) localStorage.removeItem(k);
+      }
       location.reload();
     }
   };
 }
 
 async function loadForm(f) {
+  // A form with an in-progress attempt goes straight back into the exam; an
+  // idle or finished session lands on the overview (mode pick / retake).
+  const ovOrExam = () => {
+    if (S.status === 'active' || S.status === 'paused') startExam(true);
+    else showOverview();
+  };
   if (f.structured) {
-    if (S.dir === f.dir && QJ) { showOverview(); return; }
+    if (S.dir === f.dir && QJ && CFG && CFG.structured === f.structured) { ovOrExam(); return; }
+    if (S.dir !== f.dir) switchSessionTo(f.dir);
     $('fetchProg').classList.remove('hidden');
     const msg = $('fetchMsg');
     try {
       msg.textContent = 'Loading questions...';
-      const fresh = S.dir !== f.dir;
       await loadStructured(f);
       await idbSet('apdf', null); await idbSet('key', null); await idbSet('amap', null);
-      if (fresh) { S = blankSession(); S.dir = f.dir; }
       save();
       msg.textContent = '';
       $('fetchProg').classList.add('hidden');
-      showOverview();
+      ovOrExam();
     } catch (e) {
       msg.textContent = 'Download failed - check your connection and try again.';
     }
     return;
   }
-  if (S.dir === f.dir && qDoc) { showOverview(); return; }
+  if (S.dir === f.dir && qDoc) { ovOrExam(); return; }
   const cfg = FORMS[f.dir];
   if (!cfg) {
     $('fetchProg').classList.remove('hidden');
     $('fetchMsg').textContent = 'No page map for this form yet - form-config.js needs an entry for ' + f.dir;
     return;
   }
+  if (S.dir !== f.dir) switchSessionTo(f.dir);
   CFG = cfg; N = cfg.items; S.dir = f.dir;
   $('fetchProg').classList.remove('hidden');
   const msg = $('fetchMsg'), bar = $('fetchBar');
@@ -486,7 +530,6 @@ async function loadForm(f) {
     await idbSet('qpdf', new Blob(chunks, { type: 'application/pdf' }));
     await idbSet('apdf', null);
     await idbSet('key', null); await idbSet('amap', null);
-    S = blankSession(); S.dir = f.dir; save();
     await openDocs();
     msg.textContent = '';
     bar.value = 0;
