@@ -155,6 +155,13 @@
                               "items": 50,
                               "loaded": true,
                               "structured": "data/ob6"
+                        },
+                        {
+                              "n": 7,
+                              "dir": "ob-7",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/ob7"
                         }
                   ]
             },
