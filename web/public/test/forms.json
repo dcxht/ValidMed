@@ -1,159 +1,166 @@
 {
-  "rotations": [
-    {
-      "id": "familymedicine",
-      "name": "Family Medicine",
-      "forms": [
-        {
-          "n": 1,
-          "dir": "fm-1",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/fm1"
-        },
-        {
-          "n": 2,
-          "dir": "fm-2",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/fm2"
-        },
-        {
-          "n": 3,
-          "dir": "fm-shelf-3",
-          "items": 50,
-          "loaded": true,
-          "size_mb": 69.7,
-          "q_mb": 20.1,
-          "a_mb": 49.6,
-          "structured": "data/fm3"
-        }
-      ]
-    },
-    {
-      "id": "medicine",
-      "name": "Internal Medicine",
-      "forms": [
-        {
-          "n": 8,
-          "dir": "im-8",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/im8"
-        }
-      ]
-    },
-    {
-      "id": "surgery",
-      "name": "Surgery",
-      "forms": []
-    },
-    {
-      "id": "pediatrics",
-      "name": "Pediatrics",
-      "forms": [
-        {
-          "n": 1,
-          "dir": "peds-1",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/p1"
-        },
-        {
-          "n": 3,
-          "dir": "peds-3",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/peds3"
-        },
-        {
-          "n": 4,
-          "dir": "peds-4",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/peds4"
-        },
-        {
-          "n": 5,
-          "dir": "peds-5",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/peds5"
-        },
-        {
-          "n": 6,
-          "dir": "peds-6",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/peds6"
-        },
-        {
-          "n": 7,
-          "dir": "peds-7",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/peds7"
-        },
-        {
-          "n": 8,
-          "dir": "peds-8",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/p8"
-        },
-        {
-          "n": 9,
-          "dir": "peds-9",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/p9"
-        }
-      ]
-    },
-    {
-      "id": "obgyn",
-      "name": "Obstetrics and Gynecology",
-      "forms": [
-        {
-          "n": 1,
-          "dir": "ob-1",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/ob1"
-        },
-        {
-          "n": 2,
-          "dir": "ob-2",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/ob2"
-        },
-        {
-          "n": 3,
-          "dir": "ob-3",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/ob3"
-        },
-        {
-          "n": 4,
-          "dir": "ob-4",
-          "items": 50,
-          "loaded": true,
-          "structured": "data/ob4"
-        }
-      ]
-    },
-    {
-      "id": "neurology",
-      "name": "Neurology",
-      "forms": []
-    },
-    {
-      "id": "psychiatry",
-      "name": "Psychiatry",
-      "forms": []
-    }
-  ],
-  "note": "Add a form by placing questions.pdf and answers.pdf in test/forms/<dir>/ and adding an entry here. form-config.js must carry the item count, option letters and page map for that form. q_mb and a_mb are the separate question and answer PDF sizes: questions download up front, answers only after the block is submitted. A form with \"structured\" renders from extracted JSON (questions.json up front; answers.json only after whole-test submit) instead of hosted PDFs."
+      "rotations": [
+            {
+                  "id": "familymedicine",
+                  "name": "Family Medicine",
+                  "forms": [
+                        {
+                              "n": 1,
+                              "dir": "fm-1",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/fm1"
+                        },
+                        {
+                              "n": 2,
+                              "dir": "fm-2",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/fm2"
+                        },
+                        {
+                              "n": 3,
+                              "dir": "fm-shelf-3",
+                              "items": 50,
+                              "loaded": true,
+                              "size_mb": 69.7,
+                              "q_mb": 20.1,
+                              "a_mb": 49.6,
+                              "structured": "data/fm3"
+                        }
+                  ]
+            },
+            {
+                  "id": "medicine",
+                  "name": "Internal Medicine",
+                  "forms": [
+                        {
+                              "n": 8,
+                              "dir": "im-8",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/im8"
+                        }
+                  ]
+            },
+            {
+                  "id": "surgery",
+                  "name": "Surgery",
+                  "forms": []
+            },
+            {
+                  "id": "pediatrics",
+                  "name": "Pediatrics",
+                  "forms": [
+                        {
+                              "n": 1,
+                              "dir": "peds-1",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/p1"
+                        },
+                        {
+                              "n": 3,
+                              "dir": "peds-3",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/peds3"
+                        },
+                        {
+                              "n": 4,
+                              "dir": "peds-4",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/peds4"
+                        },
+                        {
+                              "n": 5,
+                              "dir": "peds-5",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/peds5"
+                        },
+                        {
+                              "n": 6,
+                              "dir": "peds-6",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/peds6"
+                        },
+                        {
+                              "n": 7,
+                              "dir": "peds-7",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/peds7"
+                        },
+                        {
+                              "n": 8,
+                              "dir": "peds-8",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/p8"
+                        },
+                        {
+                              "n": 9,
+                              "dir": "peds-9",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/p9"
+                        }
+                  ]
+            },
+            {
+                  "id": "obgyn",
+                  "name": "Obstetrics and Gynecology",
+                  "forms": [
+                        {
+                              "n": 1,
+                              "dir": "ob-1",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/ob1"
+                        },
+                        {
+                              "n": 2,
+                              "dir": "ob-2",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/ob2"
+                        },
+                        {
+                              "n": 3,
+                              "dir": "ob-3",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/ob3"
+                        },
+                        {
+                              "n": 4,
+                              "dir": "ob-4",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/ob4"
+                        },
+                        {
+                              "n": 5,
+                              "dir": "ob-5",
+                              "items": 50,
+                              "loaded": true,
+                              "structured": "data/ob5"
+                        }
+                  ]
+            },
+            {
+                  "id": "neurology",
+                  "name": "Neurology",
+                  "forms": []
+            },
+            {
+                  "id": "psychiatry",
+                  "name": "Psychiatry",
+                  "forms": []
+            }
+      ],
+      "note": "Add a form by placing questions.pdf and answers.pdf in test/forms/<dir>/ and adding an entry here. form-config.js must carry the item count, option letters and page map for that form. q_mb and a_mb are the separate question and answer PDF sizes: questions download up front, answers only after the block is submitted. A form with \"structured\" renders from extracted JSON (questions.json up front; answers.json only after whole-test submit) instead of hosted PDFs."
 }
