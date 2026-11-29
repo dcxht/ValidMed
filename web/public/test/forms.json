@@ -64,6 +64,13 @@
           "items": 50,
           "loaded": true,
           "structured": "data/peds6"
+        },
+        {
+          "n": 7,
+          "dir": "peds-7",
+          "items": 50,
+          "loaded": true,
+          "structured": "data/peds7"
         }
       ]
     },
