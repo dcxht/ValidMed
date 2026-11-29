@@ -109,6 +109,13 @@
      "items": 50,
      "loaded": true,
      "structured": "data/su2"
+    },
+    {
+     "n": 3,
+     "dir": "su-3",
+     "items": 50,
+     "loaded": true,
+     "structured": "data/su3"
     }
    ]
   },
