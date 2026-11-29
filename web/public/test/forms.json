@@ -134,6 +134,13 @@
           "items": 50,
           "loaded": true,
           "structured": "data/ob3"
+        },
+        {
+          "n": 4,
+          "dir": "ob-4",
+          "items": 50,
+          "loaded": true,
+          "structured": "data/ob4"
         }
       ]
     },

@@ -1,0 +1,1676 @@
+{
+ "form": "OB4",
+ "title": "Obstetrics and Gynecology Self-Assessment, Form 4",
+ "item_count": 50,
+ "items": [
+  {
+   "number": 1,
+   "stem": "A previously healthy 39-year-old woman at 37 weeks' gestation comes to the emergency department 2 hours after the onset of acute pain in the left hemithorax. She says that the pain is exacerbated by breathing. Her temperature is 38.2\u00b0C (100.8\u00b0F), pulse is 120/min, respirations are 24/min, and blood pressure is 110/70 mm Hg. Fetal heart tones are 170/min. Examination shows no abnormalities. An x-ray of the chest shows no abnormalities. An ECG shows nonspecific changes. Arterial blood gas analysis on room air shows:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Angina pectoris"
+    },
+    {
+     "letter": "B",
+     "text": "Costochondritis"
+    },
+    {
+     "letter": "C",
+     "text": "Myocardial infarction"
+    },
+    {
+     "letter": "D",
+     "text": "Pulmonary embolus"
+    },
+    {
+     "letter": "E",
+     "text": "Viral pneumonia"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A previously healthy 39-year-old woman at 37 weeks' gestation comes to the emergency department 2 hours after the onset of acute pain in the left hemithorax. She says that the pain is exacerbated by breathing. Her temperature is 38.2\u00b0C (100.8\u00b0F), pulse is 120/min, respirations are 24/min, and blood pressure is 110/70 mm Hg. Fetal heart tones are 170/min. Examination shows no abnormalities. An x-ray of the chest shows no abnormalities. An ECG shows nonspecific changes. Arterial blood gas analysis on room air shows:"
+    },
+    {
+     "type": "table",
+     "header": false,
+     "rows": [
+      [
+       "pH",
+       "7.43"
+      ],
+      [
+       "Pco\u2082",
+       "35 mm Hg"
+      ],
+      [
+       "Po\u2082",
+       "70 mm Hg"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "stem": "A 52-year-old woman comes to the physician for a routine examination. She has mild hypothyroidism well controlled with levothyroxine. Five years ago, she was diagnosed with stage I breast cancer; she completed tamoxifen therapy 1 year ago and is currently in remission. Menopause occurred 4 years ago. Her mother sustained a femoral fracture in a bicycle collision at the age of 55 years. The patient has smoked two cigarettes weekly for 25 years. She is 150 cm (4 ft 11 in) tall and weighs 43 kg (95 lb); BMI is 19 kg/m\u00b2. Examination shows no thyromegaly. There is a small, well-healed surgical scar over the upper outer quadrant of the left breast. The remainder of the breast and pelvic examinations show no abnormalities. Which of the following historical findings is the greatest risk factor for osteoporotic fracture in this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "BMI"
+    },
+    {
+     "letter": "B",
+     "text": "Family history of fracture"
+    },
+    {
+     "letter": "C",
+     "text": "Levothyroxine therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Tamoxifen therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Tobacco use"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "stem": "A 20-year-old woman comes to the physician because of a 1-week history of vaginal discharge. She is sexually active with one partner, and they use condoms inconsistently. She reports that he was recently treated for syphilis. Physical examination of the patient shows no abnormalities. Pelvic examination shows white verrucous lesions over the upper vaginal wall and cervix. A Pap smear is reported as atypical squamous cells. Human papillomavirus testing is negative for high-risk types. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bacterial vaginosis"
+    },
+    {
+     "letter": "B",
+     "text": "Cervical intraepithelial neoplasia (CIN) 2"
+    },
+    {
+     "letter": "C",
+     "text": "Condylomata acuminata"
+    },
+    {
+     "letter": "D",
+     "text": "Herpes simplex"
+    },
+    {
+     "letter": "E",
+     "text": "Secondary syphilis"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "stem": "A 25-year-old woman comes to the physician because of a 4-week history of right-sided pelvic pain. She has been sexually active with one partner for 3 years; they use condoms for contraception. Her last menstrual period was 3 weeks ago. She is afebrile. Pelvic examination shows a 12-cm, cystic, mobile, right adnexal mass. Her serum CA 125 concentration is 35 U/mL (N<35). Serum \u03b2-hCG testing is negative. An x-ray of the abdomen shows calcium deposits in the mass. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cystic teratoma"
+    },
+    {
+     "letter": "B",
+     "text": "Ectopic pregnancy"
+    },
+    {
+     "letter": "C",
+     "text": "Fallopian tube carcinoma"
+    },
+    {
+     "letter": "D",
+     "text": "Follicular cyst"
+    },
+    {
+     "letter": "E",
+     "text": "Leiomyomata uteri"
+    },
+    {
+     "letter": "F",
+     "text": "Ovarian carcinoma"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "stem": "Five weeks after the uncomplicated delivery of her newborn, a 25-year-old woman, gravida 1, para 1, comes to the physician with concerns about insomnia, restlessness, extreme fatigue, irritability, and depression. She has not been eating well. She finds the baby's crying increasingly annoying and has been letting him cry alone in the crib for long periods of time. She is having difficulty with her memory and ability to concentrate. While her husband has been supportive, she has had difficulty involving him in the care of the baby. She is afraid that she may hurt her child and says that maybe she \"would be better off dead.\" Which of the following is the most appropriate initial step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Reassure the patient that her postpartum \"blues\" are normal"
+    },
+    {
+     "letter": "B",
+     "text": "Measure serum estradiol concentration"
+    },
+    {
+     "letter": "C",
+     "text": "Prescribe immediate antidepressant therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Refer the patient to a family therapist"
+    },
+    {
+     "letter": "E",
+     "text": "Arrange for an immediate psychiatric evaluation"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "stem": "A 36-year-old woman, gravida 1, para 1, has been unable to conceive for 1 year. Her vaginal delivery 2 years ago was complicated by postpartum hemorrhage and endometritis treated with dilatation and curettage. She has not resumed menses since delivery but does have cyclic abdominal pain. Examination shows normal findings. Her husband's semen analysis shows normal findings. Which of the following is the most likely cause?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Anovulation"
+    },
+    {
+     "letter": "B",
+     "text": "Antisperm antibodies"
+    },
+    {
+     "letter": "C",
+     "text": "Endometriosis"
+    },
+    {
+     "letter": "D",
+     "text": "Luteal phase defect"
+    },
+    {
+     "letter": "E",
+     "text": "Periadnexal adhesions"
+    },
+    {
+     "letter": "F",
+     "text": "Tubal occlusion"
+    },
+    {
+     "letter": "G",
+     "text": "Uterine synechiae"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "stem": "A 32-year-old woman, gravida 2, para 1, at 27 weeks' gestation is brought to the emergency department because of a 3-hour history of painful contractions every 5 minutes. She has not had vaginal discharge or itching. During her first prenatal visit, routine urine culture grew 10,000 colonies/mL of Streptococcus agalactiae (group B). She was not treated at that time because she was asymptomatic. She has no history of serious illness. Pregnancy had been otherwise uncomplicated. She takes no medications and has an allergy to penicillin. Her first pregnancy ended in spontaneous vaginal delivery at 33 weeks' gestation. Her temperature is 37.8\u00b0C (100\u00b0F), pulse is 100/min, and blood pressure is 90/50 mm Hg. Abdominal examination shows tenderness to percussion over the right flank. The uterus is nontender and consistent in size with a 27-week gestation. The fetal heart rate is 160/min. Uterine contractions occur every 5 minutes and last 45 seconds. On pelvic examination, the cervix is 2 cm dilated and 75% effaced; the vertex is at 0 station. Which of the following is the most likely cause of this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Chorioamnionitis"
+    },
+    {
+     "letter": "B",
+     "text": "Cervical insufficiency"
+    },
+    {
+     "letter": "C",
+     "text": "Premature rupture of membranes"
+    },
+    {
+     "letter": "D",
+     "text": "Pyelonephritis"
+    },
+    {
+     "letter": "E",
+     "text": "Sepsis"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "stem": "A 22-year-old woman, gravida 2, para 1, at 38 weeks' gestation comes to the physician for a routine prenatal visit. She feels well other than intermittent, mild, low back pain, and her pregnancy has been uncomplicated. Her pulse is 100/min, and blood pressure is 130/90 mm Hg. Physical examination shows no abnormalities. The estimated fetal weight is 3629 g (8 lb). The fetal heart rate is 120/min. The cervix is 4 cm dilated and 100% effaced; the vertex is at \u20131 station. Which of the following is the most likely cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Braxton-Hicks contractions"
+    },
+    {
+     "letter": "B",
+     "text": "Cervical insufficiency"
+    },
+    {
+     "letter": "C",
+     "text": "Gestational hypertension"
+    },
+    {
+     "letter": "D",
+     "text": "Premature rupture of membranes"
+    },
+    {
+     "letter": "E",
+     "text": "Normal labor"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "stem": "A 15-year-old girl is brought to the physician because of a 3-day history of fever, abdominal pain, and nausea. She also has had a thick, white vaginal discharge. Menarche was at the age of 13 years, and her menses occur at irregular 28- to 40-day intervals. She became sexually active 1 month ago and uses condoms inconsistently. Her temperature is 39.6\u00b0C (103.2\u00b0F), pulse is 108/min, respirations are 20/min, and blood pressure is 102/80 mm Hg. Examination shows lower abdominal tenderness. Pelvic examination shows pain with cervical motion and adnexal tenderness with a 3-cm mass. A Gram stain of vaginal discharge shows gram-negative diplococci. Which of the following is the most likely explanation for this patient's susceptibility to this condition?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Immature immune system"
+    },
+    {
+     "letter": "B",
+     "text": "Increased cervical cell vulnerability to infections"
+    },
+    {
+     "letter": "C",
+     "text": "Increased concentrations of progesterone"
+    },
+    {
+     "letter": "D",
+     "text": "Latex hypersensitivity"
+    },
+    {
+     "letter": "E",
+     "text": "Menarche before 14 years of age"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "stem": "A previously healthy 5-year-old girl is brought to the physician because of a 2-day history of a foul-smelling, yellow discharge and vaginal spotting on her underpants. She has not had pain with urination. Physical examination shows no abnormalities. Pelvic examination shows mild vulvar erythema and a purulent discharge at the vaginal opening. Which of the following is the most likely cause?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Allergic reaction to soaps"
+    },
+    {
+     "letter": "B",
+     "text": "Candidal vaginitis"
+    },
+    {
+     "letter": "C",
+     "text": "Rhabdomyosarcoma"
+    },
+    {
+     "letter": "D",
+     "text": "Sexual abuse"
+    },
+    {
+     "letter": "E",
+     "text": "Vaginal foreign body"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "stem": "A moderately obese 27-year-old woman, gravida 1, para 1, comes to the physician because of pain and tenderness in her left thigh for 2 days. She delivered a healthy newborn at term 6 days ago. Examination shows tenderness and swelling over the left thigh and calf. There is pain in the left calf with dorsiflexion of the left foot. Which of the following is the most appropriate next step to confirm the diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Doppler flow study"
+    },
+    {
+     "letter": "B",
+     "text": "Duplex venous ultrasonography"
+    },
+    {
+     "letter": "C",
+     "text": "Impedance plethysmography"
+    },
+    {
+     "letter": "D",
+     "text": "Fibrinogen leg scan"
+    },
+    {
+     "letter": "E",
+     "text": "Ventilation-perfusion lung scans"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "stem": "A 21-year-old primigravid woman at 8 weeks' gestation comes to the physician for her first prenatal visit. She has sickle cell disease and is concerned about the risk for transmitting this disease to her fetus. Her pregnancy has been otherwise uncomplicated. Examination shows a uterus consistent in size with an 8-week gestation. Her husband's hemoglobin electrophoresis shows:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "25%"
+    },
+    {
+     "letter": "B",
+     "text": "40%"
+    },
+    {
+     "letter": "C",
+     "text": "50%"
+    },
+    {
+     "letter": "D",
+     "text": "100%"
+    },
+    {
+     "letter": "E",
+     "text": "No risk"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 21-year-old primigravid woman at 8 weeks' gestation comes to the physician for her first prenatal visit. She has sickle cell disease and is concerned about the risk for transmitting this disease to her fetus. Her pregnancy has been otherwise uncomplicated. Examination shows a uterus consistent in size with an 8-week gestation. Her husband's hemoglobin electrophoresis shows:"
+    },
+    {
+     "type": "table",
+     "header": false,
+     "rows": [
+      [
+       "Hemoglobin A",
+       "42% (N=95%\u201398%)"
+      ],
+      [
+       "Hemoglobin A\u2082",
+       "3% (N=2%\u20133%)"
+      ],
+      [
+       "Hemoglobin F",
+       "2% (N=0.8%\u20132%)"
+      ],
+      [
+       "Hemoglobin S",
+       "53% (N=0%)"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "This patient should be counseled that the probability her fetus will have sickle cell disease is closest to which of the following?"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "stem": "A 37-year-old primigravid woman at 35 weeks' gestation comes to the physician for a routine prenatal visit. She has been receiving routine prenatal care since 8 weeks' gestation. Pregnancy has been complicated by the onset of hypertension at 18 weeks' gestation that has been well controlled with labetalol. She has an 18-year history of type 1 diabetes mellitus. Her hemoglobin A\u2081c at 8 weeks' gestation was 5.7%. Her blood pressure now is 140/90 mm Hg. Examination shows a soft uterus with a fundal height of 32 cm. The fetal heart rate is 140/min. Serum studies show a urea nitrogen concentration of 8 mg/dL and creatinine concentration of 1 mg/dL. A 24-hour urine collection shows a protein concentration of 800 mg. Ultrasonography shows a normal fetus at the 5th percentile for weight; the placenta is anterior and fundal. There is a mild decrease in the amount of amniotic fluid. Which of the following is the most likely cause of the ultrasound findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Adverse drug effect"
+    },
+    {
+     "letter": "B",
+     "text": "Fetal congenital malformation"
+    },
+    {
+     "letter": "C",
+     "text": "Incorrect gestational age"
+    },
+    {
+     "letter": "D",
+     "text": "Placental dysfunction"
+    },
+    {
+     "letter": "E",
+     "text": "Trisomy 21"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "stem": "A 57-year-old woman, gravida 3, para 3, comes to the physician because of loss of urine for 2 weeks. She now wears an absorbent pad constantly and frequently soaks the pad. All of her children were delivered vaginally with no complications. Three years ago, she received radiation therapy for cervical cancer and has been cancer free since then. She has no other history of serious illness and takes no medications. Vital signs are within normal limits. Physical examination shows no abnormalities. Genitourinary examination shows thin, atrophic, moist vaginal mucosa; there is a pool of fluid in the vaginal canal. Her postvoid residual volume is less than 10 mL. Urinalysis shows no abnormalities. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Overactive bladder"
+    },
+    {
+     "letter": "B",
+     "text": "Overflow incontinence"
+    },
+    {
+     "letter": "C",
+     "text": "Stress incontinence"
+    },
+    {
+     "letter": "D",
+     "text": "Urinary retention"
+    },
+    {
+     "letter": "E",
+     "text": "Urinary tract infection"
+    },
+    {
+     "letter": "F",
+     "text": "Vesicovaginal fistula"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "stem": "A 57-year-old woman, gravida 6, para 6, comes to the physician because of a 6-month history of immediate loss of urine when she coughs or exercises. Her children were born by vaginal delivery. Her last menstrual period was 10 years ago, and she has never received estrogen therapy. Pelvic examination shows a normal-sized uterus and ovaries. There is downward mobility of the urethral vesical junction with Valsalva maneuver. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cystocele"
+    },
+    {
+     "letter": "B",
+     "text": "Detrusor instability"
+    },
+    {
+     "letter": "C",
+     "text": "Stress incontinence"
+    },
+    {
+     "letter": "D",
+     "text": "Urethral prolapse"
+    },
+    {
+     "letter": "E",
+     "text": "Urethrocele"
+    },
+    {
+     "letter": "F",
+     "text": "Uterovaginal prolapse"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "stem": "A 15-year-old girl is brought to the physician because of a 1-week history of constant severe abdominal pain. During the past year, she has had 10 episodes of cramps; each episode lasts 3 to 5 days. She has no history of serious illness and takes no medications. She has never had a menstrual period. She is sexually active with one male partner, and they do not use contraception. She is at the 80th percentile for height and weight. Her temperature is 37.8\u00b0C (100\u00b0F), pulse is 120/min, respirations are 16/min, and blood pressure is 90/50 mm Hg. Breast and genital development is Tanner stage 5. Abdominal examination shows moderate tenderness. A mass is palpated in the suprapubic region at the midline. Pelvic examination shows normal-appearing external genitalia and lower vagina. The cervix cannot be visualized because of bluish bulging vaginal tissue that obscures the upper vagina. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Gonadotropin-releasing hormone agonist therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Nonsteroidal anti-inflammatory drug therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Oral contraceptive therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Transvaginal incision and drainage"
+    },
+    {
+     "letter": "E",
+     "text": "Laparotomy"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "stem": "A 27-year-old woman who is a long-distance runner comes to the physician because of a 1-month history of postcoital spotting lasting 1 to 2 days. Menses have occurred at regular intervals since menarche at the age of 14 years. She underwent a bilateral tubal ligation 9 months ago. She is sexually active with a new partner. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Blood dyscrasia"
+    },
+    {
+     "letter": "B",
+     "text": "Broad-ligament leiomyomata uteri"
+    },
+    {
+     "letter": "C",
+     "text": "Cervicitis"
+    },
+    {
+     "letter": "D",
+     "text": "Exercise-related menstrual irregularity"
+    },
+    {
+     "letter": "E",
+     "text": "Ovarian cancer"
+    },
+    {
+     "letter": "F",
+     "text": "Polycystic ovarian syndrome"
+    },
+    {
+     "letter": "G",
+     "text": "Pregnancy"
+    },
+    {
+     "letter": "H",
+     "text": "Premature ovarian failure"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "stem": "A 32-year-old woman comes to the physician because of a 3-year history of increasingly irregular menses. Menses had occurred at irregular 45- to 60-day intervals since menarche at the age of 14 years, but now her cycle interval is up to 90 days. Her menstrual periods typically last 2 to 7 days. She is otherwise asymptomatic and has no history of serious illness. She is 163 cm (5 ft 4 in) tall and weighs 103 kg (227 lb); BMI is 39 kg/m\u00b2. Her pulse is 80/min, and blood pressure is 140/80 mm Hg. Physical examination shows velvety pigmented skin over the axillae and groin. Which of the following serum hormone concentrations is most likely to be increased in this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cortisol"
+    },
+    {
+     "letter": "B",
+     "text": "Follicle-stimulating hormone"
+    },
+    {
+     "letter": "C",
+     "text": "Progesterone"
+    },
+    {
+     "letter": "D",
+     "text": "Testosterone"
+    },
+    {
+     "letter": "E",
+     "text": "Thyroid-stimulating hormone"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "stem": "A 27-year-old woman, gravida 2, para 1, aborta 1, comes to the physician because of a 3-day history of increasing abdominal pain and a 1-day history of fever. Five days ago, she underwent an uncomplicated abortion at 10 weeks' gestation and received prophylactic antibiotics. Her temperature is 39.2\u00b0C (102.6\u00b0F), pulse is 110/min, respirations are 24/min, and blood pressure is 90/50 mm Hg. Physical examination shows a tender uterus consistent in size with a 12-week gestation and no adnexal masses. Pelvic ultrasonography shows a heterogeneous endometrial mass. After intravenous antibiotic therapy is started, she undergoes suction dilatation and curettage followed by sharp curettage to remove the infected material. This patient is at increased risk for which of the following conditions?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Amenorrhea"
+    },
+    {
+     "letter": "B",
+     "text": "Endometrial cancer"
+    },
+    {
+     "letter": "C",
+     "text": "Leiomyomata uteri"
+    },
+    {
+     "letter": "D",
+     "text": "Ovarian cancer"
+    },
+    {
+     "letter": "E",
+     "text": "Polycystic ovarian syndrome"
+    },
+    {
+     "letter": "F",
+     "text": "Premature ovarian failure"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "stem": "A 19-year-old woman comes to the emergency department because of moderate lower abdominal pain and vaginal spotting that began after her last menstrual period 2 weeks ago. Menses occur at regular 28-day intervals. She underwent a first trimester elective abortion 8 months ago and has been using an oral contraceptive since then. She has been sexually active with one male partner for 1 year. Her temperature is 37.6\u00b0C (99.6\u00b0F); other vital signs are within normal limits. Abdominal examination shows no tenderness. Pelvic examination shows blood-tinged discharge at the cervical os. There is cervical motion and mild uterine tenderness. A urine pregnancy test is negative. Which of the following is the most likely cause of this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Chlamydia trachomatis infection"
+    },
+    {
+     "letter": "B",
+     "text": "Endometrial polyp"
+    },
+    {
+     "letter": "C",
+     "text": "Levonorgestrel-induced endometrial atrophy"
+    },
+    {
+     "letter": "D",
+     "text": "Retained products of conception"
+    },
+    {
+     "letter": "E",
+     "text": "Trichomoniasis"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "stem": "A 17-year-old primigravid patient comes to the physician because she has had decreased fetal movement over the past 2 days. She does not recall the date of her last menstrual period and has had only one previous prenatal visit. Examination shows a uterus consistent in size with a 32-week gestation. Ultrasonography shows a biparietal diameter consistent with a 31-week gestation. There is a duodenal bubble and flaccid tone of the fetus. Which of the following is the most likely cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Congenital megacolon (Hirschsprung disease)"
+    },
+    {
+     "letter": "B",
+     "text": "Down syndrome"
+    },
+    {
+     "letter": "C",
+     "text": "Fetal growth restriction"
+    },
+    {
+     "letter": "D",
+     "text": "Gonadal dysgenesis 45,X (Turner syndrome)"
+    },
+    {
+     "letter": "E",
+     "text": "Placental insufficiency"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "stem": "A 34-year-old woman, gravida 4, para 3, at 40 weeks' gestation is admitted because of a blood pressure of 160/95 mm Hg. She has chronic hypertension and is being treated with methyldopa. Ultrasonography shows fetal growth restriction. Four hours after induction of labor with oxytocin, the cervix is 6 cm dilated. A fetal heart tracing is shown. Which of the following is the most likely explanation for the findings shown in the fetal heart tracing?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Compensated fetal stress"
+    },
+    {
+     "letter": "B",
+     "text": "Umbilical cord compression"
+    },
+    {
+     "letter": "C",
+     "text": "Pressure on the fetal head"
+    },
+    {
+     "letter": "D",
+     "text": "Uteroplacental insufficiency"
+    },
+    {
+     "letter": "E",
+     "text": "Normal fetal heart rate"
+    }
+   ],
+   "figure": {
+    "file": "figures/ob4_q22.png",
+    "caption": "Fetal heart rate tracing (upper) and uterine activity tracing (lower), printed above the stem"
+   }
+  },
+  {
+   "number": 23,
+   "stem": "A 22-year-old woman comes to the physician because of a 2-week history of increasingly severe vaginal burning and discharge. She has been sexually active with one partner for 1 year, and they use condoms consistently for contraception. Examination shows normal external genitalia and a gray frothy vaginal discharge. The pH of the vaginal discharge is 5; microscopic examination shows squamous epithelial cells coated with bacteria. Which of the following is the most appropriate pharmacotherapy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Hydrogen peroxide douches"
+    },
+    {
+     "letter": "B",
+     "text": "Oral azithromycin"
+    },
+    {
+     "letter": "C",
+     "text": "Vaginal estrogen"
+    },
+    {
+     "letter": "D",
+     "text": "Vaginal metronidazole gel"
+    },
+    {
+     "letter": "E",
+     "text": "Vaginal miconazole"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "stem": "A 23-year-old primigravid woman at 33 weeks' gestation is admitted to the hospital because she has not felt fetal movement for 2 days. Pregnancy had been uncomplicated. She has no history of serious illness. Her sister has had three spontaneous abortions. The patient's temperature is 37\u00b0C (98.6\u00b0F), pulse is 80/min, and blood pressure is 110/60 mm Hg. Examination shows a soft uterus consistent in size with a 33-week gestation. Fundal height is 34 cm. Fetal heart tones cannot be auscultated. Ultrasonography confirms intrauterine fetal demise. Laboratory studies show the patient to be a homozygote for the factor V Leiden mutation. Thrombosis of which of the following is the most likely cause of the fetal demise?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Fetal cerebral arteries"
+    },
+    {
+     "letter": "B",
+     "text": "Fetal ductus arteriosus"
+    },
+    {
+     "letter": "C",
+     "text": "Maternal lower extremity"
+    },
+    {
+     "letter": "D",
+     "text": "Umbilical cord"
+    },
+    {
+     "letter": "E",
+     "text": "Uteroplacental artery"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "stem": "An 18-year-old primigravid woman at 39 weeks' gestation delivers a newborn 2 days after developing chickenpox. The pregnancy had been otherwise uncomplicated. Which of the following is the most appropriate care for the newborn?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Observation for signs of infection"
+    },
+    {
+     "letter": "B",
+     "text": "Acyclovir therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Immune globulin therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Interferon therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Varicella-zoster immune globulin therapy"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "stem": "A widowed 37-year-old woman, gravida 3, para 3, whose youngest child is 10 years old, has had increasingly heavy but regular menstrual periods for the past 3 years. Her last menses occurred 2\u00bd weeks ago. She reports a 2-day history of labor-like pains accompanied by a small amount of vaginal bleeding. Speculum examination shows that the cervix is moderately effaced and 2 cm dilated, with some beefy red tissue at the os. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Carcinoma of the cervix"
+    },
+    {
+     "letter": "B",
+     "text": "Carcinoma of the endometrium"
+    },
+    {
+     "letter": "C",
+     "text": "Incomplete abortion"
+    },
+    {
+     "letter": "D",
+     "text": "Pedunculated submucous leiomyoma uteri"
+    },
+    {
+     "letter": "E",
+     "text": "Sarcoma of the uterus"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "stem": "A 27-year-old primigravid woman at 7 weeks' gestation comes to the physician for her first prenatal visit. She has no history of serious illness, and pregnancy has been uncomplicated. She began taking a prenatal vitamin 3 weeks ago. Physical examination, including pelvic examination, shows no abnormalities. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "\u03b1-Globin DNA testing"
+    },
+    {
+     "letter": "B",
+     "text": "Hemoglobin electrophoresis"
+    },
+    {
+     "letter": "C",
+     "text": "Hemoglobin solubility testing"
+    },
+    {
+     "letter": "D",
+     "text": "Measurement of serum folic acid concentration"
+    },
+    {
+     "letter": "E",
+     "text": "Measurement of serum vitamin B\u2081\u2082 (cobalamin) concentration"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 27-year-old primigravid woman at 7 weeks' gestation comes to the physician for her first prenatal visit. She has no history of serious illness, and pregnancy has been uncomplicated. She began taking a prenatal vitamin 3 weeks ago. Physical examination, including pelvic examination, shows no abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "header": false,
+     "rows": [
+      [
+       "Hemoglobin",
+       "10.1 g/dL"
+      ],
+      [
+       "Hematocrit",
+       "30%"
+      ],
+      [
+       "Mean corpuscular volume",
+       "72 \u00b5m\u00b3"
+      ],
+      [
+       "Serum",
+       ""
+      ],
+      [
+       "Ferritin",
+       "110 ng/mL",
+       1
+      ],
+      [
+       "Iron",
+       "130 \u00b5g/dL",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most appropriate next step in diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "stem": "A 42-year-old woman, gravida 2, para 1, at 20 weeks' gestation comes to the physician for a routine prenatal visit. She has tested positive for the factor V Leiden mutation. Her first pregnancy was uncomplicated, and she delivered at term by cesarean section for breech presentation. She has smoked one pack of cigarettes daily for 20 years and has continued to smoke during pregnancy. She does not drink alcohol. She maintains a vegan diet, and she owns and manages a vegetarian restaurant. She lives at home with her partner and son. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 80/min, respirations are 16/min, and blood pressure is 100/60 mm Hg. Physical examination shows no abnormalities. Ultrasonography shows a fetus consistent in size with a 20-week gestation with normal amniotic fluid volume. The placenta is anterior, and the distal portion covers the internal cervical os. Which of the following is the greatest predisposing factor for this patient's findings on ultrasonography?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Maternal age"
+    },
+    {
+     "letter": "B",
+     "text": "Nutritional status"
+    },
+    {
+     "letter": "C",
+     "text": "Previous cesarean delivery"
+    },
+    {
+     "letter": "D",
+     "text": "Smoking history"
+    },
+    {
+     "letter": "E",
+     "text": "Thrombophilia"
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "stem": "A 36-year-old woman, gravida 2, para 1, at 41 weeks' gestation has had ruptured membranes without contractions for 8 hours. Her first infant weighed 4422 g (9 lb 12 oz) at birth. This pregnancy has been uncomplicated except for gestational diabetes, which was diagnosed at 26 weeks' gestation and has been well controlled with diet. Initial assessment shows a fundal height of 40 cm. On ultrasonography, the estimated fetal weight is 3714 g (8 lb 3 oz). The cervix is 2 cm dilated and 50% effaced. The fetal heart rate is within normal limits. Labor is induced with intravenous oxytocin. Four hours later, her cervix is 4 cm dilated and completely effaced. Continuous epidural anesthesia is administered. Two hours later, the fetal heart rate pattern demonstrates late decelerations with each contraction. The contractions occur every minute, last 45 seconds, and are 75 mm Hg at their peak. Which of the following is the most likely explanation for this pattern?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Epidural anesthesia"
+    },
+    {
+     "letter": "B",
+     "text": "Fetal macrosomia"
+    },
+    {
+     "letter": "C",
+     "text": "Gestational diabetes"
+    },
+    {
+     "letter": "D",
+     "text": "Oxytocin administration"
+    },
+    {
+     "letter": "E",
+     "text": "Postdates pregnancy"
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "stem": "A 42-year-old woman comes to the physician because of a 3-month history of urinary urgency and frequency and occasional incontinence and a 2-month history of numbness below her waist. She has had to get up at least three times at night to void. She has not had fever, pain with urination, or cloudy urine. She has relapsing-remitting multiple sclerosis; symptoms have included double vision 10 years ago and right leg weakness 3 years ago. Sensation to vibration is decreased over both feet. Deep tendon reflexes are 3+ at the knees. Urinalysis is within normal limits. Her postvoid residual volume is 45 mL. Which of the following is the most likely cause of this patient's urinary findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Detrusor hyperreflexia"
+    },
+    {
+     "letter": "B",
+     "text": "Detrusor hypotonia"
+    },
+    {
+     "letter": "C",
+     "text": "External sphincter hyperactivity"
+    },
+    {
+     "letter": "D",
+     "text": "External sphincter incompetence"
+    },
+    {
+     "letter": "E",
+     "text": "Overflow incontinence secondary to bladder outlet obstruction"
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "stem": "A 32-year-old primigravid woman at term has a cervix that has remained 5 cm dilated over the past 4 hours despite the administration of oxytocin. Contractions occur every 3 minutes and are 55 to 64 mm Hg by intrauterine pressure catheter measurement. Examination shows a somewhat molded vertex and considerable caput succedaneum. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Arrest of active phase"
+    },
+    {
+     "letter": "B",
+     "text": "Hypotonic contractions"
+    },
+    {
+     "letter": "C",
+     "text": "Protracted latent phase"
+    },
+    {
+     "letter": "D",
+     "text": "Normal active phase"
+    },
+    {
+     "letter": "E",
+     "text": "Normal second stage"
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "stem": "A 32-year-old woman, gravida 5, para 4, at 40 weeks' gestation is brought to the emergency department because of bright red vaginal bleeding for 1 hour. Contractions have occurred every 2 to 3 minutes for 5 hours. Her pregnancy had been uncomplicated. Ultrasonography at 22 weeks' gestation showed no evidence of placenta previa. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 120/min, respirations are 18/min, and blood pressure is 90/60 mm Hg. Physical examination shows a tender abdomen with a firm uterus. The fetal heart rate is 140/min. On speculum examination, there is copious bright red bleeding from the external cervical os. The cervix is 4 cm dilated and 80% effaced. The physician informs the patient and her husband that emergency cesarean delivery is recommended. The patient and her husband state that, because of their religious beliefs, the elders of their church must agree to a surgical delivery before they can give their consent. Which of the following is the most appropriate course of action?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Ask the patient to convene a meeting of the church elders to discuss cesarean delivery"
+    },
+    {
+     "letter": "B",
+     "text": "Transfer the patient to another physician"
+    },
+    {
+     "letter": "C",
+     "text": "Appoint a guardian ad litem for the fetus to consent to cesarean delivery"
+    },
+    {
+     "letter": "D",
+     "text": "Obtain approval from the hospital administrator to perform emergency cesarean delivery"
+    },
+    {
+     "letter": "E",
+     "text": "Obtain approval from the pediatric staff to perform emergency cesarean delivery"
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "stem": "A 25-year-old primigravid woman is admitted in labor at 39 weeks' gestation. The cervix is 6 cm dilated and 100% effaced. The presenting part is not palpable. Fetal heart rate is 140/min. The estimated fetal weight is 3200 g (7 lb 1 oz). Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "X-ray pelvimetry"
+    },
+    {
+     "letter": "B",
+     "text": "Ultrasonography"
+    },
+    {
+     "letter": "C",
+     "text": "Oxytocin augmentation"
+    },
+    {
+     "letter": "D",
+     "text": "Amniotomy"
+    },
+    {
+     "letter": "E",
+     "text": "Cesarean delivery"
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "stem": "An asymptomatic 52-year-old nulligravid woman comes to the physician for a routine health maintenance examination. Her last visit to a physician was 4 years ago. Menses occur at regular 30- to 32-day intervals; there is no bleeding between menses. She smoked one pack of cigarettes daily but quit 5 years ago; she drinks one to two glasses of wine per week. In addition to a Pap smear, mammography, and cholesterol testing, which of the following tests is most appropriate at this time?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "X-rays of the chest"
+    },
+    {
+     "letter": "B",
+     "text": "Pelvic ultrasonography"
+    },
+    {
+     "letter": "C",
+     "text": "Sputum cytology"
+    },
+    {
+     "letter": "D",
+     "text": "Bone densitometry"
+    },
+    {
+     "letter": "E",
+     "text": "Colonoscopy"
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "stem": "A 42-year-old woman comes to the physician because of a 1-year history of vaginal bleeding for 2 to 5 days every 2 weeks. The flow varies from light to heavy with passage of clots. Menses previously occurred at regular 25- to 29-day intervals and lasted for 7 days with heavy flow. She has no history of serious illness and takes no medications. She is sexually active with one male partner, and they use condoms inconsistently. Her mother died of colon cancer, and her maternal grandmother died of breast cancer. She is 163 cm (5 ft 4 in) tall and weighs 77 kg (170 lb); BMI is 29 kg/m\u00b2. Her temperature is 36.6\u00b0C (97.8\u00b0F), pulse is 90/min, respirations are 12/min, and blood pressure is 100/60 mm Hg. The uterus is normal sized. The ovaries cannot be palpated. The remainder of the examination shows no abnormalities. Test of the stool for occult blood is negative. An endometrial biopsy specimen shows grade I adenocarcinoma with atypical endometrial hyperplasia. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Medroxyprogesterone therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Oral contraceptive therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Endometrial ablation"
+    },
+    {
+     "letter": "D",
+     "text": "Dilatation and curettage"
+    },
+    {
+     "letter": "E",
+     "text": "Hysterectomy"
+    }
+   ]
+  },
+  {
+   "number": 36,
+   "stem": "A 30-year-old woman, gravida 3, para 2, at 10 weeks' gestation has had fever, minimal vaginal bleeding, and severe pelvic pain for 36 hours. She says that this is an unintended pregnancy. Four months ago, she was treated with oral antibiotics for a pelvic infection. Her temperature is 40\u00b0C (104\u00b0F). Examination shows a foul-smelling vaginal discharge and a small laceration on the cervix. The uterus is extremely tender and consistent in size with a 10-week gestation. Leukocyte count is 18,000/mm\u00b3 with a left shift. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute appendicitis"
+    },
+    {
+     "letter": "B",
+     "text": "Corpus luteum cyst"
+    },
+    {
+     "letter": "C",
+     "text": "Ectopic pregnancy"
+    },
+    {
+     "letter": "D",
+     "text": "Fetal congenital abnormalities"
+    },
+    {
+     "letter": "E",
+     "text": "Gestational trophoblastic disease"
+    },
+    {
+     "letter": "F",
+     "text": "Hyperemesis gravidarum"
+    },
+    {
+     "letter": "G",
+     "text": "Inevitable abortion"
+    },
+    {
+     "letter": "H",
+     "text": "Leiomyomata uteri"
+    },
+    {
+     "letter": "I",
+     "text": "Multiple gestation"
+    },
+    {
+     "letter": "J",
+     "text": "Pelvic inflammatory disease"
+    },
+    {
+     "letter": "K",
+     "text": "Septic abortion"
+    },
+    {
+     "letter": "L",
+     "text": "Single gestation"
+    },
+    {
+     "letter": "M",
+     "text": "Threatened abortion"
+    },
+    {
+     "letter": "N",
+     "text": "Torsion of the adnexa"
+    }
+   ]
+  },
+  {
+   "number": 37,
+   "stem": "A 32-year-old primigravid woman at 10 weeks' gestation comes for her first prenatal visit. She has a history of two to three seizures yearly, but she has had two seizures over the past 2 weeks. Medications include phenytoin. Examination shows a uterus consistent in size with a 10-week gestation. Her serum phenytoin concentration is 5 \u00b5g/mL (N=10\u201320). Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Routine prenatal care"
+    },
+    {
+     "letter": "B",
+     "text": "Adding valproic acid to the medication regimen"
+    },
+    {
+     "letter": "C",
+     "text": "Increasing her current anticonvulsant medication"
+    },
+    {
+     "letter": "D",
+     "text": "Switching to carbamazepine"
+    },
+    {
+     "letter": "E",
+     "text": "Termination of the pregnancy"
+    }
+   ]
+  },
+  {
+   "number": 38,
+   "stem": "A 27-year-old primigravid woman at 30 weeks' gestation comes to the physician because of a 3-week history of pain in her arms and numbness in her hands that awaken her from sleep. She says that her hands feel as though she had been sleeping on them. Her pregnancy has been otherwise uncomplicated. Examination shows mild weakness of thumb abduction bilaterally. Sensation is decreased to pinprick in the index finger on the right. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Carpal tunnel syndrome"
+    },
+    {
+     "letter": "B",
+     "text": "Cervical radiculopathy"
+    },
+    {
+     "letter": "C",
+     "text": "Mononeuritis multiplex"
+    },
+    {
+     "letter": "D",
+     "text": "Reflex sympathetic dystrophy"
+    },
+    {
+     "letter": "E",
+     "text": "Thoracic outlet syndrome"
+    }
+   ]
+  },
+  {
+   "number": 39,
+   "stem": "A 14-year-old girl is brought to the physician because of painful episodes of menstrual cramping over the past 5 months; the pain has caused her to miss several days of school monthly. Menarche was at the age of 12 years. Her last menstrual period was 5 days ago. Examination shows no abnormalities. Which of the following is the most likely cause of her pain?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Dermoid cyst"
+    },
+    {
+     "letter": "B",
+     "text": "Endometriosis"
+    },
+    {
+     "letter": "C",
+     "text": "Ovarian torsion"
+    },
+    {
+     "letter": "D",
+     "text": "Prostaglandin production"
+    },
+    {
+     "letter": "E",
+     "text": "Psychological factors"
+    }
+   ]
+  },
+  {
+   "number": 40,
+   "stem": "A 32-year-old woman, gravida 1, para 1, at 34 weeks' gestation is admitted to the hospital in labor. Pregnancy had been complicated by blurred vision and a 2.3-kg (5-lb) weight gain over the past week. Her last routine prenatal visit 1 month ago showed no abnormalities. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 80/min, respirations are 20/min, and blood pressure is 150/110 mm Hg. Examination shows retinal arteriolar spasms and pedal edema. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Brachial plexus injury"
+    },
+    {
+     "letter": "B",
+     "text": "Fetal growth restriction"
+    },
+    {
+     "letter": "C",
+     "text": "Hydrops"
+    },
+    {
+     "letter": "D",
+     "text": "Macrosomia"
+    },
+    {
+     "letter": "E",
+     "text": "Pulmonary hypoplasia"
+    },
+    {
+     "letter": "F",
+     "text": "Sepsis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 32-year-old woman, gravida 1, para 1, at 34 weeks' gestation is admitted to the hospital in labor. Pregnancy had been complicated by blurred vision and a 2.3-kg (5-lb) weight gain over the past week. Her last routine prenatal visit 1 month ago showed no abnormalities. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 80/min, respirations are 20/min, and blood pressure is 150/110 mm Hg. Examination shows retinal arteriolar spasms and pedal edema. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "header": false,
+     "rows": [
+      [
+       "Hemoglobin",
+       "12.5 g/dL"
+      ],
+      [
+       "Leukocyte count",
+       "8000/mm\u00b3"
+      ],
+      [
+       "Platelet count",
+       "200,000/mm\u00b3"
+      ],
+      [
+       "Serum creatinine",
+       "1.2 mg/dL"
+      ],
+      [
+       "Urine protein",
+       "2+"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "This patient's fetus is at greatest risk for which of the following obstetric complications?"
+    }
+   ]
+  },
+  {
+   "number": 41,
+   "stem": "A 52-year-old postmenopausal woman comes to the physician for a health maintenance examination. She does not smoke cigarettes or drink alcohol. Her diet is low in fat. She receives estrogen and progestin replacement therapy for vasomotor symptoms. Her blood pressure is 130/76 mm Hg. Examination shows no abnormalities. This patient is at greatest risk for which of the following types of cancer?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Breast"
+    },
+    {
+     "letter": "B",
+     "text": "Cervical"
+    },
+    {
+     "letter": "C",
+     "text": "Endometrial"
+    },
+    {
+     "letter": "D",
+     "text": "Lung"
+    },
+    {
+     "letter": "E",
+     "text": "Ovarian"
+    }
+   ]
+  },
+  {
+   "number": 42,
+   "stem": "A 27-year-old primigravid woman at 37 weeks' gestation is admitted to the hospital in labor after an uncomplicated pregnancy. Fetal heart tones are reactive. Spontaneous rupture of membranes occurs with moderate blood-stained fluid, followed by a deep, persistent fetal heart bradycardia. The uterus is soft and nontender. The cervix is 3 cm dilated; there is a vertex presentation. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Abruptio placentae"
+    },
+    {
+     "letter": "B",
+     "text": "Cervical cancer"
+    },
+    {
+     "letter": "C",
+     "text": "Cervical polyp"
+    },
+    {
+     "letter": "D",
+     "text": "Ectopic pregnancy"
+    },
+    {
+     "letter": "E",
+     "text": "Hydatidiform mole"
+    },
+    {
+     "letter": "F",
+     "text": "Incomplete abortion"
+    },
+    {
+     "letter": "G",
+     "text": "Placenta previa"
+    },
+    {
+     "letter": "H",
+     "text": "Ruptured uterus"
+    },
+    {
+     "letter": "I",
+     "text": "Threatened abortion"
+    },
+    {
+     "letter": "J",
+     "text": "Vasa previa"
+    }
+   ]
+  },
+  {
+   "number": 43,
+   "stem": "Three months after an uncomplicated vaginal delivery of a newborn at term, a 24-year-old woman, gravida 2, para 2, comes to the physician because of a 1-month history of pain with sexual intercourse. She breast-feeds her infant, who recently was treated for thrush. She awakens to feed him every 3 hours during the night. Her menses have not resumed. Vital signs are within normal limits. Physical examination shows no abnormalities. Pelvic examination shows an erythematous vagina with no discharge. The cervix is closed, and the uterus is normal in size. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Recommendation for use of a lubricant"
+    },
+    {
+     "letter": "B",
+     "text": "Pap smear"
+    },
+    {
+     "letter": "C",
+     "text": "Vaginal culture"
+    },
+    {
+     "letter": "D",
+     "text": "Antibiotic therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Antifungal therapy"
+    }
+   ]
+  },
+  {
+   "number": 44,
+   "stem": "A 21-year-old primigravid woman at 41 weeks' gestation is admitted to the hospital in labor. Her pregnancy has been uncomplicated. Contractions occur every 3 minutes. The cervix is 100% effaced and 4 cm dilated; the vertex is at +1 station. The membranes rupture yielding moderately thick meconium-stained fluid. The fetal heart rate has a baseline of 130/min with variable decelerations lasting 45 seconds and decreasing to 60/min. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "External cephalic version"
+    },
+    {
+     "letter": "B",
+     "text": "Forceps delivery"
+    },
+    {
+     "letter": "C",
+     "text": "Amnioinfusion"
+    },
+    {
+     "letter": "D",
+     "text": "Amniocentesis"
+    },
+    {
+     "letter": "E",
+     "text": "Cordocentesis"
+    }
+   ]
+  },
+  {
+   "number": 45,
+   "stem": "A 28-year-old nulligravid woman has had increasingly severe dysmenorrhea over the past 2 years and dyspareunia and pain with defecation for 6 months. She has been unable to conceive for 2 years. Pelvic examination shows a fixed, tender, retroverted uterus, nodularity of the uterosacral ligaments, and tender adnexa bilaterally; there is a 5-cm, tender, cystic, right adnexal mass. A pregnancy test is negative.",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Adenomyosis"
+    },
+    {
+     "letter": "B",
+     "text": "Adnexal torsion"
+    },
+    {
+     "letter": "C",
+     "text": "Appendicitis"
+    },
+    {
+     "letter": "D",
+     "text": "Diverticulitis"
+    },
+    {
+     "letter": "E",
+     "text": "Ectopic pregnancy"
+    },
+    {
+     "letter": "F",
+     "text": "Endometriosis"
+    },
+    {
+     "letter": "G",
+     "text": "Endometritis"
+    },
+    {
+     "letter": "H",
+     "text": "Inflammatory bowel disease"
+    },
+    {
+     "letter": "I",
+     "text": "Leiomyomata uteri"
+    },
+    {
+     "letter": "J",
+     "text": "Ovarian carcinoma"
+    },
+    {
+     "letter": "K",
+     "text": "Pelvic inflammatory disease"
+    },
+    {
+     "letter": "L",
+     "text": "Primary dysmenorrhea"
+    },
+    {
+     "letter": "M",
+     "text": "Renal calculus"
+    },
+    {
+     "letter": "N",
+     "text": "Ruptured corpus luteum cyst"
+    },
+    {
+     "letter": "O",
+     "text": "Spontaneous abortion"
+    }
+   ],
+   "linked_set": {
+    "header": [
+     "The response options for the next 2 items are the same. Select one answer for each item in the set.",
+     "For each patient with abdominal or pelvic pain, select the most likely diagnosis."
+    ]
+   }
+  },
+  {
+   "number": 46,
+   "stem": "A 27-year-old woman, gravida 3, para 3, had the sudden onset of severe, sharp pain in the right lower quadrant of the abdomen, pain in the right shoulder, light-headedness, nausea, and rectal pressure 6 hours ago. She uses a diaphragm for contraception, and her last menstrual period was 24 days ago. Her blood pressure is 120/70 mm Hg, and pulse is 80/min with no orthostatic changes. There is moderate tenderness of the right lower quadrant of the abdomen without guarding or rebound tenderness; bowel sounds are active. Culdocentesis shows 15 mL of nonclotting, serosanguineous fluid with a hematocrit of 5%. A pregnancy test is negative.",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Adenomyosis"
+    },
+    {
+     "letter": "B",
+     "text": "Adnexal torsion"
+    },
+    {
+     "letter": "C",
+     "text": "Appendicitis"
+    },
+    {
+     "letter": "D",
+     "text": "Diverticulitis"
+    },
+    {
+     "letter": "E",
+     "text": "Ectopic pregnancy"
+    },
+    {
+     "letter": "F",
+     "text": "Endometriosis"
+    },
+    {
+     "letter": "G",
+     "text": "Endometritis"
+    },
+    {
+     "letter": "H",
+     "text": "Inflammatory bowel disease"
+    },
+    {
+     "letter": "I",
+     "text": "Leiomyomata uteri"
+    },
+    {
+     "letter": "J",
+     "text": "Ovarian carcinoma"
+    },
+    {
+     "letter": "K",
+     "text": "Pelvic inflammatory disease"
+    },
+    {
+     "letter": "L",
+     "text": "Primary dysmenorrhea"
+    },
+    {
+     "letter": "M",
+     "text": "Renal calculus"
+    },
+    {
+     "letter": "N",
+     "text": "Ruptured corpus luteum cyst"
+    },
+    {
+     "letter": "O",
+     "text": "Spontaneous abortion"
+    }
+   ],
+   "linked_set": {
+    "header": [
+     "For each patient with abdominal or pelvic pain, select the most likely diagnosis."
+    ]
+   }
+  },
+  {
+   "number": 47,
+   "stem": "A previously healthy 37-year-old woman comes to the physician because of a 5-week history of bloody nipple discharge from the left breast. Examination of the breasts shows no palpable masses or skin retraction. Blood can be expressed from a ductal element of the nipple of the left breast. Mammography shows no abnormalities. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Fat necrosis"
+    },
+    {
+     "letter": "B",
+     "text": "Fibroadenoma"
+    },
+    {
+     "letter": "C",
+     "text": "Fibrocystic changes of the breast"
+    },
+    {
+     "letter": "D",
+     "text": "Galactorrhea"
+    },
+    {
+     "letter": "E",
+     "text": "Infiltrating ductal carcinoma"
+    },
+    {
+     "letter": "F",
+     "text": "Intraductal papilloma"
+    },
+    {
+     "letter": "G",
+     "text": "Mastitis"
+    },
+    {
+     "letter": "H",
+     "text": "Paget disease of the breast"
+    }
+   ]
+  },
+  {
+   "number": 48,
+   "stem": "A 22-year-old primigravid woman at 39 weeks' gestation has had ruptured membranes for 5 hours without contractions. Her prenatal course was uncomplicated. Her cervix is 80% effaced and 2 cm dilated. The fetal position is right occipitoposterior. The fetal heart rate pattern is shown. Which of the following is the most likely explanation for this pattern?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Chorioamnionitis"
+    },
+    {
+     "letter": "B",
+     "text": "Fetal sleep state"
+    },
+    {
+     "letter": "C",
+     "text": "Occipitoposterior position"
+    },
+    {
+     "letter": "D",
+     "text": "Umbilical cord compression"
+    },
+    {
+     "letter": "E",
+     "text": "Uteroplacental insufficiency"
+    }
+   ],
+   "figure": {
+    "file": "figures/ob4_q48.png",
+    "caption": "Fetal heart rate tracing (upper) and uterine activity tracing (lower), printed above the stem"
+   }
+  },
+  {
+   "number": 49,
+   "stem": "A 42-year-old woman, gravida 5, para 5, comes to the physician requesting advice regarding contraception. Menses occur at regular 28-day intervals. Her last menstrual period was 3 days ago. She has hypertension treated with a \u03b2-adrenergic blocking agent, but she often forgets to take it. At the age of 21 years, she was treated for Chlamydia trachomatis infection. During her second pregnancy, a Pap smear was reported as a low-grade squamous intraepithelial lesion; after delivery, a follow-up Pap smear showed no abnormalities. Since that time, she has had no abnormal Pap smears. She is sexually active and monogamous with her husband. Physical examination, including pelvic examination, shows no abnormalities. She desires the most effective contraception that she will easily remember to use. Which of the following is the most appropriate recommendation regarding contraception for this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Condoms"
+    },
+    {
+     "letter": "B",
+     "text": "Oral contraceptive"
+    },
+    {
+     "letter": "C",
+     "text": "Diaphragm"
+    },
+    {
+     "letter": "D",
+     "text": "Depot medroxyprogesterone"
+    },
+    {
+     "letter": "E",
+     "text": "Placement of an IUD"
+    }
+   ]
+  },
+  {
+   "number": 50,
+   "stem": "Two days after a cesarean delivery for fetal distress, a 27-year-old woman has temperatures to 38.2\u00b0C (100.8\u00b0F). She had an 8-hour labor complicated by mild meconium-stained amniotic fluid. Membranes ruptured 2 hours after admission. Breath sounds are decreased at both lung bases. Abdominal examination shows mild tenderness below the umbilicus and a well-healing incision. There is a moderate amount of lochia with no odor. Examination of the lower extremities shows edema and no tenderness. Her hemoglobin concentration is 10.8 g/dL, leukocyte count is 14,000/mm\u00b3, and platelet count is 189,000/mm\u00b3. A urine catheter specimen is negative. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Atelectasis"
+    },
+    {
+     "letter": "B",
+     "text": "Deep venous thrombosis"
+    },
+    {
+     "letter": "C",
+     "text": "Endometritis"
+    },
+    {
+     "letter": "D",
+     "text": "Episiotomy infection"
+    },
+    {
+     "letter": "E",
+     "text": "Mastitis"
+    },
+    {
+     "letter": "F",
+     "text": "Pneumonia"
+    },
+    {
+     "letter": "G",
+     "text": "Pulmonary embolism"
+    },
+    {
+     "letter": "H",
+     "text": "Pyelonephritis"
+    },
+    {
+     "letter": "I",
+     "text": "Septic pelvic thrombophlebitis"
+    },
+    {
+     "letter": "J",
+     "text": "Ureteral obstruction"
+    },
+    {
+     "letter": "K",
+     "text": "Urinary tract infection"
+    }
+   ]
+  }
+ ]
+}
