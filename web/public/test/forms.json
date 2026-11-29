@@ -38,6 +38,13 @@
       "name": "Pediatrics",
       "forms": [
         {
+          "n": 1,
+          "dir": "peds-1",
+          "items": 50,
+          "loaded": true,
+          "structured": "data/p1"
+        },
+        {
           "n": 3,
           "dir": "peds-3",
           "items": 50,
