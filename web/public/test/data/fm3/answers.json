@@ -1,0 +1,1115 @@
+{
+ "form": "fm-shelf-3",
+ "item_count": 50,
+ "answers": [
+  {
+   "id": "fm3-q01",
+   "number": 1,
+   "correct": "C",
+   "correct_discussion": "The general management for chronic congestive heart failure involves treatment of the underlying cause (such as ischemic heart disease, valvular disease, reversible causes of cardiomyopathy), control of associated conditions (such as hypertension, diabetes mellitus, thyroid dysfunction, hyperlipidemia), and alleviation of symptoms. For this patient, improving control of blood pressure is most likely to decrease the risk for future hospitalizations. Hypertension is an important modifiable risk factor in patients with heart failure. Increased afterload puts additional strain on the left ventricle, leading to further cardiomyocyte structural remodeling and progression of ventricular failure. Maintaining a lower blood pressure improves cardiac output (along with symptoms of heart failure) and slows the rate of ventricular decline.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Eating a diet restricted to 500 mg of sodium daily (Choice A) is not practical or efficacious for most patients in the outpatient setting. Patients should be counseled to avoid excessive salt intake to reduce intravascular volume retention, as this patient is currently doing. Eating a diet rich in potassium (Choice B) is unlikely to reduce the risk for future hospitalization in a patient with otherwise functional kidneys. Hypokalemia is a complication of diuretic therapy and may require the addition of potassium supplements, dietary modifications to increase potassium intake, or addition of a potassium-sparing diuretic to the patient's regimen. His current potassium concentration is within expected limits. Improving control of cholesterol concentration (Choice D) and improving control of triglyceride concentration (Choice E) are important for reducing the long-term risk for ischemic cardiovascular disease that could worsen the patient's heart failure. Improving control of blood pressure is more likely to help in the short term.",
+   "educational_objective": "Hypertension is an important modifiable risk factor in patients with heart failure as a result of increased strain placed on the left ventricle. Maintaining a lower blood pressure improves cardiac output (along with symptoms of heart failure) and slows the rate of ventricular decline.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     1,
+     2
+    ],
+    "text_from_page": 2
+   }
+  },
+  {
+   "id": "fm3-q02",
+   "number": 2,
+   "correct": "D",
+   "correct_discussion": "Exercise stress test is the next most appropriate step in management of this patient who has symptoms that are most consistent with angina pectoris. Angina is classically described as a substernal pressure that occurs with exertion or strong emotional stimuli and resolves with rest. It is most often a result of obstructive coronary artery disease (CAD) and occurs as a result of a mismatch between the amount of oxygenated blood required to perfuse the heart during a period of stress and the amount of blood that is able to bypass blockages within the coronary arteries. The gold standard for diagnosis is coronary catheterization, which can identify the precise location and extent of coronary plaque, but many patients first undergo stress testing for risk stratification. There are various types of stress testing, each with different indications and sensitivity, but the common varieties include exercise treadmill stress test, exercise nuclear stress test, and pharmacologic stress testing. All patients with obstructive CAD should be started on aspirin and a statin, and symptoms of angina can be treated with beta-blockers, calcium channel blockers, and nitrates.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "F"
+   ],
+   "incorrect_discussion": "24-Hour ambulatory ECG monitoring (Choice A) is indicated for patients who have palpitations and are suspected of having an underlying arrhythmia such as atrial fibrillation or ventricular tachycardia. It is not the appropriate first step in the evaluation of angina. Measurement of serum creatine kinase activity and troponin I concentration (Choice B) is indicated for patients who are suspected to have acute coronary syndrome, which usually presents with chest pain that does not resolve with rest. ECG changes include ST segment elevation or depression. This patient has chronic stable angina. Echocardiography (Choice C) is not necessary in this patient. Echocardiography is usually reserved for patients who are suspected of having heart failure or valvular disease. Occasionally echocardiography is used as a part of an exercise or pharmacologic stress test but would not take the place of a stress test. MUGA scan (Choice E) is a type of nuclear medicine scan that can assess the ejection fraction and detect wall motion abnormalities that are suggestive of prior myocardial infarction. Aspirin and metoprolol therapy (Choice F) is appropriate if the patient is found to have evidence of obstructive coronary disease on the stress test but adding these medications now would be premature.",
+   "educational_objective": "Patients with symptoms most consistent with angina pectoris should undergo further evaluation with a stress test. Those who are capable of exercising should undergo either an exercise nuclear stress test or an exercise treadmill stress test.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     3,
+     4
+    ],
+    "text_from_page": 4
+   }
+  },
+  {
+   "id": "fm3-q03",
+   "number": 3,
+   "correct": "B",
+   "correct_discussion": "When patients present with new signs or symptoms, a review of recent medication changes is necessary to determine whether there is a drug-drug interaction or medication adverse effect. The most likely explanation for this patient's recent asymptomatic hypertension is a drug-drug interaction between lisinopril and naproxen. Naproxen and other non-steroidal anti-inflammatory medications (NSAIDs) are inhibitors of cyclooxygenase (COX) enzymes, which have a primary role in the synthesis of prostaglandins and prostacyclins. These molecules play key roles in the modulation of pain sensation and thermoregulation, the maintenance of the gastric mucosal barrier, and the regulation of renal blood flow (RBF). NSAID use can precipitate acute kidney injury (AKI) because of decreased prostaglandin synthesis, which would otherwise promote renal afferent arteriole vasodilation and RBF. This can cause worsening of hypertension, especially in patients taking ACE inhibitors such as lisinopril, as a result of autoregulation mechanisms increasing blood pressure as a means of increasing renal perfusion.",
+   "incorrect_letters": [
+    "A",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Inhibition of cytochrome P450 activity (Choice A) can sometimes account for severe medication interactions as inhibition of this enzyme affects the metabolism of certain drugs. Cytochrome P450 refers to numerous subtypes of enzymes, including CYP3A4 and CYP2D6. Common medications known to interact with this class of enzymes include fluconazole, ciprofloxacin, and fluoxetine. There are dozens of medications that induce, inhibit, or are metabolized by the CYP450 system. Although naproxen can decrease the strength of the gastric mucosal barrier, absorption of lisinopril (Choice C) is unlikely to be affected by this. Most medications are absorbed in the small intestine. Excessive adrenergic stimulation (Choice D) can occur with sympathomimetic drugs and illnesses such as pheochromocytoma. Signs of sympathomimetic toxicity include hypertension, tachycardia, tachypnea, diaphoresis, and dilated pupils. This patient shows no other signs of adrenergic excess. Inflammation of the renal interstitium (Choice E) occurs in interstitial nephritis. Interstitial nephritis often occurs secondary to medication use, with NSAIDs, antibiotics, and sulfas being common precipitants. It is characterized by decreased glomerular filtration rate, rising creatinine, and eosinophilic infiltrates seen on biopsy and detected on urinalysis. Patients will have a history of medication exposure, and classically present with low grade fever and diffuse rash.",
+   "educational_objective": "NSAID use can precipitate acute kidney injury (AKI) as a result of decreased prostaglandin synthesis, which would otherwise promote renal afferent arteriole vasodilation and renal blood flow. This can cause worsening of hypertension, especially in patients taking ACE inhibitors such as lisinopril.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     5,
+     6
+    ],
+    "text_from_page": 6
+   }
+  },
+  {
+   "id": "fm3-q04",
+   "number": 4,
+   "correct": "E",
+   "correct_discussion": "Hyperaldosteronism is the most likely diagnosis. Hyperaldosteronism is a relatively common cause of secondary hypertension in young patients and may present with isolated hypertension in the absence of electrolyte abnormalities or may present with hypertension, hypokalemia, and a metabolic alkalosis. Hyperaldosteronism can result from excess secretion from a unilateral adrenal adenoma but often results from bilateral adrenal hyperplasia. Aldosterone acts to upregulate the action of sodium channels in the cortical collecting tubule resulting in increased sodium resorption. The transcellular shift of sodium causes the lumen to become electronegative and thereby stimulates the secretion of potassium into the urine, resulting in urinary wasting of potassium. Metabolic alkalosis is a result of excess hydrogen ion secretion stimulated by hypokalemia, and through the direct effects of aldosterone on urine acidification. Diagnosis is made by measuring serum renin and aldosterone, which demonstrates an abnormally increased aldosterone and undetectable renin concentrations.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "F"
+   ],
+   "incorrect_discussion": "Addison disease (Choice A) is immune mediated adrenal insufficiency and represents a deficit for aldosterone and other adrenal hormones such as cortisol. It presents with hypotension, hyponatremia, hyperkalemia, hypoglycemia, and dark skin pigmentation. Adrenal adenoma (Choice B) can be one cause of hyperaldosteronism although bilateral hyperplasia is more common. Adrenal adenomas often secrete other adrenal hormones. Adrenogenital syndrome (Choice C) usually refers to congenital adrenal hyperplasia secondary to 21-hydroxylase deficiency. Patients present at birth with ambiguous genitalia and sometimes with a salt-losing adrenal crisis. Cushing syndrome (Choice D) is caused by an excess of cortisol production either from a pituitary or non-pituitary tumor that secretes ACTH, or an adrenal tumor that secretes cortisol. Patients present with weight gain, abdominal striae, hyperglycemia, and hypertension. Pheochromocytoma (Choice F) is usually caused by an adrenal or para-aortic tumor that produces an excess of metanephrines. It presents with episodic hypertension, tachycardia, and anxiety.",
+   "educational_objective": "Hyperaldosteronism is a relatively common cause of secondary hypertension. Excess aldosterone production from an adrenal adenoma or bilateral adrenal hyperplasia causes hypertension from salt and water retention, along with hypokalemia and metabolic alkalosis.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     7,
+     8
+    ],
+    "text_from_page": 8
+   }
+  },
+  {
+   "id": "fm3-q05",
+   "number": 5,
+   "correct": "D",
+   "correct_discussion": "Lyme disease is a tick-borne disease, caused by Borrelia burgdorferi, endemic in the Northeastern United States. In its early stages, it causes erythema chronicum migrans, which is an expanding rash with a central ring-like clearing. It can also be associated with a flu-like illness and arthralgia. The early stages of Lyme disease can be treated with doxycycline, which acts by preventing the attachment of aminoacyl-tRNA to ribosomes. Side effects of tetracycline antibiotics include gastrointestinal distress, photosensitivity, and in children, discoloration of teeth and inhibition of bone growth, which contraindicates the use of doxycycline in pregnancy. Later stages of Lyme disease are characterized by carditis, atrioventricular heart block, facial nerve palsy (which is often bilateral), migratory arthralgias, and if left untreated, encephalopathy and chronic arthritis. The later stages of Lyme disease that affect the heart or central nervous system are generally treated with parenteral ceftriaxone.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ],
+   "incorrect_discussion": "Serum titer of antibody to Borrelia burgdorferi (Choice A) is not necessary in this patient. History and physical examination are adequate for establishing the diagnosis following a known tick exposure with a characteristic rash. Serum studies is often negative in the early phases of the disease because antibodies have not yet developed. Serum titer of Proteus vulgaris Ox-19 (Choice B) is a component of the Weil-Felix agglutination test, which detects the presence of anti-Borrelia antibodies based on the cross-reactivity of anti-Borrelia antibodies with P. vulgaris Ox-19. The Weil-Felix test was widely used throughout much of the 20th century but has poor sensitivity and specificity and has been largely supplanted by newer, more accurate, serologic tests that employ Western blot and enzyme-linked immunosorbent assay technologies. Skin biopsy to identify microorganisms (Choice C) is not necessary for the diagnosis of Lyme disease. The diagnosis of Lyme disease can be made clinically when a characteristic rash of erythema chronicum migrans is present. Penicillin therapy (Choice E) may be useful for the treatment of Lyme disease in patients who are intolerant of doxycycline or in pregnant women. Amoxicillin is more commonly used in such patients.",
+   "educational_objective": "The early stages of Lyme disease present with erythema chronicum migrans, arthralgia, and flu-like symptoms. Doxycycline is first-line for the treatment of early-stage Lyme disease.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     9,
+     10
+    ],
+    "text_from_page": 10
+   }
+  },
+  {
+   "id": "fm3-q06",
+   "number": 6,
+   "correct": "C",
+   "correct_discussion": "Acute pyelonephritis is a urinary tract infection that has spread to the kidneys, which is characterized by flank pain, fever, chills, nausea, vomiting, and costovertebral tenderness on physical examination. Urinary tract infections are much more common in women as a result of the shorter urethra and favorable regional environment for bacterial growth. In men, benign prostatic hyperplasia can contribute to urinary retention and incomplete bladder emptying, increasing the risk for urinary tract infections. If untreated, bacteria can travel up the ureter to infect the kidney, resulting in pyelonephritis. Urinalysis typically discloses positive leukocyte esterase and nitrites along with many WBCs and WBC casts on microscopy. Treatment includes antibiotics covering common pathogens. Urinary tract infections are most commonly caused by Escherichia coli and Gram-negative enteric flora, but some Gram-positive organisms may be the culprit. In patients who are able to tolerate oral medications and are otherwise well-appearing with stable vital signs, outpatient management with oral antibiotics is adequate. However, in patients who are unable to tolerate oral antibiotics, are not well appearing, or are septic, intravenous fluids and antibiotics are indicated. If such patients do not improve clinically, admission may be necessary.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Intramuscular administration of an antibiotic (Choice A) is not the first-line choice for administration of antibiotics in pyelonephritis. Typically, patients with pyelonephritis receive either oral or intravenous antibiotics. Intravenous administration of antibiotics is indicated in this patient, but a CT scan of the abdomen (Choice B) is unnecessary in this patient because of a normal abdominal examination. Pyelonephritis is a clinical diagnosis involving fever, flank pain, nausea, vomiting, and urinary symptoms, and a CT scan is a costly and unnecessary test. Oral antibiotic therapy (Choices D and E) would be inappropriate in this patient who has only been able to tolerate clear fluids and may not be able to tolerate oral antibiotics. This patient is showing signs of sepsis with fever, borderline hypotension, and tachycardia, and requires intravenous antibiotics and fluid administration for appropriate resuscitation.",
+   "educational_objective": "Acute pyelonephritis is a urinary tract infection that has spread to the kidneys, which is characterized by flank pain, fever, chills, nausea, vomiting, and costovertebral tenderness on physical examination. In patients who are febrile, hypotensive, and tachycardic, the administration of intravenous fluids and antibiotics is necessary.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     11,
+     12
+    ],
+    "text_from_page": 12
+   }
+  },
+  {
+   "id": "fm3-q07",
+   "number": 7,
+   "correct": "E",
+   "correct_discussion": "In somatic symptom disorder, the patient is preoccupied with one or more somatic symptoms such that these symptoms disrupt the patient's daily life. These symptoms may or may not originate from an underlying disease though are typically unconsciously produced or exacerbated by psychological factors such as stress. Patients with somatic symptom disorder persistently devote excessive time and energy to these symptoms or related health concerns (eg, repeatedly going to the doctor). Somatic symptom disorder typically demonstrates a chronic and fluctuating course. Management of somatic symptom disorder centers around regular primary care follow-up that targets coping skills, provides reassurance, and avoids unnecessary tests.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "incorrect_discussion": "Offering further therapeutic interventions (Choices A, B, and C) to treat the patient's back pain would be less likely to be helpful in a patient with somatic symptom disorder. The patient has already tried interventions such as physical therapy, acetaminophen, and nonsteroidal anti-inflammatory drugs without relief. Oral sertraline therapy (Choice D) has been shown to be effective in major depressive disorder, generalized anxiety disorder, panic disorder, and social anxiety disorder, but has not been shown to be effective in somatic symptom disorder.",
+   "educational_objective": "In somatic symptom disorder, the patient is excessively preoccupied with one or more somatic symptoms such that these symptoms disrupt the patient's daily life. Management of somatic symptom disorder centers around regular primary care follow-up that targets coping skills, provides reassurance, and avoids unnecessary tests.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     13
+    ],
+    "text_from_page": 13
+   }
+  },
+  {
+   "id": "fm3-q08",
+   "number": 8,
+   "correct": "B",
+   "correct_discussion": "The ECG shows an irregular, narrow-complex arrhythmia lacking P-waves consistent with atrial fibrillation. Heart failure and atrial fibrillation share many common risk factors, and each predisposes to development of the other. Atrial fibrillation with rapid ventricular response (heart rate >100 beats/minute) can cause acute decompensation of heart failure as a result of decreased left ventricular filling. In normal sinus rhythm, an ideal stroke volume is achieved as the diastolic filling time is sufficiently long to allow the ventricles to fill completely before contraction occurs. In atrial fibrillation with rapid ventricular response (and in other tachyarrhythmias), diastolic filling time is reduced, so the amount of blood in the ventricles prior to ventricular systole is less than would exist had filling time been sufficient. This results in a reduced stroke volume, decreased cardiac output, symptomatic heart failure, and potentially hypotension and hemodynamic instability in severe cases.",
+   "incorrect_letters": [
+    "A",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Cerebral thromboembolism (Choice A) is a feared complication of atrial fibrillation. Patients typically present with acute onset of confusion or focal neurologic deficits corresponding to the affected cerebral territory. Diastolic dysfunction (Choice C) alone does not likely explain the patient's current decompensated heart failure state. Diastolic dysfunction results from impaired relaxation and decreased compliance of the left ventricle, which ultimately results in decreased left ventricular filling. The patient's acute symptoms are more likely caused by poor ventricular filling resulting from uncoordinated atrial contraction and tachycardia. Increased afterload (Choice D) is less likely to explain the patient's acute decompensation, especially in the absence of systemic hypertension or known aortic stenosis or coarctation of the aorta that may have been noted on her prior echocardiography. Increased venous tone (Choice E) would result in increased venous return to the heart (preload) because of a greater pressure gradient between the venous system and the right atrium. Increased preload would result in increased cardiac output. The patient is displaying signs and symptoms of insufficient cardiac output.",
+   "educational_objective": "Atrial fibrillation can be recognized on ECG as an irregular, narrow-complex arrhythmia lacking distinct P-waves. Uncoordinated atrial contractions and tachycardia result in diminished left ventricular filling during diastole, which results in a decreased cardiac output.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     14,
+     15
+    ],
+    "text_from_page": 15
+   }
+  },
+  {
+   "id": "fm3-q09",
+   "number": 9,
+   "correct": "A",
+   "correct_discussion": "Polypharmacy is a common problem among elderly patients. Patients taking multiple medications are often, understandably, confused as to which medications are for which conditions and how to take each medication. When medications are discontinued or changed, the patient may inadvertently continue taking incorrect medications or doses. Patients may also have multiple prescribing providers who are unaware of other medications the patient is taking. In this case, having the patient bring in all of her current medications for review will yield the safest outcome. By doing this, the physician can confirm the patient not only has the correct medications but also takes the correct dose at the correct time of day. This will relieve the patient's confusion and also decrease the risk for adverse effects from taking wrong medications or wrong doses.",
+   "incorrect_letters": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Contacting the hospital pharmacy to reconfirm all pre- and postadmission medications and dosages (Choice B) is only accurate as far as the hospital records are accurate. Medication reconciliation is an important part of admitting a patient to the hospital. However, the patient may have other medications at home they are still taking but neglected to report, so having the patient bring in all of their medications will be the most reliable way to counsel this patient. Likewise, contacting the patient's local pharmacy to confirm all preadmission medications and dosages (Choice C) leaves room for error as the patient may receive medications from multiple pharmacies or take medications that are over the counter. Recommending purchase of a daily medication storage and dispensing device (Choice D) may be useful for this patient but only after she brings in her current medications to verify the accuracy of her prescriptions and doses. Reviewing the medication list on the clinic chart (Choice E) is inadequate because it may not be complete or accurate. Furthermore, by simply reviewing the list, the patient may leave the office just as confused as when she arrived. Patients are likely to recall the counseling pertinent to each medication better if they can simultaneously be shown the bottle, pill color, pill size, and prescription labels.",
+   "educational_objective": "Risks of polypharmacy include adverse effects of incorrect doses and potential interactions of medications leading to side effects. The most accurate way to complete a medication reconciliation is to have the patient bring all of their medications with them to their visit. This improves accuracy of the reconciliation and also the quality of medication counseling.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     16,
+     17
+    ],
+    "text_from_page": 17
+   }
+  },
+  {
+   "id": "fm3-q10",
+   "number": 10,
+   "correct": "A",
+   "correct_discussion": "Basal cell carcinoma (epithelioma) is the most common form of skin cancer and is derived from the basal cells of the epidermis because of mutations in the sonic hedgehog pathway or p53 tumor suppressor. The primary risk factor for developing basal cell carcinoma is ultraviolet light exposure, though age, fair skin, and family history also contribute. Basal cell carcinomas typically present as pink, pearly papules or nodules with rolled borders and central ulceration most commonly on the sun-exposed areas of the head and neck. Subtypes of basal cell carcinoma include those that are less invasive, such as superficial and nodular, and those that are more invasive, such as infiltrative and morpheaform. In all subtypes, the risk for metastasis is extremely low, though the tumors can invade locally and cause significant tissue damage. Treatment of basal cell carcinoma requires surgical removal, either via excision or Mohs micrographic surgery.",
+   "incorrect_letters": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Keratoacanthoma (Choice B) is a subtype of squamous cell carcinoma with a unique, crateriform or volcano-like appearance. It also has an unusual natural history in that it arises very quickly over a few weeks and sometimes even regresses entirely on its own. Melanoma (Choice C) is likely to be present when a pigmented lesion demonstrates asymmetry, irregular appearing borders, variable coloration, a diameter greater than 6 mm, and rapid evolution in characteristics. Subtypes include superficial spreading, nodular, lentigo maligna, and acral lentiginous. Amelanotic melanoma, in which no pigment is present, may appear initially like a basal cell carcinoma but is less common. Metastatic cancer (Choice D) can present as a hard nodule on the skin. It may be seen with any cancer. This patient's lesion is more likely a basal cell carcinoma because of its morphology and location in a distinctly sun-exposed area. Squamous cell carcinoma (Choice E) can often be differentiated from basal cell carcinoma on the basis of appearance alone. Squamous cell carcinoma tends to have a hyperkeratotic crust rather than a smooth, pearly surface. However, pathologic diagnosis is needed to definitively differentiate the two skin cancers.",
+   "educational_objective": "Basal cell carcinoma is the most common form of skin cancer and typically presents as pink, pearly papules or nodules with rolled borders, telangiectasias, and central ulceration. Treatment of basal cell carcinoma requires surgical removal, either via excision or Mohs micrographic surgery. Patients with a history of skin cancer should be seen for yearly skin cancer screening examinations.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     18,
+     19
+    ],
+    "text_from_page": 19
+   }
+  },
+  {
+   "id": "fm3-q11",
+   "number": 11,
+   "correct": "E",
+   "correct_discussion": "The most likely diagnosis is viral myocarditis. Myocarditis refers to inflammation of the cardiac myocytes; notable causes of viral myocarditis include coxsackievirus B, parvovirus B19, human herpesvirus-6, adenovirus, and HIV. Patients typically present with fever and signs and symptoms characteristic of heart failure, including volume overload (eg, jugular venous distention as in this patient), chest pain, shortness of breath, pulmonary edema noted as crackles auscultated in the lungs, and an S3 gallop on physical examination. In addition, patients may also present with arrhythmias, exercise intolerance, syncope, hypotension, tachypnea, and tachycardia. Depending on the underlying pathogen, there may be a viral prodrome preceding the development of heart failure, as in this patient who displayed symptoms of an upper respiratory infection 3 weeks before his presentation. Diagnostic studies typically show increased cardiac biomarker concentrations (troponin), a normal ECG, and normal chest x-rays; however, chest x-rays may show pulmonary edema or pleural effusions depending on volume status. Treatment is generally supportive as most cases remit with time. Some patients may require diuresis, and depending on severity, mechanical or pharmacologic inotropic support or transplant.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "incorrect_discussion": "Acute myocardial infarction (Choice A) is less likely in this otherwise healthy 40-year-old male with acute heart failure preceded by infectious symptoms. Myocardial infarction can result in heart failure if a large territory is affected or if a cardiac arrhythmia is provoked. Acute rheumatic fever (Choice B) is a delayed complication of untreated streptococcal pharyngitis that classically presents with migratory polyarthralgia, pancarditis (pericarditis, myocarditis, or endocarditis), subcutaneous nodules, erythema marginatum, Sydenham chorea, or fever. It typically occurs 1 to 5 weeks after the initial infection. While the clinical history for this patient matches the timeline, rheumatic fever is uncommon in adults and there is an absence of other supporting features. Hypertrophic obstructive cardiomyopathy (Choice C) classically presents with dyspnea, chest pain, syncope, or sudden cardiac death in an exercising young athlete with a potential family history of a similar event. The presence of acute heart failure in the setting of an infectious prodrome is suggestive of viral myocarditis. Pericarditis (Choice D) can result from infectious and non-infectious causes, including viral infection. Inflammation of the pericardium typically presents with chest pain, and a friction rub may be appreciated on cardiac auscultation. Pericarditis can cause pericardial effusion; if severe or rapid in accumulation, cardiac tamponade may result.",
+   "educational_objective": "Myocarditis refers to inflammation of the cardiac myocytes, which can result in acute heart failure in severe cases as a result of impaired ventricular function. Viral infections are the most common infectious cause of myocarditis and typically present with fever and symptoms of a viral illness prior to the development of heart failure.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     20,
+     21
+    ],
+    "text_from_page": 21
+   }
+  },
+  {
+   "id": "fm3-q12",
+   "number": 12,
+   "correct": "A",
+   "correct_discussion": "Motivational interviewing, a strategy in which the physician determines and then guides the patient to reflect on their willingness and motivation to change, is helpful when discussing health behaviors with patients. In this case, by acknowledging the discrepancy between this patient's drinking and his desire to quit, the physician is helping the patient realize the difference in his current behaviors and future goals. As in any discussion with a patient, including open-ended questions will be helpful in fostering discussion about the patient's motivations to change his behavior. For example, the physician could also ask what his specific reasons are for wanting to quit drinking alcohol or what barriers lead to him not feeling ready to quit drinking. Even if the patient is not ready to stop a behavior, the physician should be direct and clear in explaining the risks without making the patient feel guilty or defensive and then emphasize their willingness to partner with the patient when they have decided to change.",
+   "incorrect_letters": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Convincing the patient to accept the label that he is an alcoholic (Choice B) will most likely cause the patient to become defensive or annoyed. This will be less effective in creating a partnership between the physician and patient. Describing the negative consequences of not following clinical advice (Choice C) and providing direction with a voice of authority (Choice D) are paternalistic strategies. Such strategies may cause the patient to become defensive or may even damage the physician patient relationship and deter the patient from making future health behavior changes. Using humor whenever possible to lighten the mood (Choice E) may make the physician feel more comfortable but may also convey to the patient a sense of levity. The patient may misinterpret the physician's humor as a justification of his behavior.",
+   "educational_objective": "Motivational interviewing is a useful strategy to help patients enact changes in health behaviors. The primary goals of this technique are to help the patient determine their readiness to change and identify steps to increase their readiness to the point of actually making the change.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     22,
+     23
+    ],
+    "text_from_page": 23
+   }
+  },
+  {
+   "id": "fm3-q13",
+   "number": 13,
+   "correct": "D",
+   "correct_discussion": "Recommendation for rest from softball and weightlifting is the next step in management for this patient with symptoms and examination findings most consistent with biceps tendinitis. Most patients with biceps tendinitis have a history of repetitive throwing, pulling, or lifting, and usually present with anterior shoulder pain. The biceps tendon consists of one short and one long tendon. The long head tendon usually originates from the edge of the glenoid and runs anteriorly through the intertubercular groove of the humerus while the tendon of the short head originates at the coracoid process and travels medially, where is eventually connects to the short head of the biceps muscle. The distal insertion of the biceps is at the radial tuberosity and is shared by both the long and the short heads of the biceps muscle. Injury to the long head tendon is more common than injury to the short head given its anatomic location. On examination, patients will have pain upon palpation of the tendon within the intertubercular groove located along the anterior humerus. Additionally, as the biceps muscle is primarily responsible for flexion of the arm during supination, conducting these movements against resistance often reproduces the pain. Conservative management should focus on adequate rest and gradual reintroduction of activity.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ],
+   "incorrect_discussion": "8-Day course of prednisone therapy (Choice A) is not a commonly employed treatment for biceps tendinitis as it does not treat the underlying cause of pain and is associated with potential side effects. MRI of the right shoulder (Choice B) would be premature. MRI is typically reserved for patients with biceps tendon rupture to further delineate the extent of injury, or in patients in whom rotator cuff injuries are suspected prior to surgical intervention. Physical therapy (Choice C) is more likely to exacerbate the symptoms associated with biceps tendinitis. The most appropriate intervention at this time is activity modification and rest. Sling immobilization of the right upper extremity for 3 days (Choice E) is not appropriate. Slings are sometimes employed for individuals with fractures prior to operative fixation. Shoulder immobilization can occasionally complicate tendon injuries, as inflammation can lead to adhesions and tightening of the tendons. Early range of motion exercises are generally appropriate for most minor shoulder injuries.",
+   "educational_objective": "Biceps tendinitis usually affects the long head of the biceps tendon as it runs through the intertubercular groove of the humerus at the anterior aspect of the shoulder. It may be injured with repetitive throwing, pulling, or lifting, and presents with anterior shoulder pain that is worse with supination and flexion of the arm against resistance. Pain can usually be reproduced upon palpation of the biceps tendon.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     24,
+     25
+    ],
+    "text_from_page": 25
+   }
+  },
+  {
+   "id": "fm3-q14",
+   "number": 14,
+   "correct": "A",
+   "correct_discussion": "The patient's screening laboratory studies show increased total serum cholesterol and LDL-cholesterol concentrations. Patients are typically asymptomatic, and the diagnosis is made by routine screening panel. The patient should be evaluated for secondary causes of hyperlipidemia (checking thyroid function studies, hemoglobin A1c, chemistry panel and urinalysis to assess kidney function) and encouraged to continue his low-cholesterol diet, daily physical activity, and maintain a lower-risk BMI. He should be started on lipid-lowering pharmacotherapy with an HMG-CoA reductase inhibitor, such as atorvastatin, given his increased 10-year atherosclerotic cardiovascular disease (ASCVD) risk. There is a strong benefit with statin therapy for patients who already have clinical ASCVD (eg history of acute coronary syndrome, myocardial infarction, peripheral vascular disease, cerebrovascular accident), diabetes mellitus, LDL-cholesterol greater than 190 mg/dL, or with an estimated 10-year ASCVD risk score greater than 7.5%.",
+   "incorrect_letters": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "incorrect_discussion": "Ezetimibe (Choice B) inhibits the reabsorption of cholesterol in the small intestine and is effective at lowering LDL-cholesterol concentrations. It may be added as a second agent for suboptimally controlled hyperlipidemia. HMG-CoA reductase inhibitors such as atorvastatin have a greater protective benefit as monotherapy. Gemfibrozil (Choice C) is a representative agent of the fibrate class of lipid-lowering pharmacotherapy. It may be added as a second agent, especially in settings of hypertriglyceridemia as fibrates are effective at lowering serum triglyceride concentrations. Fibrates are associated with increased serum LDL-cholesterol concentrations and are not typically used as monotherapy in the prevention of clinical ASCVD. Niacin (Choice D) is effective at increasing serum HDL-cholesterol concentrations and may be considered as a second agent for suboptimally controlled hyperlipidemia. HMG-CoA reductase inhibitors such as atorvastatin have a greater protective benefit as monotherapy. Omega-3 fish oil (Choice E) may also be used as a second line agent along with a statin, as omega-3 fatty acids have been demonstrated to reduce inflammation and serum cholesterol concentrations. No change in pharmacotherapy is indicated (Choice F) is incorrect given the patient's estimated 10-year ASCVD risk that is greater than 7.5%. Initiating statin therapy has been shown to significantly reduce the risk for this group of patients.",
+   "educational_objective": "Statin pharmacotherapy is strongly recommended for patients with prior clinical ASCVD, diabetes mellitus, LDL-cholesterol concentration greater than 190 mg/dL, or with an estimated 10-year ASCVD risk score greater than 7.5%.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     26,
+     27
+    ],
+    "text_from_page": 27
+   }
+  },
+  {
+   "id": "fm3-q15",
+   "number": 15,
+   "correct": "E",
+   "correct_discussion": "Patients with dementia face difficult challenges as their decision-making ability declines through the progression of disease. Advanced planning for the later stages of dementia should take place through a discussion between the patient, their family, and their physician. Patients should be encouraged to participate in their own medical decision-making and to exercise their capacity to the greatest possible extent. Patient participation in these discussions allows a patient to express their own goals, beliefs, values, and preferences. Advanced care planning is a continual process and should be revisited routinely or as a patient's clinical condition changes. This patient is experiencing mild cognitive dysfunction and should be involved at this time in his own care planning.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "incorrect_discussion": "Advising the patient's wife to begin a discussion with the patient (Choice A) neglects the physician's responsibility to offer guidance and expertise in this setting. Conversations regarding advanced directives are difficult and may be ignored or postponed without prompting and guidance from a physician. Advising the patient's wife to obtain legal guardianship through a court order (Choice B) is not necessary at this time, given that the patient is only experiencing mild cognitive dysfunction and likely retains decision making capacity for medical conditions. Legal guardianship may be necessary for this patient in the later stages of his illness. Asking the patient's children to establish the goals of treatment (Choice C) or discussing the issues in private with the patient's wife (Choice D) are inappropriate at this time. This patient likely retains capacity at this time and should be allowed and encouraged to participate in his own medical decision-making. Additionally, these measures may violate patient confidentiality.",
+   "educational_objective": "Advanced planning for the later stages of dementia should take place through a discussion between the patient, their family, and their physician. Patients should be encouraged to participate in their own medical decision-making and to exercise their capacity to the greatest possible extent.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     28,
+     29
+    ],
+    "text_from_page": 29
+   }
+  },
+  {
+   "id": "fm3-q16",
+   "number": 16,
+   "correct": "A",
+   "correct_discussion": "Tinea pedis is a common superficial cutaneous fungal infection caused by dermatophytes, most commonly Trichophyton rubrum. By definition, tinea pedis involves the feet while dermatophyte infections of the body (tinea corporis), groin (tinea cruris), scalp (tinea capitis), and nail (tinea unguium) are separately named. The most common presentation of tinea pedis is a moccasin-pattern distribution of white scale around the edge of the sole. Another common presentation is macerated patches between the toes as seen in this patient. Comorbidities which decrease immune system function such as diabetes mellitus increase the risk for dermatophyte infection. Additionally, the presence of dermatophyte infections provides a portal of entry for bacterial infection, which, in patients with diabetes mellitus, can lead to significant and difficult to treat infectious disease such as osteomyelitis. Potassium hydroxide preparation will show hyphae. A fungal culture may also be performed to confirm the diagnosis and determine the causative species before initiating empiric treatment. First-line treatment of tinea pedis is with a topical antifungal, usually clotrimazole, terbinafine, or ketoconazole. Combined topical antifungal and corticosteroid products are not advised in the treatment of tinea pedis or any dermatophyte infection given the likelihood of worsening disease with topical corticosteroids.",
+   "incorrect_letters": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Hydrocortisone (Choice B) is a topical corticosteroid and will worsen tinea pedis by inhibiting the inflammatory response necessary to eliminate the infection. Tinea treated with topical corticosteroids is often referred to as tinea incognito, because of the severe and unusual morphologies that these infections take on after treatment with topical corticosteroids. Tinea corporis is a fungal infection, not a bacterial infection and thus topical mupirocin (Choice C) is inappropriate. Topical antibacterial therapy is appropriate for bacterial skin infections including impetigo and folliculitis. Petrolatum-based ointment (Choice D) and thorough washing of the feet twice daily (Choice E) will not treat the underlying dermatophyte infection that causes tinea pedis.",
+   "educational_objective": "Tinea pedis is caused by a superficial dermatophyte infection of the skin, most often Trichophyton rubrum. Classic appearances can include a moccasin-distribution patch on the sole of the foot with a scaly border or macerated patches between the toes. Treatment is with a topical antifungal such as clotrimazole or systemic antifungal, if severe.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     30,
+     31
+    ],
+    "text_from_page": 31
+   }
+  },
+  {
+   "id": "fm3-q17",
+   "number": 17,
+   "correct": "B",
+   "correct_discussion": "Pregnancy is suspected when there is a missed or delayed menstrual period. Ectopic pregnancy is an abnormal pregnancy in which the fertilized ovum implants in the fallopian tube (most common), on the ovary, within the peritoneal cavity, or in any non-endometrial location. It often presents with vaginal bleeding and abdominopelvic pain. Complications of ectopic pregnancy include rupture, bleeding, and hemoperitoneum. This can lead to hemodynamic instability with tachycardia and postural hypotension initially, as in this patient, followed by profound hypotension when blood loss exceeds the body's compensatory mechanisms. Patients with ruptured ectopic pregnancy may have diffuse or localized abdominal tenderness and may or may not have rebound tenderness. A ruptured ectopic pregnancy is a surgical emergency and often requires laparoscopy with salpingectomy. Hemodynamically unstable patients, as in this case, require immediate fluid resuscitation and potentially transfusion, along with operative control.",
+   "incorrect_letters": [
+    "A",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Appendicitis (Choice A) often presents with loss of appetite, nausea, vomiting, and right lower quadrant pain, often associated with fever and leukocytosis. Appendicitis would not explain this patient's vaginal bleeding or positive urine β-hCG testing. Endometriosis (Choice C) is characterized by the presence of endometrial tissue outside of the uterus and classically presents with symptoms of abdominal and pelvic pain, dysmenorrhea, dyspareunia, and dyschezia. Infertility is a common complication because of inflammation and scarring of the fallopian tubes. Endometriosis would not explain this patient's hemodynamically significant bleeding. Endometritis (Choice D) is an acute bacterial infection of the endometrium and presents with foul-smelling discharge, pelvic pain, fever, chills, and nausea. Physical examination often demonstrates tenderness of the uterine fundus. Risk factor for its development includes prolonged rupture of membranes (> 18 hours) in a pregnant patient and sexually transmitted infections. This patient has adnexal rather than uterine tenderness, making an ectopic pregnancy more likely. Threatened abortion (Choice E) presents with vaginal bleeding without an open os or the loss of products of conception in a pregnant patient. While this patient has a positive urine β-hCG and vaginal bleeding, a ruptured ectopic pregnancy is more likely to cause significant hemodynamic instability than a threatened abortion.",
+   "educational_objective": "Ectopic pregnancy is an abnormal, nonviable pregnancy characterized by implantation of a fertilized ovum in a location outside of the endometrium, most commonly in the fallopian tube. It presents with abdominopelvic pain and vaginal bleeding. Complications include rupture with associated hemoperitoneum and significant hemodynamic instability, which warrants emergent surgical treatment.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     32,
+     33
+    ],
+    "text_from_page": 33
+   }
+  },
+  {
+   "id": "fm3-q18",
+   "number": 18,
+   "correct": "D",
+   "correct_discussion": "This young adult patient who presents with depressed mood, weight loss, feelings of worthlessness, loss of interest in activities is likely experiencing major depressive disorder. Major depressive disorder requires the presence of at least five of nine criteria (according to the DSM-V) for at least 2 weeks without an organic cause or symptoms diagnostic of other mood or psychotic disorders. The symptoms (criteria) include sadness or anhedonia (at least one of which must be present) plus feelings of guilt, energy changes, difficulty concentrating, appetite or activity changes, psychomotor retardation, neurovegetative symptoms, sleep disturbances, or suicidality. Treatment for major depressive disorder involves influencing the action of neurotransmitters. Some medications used include selective-serotonin reuptake inhibitors such as sertraline whereas others block both serotonin and norepinephrine reuptake (eg, serotonin-norepinephrine reuptake inhibitors and tricyclic antidepressants).",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ],
+   "incorrect_discussion": "Adjustment disorder with depressed mood (Choice A) can present after an identifiable psychosocial stressor such as divorce or illness and typically lasts less than 6 months. It may cause significantly impaired functioning in daily life. This patient's symptoms have been present during the past year and meet criteria for major depressive disorder. Anorexia nervosa (Choice B) is characterized by an intense fear of gaining weight, decreased self-worth related to body weight, and consequent binge eating and purging behavior (eg, vomiting, laxative or diuretic misuse). Patients with anorexia nervosa often have a BMI less than 17 kg/m². Physical examination can disclose dry, scaly skin and fine hair or hair loss as a result of decreased protein stores. Insufficient nutrition and weight loss may lead to amenorrhea. This patient's appetite changes and weight loss are more likely caused by major depressive disorder as a constellation of depressive symptoms. Dysthymic disorder (Choice C) is characterized by persistent depressive mood. Symptoms of depressive and dysthymic disorders typically include depressed mood, anhedonia, guilt or worthlessness, difficulty concentrating, suicidal thoughts, or neurovegetative symptoms (decreased energy, sleep disturbance, appetite disturbance). However, dysthymic disorder is characterized by mild depressive symptoms over 2 years in duration, not meeting criteria for major depressive disorder. Somatization or somatic symptom disorder (Choice E) is characterized by preoccupation with one or more somatic symptoms such that these symptoms disrupt the patient's daily life. These symptoms may or may not originate from an underlying disease though are typically unconsciously produced or exacerbated by psychological factors such as stress. Patients with somatic symptom disorder persistently devote excessive time and energy to these symptoms or related health concerns (eg, repeatedly going to the doctor).",
+   "educational_objective": "Major depressive disorder can present with appetite changes, weight loss, depressed mood, feelings of guilt or worthlessness, and loss of interest in activities.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     34,
+     35
+    ],
+    "text_from_page": 35
+   }
+  },
+  {
+   "id": "fm3-q19",
+   "number": 19,
+   "correct": "E",
+   "correct_discussion": "Celiac disease is a gluten-sensitive enteropathy that is mediated through immune intolerance of the protein gliadin, commonly found in wheat products. This results in inflammatory infiltration of the proximal small bowel, which leads to characteristic intraepithelial lymphocytosis, villous atrophy, and crypt hyperplasia. Malabsorption of substances in the proximal small bowel ensues, which presents symptomatically as chronic diarrhea, steatorrhea, and nutritional deficiencies. Patients with celiac disease may develop iron deficiency anemia, which may be present on laboratory evaluation with decreased hematocrit and microcytosis. Dermatitis herpetiformis is a vesiculobullous disorder characterized by small, tense, vesicles located on extensor sites (elbows, knees, and buttocks), which are extremely pruritic. Dermatitis herpetiformis is associated with the deposition of IgA along the epidermal basement membrane and is strongly associated with Celiac disease. The diagnosis of celiac disease can be confirmed by the detection of serum anti-transglutaminase antibodies or by small bowel biopsy demonstrating villous atrophy along with intraepithelial lymphocytes and crypt hyperplasia.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "incorrect_discussion": "Absence of gastric intrinsic factor (Choice A) occurs in the setting of pernicious anemia and leads to reduced absorption of vitamin B12 and macrocytic, megaloblastic anemia. Chronic deficiency is associated with subacute combined degeneration. Granulomatous inflammation restricted to the intestinal mucosa (Choice B) is characteristic of ulcerative colitis, which commonly presents with bloody diarrhea. Granulomatous inflammation through the intestinal mucosa (Choice C) and extending through to the serosa is more characteristic of Crohn disease, which presents with bloody diarrhea as well as abdominal pain. Lactase deficiency (Choice D) presents with abdominal cramping and diarrhea after ingestion of lactose-containing foods. Lactose deficiency is not associated with a vesiculopapular rash.",
+   "educational_objective": "Celiac disease is a gluten-sensitive enteropathy that is mediated through immune intolerance of the protein gliadin, commonly found in wheat products. Patients present with malabsorption, steatorrhea, and nutritional deficiencies, and may also develop iron deficiency anemia or dermatitis herpetiformis. The diagnosis of celiac disease can be confirmed by the detection of serum anti-transglutaminase antibodies.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     36,
+     37
+    ],
+    "text_from_page": 37
+   }
+  },
+  {
+   "id": "fm3-q20",
+   "number": 20,
+   "correct": "D",
+   "correct_discussion": "The patient's history of smoking puts her at greatest risk for death from lung cancer. Lung cancer is the second most common type of cancer and the leading cause of cancer-related deaths. Tobacco and second-hand smoke exposure are the strongest risk factors. Occupational exposures to asbestos, arsenic, radon, and uranium are additional risk factors, as well as a family history of lung cancer. Lung cancers are classically categorized as either small cell or non-small cell lung cancers. Non-small cell lung cancers include adenocarcinoma, squamous cell carcinoma, and large cell carcinoma. Lung cancer in general may present with cough, hemoptysis, dyspnea, and chest pain. Preventative management involves counseling patients on smoking cessation and consideration of low-dose CT screening for patients between the ages of 55 and 80 who have a significant smoking history.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ],
+   "incorrect_discussion": "Breast (Choice A) cancer is the most common cause of cancer-related death in adult women. Risk factors include age, family history of breast cancer in a first-degree relative, genetic mutations (eg BRCA), obesity, personal history of contralateral breast cancer, prior radiation exposure to the thorax, and tobacco use. Tobacco use is more strongly associated with lung cancer risk. Cervical (Choice B) cancer is a common type of cancer in women. Risk factors include infection with human papillomavirus (HPV) strains (especially high-risk HPV-16 and HPV-18), history of multiple sexual partners, tobacco use, immunosuppression, and family history of cervical cancer in a first-degree relative. Lung cancer is more common overall, especially in a patient with a smoking history, and the patient has had reassuring annual cervical cancer screenings without evidence of disease. Colon (Choice C) cancer incidence has decreased as a result of effective implementation of screening procedures. Risk factors include age, hereditary disorders (familial adenomatous polyposis, Lynch syndrome), diets high in animal fats, inflammatory bowel disease, and tobacco use. The patient should be counseled on screening colonoscopy given her age and tobacco use. Uterine (Choice E) cancer is a common malignancy affecting adult women. Risk factors include increased estrogen exposures, obesity, history of infertility or nulliparity, chronic exposure to tamoxifen, Lynch syndrome, or a positive family history.",
+   "educational_objective": "Lung cancer is the second most common type of cancer and the leading cause of cancer-related deaths. Tobacco and second-hand smoke exposure are the strongest risk factors.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     38,
+     39
+    ],
+    "text_from_page": 39
+   }
+  },
+  {
+   "id": "fm3-q21",
+   "number": 21,
+   "correct": "E",
+   "correct_discussion": "Acute onset of difficulty breathing and cough raises suspicion for foreign body aspiration. Foreign body aspiration can cause obstruction of the airway, leading to impaired oxygenation and ventilation. Children from 1 to 4 years old are at increased risk for foreign body aspiration as a result of the ability to stand and mobilize independently, ability to grasp and place small objects into their mouths, and an immature swallowing mechanism. Foreign bodies can be located anywhere in the airway between the larynx and the bronchi. Children can present with severe respiratory distress, cyanosis, and stridor, or may have a less severe presentation with partial airway obstruction, presenting with cough, tachypnea, decreased air entry on auscultation, or wheezing. Chest x-ray can show hyperinflation of one lung, which is caused by air trapping and partial airway obstruction in which air is able to pass via inhalation, but not exhalation. Foreign bodies are typically in the right lung as a result of the more vertical anatomic position of the right main bronchus. Management of foreign body aspiration involves flexible or rigid bronchoscopy to remove the object. Object removal is necessary and retained foreign bodies can be complicated by airway inflammation and infection. In this patient with mild symptoms and no emergent airway compromise, no immediate intervention is necessary.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "incorrect_discussion": "Back blows (Choice A) and chest compressions (Choice B) are indicated if an infant presents with complete airway obstruction, with signs and symptoms such as inability to speak or cough. In older patients with complete airway obstruction, a Heimlich maneuver (Choice C) can be attempted. A Heimlich maneuver involves another person behind the patient performing abdominal thrusts in order to dislodge the foreign body. These maneuvers should be avoided in patients with partial obstruction (such as in this patient) as they may cause a complete obstruction. Mouth-to-mouth resuscitation (Choice D) should not be attempted as it may cause movement of the foreign body and convert a partial obstruction to a complete airway obstruction.",
+   "educational_objective": "Foreign body aspiration can cause obstruction of the airway, leading to impaired oxygenation and ventilation. Some patients may have a partial obstruction with mild symptoms of cough and tachypnea. No emergent or immediate intervention is necessary unless a patient presents with a complete airway obstruction.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     40,
+     41
+    ],
+    "text_from_page": 41
+   }
+  },
+  {
+   "id": "fm3-q22",
+   "number": 22,
+   "correct": "C",
+   "correct_discussion": "In order for elderly adults to remain independent in their homes, they must be able to perform instrumental activities of daily living. Examples of instrumental activities of daily living include doing laundry, housework, shopping, preparing meals, taking medications, managing money, and driving. These are more advanced skills and require higher cognitive abilities than do the basic activities of daily living such bathing, dressing, and feeding. In this case of this patient, the physician's examination thus far suggests that the patient can adequately attend to her basic activities of daily living. For example, she is dressed appropriately. However, there is not yet evidence to support that this patient can adequately attend to her instrumental activities of daily living. Determining whether the patient possesses the skills necessary to refill and correctly take her medications is critical in ensuring her compliance with these medications.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Gait and balance (Choice A) may be necessary to evaluate if the physician wishes to determine this patient's physical capabilities. For example, in a patient with a recent fall, evaluation of gait and balance may uncover an underlying cause of the fall. However, in the case of a missed prescription refill, evaluating the instrumental activities of daily living is more important. Home environment (Choice B) and social support (Choice E) are important factors in the health of individuals of all ages. However, they are less likely to be directly contributing to this patient's missed prescription refill. The knowledge the physician already has on this patient, that she lives alone and has no relatives near her home, is likely adequate in this case. Screening for major depressive disorder is a beneficial step in evaluation any elderly patient with a change in their health or behavior. In the case of a missed prescription, however, evaluating the likelihood of depression (Choice D) is less important than addressing whether the patients can attend to her instrumental daily activities of living. Pseudodementia (impaired cognitive function in major depressive disorder) should be considered if the patient shows symptoms of major depressive disorder as this may impair her ability to meet her instrumental activities of daily living.",
+   "educational_objective": "Instrumental activities of daily living, including laundry, housework, shopping, preparing meals, taking medications, managing money, and driving, are necessary for elderly patients to live independently. In a patient whose behavior deviates from baseline, review of these activities can identify underlying cognitive causes.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     42,
+     43
+    ],
+    "text_from_page": 43
+   }
+  },
+  {
+   "id": "fm3-q23",
+   "number": 23,
+   "correct": "C",
+   "correct_discussion": "This patient who has experience a recent loss and who has recently emigrated from his home country is likely experiencing pseudodementia. Pseudodementia describes the cognitive deficits associated with major depressive disorder in elderly patients. Symptoms of major depressive disorder include depressed mood, diminished interest or pleasure in usual activities, decreased appetite, insomnia or hypersomnia, psychomotor agitation or retardation, fatigue, feelings of guilt or worthlessness, decreased concentration or cognitive ability, and suicidal ideation. Pseudodementia often presents with a relatively rapid onset in comparison to dementia. It can also be distinguished from dementia by poor cooperation and effort on exam, apathy, a preponderance of mood symptoms rather than neurologic symptoms, and absence of other findings suggestive of dementia, such as word finding difficulty, dyspraxia, and worsening of cognition at night. Pseudodementia typically responds well to treatment with antidepressants, including selective serotonin reuptake inhibitors. An event or circumstances that triggered depression should be investigated in the history.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Creutzfeldt-Jakob disease (Choice A) demonstrates rapidly progressive dementia, myoclonus, and cerebellar manifestations such as ataxia and nystagmus. Patients with Creutzfeldt-Jakob disease typically die within 1 year. Dementia, Alzheimer type (Choice B) presents with gradual and progressive cognitive decline that begins with short-term memory impairment and decline in visuospatial abilities and progresses to apraxia, language abnormalities, and dysexecutive syndrome. Vascular dementia (Choice D) features stepwise cognitive decline following cerebral infarctions. This patient does not demonstrate focal neurological deficits indicative of a current or prior cerebral infarction. Vitamin B1 (thiamine) deficiency (Choice E) is seen in patients who chronically abuse alcohol and presents with Wernicke encephalopathy, a triad of acutely altered mental status, ophthalmoplegia and nystagmus, and ataxia.",
+   "educational_objective": "Pseudodementia refers to the cognitive deficits associated with major depression in elderly patients. It typically responds well to treatment with antidepressants, including selective serotonin reuptake inhibitors.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     44,
+     45
+    ],
+    "text_from_page": 45
+   }
+  },
+  {
+   "id": "fm3-q24",
+   "number": 24,
+   "correct": "B",
+   "correct_discussion": "This patient presents with signs and symptoms of chest pain, hemoptysis, signs of deep venous thrombosis (unilateral calf swelling), hypoxia, and tachycardia. This constellation is suspicious for pulmonary embolism (PE). Pulmonary thromboembolism is a common disorder caused by occlusion of a pulmonary artery and impaired blood flow to a segment of lung. Risk factors include immobility, presence of deep venous thrombosis, obesity, recent surgery, pregnancy, use of oral contraceptives, smoking, trauma, fracture of long bones, and inherited thrombophilia disorders. Pulmonary embolism presents with acute chest pain, shortness of breath, and hypoxia. Pulmonary emboli are often undetectable on chest x-ray, but large emboli with infarction can be seen on chest x-ray by secondary signs such as wedge-shaped areas of infarction or via the Westermark sign of unilateral oligemia. The next step in the diagnosis of pulmonary embolism involves CT angiography of the chest. In general, oral contraceptive pills are contraindicated in women over age 35 who smoke because of increased risk for thrombosis.",
+   "incorrect_letters": [
+    "A",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Cardiac MRI (Choice A) is the gold standard for diagnosis for left ventricular hypertrophy, but availability, cost, and logistics limit its use as a first-line screening tool. This patient's symptoms are pulmonary in origin, and a cardiac MRI would be inappropriate. ECG (Choice C) is generally modestly sensitive and specific in patients with pulmonary embolism. ECG may be normal or show sinus tachycardia, and if there is right heart strain, may demonstrate right axis deviation, S wave in lead 1, Q wave in lead 3, and inverted T wave in lead 3 ('S1Q3T3'). PET scan (Choice D) can be used to detect and diagnose cancer or hypermetabolic lesions. Lung cancer can present with hemoptysis but would be less likely than a PE in this young patient with signs of deep venous thrombosis. Pulmonary function testing (Choice E) is typically used in the diagnosis of restrictive lung disease such as idiopathic pulmonary fibrosis or obstructive lung diseases such as asthma and chronic obstructive pulmonary disease. These disease processes are chronic in nature, and acute exacerbations can be possible. However, this patient has acute symptoms consistent with PE.",
+   "educational_objective": "Pulmonary embolism can present acutely with hypoxia, tachycardia, hemoptysis, chest pain, and syncope. The most appropriate diagnostic step in the evaluation for PE generally involves CT angiography of the chest.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     46,
+     47
+    ],
+    "text_from_page": 47
+   }
+  },
+  {
+   "id": "fm3-q25",
+   "number": 25,
+   "correct": "G",
+   "correct_discussion": "Irritable bowel syndrome (IBS) is a functional gastrointestinal disorder characterized by the presence of intermittent, often cramping abdominal pain that is relieved by bowel movements, and altered bowel habits, including diarrhea, constipation, and alternating episodes of diarrhea and constipation. Patients often report a history of significant stress and may present with other stress-associated functional disorders, such as fibromyalgia or chronic fatigue syndrome. IBS lacks characteristic alarm features, such as onset after age 50, bloody diarrhea, weight loss, or nocturnal diarrhea, which should alert the clinician to alternate diagnoses. Extensive diagnostic testing is not indicated for patients with signs and symptoms consistent with IBS. Most patients experience an improvement in their symptoms with reassurance, exercise, and dietary modifications. Patients with severe symptoms may benefit from pharmacotherapy directed at alleviating symptoms of constipation or diarrhea.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "incorrect_discussion": "72-Hour collection of stool for measurement of fecal fat (Choice A) is useful for identification of gastrointestinal malabsorption. Malabsorption can be caused by a variety of conditions, including pancreatic malignancy, gastrinoma, cystic fibrosis, celiac disease, small bowel bacterial overgrowth, and in patients who have undergone gastric bypass surgery. Psychiatric assessment (Choice B) may be helpful for patients with IBS who display psychiatric symptoms consistent with a mood disorder, such as generalized anxiety disorder or major depression but is not necessary for all patients with IBS. Measurement of serum carcinoembryonic antigen concentration (Choice C) is useful as a tumor marker to measure response to treatment in particular types of gastrointestinal carcinoma. It is not appropriate as an initial screening test because of its low sensitivity and specificity. Serum antigliadin antibody assay (Choice D) is useful for the evaluation of celiac disease. Celiac disease presents with malabsorption, steatorrhea, and nutritional deficiencies, iron deficiency anemia, and dermatitis herpetiformis. Biopsy of the small bowel (Choice F) may also be useful for evaluation of celiac disease, and typically reveals intraepithelial lymphocytosis, villous atrophy, and crypt hyperplasia. The Schilling test (Choice E) is useful for evaluating the absorption of vitamin B12 in the setting of macrocytic anemia caused by suspected pernicious anemia.",
+   "educational_objective": "Irritable bowel syndrome is a functional gastrointestinal disorder characterized by the presence of intermittent, often cramping abdominal pain that is relieved by bowel movements, and altered bowel habits, including diarrhea, constipation, and alternating episodes of diarrhea and constipation. Extensive diagnostic testing is not indicated for patients with signs and symptoms consistent with irritable bowel syndrome.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     48,
+     49
+    ],
+    "text_from_page": 49
+   }
+  },
+  {
+   "id": "fm3-q26",
+   "number": 26,
+   "correct": "F",
+   "correct_discussion": "Allergic rhinitis is characterized by IgE-mediated inflammation (type I hypersensitivity) of the nasal mucosa. Patients commonly experience nasal or sinus congestion, rhinorrhea, sneezing, nasal pruritus, conjunctivitis, and tearing. Common inciting allergens include plant pollens, animal dander, dust, and mold, whose presence may be seasonally dependent. Patients with allergic rhinitis may display signs of atopic disease processes, such as asthma or eczema. First-line treatment is with inhaled nasal corticosteroids (eg, fluticasone); other options include inhaled leukotriene receptor antagonists and oral antihistamines. Second-generation antihistamines, such as cetirizine, may be preferable for many patients because of their reduced central nervous system effects, such as somnolence. Removal or avoidance of the offending allergen is essential to prevent further exacerbations and improve symptoms, although this may be impractical for patients with seasonal allergies.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Minimizing outdoor activities (Choice A) will have a detrimental impact on this patient's quality of life and is not necessary. Pharmacotherapy usually provides sufficient alleviation of symptoms for patients to continue with normal activities. Continued use of over-the-counter antihistamines (Choice B) is appropriate as adjunctive therapy to inhaled corticosteroids. Second-generation antihistamines are often preferable to diphenhydramine because of their reduced central nervous system effects. Desensitization therapy (Choice C) may be performed in patients who require treatment with particular antibiotics but is not typically performed for patients with seasonal allergies. Oral montelukast (Choice D) is a leukotriene receptor antagonist that is useful for the treatment of allergies. However, it is less effective than inhaled corticosteroids and is associated with potentially severe side effects, including depression, insomnia, and increased suicidality. As a result of these side effects, the Food and Drug Administration advised restricting its use for allergic rhinitis in 2020. Oral prednisone (Choice E) is not usually required for the treatment of allergies and is associated with severe side effects, including altered mood, insomnia, weight gain, and immunosuppression.",
+   "educational_objective": "Allergic rhinitis presents with nasal or sinus congestion, rhinorrhea, sneezing, nasal pruritus, conjunctivitis, and tearing, and is often caused by seasonal allergens. First-line treatment is with inhaled nasal corticosteroids.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     50,
+     51
+    ],
+    "text_from_page": 51
+   }
+  },
+  {
+   "id": "fm3-q27",
+   "number": 27,
+   "correct": "E",
+   "correct_discussion": "Primary hypothyroidism is characterized serologically by an increased concentration of thyroid-stimulating hormone (TSH) and a decreased concentration of T4 caused by the decreased production of thyroid hormone by the thyroid gland. Patients with hypothyroidism should be treated with levothyroxine regardless of the presence or absence of symptoms as this patient's increased TSH suggests that her physiologic demand for thyroid hormone is being unmet. This patient's increased serum concentration of TSH suggests that her dose of levothyroxine is inadequate. The patient's dose of levothyroxine needs to be increased and will need to be titrated until the serum concentration of TSH returns to within the reference range (0.5 to 5.0 µU/mL).",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "incorrect_discussion": "Addition of liothyronine (Choice A), synthetic T3, to the medication regimen is not necessary for this patient. Liothyronine is sometimes used for patients with severe, refractory hypothyroidism, although its role remains controversial. Increasing the dose of levothyroxine is a more appropriate initial step for this patient. Continuing the current levothyroxine dosage (Choice B) is inappropriate given this patient's abnormally increased TSH concentration. Inadequate treatment of hypothyroidism is associated with an increased risk for cardiovascular and liver disease. Decreasing the levothyroxine dosage (Choice C) is inappropriate for the same reason and will worsen this patient's hypothyroidism. Discontinuing levothyroxine (Choice D) is inappropriate. Her increased serum concentration of TSH suggests that her hypothyroidism is undertreated, rather than overtreated. Levothyroxine is typically well tolerated and has minimal adverse effects, although inappropriately high doses of levothyroxine may produce symptoms of mild hyperthyroidism.",
+   "educational_objective": "Patients with primary hypothyroidism should be treated with levothyroxine regardless of the presence or absence of symptoms. The goal of therapy is to reduce the symptoms of hypothyroidism and to return the serum concentration of thyroid-stimulating hormone to normal concentrations.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     52,
+     53
+    ],
+    "text_from_page": 53
+   }
+  },
+  {
+   "id": "fm3-q28",
+   "number": 28,
+   "correct": "B",
+   "correct_discussion": "Determination of ankle brachial indices (ABI) is the next most appropriate step in diagnosis for this patient with exertional leg pain that improves with rest. His symptoms are most consistent with claudication from peripheral vascular disease (PVD). The ABI is a noninvasive means of assessing for PVD and can be performed in the clinic. It is commonly calculated by dividing the systolic blood pressure in the lower extremity at the ankle by the systolic blood pressure in the arm at the level of the brachial artery. A ratio of less than 0.9 indicates the presence of occlusive arterial vascular disease while a ratio between 0.9 and 1.3 is suggestive of normal arteries. An ABI above 1.3 likely indicates the presence of calcified vessels and also necessitates further evaluation for vascular disease. Further evaluation may include the use of duplex ultrasonography or CT angiography. All patients with claudication and confirmed PVD should be started on a statin and antiplatelet agent. Exercise programs are often effective in improving exercise tolerance, increasing neovascularization and collateral flow, and diminishing symptoms.",
+   "incorrect_letters": [
+    "A",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Arthrocentesis of both knees (Choice A) is not indicated. This patient's calf pain that worsens with exercise and improves with rest is suggestive of PVD. MRI of the lumbar spine (Choice C) would be appropriate for patients suspected of having neurogenic claudication. Symptoms of neurogenic claudication can mimic those of PVD, but patients often experience relief of pain with leaning forward and worsening of the pain with lying supine or standing. Additionally, this patient has no lower extremity neurologic deficits. Venous Doppler ultrasonography (Choice D) is indicated to assess for the presence of a deep vein thrombosis, which usually presents with unilateral leg pain and swelling, but not with symptoms of claudication. It can also identify areas of flow-limiting arterial stenosis, but an ABI is a quicker, and easily performed in the office. X-rays of both knees (Choice E) are unlikely to provide useful diagnostic information in this patient with symptoms most consistent with claudication, which is a vascular disease rather than a musculoskeletal disease.",
+   "educational_objective": "Claudication is defined by the onset of lower extremity pain and cramping with exercise that improves with rest. It commonly indicates the presence of underlying occlusive arterial disease. A diagnosis of PVD can be made by measuring the ABI. A ratio of less than 0.9 has a high sensitivity for identifying patients with clinically relevant PVD.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     54,
+     55
+    ],
+    "text_from_page": 55
+   }
+  },
+  {
+   "id": "fm3-q29",
+   "number": 29,
+   "correct": "B",
+   "correct_discussion": "Domestic abuse or intimate partner violence (IPV) may involve episodes of verbal, sexual, financial, emotional, and/or physical abuse. Risk factors for IPV are a combination of intersecting individual, relationship, community, and societal factors. Examples of risk factors for victims include female sex, alcohol use or drug use, unemployment, poverty, history of depression or mental illness, and relationships characterized by dominance and control or excessive jealousy. Risk factors for perpetrators include exposure to childhood violence, recent job loss or instability, and substance use. It has been shown that IPV often increases or begins during pregnancy, especially unintended pregnancies. IPV is often difficult to diagnose as a result of patients often concealing abusive relationships; signs may be subtle or absent. Inconsistent explanation of injuries, delay in seeking treatment, and frequent emergency department visits increase suspicion for IPV.",
+   "incorrect_letters": [
+    "A",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "IPV and physical abuse are never acceptable and would not be a logical consequence of his job loss (Choice A), though job loss as a stressor may precipitate episodes. Hiding all liquor in the house will reduce her risk for abuse (Choice C) is incorrect. While substance use increases the risk for IPV occurrence, it is not a direct cause of IPV, and hiding all liquor in the house would not necessarily reduce her risk for abuse. Marital therapy is usually helpful in reducing the risk for violence (Choice D) is incorrect. Marital therapy is unlikely to reduce the risk for violence. Interventions for perpetrators are often minimally successful, and therapy has not been conclusively shown to reduce the risk for violence. Termination of the pregnancy would be unlikely to increase her risk for abuse (Choice E). Pregnancy increases the risk for domestic abuse.",
+   "educational_objective": "Risk factors for IPV include recent job loss or instability and substance use. IPV often increases or begins during pregnancy, especially unintended pregnancies.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     56,
+     57
+    ],
+    "text_from_page": 57
+   }
+  },
+  {
+   "id": "fm3-q30",
+   "number": 30,
+   "correct": "C",
+   "correct_discussion": "Iron is potentially deficient in this patient. Premature infants are at an increased risk for iron deficiency than infants born at term. In utero, fetuses begin to develop iron stores in the last trimester of gestation, so premature birth reduces the time available for children to develop iron stores. Additionally, preterm infants who have spent time in the neonatal intensive care unit are at a greater risk for iron depletion from frequent blood draws, which reduce their already insufficient iron stores. In these patients, iron stores usually become insufficient within about 4 months without proper supplementation, so all patients should be screened for iron deficiency. Furthermore, breast milk contains little iron, so premature infants who are exclusively breast-fed are at even higher risk. Supplementation for children who are deficient is with oral iron.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Calcium (Choice A) deficiency in otherwise healthy infants is rare. Hypocalcemia can be seen in cases of DiGeorge syndrome. Folic acid (Choice B) deficiency is rare as folate is present in breast milk. Most mothers who take folate supplements in the form of prenatal vitamins throughout their pregnancy usually have adequate stores for breast-feeding infants. Vitamin B12 (cobalamin) (Choice D) stores in an infant are dependent upon sufficient stores in the breast-feeding mother. Most women who receive prenatal care and take a prenatal vitamin are replete in vitamin B12. Vitamin D (Choice E) deficiency is uncommon as most infants who are exclusively breast-fed receive vitamin D supplements.",
+   "educational_objective": "Preterm infants are at an increased risk for iron deficiency as they have less time in utero to develop adequate iron stores. In addition, breast milk contains little iron, thus preterm infants who are exclusively breast fed are at even higher risk and should be screened for iron deficiency.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     58,
+     59
+    ],
+    "text_from_page": 59
+   }
+  },
+  {
+   "id": "fm3-q31",
+   "number": 31,
+   "correct": "A",
+   "correct_discussion": "Ankle sprain is a common sports injury in which a ligament is stretched or torn. Ankle sprains are particularly common among young athletes and are frequently sustained while twisting a planted foot or landing a jump. Lateral ankle sprains of the anterior talofibular ligament are the most common and are encountered when a plantar-flexed foot is inverted. Mild or moderate sprains involve stretching or mild tearing of a ligament, and are accompanied by pain, swelling, and tenderness over the affected ligament. Severe sprains involve a complete tear and are accompanied by mechanical instability and loss of weight-bearing ability and motion of the affected joint. The Ottawa Ankle Rules can be used to assess the likelihood of accompanying fractures and the need for plain x-rays. They include focal tenderness at particular locations (the posterior edge of the lateral malleolus or medial malleolus, the navicular bone, and the base of the fifth metatarsal) and the patient's ability to bear weight. Most patients with ankle sprains do not benefit from x-ray imaging. Ultrasonography may be useful for assessing the integrity of a ligament. Most patients with ankle sprains improve with conservative management, including rest, application of ice, compression, and elevation of the affected joint.",
+   "incorrect_letters": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Application of topical capsaicin cream (Choice B) is useful for neuropathic pain in the setting of diabetic polyneuropathy or post-herpetic neuralgia. It is not typically useful for the treatment of acute pain associated with sprains. Immobilization of the ankle in a short-leg walking cast (Choice C) may occasionally be used in patients with severe ankle sprains. Patients with mild or moderate sprains may benefit from an elastic wrap or stirrup but do not require casting. Injection of a cortisone and lidocaine mixture into the tender area (Choice D) is not necessary for most patients with mild ankle sprains. Additionally, steroids can impair healing of tendons and ligaments. X-rays of the ankle and foot (Choice E) are useful for identification of fractures that may accompany sprains. This patient can ambulate and has pain distal to the lateral malleolus, rather than overlying its posterior edge, and is unlikely to have a clinically significant fracture. Familiarity with and application of the Ottawa Ankle Rules can help reduce the ordering of unnecessary imaging studies.",
+   "educational_objective": "Ankle sprain is a common sports injury in which a ligament is stretched or torn. Most patients with ankle sprains improve with conservative management, including rest, application of ice, compression, and elevation of the affected joint.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     60,
+     61
+    ],
+    "text_from_page": 61
+   }
+  },
+  {
+   "id": "fm3-q32",
+   "number": 32,
+   "correct": "A",
+   "correct_discussion": "Varicella zoster virus infection, also known as shingles or herpes zoster, commonly presents as a painful, unilateral, dermatomal erythematous patch with overlying clear to yellow, grouped vesicles. It is caused by varicella-zoster virus, also known as human herpesvirus-3, which is transmitted via respiratory secretions and direct contact with infected skin lesions. It can be associated with neuropathic pain which can both precede and outlast the rash, which is more common in elderly patients. The Center for Disease Control recommends a herpes zoster vaccine to prevent varicella zoster virus infection for people 60 years of age or older. It is a live virus vaccine and is indicated in this patient who is 61 years old. It may be given regardless of history of varicella zoster virus infection, as infection can recur.",
+   "incorrect_letters": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Human papillomavirus (HPV) (Choice B) is sexually transmitted and is associated with genital warts along with premalignant and malignant lesions of the cervical, anogenital, and oropharyngeal regions. HPV vaccines have significantly decreased the incidence and prevalence of HPV and protect against HPV-related malignancies such as cervical and anal squamous cell carcinoma. The vaccine should be administered ideally before the teenage years, as the immune response is most robust before the teenage years and the onset of sexual activity may occur during the teenage years. Influenza (Choice C) is a respiratory viral illness that can be complicated by lower respiratory tract infection and bacterial superinfection, especially in elderly patients. Influenza is a seasonal illness, affecting patients typically in winter and early spring months. It would not be appropriate to give an influenza vaccine in July. Meningococcal (Choice D) vaccine is indicated for all children, with an additional serogroup B vaccine indicated for all patients over 10 years old at increased risk for meningococcal disease (eg, dormitory, military living). The pneumococcal 23-valent polysaccharide vaccine (Choice E) is indicated for all adults over 65 years old and in patients with high-risk conditions such as chronic heart, kidney, and liver disease or chronic smokers. The patient is 61 years old, and this vaccine is not otherwise indicated at this time.",
+   "educational_objective": "Varicella zoster virus infection is a painful, unilateral, dermatomal erythematous patch with overlying clear to yellow, grouped vesicles. A herpes zoster vaccine should be given to people 60 years of age or older.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     62,
+     63
+    ],
+    "text_from_page": 63
+   }
+  },
+  {
+   "id": "fm3-q33",
+   "number": 33,
+   "correct": "D",
+   "correct_discussion": "Lumbar disc herniation occurs most often following chronic disc degeneration combined with a minor traumatic event such as bending and lifting a heavy object causing an acute increase in the intradiscal pressure. Disc herniation typically presents as acute back pain along with symptoms of lumbosacral radiculopathy, including acute extremity pain or weakness in a dermatomal and myotomal distribution with respect to the impinged spinal nerve. The diagnosis of lumbar disc herniation is clinical and can be made through a combination of history and various examination maneuvers, including the straight leg raise test (in which flexion of the hip while the leg is held in extension at the knee reproduces pain in the lower back that generally shoots down the leg). Lumbar imaging with MRI or CT scan is useful for patients with severe motor or sensory dysfunction but is not required for most patients with mild or moderate symptoms without an objective neurologic deficit and in whom there is no concern for spinal cord impingement. Patients with evidence of myotomal muscular weakness may benefit from nerve conduction studies or electromyography. Lumbosacral radiculopathy secondary to lumbar disc herniation is typically a self-limited process, with most patients demonstrating spontaneous improvement with conservative management, including analgesia, physical therapy, and normal activity as tolerated. Prolonged bed rest is not necessary for most patients and may worsen pain and prolong recovery.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "F"
+   ],
+   "incorrect_discussion": "Bed rest for 3 days (Choice A) may worsen pain and prolong recovery. Most patients are able to immediately resume normal activity as tolerated with symptomatic control. Epidural corticosteroid injection (Choice B) may provide short-term benefits of reduced pain, but is an invasive treatment associated with risks including paralysis, infection, and death. MRI of the lumbar spine (Choice C) is useful for patients with motor or sensory dysfunction but is not required for most patients with mild or moderate symptoms. Transcutaneous electrical nerve stimulation (Choice E) is sometimes used to treat chronic lower back pain but does not have demonstrated efficacy in randomized trials. Use of a lumbar support brace (Choice F) may be of benefit in patients with lumbar compression fractures but is not typically necessary or helpful in patients with lumbar disc herniation. Prolonged use of a brace may lead to weakness or atrophy of the core abdominal muscles.",
+   "educational_objective": "Lumbar disc herniation occurs following chronic disc degeneration combined with a minor traumatic event such as bending and lifting a heavy object. It typically presents with acute back pain along with symptoms of lumbosacral radiculopathy, including acute extremity pain or weakness in a dermatomal and myotomal distribution with respect to the impinged spinal nerve. It is typically a self-limited process, with most patients demonstrating spontaneous improvement with conservative management.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     64,
+     65
+    ],
+    "text_from_page": 65
+   }
+  },
+  {
+   "id": "fm3-q34",
+   "number": 34,
+   "correct": "D",
+   "correct_discussion": "If the practice prevalence of abdominal aortic aneurysm is only 5%, not the estimated 6%, then the positive predictive value of the point-of-care ultrasound will decrease. The pretest probability, or the baseline risk for having the condition of interest, in this case abdominal aortic aneurysm, is proportionate to the prevalence of disease in the population that will be tested. Pretest probability is important because it impacts the positive predictive value (PPV) and negative predictive value (NPV) of a test. PPV and NPV are statistical measures that define the proportion of positive test results that are true positives (positive tests in patients who have the condition) and true negatives (negative tests in patients without the condition). Both PPV and NPV vary with disease prevalence; PPV varies directly with prevalence whereas NPV varies inversely with prevalence. Therefore, the less prevalent a disease, the lower the PPV of a test used in that population and the higher the NPV of a test used in that population. In contrast, pretest probability does not impact the sensitivity or specificity of a test.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "F"
+   ],
+   "incorrect_discussion": "Negative likelihood ratio (Choice A) is the ratio of false negatives to true negatives. It can be calculated as the ratio of 1-sensitivity to specificity. Positive likelihood ratio (Choice C) is the ratio of true positives to false positives. It can be calculated as the ratio of sensitivity to 1-specificity. Because sensitivity and specificity are independent of pretest probability, a change in prevalence from 6% to 5% will not impact either positive or negative likelihood ratios. Negative predictive value (NPV) (Choice B) varies inversely with pretest probability rather than directly. Therefore, a decrease in prevalence will actually increase the NPV. Sensitivity (Choice E) and specificity (Choice F) do not differ with changes in pretest probability. Therefore, a change in the prevalence of the condition being tested will not change these parameters.",
+   "educational_objective": "The pretest probability, which is proportionate to disease prevalence, impacts the positive predictive value (PPV) and negative predictive value (NPV) of a test. PPV is impacted directly and NPV inversely. In contrast, pretest probability does not impact the sensitivity or specificity of a test.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     66,
+     67
+    ],
+    "text_from_page": 67
+   }
+  },
+  {
+   "id": "fm3-q35",
+   "number": 35,
+   "correct": "C",
+   "correct_discussion": "Viral conjunctivitis presents with bilateral follicular conjunctivitis, tearing, blurry vision, and irritation. Symptoms typically begin in one eye prior to spreading to the contralateral eye. Patients may also note a coincident or recent upper respiratory tract infection and may have symptoms of fever, rhinorrhea, and preauricular or submandibular lymphadenopathy. Epidemic keratoconjunctivitis, a severe form of viral conjunctivitis, presents with photophobia, subepithelial corneal inflammatory infiltrates, and a profound conjunctivitis characterized by the presence of conjunctival pseudomembranes. Adenoviruses are the most commonly implicated in the pathogenesis of viral conjunctivitis, although most patients do not require conjunctival swabs for polymerase chain reaction test. The majority of patients improve with conservative symptomatic treatment only, including lubricating eye drops and cool compresses. Patients with epidemic keratoconjunctivitis benefit from treatment with topical steroids. Viral conjunctivitis is highly contagious, and patients should be counseled to stay home from work or school and to wash their hands frequently.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Culture of the ocular discharge (Choice A) is not typically required, as it will not impact management for most patients given that viral conjunctivitis is a self-limited condition. Culture of the ocular discharge may be helpful for patients with bacterial conjunctivitis. Oral doxycycline therapy (Choice B) is helpful for the treatment of conjunctivitis caused by Chlamydia trachomatis. Chlamydial conjunctivitis may resemble viral conjunctivitis in the acute phase but typically presents a more chronic course. Topical acyclovir therapy (Choice D) may be used to treat herpetic viral conjunctivitis. Herpetic conjunctivitis is typically accompanied by vesicular skin lesions and corneal dendritic lesions. Topical sulfacetamide therapy (Choice E) is a sulfa antibiotic that can be used to treat bacterial conjunctivitis. Bacterial conjunctivitis is typically unilateral and presents with purulent discharge. Sulfacetamide has largely been supplanted by newer antibiotic agents.",
+   "educational_objective": "Viral conjunctivitis presents with bilateral follicular conjunctivitis, tearing, blurry vision, and irritation. Symptoms typically begin in one eye prior to spreading to the contralateral eye. Patients may also note a coincident or recent upper respiratory tract infection and may have symptoms of fever, rhinorrhea, and preauricular or submandibular lymphadenopathy. The majority of patients improve with conservative symptomatic treatment only, including lubricating eye drops and cool compresses.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     68,
+     69
+    ],
+    "text_from_page": 69
+   }
+  },
+  {
+   "id": "fm3-q36",
+   "number": 36,
+   "correct": "C",
+   "correct_discussion": "A blood smear is most likely to confirm the underlying diagnosis of sickle cell disease (SCD). This patient has a microcytic anemia with lower quadrant abdominal pain, which is concerning for an acute pain crisis secondary to SCD. While other intra-abdominal pathology such as intussusception or appendicitis should be considered, the presence of sickle cells on the peripheral smear would strongly favor SCD as the cause of his pain. Additionally, the absence of fever or leukocytosis lowers the probability of an intra-abdominal infection. Patients with sickle cell crisis may develop pain secondary to vaso-occlusive events in nearly any part of the body, but acute abdominal pain and dactylitis are particularly common in children. Treatment should focus on aggressive management of pain with the use of opiate and non-opiate medications and reversing any cause that may have triggered the pain crisis (eg, infection, acidosis, volume depletion). Patients with pain crises often respond to the administration of fluids as well as analgesics. Patients with frequent pain episodes should be considered for the use of hydroxyurea. Based on his age, this patient will also require evaluation for vaccination with consideration of splenic function and potentially prophylaxis against opportunistic infectious organisms.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Abdominal ultrasonography (Choice A) can be utilized to evaluate children for the presence of small bowel intussusception and appendicitis, for which it has high sensitivity and specificity, but this patient's presenting history, pain, vital signs, and laboratory workup is not consistent with these diagnoses. Abdominal x-ray (Choice B) is a rapid tool used to evaluate for the presence of free air under the diaphragm, which may indicate perforated viscus, or for a small bowel obstruction in children, but the patient's presentation does not fit with these diagnoses. Diagnostic laparoscopy (Choice D) is an invasive and inappropriate procedure for this patient who does not have evidence of an acute abdomen. Examination of the stool for ova and parasites (Choice E) is unnecessary. Parasitic infections of the gastrointestinal tract are more likely to cause chronic, indolent abdominal discomfort with diarrhea and malabsorption rather than acute abdominal pain. Tapeworms and similar intra-intestinal parasites can cause iron and vitamin deficiencies, but patients harboring them are often asymptomatic apart from detected anemia.",
+   "educational_objective": "SCD should be considered in children who present with acute abdominal pain and microcytic anemia without evidence of an intra-abdominal infection. Diagnosis can be made readily by examination of a peripheral blood smear, which will demonstrate sickle cells.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     70,
+     71
+    ],
+    "text_from_page": 71
+   }
+  },
+  {
+   "id": "fm3-q37",
+   "number": 37,
+   "correct": "A",
+   "correct_discussion": "Adjustment of medication to achieve target blood pressure is the correct answer. This patient has type 2 diabetes mellitus and has been initiated on metformin therapy, which is first line therapy for patients with type 2 diabetes mellitus and normal kidney function. The goal blood pressure for patients with type 2 diabetes mellitus is less than 130/80 mm Hg as this is correlated with a reduction in cardiovascular morbidity and mortality, thus this patient's blood pressure reading of 150/92 mm Hg is above goal. He is already on lisinopril, which is an angiotensin converting enzyme inhibitor (ACEi) and is an appropriate medication choice for patients with type 2 diabetes mellitus and hypertension, especially those with any degree of proteinuria. The next step would be to increase this patient's lisinopril or add a second medication such as a calcium channel blocker or thiazide diuretic to achieve a blood pressure less than 130/80 mm Hg.",
+   "incorrect_letters": [
+    "B",
+    "C",
+    "D"
+   ],
+   "incorrect_discussion": "Adjustment of medication to achieve target hemoglobin A1c (Choice B) would be premature as this patient was just diagnosed with diabetes mellitus 1 month ago. The A1c is an average of the blood glucose over 3 months and should be checked again in 2 months. Examination of the feet in the office every 3 to 4 months (Choice C) is incorrect. A dedicated foot examination with monofilament testing is indicated once yearly, although the patient's feet should be checked for onychomycosis or ulcers at every visit. Ophthalmologic examination every 3 years (Choice D) is incorrect. Patients with diabetes mellitus should have their eyes examined for evidence of retinopathy once yearly.",
+   "educational_objective": "The goal blood pressure for patients with DM is less than 130/80 mm Hg. Some classes of medications that can be used for lowering the blood pressure include ACE inhibitors, angiotensin receptor blockers, thiazide diuretics, and calcium channel blockers.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     72,
+     73
+    ],
+    "text_from_page": 73
+   }
+  },
+  {
+   "id": "fm3-q38",
+   "number": 38,
+   "correct": "A",
+   "correct_discussion": "Adjustment disorder can present with symptoms of depression, anxiety or behavioral changes after an identifiable psychosocial stressor such as divorce or illness, and typically lasts less than 6 months. It generally causes significantly impaired functioning in daily life. This patient is presenting with acute behavioral change after a recent stressor, but her behavior has not appeared to significantly impair her function, as she has maintained schoolwork and her after-school job. Treatment for adjustment disorder can involve cognitive behavioral therapy or selective serotonin reuptake inhibitors. Cognitive behavioral therapy is a form of psychosocial therapy that focuses on challenging harmful thoughts, beliefs, attitudes, and behaviors, and developing coping strategies.",
+   "incorrect_letters": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Alcohol dependence (Choice B) is characterized by chronic alcohol intake characterized by increased tolerance and symptoms of withdrawal with intake cessation. This patient's alcohol intake appears acute and related to a recent stressor. It would be unlikely for this patient to experience withdrawal symptoms after intake is stopped. Conduct disorder (Choice C) refers to persistent emotional and behavioral problems such as purposeful aggression toward people and animals in children and adolescents. The behavioral problems can include lying and serious rule violations. This patient does not display aggression toward others and her behavior is acutely following a stressor, making adjustment disorder more likely. Panic disorder (Choice D) features panic attacks that occur unexpectedly and are associated with changes in behavior to avoid panic attack triggers. This patient is unlikely experiencing recurrent panic attacks consistent with panic disorder. Panic attacks feature acute fear or anxiety that peaks within minutes and is associated with additional physical symptoms or associated mental states including palpitations, shortness of breath, chest pain, dizziness, the sensation of choking, gastrointestinal distress, paresthesias, sweating, chills, trembling, derealization, the fear of dying, or the fear of losing control. Separation anxiety disorder (Choice E) typically presents in young children aged 7 to 9 years and is characterized by overwhelming anxiety of separation from home or an attachment figure. It may present with avoidance of school.",
+   "educational_objective": "Adjustment disorder can present with symptoms of depression, anxiety or behavioral changes after an identifiable psychosocial stressor such as divorce or illness, and typically lasts less than 6 months.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     74,
+     75
+    ],
+    "text_from_page": 75
+   }
+  },
+  {
+   "id": "fm3-q39",
+   "number": 39,
+   "correct": "E",
+   "correct_discussion": "Infectious mononucleosis is a viral illness caused most often by infection with Epstein-Barr virus (EBV), which is transmitted through respiratory secretions and saliva, causing it to be commonly acquired by teenagers and young adults. It presents with fatigue, malaise, fever, chills, and sore throat. Physical examination may disclose hepatosplenomegaly, posterior cervical lymphadenopathy, or pharyngitis with erythema and exudates. Laboratory evaluation will demonstrate leukocytosis with atypical lymphocytes and, occasionally, increased transaminases. Diagnosis can be made with the Monospot test, which detects heterophile antibodies through the agglutination of sheep or horse erythrocytes. Treatment is supportive and patients should be counseled to avoid any contact sports until the splenomegaly has resolved as a result of the risk for splenic rupture. If amoxicillin is administered for treatment of a misdiagnosed pharyngitis thought to be from S. pyogenes, patients may develop a characteristic, generalized maculopapular rash. Therefore, in this patient, viscous lidocaine gargle for throat pain is the most appropriate pharmacotherapy.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "incorrect_discussion": "Intramuscular ceftriaxone (Choice A) can be used to treat gonococcal pharyngitis, which presents with sore throat, erythema and exudates, and cervical lymphadenopathy. It is commonly acquired via receptive oral sex. Gonococcal pharyngitis does not cause an atypical lymphocytosis. Oral acyclovir (Choice B) can be used in the treatment or prevention of herpes simplex virus infections. Infectious mononucleosis is caused by EBV, which does not characteristically respond to treatment with acyclovir. Oral amoxicillin (Choice C) can be used to treat streptococcal pharyngitis. When given in infectious mononucleosis, it may cause a generalized maculopapular rash. This patient's rapid streptococcal test was negative, making infectious mononucleosis a more likely diagnosis. Oral aspirin as needed for fever (Choice D) should be avoided in children and adolescents because of the risk for Reye syndrome, which presents with nausea, vomiting, altered mental status, seizures, and hepatomegaly. Rather, acetaminophen or ibuprofen should be used.",
+   "educational_objective": "Infectious mononucleosis presents with fatigue, malaise, fever, chills, and sore throat, most commonly caused by the Epstein-Barr virus. Physical examination may disclose pharyngitis with erythema and exudates, posterior cervical lymphadenopathy, and hepatosplenomegaly. Treatment is supportive.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     76,
+     77
+    ],
+    "text_from_page": 77
+   }
+  },
+  {
+   "id": "fm3-q40",
+   "number": 40,
+   "correct": "C",
+   "correct_discussion": "All well-child examinations of adolescents should include screening for depression and discussion of suicide prevention. Suicide is becoming more prevalent in adolescents and is the third leading cause of death in this age group. Risk factors associated with suicide include increased rates of substance use, major depressive disorder, access to firearms, and social and family challenges. There are various screening tools which identify patients at risk for major depressive disorder. A diagnosis of major depressive disorder is made when a patient experiences five or more of the following symptoms over a 2-week period or greater: depressed mood, anhedonia, change in appetite or weight, insomnia or hypersomnia, psychomotor agitation or retardation, fatigue, feelings of worthlessness, diminished ability to think or concentrate, and recurrent thoughts of death including suicidal ideation with or without a plan. Suicide is the most serious and acute risk for patients with major depressive disorder, so physicians should ask detailed questions about patients' suicidal ideation and previous suicide attempts when there is any suggestion of suicidality.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Career planning and college preparedness (Choice A) is not necessary for the physician to address at this time with this patient. The physician may choose to address these topics with older adolescents as they prepare to transition out of their childhood homes, particularly if changes in location as a result of college could potentially lead to interruptions in the care of chronic medical conditions. Choking hazards and poisoning prevention (Choice B) is a necessary part of counseling during the well-child examination of an infant or toddler. However, these risks are not likely to cause harm in an adolescent. Vitamin D and folic acid supplementation (Choice D) is not necessary in this patient with a healthy, well-rounded diet and lack of other medical comorbidities. No additional counseling is necessary (Choice E) is incorrect as all adolescent well-child examinations should include screening for depression and suicidality.",
+   "educational_objective": "Suicide is the third most common cause of death in adolescents and has been rising in recent years. The physician can play a role in protecting adolescent patients by screening for depression and suicidality at every adolescent visit.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     78,
+     79
+    ],
+    "text_from_page": 79
+   }
+  },
+  {
+   "id": "fm3-q41",
+   "number": 41,
+   "correct": "B",
+   "correct_discussion": "Benign prostatic hyperplasia (BPH) affects middle-aged and elderly male patients and occurs because of excess growth of tissue in the central zone of the prostate causing lower urinary tract obstruction. BPH presents with urinary dribbling and incontinence, difficulty starting or maintaining a urinary stream, nocturia, the need to frequently urinate, and incomplete voiding. These symptoms are typically insidious in onset, chronic, and progressive. Chronic outlet obstruction leads to urinary retention and may cause hydronephrosis or urinary tract infection. The diagnosis of BPH is made by history, physical, and urodynamic testing, along with ruling out of alternate diagnoses (eg, prostatic malignancy). Treatment is with supportive care, α-blockers (eg, tamsulosin), 5-α-reductase inhibitors (eg, finasteride), or surgery. Urinary tract infections associated with BPH are treated with antibiotics (eg, trimethoprim, sulfamethoxazole, or nitrofurantoin).",
+   "incorrect_letters": [
+    "A",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Acute tubular necrosis (Choice A) typically occurs following an ischemic or nephrotoxic insult to the kidneys, which results in necrosis of the tubular epithelium. Granular, muddy brown casts are typical on urinalysis. Dehydration (Choice C) may lead to kidney injury and may increase the risk for urinary tract infection but does not present with chronic urinary frequency or urgency, which are suggestive of urinary tract outlet obstruction secondary to BPH. Nephrolithiasis (Choice D) presents with colicky flank pain radiating to the groin, gross hematuria, and difficulty voiding. This patient's chronic history of urinary frequency and hesitancy is more suggestive of BPH. Progression of hypertensive nephropathy (Choice E) would lead to a reduction in glomerular filtration rate and reduced urinary output. It would not lead to suprapubic tenderness, urinary hesitancy or frequency.",
+   "educational_objective": "Benign prostatic hyperplasia presents in middle-aged to elderly males with urinary dribbling and incontinence, hesitancy, urgency, difficulty starting or maintaining a urinary stream, and nocturia. Incomplete voiding and urinary retention increase the risk for urinary tract infection in patients with benign prostatic hyperplasia.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     80,
+     81
+    ],
+    "text_from_page": 81
+   }
+  },
+  {
+   "id": "fm3-q42",
+   "number": 42,
+   "correct": "B",
+   "correct_discussion": "The patient should receive administration of the second dose of the HPV vaccine today with a recommendation to receive a third dose in four months. HPV is a common human pathogen that infects epithelial cells. There are multiple strains, both low- and high-risk for the development of squamous cell carcinoma, which result in the development of a variety of lesions including cervical cancer, condylomata acuminata, verruca vulgaris, plantar warts, and mucosal lesions of the oropharynx, respiratory epithelium, and larynx. HPV is primarily transmitted through genital contact. The quadrivalent vaccine is one of three HPV vaccines and covers four serotypes: HPV types 6, 11, 16, and 18. Routine vaccination against HPV is recommended at age 11 to 12 or as young as age 9. In a patient who receives their first dose of quadrivalent HPV vaccine after age 15, three doses are recommended, ideally at months 0, 2, and 6. Doses may be administered after these minimum intervals, so this patient, who is 12 months late for her second dose, can still receive the dose today and the third dose in four months. Only two doses are needed in patients who received the first dose when younger than age 15.",
+   "incorrect_letters": [
+    "A",
+    "C",
+    "D"
+   ],
+   "incorrect_discussion": "Readministration of the first dose today (Choice A) is not necessary. She can still receive the second and third doses of the immunization despite it having been over a year since her first dose. Doses of the quadrivalent HPV vaccine only need to be readministered if they were given before the minimum time interval passed. Administration of the last dose of the vaccine today (Choice C) would leave the patient only partially vaccinated. Because her first dose was after the age of 15, she needs two more doses, not one. No further management (Choice D) is not appropriate as the patient is only partially vaccinated for HPV serotypes 6, 11, 16, and 18. Two additional doses are required to achieve the maximum effect.",
+   "educational_objective": "HPV vaccination is an important public health initiative to decrease the risk for HPV-driven cancers such as cervical cancer. The quadrivalent vaccine covers four serotypes and is given as a two-part or three-part series based on the patient's age at the first dose.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     82,
+     83
+    ],
+    "text_from_page": 83
+   }
+  },
+  {
+   "id": "fm3-q43",
+   "number": 43,
+   "correct": "A",
+   "correct_discussion": "Autism spectrum disorder is a neurodevelopmental disorder characterized by a broad range of signs and symptoms involving restricted and repetitive patterns of behavior or activities, difficulties with social interaction, and difficulties with communication. Children with autism often display a lack of interest in others, failure in empathy, and challenging behavior. The clinical manifestations of autism spectrum disorder typically present within the first 2 years of life with delayed or regression of communication or social skills. Impaired social cognition includes impaired nonverbal communication such as eye contact and facial expressions. Management of autism spectrum disorder is individualized depending on the clinical manifestations and degree of impairment of the patient. Therapy involves behavioral, developmental, social, and educational interventions to improve social functioning, communication skills, and academic functioning.",
+   "incorrect_letters": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Down syndrome (Choice B) results from trisomy of chromosome 21 and presents with characteristic physical features including broad, flat, facial features with prominent epicanthal folds, and a single palmar crease. Patients with Down syndrome are at increased risk for dementia, Alzheimer type, acute lymphoblastic and acute myeloid leukemia, cardiac septal defects, duodenal atresia, and Hirschsprung disease. Failure to thrive (Choice C) in an infant is characterized by inadequate or abnormal pattern of weight gain and can be caused by inadequate caloric intake, malnutrition, inborn errors of metabolism, hyperthyroidism, among other disorders. This patient is at 35th percentile for length and weight which is normal. Hearing deficit (Choice D) in children can lead to delays in speech, language, and cognitive development. This patient responds readily to aural stimuli, making hearing deficit unlikely. Children with hearing impairment typically have normal reciprocal social interactions and normal eye contact. Children are susceptible to the toxic effects of lead as a result of an immature central nervous system and lead passage across the blood brain barrier. Clinical manifestations of lead poisoning (Choice E) include encephalopathy, cognitive dysfunction, peripheral nephropathy, hearing loss, renal tubular dysfunction, interstitial nephritis, vomiting, abdominal pain, constipation, and anemia. Diagnosis is suspected on exposure and symptoms and confirmed with increased serum lead concentration.",
+   "educational_objective": "The clinical manifestations of autism spectrum disorder typically present within the first 2 years of life with delayed or regressing communication and/or social skills.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     84,
+     85
+    ],
+    "text_from_page": 85
+   }
+  },
+  {
+   "id": "fm3-q44",
+   "number": 44,
+   "correct": "C",
+   "correct_discussion": "Cytomegalovirus (CMV), also known as human herpesvirus-5 (HHV-5), is an opportunistic infection commonly occurring in immunocompromised patients. It can cause a variety of presentations, including mononucleosis in immunocompetent patients, and retinitis, esophagitis, and pneumonia in immunocompromised patients. Retinitis occurs in HIV infection or AIDS when the CD4+ T lymphocyte count is low (often less than 50 cells/mL) and presents with blurred vision, blind spots, flashing lights, or floaters, most commonly unilateral. Symptoms are caused by CMV-induced retinal inflammation, necrosis, and edema, which can lead to retinal detachment and blindness if untreated. Treatments include intravitreal and systemic antiviral therapy.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Cryptococcus neoformans (Choice A) is an encapsulated yeast and common opportunistic pathogen in immunocompromised patients, especially patients with HIV infection or AIDS and CD4+ T lymphocytes counts less than 200 cells/mL. Infection can cause pulmonary cryptococcosis, meningitis, and encephalitis. Cryptosporidium parvum (Choice B) causes self-limited watery diarrhea in immunocompetent patients. In patients with HIV infection or other immunosuppression, however, the disease can cause profound weight loss and dehydration. Rubella virus (Choice D) presents with fever, arthralgias, and lymphadenopathy (most often postauricular) with a confluent rash that spreads from the head to the trunk and then to the extremities. Congenital rubella can cause retinitis but infection in adulthood does not. Toxoplasma gondii (Choice E) can cause pneumonia, chorioretinitis, hepatitis, myositis, and cerebral toxoplasmosis in immunocompromised patients, Chorioretinitis most commonly presents with decreased visual acuity and eye pain, rather than the flashing lights and visual disturbances seen in this patient.",
+   "educational_objective": "CMV can cause a variety of infections in immunocompetent and immunocompromised patients. In patients with HIV infection or AIDS and a CD4+ T lymphocyte count less than 50 cells/mL CMV can cause retinitis and retinal necrosis, which presents with blurred vision, blind spots, flashing lights, and/or floaters.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     86,
+     87
+    ],
+    "text_from_page": 87
+   }
+  },
+  {
+   "id": "fm3-q45",
+   "number": 45,
+   "correct": "C",
+   "correct_discussion": "Septic arthritis results from bacterial infection of the synovial joint space, most commonly by Staphylococcus aureus. Patients typically present with fever, reduced range of motion of the affected joint, and refusal to bear weight. While the hip may appear normal, affected knee joints may appear swollen and erythematous. Serum laboratory features commonly include leukocytosis and increased concentrations of inflammatory markers, including erythrocyte sedimentation rate and C-reactive protein. Arthrocentesis is indicated for the evaluation of monoarticular erythema and swelling to evaluate for septic arthritis, which characteristically discloses purulent synovial fluid with >50,000 leukocytes/mm³. Treatment includes operative management and antibiotic coverage of empiric pathogens (eg, vancomycin and a third-generation cephalosporin).",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Acute rheumatic fever (Choice A) presents with migratory polyarthralgia, pancarditis (pericarditis, myocarditis, or endocarditis), subcutaneous nodules, erythema marginatum, Sydenham chorea, fever, increased erythrocyte sedimentation rate, and short PR interval following an infection from group A streptococci, most often pharyngitis. Legg-Calvé-Perthes disease (Choice B) refers to idiopathic avascular necrosis of the femoral head that most commonly occurs in younger boys from 4 to 9 years old. The classic presentation includes the slow onset of hip pain which is worsened by activity and associated with a limp. It does not present with fever or leukocytosis. Slipped capital femoral epiphysis (Choice D) most commonly occurs in overweight children between the ages of 10 and 15 years. It results in displacement of the femoral epiphysis relative to the femoral neck caused by a fracture of the growth plate. Toxic transient synovitis (Choice E), also known as transient synovitis, is an inflammatory arthropathy that presents with pain in a joint, often the hip, frequently following a viral infection in a child.",
+   "educational_objective": "Septic arthritis results from bacterial infection of the synovial joint space, most commonly by S. aureus. Patients typically present with fever, reduced range of motion of the affected joint, refusal to bear weight, joint swelling and erythema, leukocytosis, and increased serum inflammatory markers.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     88,
+     89
+    ],
+    "text_from_page": 89
+   }
+  },
+  {
+   "id": "fm3-q46",
+   "number": 46,
+   "correct": "C",
+   "correct_discussion": "Primary hyperparathyroidism presents with hypercalcemia (which in turn presents with nephrolithiasis, chronic bone pain, abdominal discomfort, and psychiatric disturbances), hypophosphatemia, subperiosteal bone resorption, and end-stage kidney disease. Excessive production of parathyroid hormone (PTH) results in increased serum calcium concentration from increased osteoclast activity, intestinal absorption, and renal tubular absorption. Serum phosphorus concentration is decreased secondary to increased excretion by the renal tubules. Patients with laboratory findings concerning for hyperparathyroidism, such as this patient with hypercalcemia and hypophosphatemia, should undergo further evaluation with the measurement of serum parathyroid hormone concentration. Once confirmed, imaging studies may localize a parathyroid adenoma, hyperplasia, or carcinoma.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "incorrect_discussion": "Glucose tolerance testing (Choice A) is useful for the diagnosis of diabetes mellitus. While diabetes mellitus may also present with increased urination, it does not cause hypercalcemia and hypophosphatemia. Urine culture (Choice B) is useful for the diagnosis of urinary tract infection (UTI). While UTI may present with increased urination, it is typically accompanied by other symptoms such as dysuria, urgency, and suprapubic tenderness. UTIs do not typically cause hypercalcemia and hypophosphatemia. Measurement of serum vitamin D concentration (Choice D) is useful for identifying hypervitaminosis D, which may cause hypercalcemia. Patients typically report a history of use of vitamin supplements. Vitamin D may be associated with normal or increased concentrations of phosphorus, in contrast to hyperparathyroidism where phosphorus concentration is generally decreased. Intravenous pyelography (Choice E) involves the intravenous injection of a radio-opaque contrast to subsequently visualize the ureters and bladder under fluoroscopy. This allows for the investigation of suspected urinary tract anatomic abnormalities, malignancies, and strictures.",
+   "educational_objective": "Patients with laboratory findings concerning for hyperparathyroidism, such as hypercalcemia and hypophosphatemia, should undergo further evaluation with the measurement of serum parathyroid hormone concentration.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     90,
+     91
+    ],
+    "text_from_page": 91
+   }
+  },
+  {
+   "id": "fm3-q47",
+   "number": 47,
+   "correct": "D",
+   "correct_discussion": "Gentle skin care and frequent use of topical moisturizing cream is the initial step in managing atopic dermatitis (AD). AD, or eczema, is a chronic pruritic inflammatory skin disease common in children that is suggested by a personal or family history of atopic disease (eg, asthma or allergic rhinitis). It may persist into adulthood or, less commonly, may even arise in adulthood. The rash is initially characterized by erythematous papules and vesicles with exudates and crusting and, with chronic scratching, becomes dry, scaly, and excoriated in a process called lichenification. AD patients tend to have generalized background dryness, or xerosis. AD patients should be counseled to use fragrance-free products, avoid bathing in hot water, and apply emollient (or moisturizing cream) daily. In patients whose eczema persists despite these interventions, a mid-potency topical corticosteroid such as triamcinolone acetonide 0.1% is appropriate. Topical corticosteroids which are more potent, such as betamethasone or clobetasol, should be used with caution and avoided all together in children where the risk for systemic absorption as a result of increased body surface area ratio is higher.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ],
+   "incorrect_discussion": "Oral cyclosporine therapy (Choice A) and oral methotrexate therapy (Choice B) are both immunosuppressive agents which can be used to treat severe AD. With the advent of biologic medications for AD, the need for immunosuppressants in the management of AD has decreased. Systemic therapies for AD are indicated when conservative measures including topical corticosteroids have failed, body surface area involvement exceeds 10%, or the dermatitis severely impacts the patient's daily functioning. In this case, the eczema is limited to a relatively small area on the arms and wrists and conservative management has not yet been attempted. Topical ketoconazole cream (Choice C) is an antifungal medication used to treat superficial dermatophyte infections such as tinea corporis, tinea pedis, or tinea cruris. AD can be distinguished from tinea corporis by its lack of annular scaly patches and its classic distribution involving the flexural surfaces, as in this patient. Ultraviolet light therapy (Choice E) is a systemic therapy used for AD and psoriasis. Because of the inconvenience and cost of three times weekly treatments at a physicians' office, it is typically reserved in the treatment of AD for patients who have failed conservative measures but do not yet warrant treatment with immunosuppressants.",
+   "educational_objective": "AD is a chronic pruritic inflammatory skin disease common in children, which may persist into adulthood. Initial treatment is with gentle skin care and topical corticosteroids or non-steroidal agents. More severe disease can be treated with systemic therapies such as dupilumab, methotrexate, and cyclosporine.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     92,
+     93,
+     94
+    ],
+    "text_from_page": 94
+   }
+  },
+  {
+   "id": "fm3-q48",
+   "number": 48,
+   "correct": "C",
+   "correct_discussion": "Hepatitis B is transmitted through blood, sexual contact, or perinatally. Chronic infection can lead to cirrhosis and hepatocellular carcinoma. Vaccination against hepatitis B is commonly given to newborns, although it can also be given in adulthood and is recommended for healthcare workers, injection drug users, men who have sex with men, and patients with HIV infection or hepatitis C. A patient that has received their vaccination will have antibodies to the hepatitis B surface antigen. This patient has no antibody to hepatitis B surface antigen, which indicates that he never received a complete vaccination. Additionally, he does not have active infection given his negative hepatitis B surface antigen. Absence of antibody against the hepatitis B core antigen also confirms that this patient has not previously been infected with hepatitis B. Therefore, the most appropriate next step in this patient is to prevent infection from this exposure with hepatitis B immune globulin and prevent future infection with the hepatitis B vaccine series.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "incorrect_discussion": "Hepatitis B immune globulin only (Choice A) would prevent this patient from developing hepatitis B in response to this exposure. However, it would not prevent infection from future exposures. Hepatitis B vaccine series only (Choice B) may prevent future infection but would not prevent infection from his current exposure, as it requires time to become effective. Corticosteroid therapy only (Choice D) would not prevent this patient from developing infection with this exposure or future exposures. Additionally, corticosteroid use in the treatment of acute hepatitis B infection is controversial and studies are mixed on efficacy. Ganciclovir therapy only (Choice E) is not appropriate for the prevention or treatment of hepatitis B infection. While antivirals are used in acute and chronic hepatitis B infection, the agents used include entecavir, tenofovir, lamivudine, telbivudine, and adefovir, rather than ganciclovir. Azathioprine therapy alone (Choice F) or with corticosteroids (Choice G) would not prevent this patient from developing infection with this exposure or future exposures. Azathioprine is not used in the treatment of hepatitis B infections. No preventative measures indicated (Choice H) is incorrect, as this patient is at risk for hepatitis B infection given his recent exposure and should be treated with hepatitis B immune globulin. He should also be treated with the hepatitis B vaccine series in order to prevent future infection.",
+   "educational_objective": "Patients who are not immune to or previously infected with hepatitis B should be treated with hepatitis B immune globulin and the hepatitis B vaccine series after being exposed to hepatitis B. Lack of immunity is evidenced by an absent antibody to hepatitis B surface antigen. Active infection is characterized by a positive hepatitis B surface antigen, and chronic or past infection is indicated by a positive antibody to the hepatitis B core antigen.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     95,
+     96
+    ],
+    "text_from_page": 96
+   }
+  },
+  {
+   "id": "fm3-q49",
+   "number": 49,
+   "correct": "D",
+   "correct_discussion": "The most common causes of chronic cough are gastroesophageal reflux disease (GERD), asthma, and postnasal drip. Distinguishing among these causes requires a careful history and physical examination. GERD is most likely in this patient whose symptoms are exacerbated by supine positioning, not associated with shortness of breath, and not responsive to antihistamines or decongestants. GERD is caused by decreased lower esophageal sphincter tone or increased intra-abdominal pressure that causes acidic gastric contents to reflux into the esophagus. It typically presents with burning epigastric and lower chest pain, a sour or metallic taste, and nausea, although it can present solely with a nocturnal cough, as in this patient. Treatment includes proton pump inhibitors or H2 receptor antagonists. Complications of untreated GERD include the development of reflux esophagitis, esophageal strictures, Barrett esophagus, and esophageal adenocarcinoma.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ],
+   "incorrect_discussion": "Allergic rhinitis (Choice A) and chronic sinusitis (Choice B) can both cause chronic cough which may be worse at night as a result of postnasal drainage. However, the cough would be expected to improve with antihistamines and decongestants. Additionally, postnasal drip is commonly associated with cobblestoning of the oropharynx on physical examination. Emphysema (Choice C) occurs in patients with significant smoking history and presents with exertional dyspnea, cough, wheezing, and sputum production. This patient has only a 12 1/2 pack-year history and has no dyspnea or sputum production, making emphysema unlikely. Upper respiratory tract infection (Choice E) can also cause a lingering cough that outlasts the other symptoms of infection, such as fever, rhinorrhea, and sore throat. However, the cough associated with acute upper respiratory tract infection most commonly improves after 3 to 4 weeks. This patient's symptoms have been present for over 2 months, making GERD more likely.",
+   "educational_objective": "Gastroesophageal reflux disease is a common cause of chronic cough, which is often more prevalent in the supine position. Other symptoms include burning chest or epigastric pain, a sour or metallic taste, and nausea. Treatment includes proton pump inhibitors or H2 receptor antagonists.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     97,
+     98
+    ],
+    "text_from_page": 98
+   }
+  },
+  {
+   "id": "fm3-q50",
+   "number": 50,
+   "correct": "E",
+   "correct_discussion": "Smoking cessation is the most likely intervention to prevent worsening of this patient's obstructive lung disease. Long-term smokers are at risk for numerous diseases of the lung including chronic obstructive pulmonary disease (COPD), which is diagnosed by spirometry when the FEV1:FVC ratio is less than 70%. The severity of the obstruction is graded depending upon the severity in reduction of the FEV1. An FEV1 of 55% is classified as moderate obstruction. Other common symptoms include dyspnea on exertion and productive cough. Treatment focuses on preventing further decline in respiratory function though smoking cessation in addition to the use of medications such as inhaled antimuscarinics, short and long-acting β-adrenergic agonists, and corticosteroids. Patients with resting or ambulatory saturation less than 88% are also candidates for oxygen therapy.",
+   "incorrect_letters": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "incorrect_discussion": "Combined inhaled corticosteroid and long-acting β-adrenergic agonist therapy (Choice A) is used as step-up therapy for patients who continue to have symptoms despite use of antimuscarinics or long-acting β-adrenergic agonists. It does not prevent worsening of the underlying disease. Long-acting anticholinergic therapy (Choice B) is a good initial pharmacologic choice for patients with COPD, but the first step in treatment for this patient should be smoking cessation. Anticholinergic therapy does not prevent worsening of the underlying disease. Long-term, low-dose oral corticosteroid therapy (Choice C) is rarely indicated to treat COPD. Acute exacerbations of COPD are often treated with short courses of high-dose prednisone. It does not prevent worsening of the underlying disease. Oxygen therapy (Choice D) is indicated for patients with COPD who have an oxygen saturation less than 88%. This patient does not meet criteria.",
+   "educational_objective": "Patients with COPD should be encouraged to stop smoking as this intervention is the most likely to prevent further worsening of the underlying disease process. Additional pharmacotherapy is utilized to control symptoms and is often added in tiers.",
+   "source": {
+    "file": "answers.pdf",
+    "pages": [
+     99,
+     100
+    ],
+    "text_from_page": 100
+   }
+  }
+ ]
+}
