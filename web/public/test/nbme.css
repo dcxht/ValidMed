@@ -46,7 +46,7 @@
   html.default #InfoPanelFrameID { background: #004976; color: #fff; }
   html.white-on-black #InfoPanelFrameID { background: #000; color: #fff; }
   #InfoPanelFrameID { display: flex; align-items: center; gap: 6px; padding: 4px 10px;
-    min-height: 57px; font-size: 12px; }
+    min-height: 57px; font-size: 12px; flex-wrap: wrap; row-gap: 2px; }
 
   #TestInfoDiv { cursor: pointer; margin: 4px 8px; height: 40px; border: 1px solid;
     box-shadow: 0 1px 1px black; padding: 4px 8px; background: transparent; }
@@ -54,18 +54,19 @@
   html.white-on-black #TestInfoDiv:hover { background: #325B77; border: 1px solid white }
   #TestInfoDiv:focus { outline: 2px dotted white; outline-offset: 2px }
   #TestInfo { text-align: center }
-  .ItemQuestionNumber { display: inline-block }
-  #ItemQuestionNumber { margin-bottom: 4px; overflow: hidden; width: 110px; text-overflow: ellipsis }
+  .ItemQuestionNumber { display: inline-block; white-space: nowrap }
+  #ItemQuestionNumber { margin-bottom: 4px }
   .BlockQuestionNumber { display: block; font-size: 10px }
 
-  .navButtons { display: flex }
+  .navButtons { display: flex; flex-wrap: wrap }
   .navButtons.left { order: 2 }
   .navButtons.right { order: 3 }
   #InfoPanelFrameID .spacer { flex: 1; order: 1 }
 
   /* ============ NBME CONTROL PANEL (bottom bar) ============ */
   #ControlPanelFrameID { position: sticky; bottom: 0; z-index: 30;
-    display: flex; align-items: center; gap: 6px; padding: 4px 10px; min-height: 57px; font-size: 12px; }
+    display: flex; align-items: center; gap: 6px; padding: 4px 10px; min-height: 57px; font-size: 12px;
+    flex-wrap: wrap; row-gap: 2px; }
   html.default #ControlPanelFrameID { background: #004976; color: #fff }
   html.white-on-black #ControlPanelFrameID { background: #000; color: #fff }
   #cpLeft, #cpRight { display: flex }
@@ -121,39 +122,107 @@
 
   /* ============ NBME Question Status Panel (left nav) ============ */
   #shell { display: flex; align-items: stretch; min-height: 100vh }
+  #exam { position: relative }
   #shell.drawer-open #examColumn { max-width: calc(100% - 360px) }
-  #InfoPanelFrameID, #ControlPanelFrameID { max-width: calc(100% - 360px) }
-  #shell.drawer-open #InfoPanelFrameID, #shell.drawer-open #ControlPanelFrameID {
-    max-width: calc(100% - 360px) }
-  #examColumn { flex: 1; min-width: 0 }
-  #leftnavPanel { width: 168px; flex: 0 0 168px; position: sticky; top: 0;
-    align-self: flex-start; max-height: 100vh; overflow: auto; padding: 6px 4px }
-  html.default #leftnavPanel { background: #fff; border-right: 1px solid #d6d6d6 }
-  html.white-on-black #leftnavPanel { background: #000; border-right: 1px solid #444 }
-  #leftnavPanel nav h2 { font-size: 10pt; margin: 0 0 6px }
-  #leftnavPanel ol { list-style: none; margin: 0; padding: 0 }
-  #leftnavPanel nav div { display: inline-block; width: 100% }
-  #leftnavPanel nav li { cursor: pointer; height: 20px; white-space: nowrap;
-    overflow: hidden; font-size: 12px; display: flex; align-items: center }
-  #leftnavPanel .navseq { width: 27px; text-align: center; margin-left: 5px }
-  #leftnavPanel .navans, #leftnavPanel .navmark { width: 20px; text-align: right }
-  #leftnavPanel .navnotes { width: 20px; text-align: left; padding-left: 4px }
-  #leftnavPanel nav svg { height: 10px; width: 10px }
-  #leftnavPanel .navans svg { height: 7px; width: 7px; vertical-align: middle; margin-top: -2.5px }
-  #leftnavPanel .navmark { fill: red; stroke: black }
-  #leftnavPanel .navmark svg { transform: rotate(-21deg) }
-  #leftnavPanel li.selected { background: #004976; color: #fff; font-weight: 700 }
-  html.default #leftnavPanel li:nth-child(even).itemset.sequential.unanswered:not(.selected) .navseq {
-    background: #e8e7e7 }
-  html.default #leftnavPanel li:nth-child(even).itemset.sequential.unanswered:not(.selected):hover .navseq {
-    background: #004976; color: #fff }
-  #leftnavPanel li:not(.selected).unanswered .navseq { color: #625955 }
-  #leftnavPanel li.tutorial { background: transparent; font-weight: 400 }
-  #leftnavPanel li.tutorial.selected { background: #004976; color: #fff }
+  /* bars fill the exam column; the column itself shrinks when the drawer opens */
+  #examColumn { flex: 1; min-width: 0; margin-left: 104px }
+  /* Rail: NBME's real nav is unclassed and absolutely positioned at 104px */
+  #exam nav { width: 104px; position: absolute; top: 0; height: calc(100%);
+    border-right: 1px solid black; overflow: auto }
+  html.default #exam nav { background: #fff }
+  html.white-on-black #exam nav { background: #000; border-right-color: #fff }
+  #leftnav { margin-top: 33px }
+  #leftnav ol { list-style: none; margin: 0; padding: 0 }
+  #exam nav div { display: inline-block; width: 100% }
+  #exam nav li { cursor: pointer; height: 20px; white-space: nowrap; overflow: hidden }
+  #exam .navseq { width: 27px; text-align: center; margin-left: 5px }
+  #exam .navans, #exam .navmark { width: 20px; text-align: right }
+  #exam .navnotes { width: 20px; text-align: left; padding-left: 4px }
+  #exam .navans { text-align: center; vertical-align: baseline }
+  #exam nav .navans svg { height: 7px; width: 7px; vertical-align: middle; margin-top: -2.5px }
+  #exam nav .navmark { fill: red; stroke: black }
+  #exam nav .navmark svg { transform: rotate(-21deg) }
+  /* Striping is :nth-child, not odd/even classes; even rows are lightgray */
+  html.default #exam nav li:nth-child(2n) { background-color: lightgray }
+  html.default #exam nav li:nth-child(2n+1) { background-color: transparent }
+  html.white-on-black #exam nav li:nth-child(2n) { background-color: rgb(68,68,68) }
+  html.white-on-black #exam nav li:nth-child(2n+1) { background-color: transparent }
+  /* Selected and hover fill identically on the real client */
+  html.default #exam nav li.selected, html.default #exam nav li:hover {
+    outline: rgb(0,73,118) solid 1px; background-color: rgb(0,73,118) !important;
+    color: white !important }
+  html.white-on-black #exam nav li.selected,
+  html.white-on-black #exam nav li:hover {
+    outline: rgb(148,234,255) solid 1px; background-color: rgb(148,234,255) !important;
+    color: black !important }
+  /* #e8e7e7 applies only to .navseq of even itemset rows, not whole rows */
+  html.default #exam nav li:nth-child(2n).itemset.sequential.unanswered:not(.selected) .navseq {
+    background-color: rgb(232,231,231) }
+  html.default #exam nav li:nth-child(2n).itemset.sequential.unanswered:not(.selected):hover .navseq {
+    background-color: rgb(0,73,118); color: white }
+  /* Itemset brackets are 1px borders on .navseq only */
+  #exam nav li.itemset.start .navseq, #exam nav li.itemset.middle .navseq,
+  #exam nav li.itemset.end .navseq {
+    border-right: 1px solid black; border-left: 1px solid black; opacity: 1 !important }
+  html.white-on-black #exam nav li.itemset.start .navseq,
+  html.white-on-black #exam nav li.itemset.middle .navseq,
+  html.white-on-black #exam nav li.itemset.end .navseq { border-color: white }
+  #exam nav li.itemset.middle .navseq { border-bottom: 1px solid transparent !important }
+  #exam nav li.start.sequential.unanswered { font-weight: bold }
+  /* Incomplete items are #625955, lightening to #A9BBC6 on hover/focus */
+  html.default #exam nav li:not(.selected).incomplete.itemset.middle.unanswered .navans,
+  html.default #exam nav li:not(.selected).incomplete.itemset.end.unanswered .navans,
+  html.default #exam nav li:not(.selected).incomplete.itemset.middle.unanswered .navseq,
+  html.default #exam nav li:not(.selected).incomplete.itemset.end.unanswered .navseq {
+    color: rgb(98,89,85) !important }
+  html.default #exam nav li:not(.selected).incomplete.itemset.end.unanswered:hover .navseq {
+    color: rgb(169,187,198) !important }
+  html.default #exam nav li.incomplete .navans svg {
+    fill: rgb(98,89,85) !important; stroke: rgb(98,89,85) !important }
+  html.default #exam nav li.incomplete:hover .navans svg,
+  html.default #exam nav li.incomplete:focus .navans svg {
+    fill: rgb(169,187,198) !important; stroke: rgb(169,187,198) !important }
+  #exam nav li.incomplete.unanswered.locked .navans svg {
+    margin-top: -5px; width: 9px; height: 9px }
+  /* On the selected item the dot and note glyph go white */
+  html.default #exam nav .selected .navans svg { fill: white; stroke: white }
+  html.default #exam nav li.selected .navnotes svg { fill: white }
+  /* Mark and note glyphs are 10x10 (Bootstrap Icons 1.10.5 nav sprites) */
+  #exam nav .navmark svg, #exam nav .navnotes svg { height: 10px; width: 10px }
+  html.default #exam nav li.marked .navmark { fill: red; stroke: black }
+  html.default #exam nav li.noted .navnotes { fill: #004976 }
+  html.white-on-black #exam nav li.noted .navnotes { fill: #94EAFF }
+  html.default #exam nav li:nth-child(2n).incomplete.locked .navans svg,
+  html.default #exam nav li:nth-child(2n+1).incomplete.locked .navans svg { fill: black; stroke: black }
+  /* A noted item also gains a U+9998 pencil in its option text */
+  .choice.noted::after { content: '✎'; margin-left: 4px }
+  /* Dark theme even-row stripe is #444 */
+  html.white-on-black #exam nav li:nth-child(2n) { background-color: #444 }
+
+    /* Rail is hidden on timeout, break, end, and at 300/400 zoom */
+  #exam.isTimeout nav, #exam.break nav, #exam.end nav,
+  #exam.zoom300 nav, #exam.zoom400 nav { display: none }
+  #exam nav li.tutorial { background: transparent; font-weight: 400 }
+  html.default #exam nav li.tutorial.selected {
+    background: rgb(0,73,118) !important; color: #fff }
+  #navToggle { display: none; align-items: center; gap: 6px; background: transparent;
+    border: 1px solid; color: inherit; border-radius: 4px; min-height: 40px;
+    padding: 0 10px; font-size: 12px }
   @media (max-width: 700px) {
-    #shell { flex-direction: column }
-    #leftnavPanel { width: 100%; flex: none; max-height: 26vh; border-right: 0 }
+    #navToggle { display: inline-flex }
+    /* Question Status becomes an off-canvas drawer so the exam gets full height */
+    #exam { position: static }
+    #exam nav { position: fixed; left: 0; top: 0; bottom: 0; width: 200px;
+      height: auto; z-index: 70; border-right: 1px solid #d6d6d6;
+      transform: translateX(-105%); transition: transform .15s ease;
+      box-shadow: 4px 0 16px rgba(0,0,0,.35) }
+    html.white-on-black #exam nav { border-right-color: #fff }
+    #exam nav.open { transform: none }
+    #examColumn { margin-left: 0 }
     #examColumn, #InfoPanelFrameID, #ControlPanelFrameID { max-width: 100% !important }
+    /* Lab Values / Note / Calculator becomes an overlay on phones. As a flex
+       sibling it is 360px wide, which squeezes the exam column to ~30px at a
+       390px viewport and clips both bars. */
   }
 
   /* ============ question image + zoom + highlight ============ */
@@ -162,6 +231,20 @@
   html.white-on-black #qview { background: #000 }
   #zoom { position: relative }
   #qview canvas { display: block; width: 100%; height: auto }
+  .pwrap { position: relative }
+  /* clickable answer choices overlaid on the question image (NBME feel) */
+  .hotspot { position: absolute; z-index: 5; background: transparent; border: 0;
+    padding: 0; margin: 0; cursor: pointer; border-radius: 3px; touch-action: manipulation }
+  .hotspot:hover { background: rgba(0,73,118,.10) }
+  .hotspot.sel { background: rgba(0,73,118,.08) }
+  .hotspot.sel::before { content: ""; position: absolute; left: var(--dotx, 1%); top: var(--doty, 50%);
+    transform: translate(-50%,-50%); height: 40%; aspect-ratio: 1; border-radius: 50%;
+    background: #004976; pointer-events: none }
+  html.white-on-black .hotspot:hover { background: rgba(215,220,237,.12) }
+  html.white-on-black .hotspot.sel { background: rgba(215,220,237,.14) }
+  html.white-on-black .hotspot.sel::before { background: #d7dced }
+  .hotspot.struck::after { content: ""; position: absolute; left: 0; right: 0; top: var(--midy, 50%);
+    height: 2px; margin-top: -1px; background: rgba(196,37,37,.85); pointer-events: none }
   #hlayer { position: absolute; inset: 0; touch-action: none; display: none }
   #hlayer.on { display: block; cursor: crosshair }
   .hlrect { position: absolute; background: rgba(255,235,59,.42);
@@ -254,3 +337,13 @@
   .rev-banner.no { background: #fdecea; border-color: #c62828; color: #c62828 }
   .rev-banner.skip { background: #e8e7e7; border-color: #767676 }
   html.white-on-black .rev-banner { color: #fff }
+
+  /* Phones: the Lab Values / Note / Calculator drawer becomes a full-width
+     overlay. As a flex sibling it is 360px wide, which squeezes the exam
+     column to ~30px at a 390px viewport and clips both bars. This block must
+     come after the base #drawer rule above so the cascade applies it. */
+  @media (max-width: 700px) {
+    #drawer { position: fixed; left: 0; top: 0; bottom: 0; width: 100%;
+      flex: none; z-index: 80; overflow: auto; box-shadow: 0 4px 16px rgba(0,0,0,.35) }
+    #shell.drawer-open #examColumn { max-width: 100% !important }
+  }

@@ -8,10 +8,15 @@
 <!--
   Exam chrome is built from the NBME examinee interface source captured from the
   public sample assessment (starttest.com ITDVersions/25.1.0.0), including its
-  element ids, class names, Bootstrap Icons glyphs, and theme mechanism
-  (html.default / html.white-on-black). Colors taken from that stylesheet:
-  bar and selected item #004976, panel hover #325B77, unanswered even row #e8e7e7,
-  lab table #D7DCED, active lab tab #2D3588, incomplete text #625955.
+  element ids, class names, Bootstrap Icons 1.10.5 nav sprites, plus Font Awesome 6.2.1 for other controls, and theme mechanism
+  (html.default / html.white-on-black). Colors are from the live in-block capture:
+  selected and hover both fill rgb(0,73,118) with white text; even rows stripe
+  lightgray rgb(211,211,211) via :nth-child (no odd/even classes); #e8e7e7 applies
+  only to .navseq of even itemset rows; option hover #D7DCED; lab table #D7DCED;
+  active lab tab #2D3588; incomplete text #625955 lightening to #A9BBC6 on hover.
+  Dark theme fills rgb(148,234,255) with black text and stripes rgb(68,68,68).
+  Rail is 104px, absolutely positioned, and hidden at 300/400 zoom.
+  Rail dot semantics: unanswered shows bi-circle-fill, answered shows whitespace.
 -->
 <link rel="stylesheet" href="./nbme.css">
 </head>
@@ -54,16 +59,18 @@
 <div id="exam" class="hidden">
   <div id="shell">
 
-    <div id="leftnavPanel">
-      <nav>
-        <h2 aria-hidden="true">Question Status</h2>
-        <div id="leftnav"><ol id="navList"></ol></div>
-      </nav>
-    </div>
+    <nav>
+      <h2 style="font-size:10pt" aria-hidden="true">Question Status</h2>
+      <div id="leftnav"><ol></ol></div>
+    </nav>
 
     <div id="examColumn">
       <!-- INFO PANEL -->
       <div id="InfoPanelFrameID" aria-label="Info Panel">
+        <button id="navToggle" type="button" aria-label="Open question status panel">
+          <svg viewBox="0 0 16 16" style="height:18px;width:18px;fill:currentColor"><path d="M1 3h14v2H1zM1 7h14v2H1zM1 11h14v2H1z"/></svg>
+          <span>Questions</span>
+        </button>
         <div id="TestInfoDiv" role="button" title="Click for more information..."
              aria-controls="timeStatusContainer" tabindex="0">
           <div id="TestInfo">
@@ -124,6 +131,8 @@
               <li class="tools-menu__item" data-action="zoom125" role="menuitem">125%</li>
               <li class="tools-menu__item" data-action="zoom150" role="menuitem">150%</li>
               <li class="tools-menu__item" data-action="zoom200" role="menuitem">200%</li>
+              <li class="tools-menu__item" data-action="zoom300" role="menuitem">300%</li>
+              <li class="tools-menu__item" data-action="zoom400" role="menuitem">400%</li>
             </ul>
           </li>
           <li class="tools-menu__item Colorscheme" role="menuitem" data-action="colorscheme"
@@ -208,6 +217,10 @@
 <div id="done" class="wrap hidden">
   <div class="card">
     <h2>Test submitted</h2>
+    <div id="ansProg" class="hidden" style="margin-top:10px">
+      <progress id="ansBar" max="100" value="0" style="width:100%"></progress>
+      <p class="muted" id="ansMsg"></p>
+    </div>
     <div id="scoreBox"></div>
     <div class="row" style="margin-top:10px">
       <button class="btn" id="reviewBtn">Review questions</button>

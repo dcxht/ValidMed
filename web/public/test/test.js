@@ -81,11 +81,12 @@ async function openDocs() {
   if (qb) qDoc = await pdfjsLib.getDocument({ data: await qb.arrayBuffer() }).promise;
   const ab = await idbGet('apdf');
   if (ab) aDoc = await pdfjsLib.getDocument({ data: await ab.arrayBuffer() }).promise;
+  else aDoc = null;
   keyCache = await idbGet('key') || null;
   aPagesCache = await idbGet('amap') || null;
 }
 
-async function renderPages(doc, pageNums, container) {
+async function renderPages(doc, pageNums, container, opts) {
   container.innerHTML = '';
   const width = Math.min(container.clientWidth || container.parentElement.clientWidth || 900, 1000);
   for (const pn of pageNums) {
@@ -98,13 +99,106 @@ async function renderPages(doc, pageNums, container) {
     await page.render({ canvasContext: off.getContext('2d'), viewport: vp }).promise;
     const sy = Math.round(off.height * CROP_TOP);
     const sh = Math.round(off.height * CROP_BOT) - sy;
+    const wrap = document.createElement('div');
+    wrap.className = 'pwrap';
     const c = document.createElement('canvas');
     c.width = off.width; c.height = sh;
     c.style.width = '100%';
     c.getContext('2d').drawImage(off, 0, sy, off.width, sh, 0, 0, off.width, sh);
-    container.appendChild(c);
+    wrap.appendChild(c);
+    if (opts && opts.interactive) await addHotspots(page, vp, off.width, sy, sh, wrap);
+    container.appendChild(wrap);
   }
 }
+
+// ---------- clickable answer choices on the question image ----------
+// The question pages carry a real text layer (verified on fm-shelf-3), so the
+// choice rows ("A) ...") can be located exactly and overlaid with transparent
+// buttons. This makes the choices in the image itself clickable/tappable, like
+// the real examinee app, instead of only the separate letter buttons below.
+async function addHotspots(page, vp, pageW, sy, sh, wrap) {
+  const letters = (CFG.options[String(S.current)] || 'ABCDE').split('');
+  let tc;
+  try { tc = await page.getTextContent(); } catch { return; }
+  const cands = [];
+  for (const it of tc.items) {
+    // Choice rows render as "<radio glyph> A) text" or "A) text".
+    const m = it.str.match(/^\s*(?:[0OoQq\u25cb\u25cf]?\s*)?([A-M])\s*[).]/);
+    if (!m) continue;
+    const tx = pdfjsLib.Util.transform(vp.transform, it.transform);
+    cands.push({ L: m[1], x: tx[4], y: tx[5], h: Math.hypot(tx[2], tx[3]), used: false });
+  }
+  cands.sort((a, b) => a.y - b.y || a.x - b.x);
+  // Radio glyphs (the empty circles left of each letter) so a selected choice
+  // can show the NBME filled-radio dot exactly on the circle in the image.
+  const glyphs = [];
+  for (const it of tc.items) {
+    const s = it.str.trim();
+    if (s.length !== 1 || /[A-Ma-m0-9]/.test(s) && s !== '0' && s !== 'O' && s !== 'o') continue;
+    const tx = pdfjsLib.Util.transform(vp.transform, it.transform);
+    glyphs.push({ x: tx[4], y: tx[5], h: Math.hypot(tx[2], tx[3]), w: (it.width || 0) * vp.scale });
+  }
+  let lastY = -Infinity;
+  for (const L of letters) {
+    // Walk the expected letters in order, top to bottom, so a stray "A)" in a
+    // stem or figure cannot steal a hotspot from the real choice list.
+    const c = cands.find(c => !c.used && c.L === L && c.y > lastY + 2);
+    if (!c) continue;
+    c.used = true; lastY = c.y;
+    // Box is symmetric around the text midline (baseline - 0.38em), which is
+    // where the printed radio circle is centered; the selected dot and the
+    // strikeout line (both at top:50%) then land exactly on the circle /
+    // text midline instead of above it.
+    const midY = c.y - 0.38 * c.h;
+    const nxt = cands.find(x => !x.used && x.y > c.y + 2);
+    const nxtMid = nxt ? nxt.y - 0.38 * nxt.h : Infinity;
+    const rowH = Math.max(0.6 * c.h, Math.min(1.62 * c.h, nxtMid - midY - 1));
+    const thisTop = midY - rowH / 2;
+    if (c.y < sy || c.y > sy + sh) continue; // outside the cropped content band
+    const left = Math.max(0, c.x - 1.6 * c.h);
+    const hw = pageW * 0.97 - left;
+    const g = glyphs.find(g => Math.abs(g.y - c.y) < c.h && g.x < c.x - 0.2 * c.h && g.x > c.x - 8 * c.h);
+    // Dot anchor measured against the rendered fm-shelf-3 pages: the printed
+    // circle's ink center sits 0.33em above the circle glyph's baseline and
+    // right of its advance center; constants are in glyph units so they hold
+    // at every zoom level.
+    const dotCX = g ? g.x + g.w * 0.72 : c.x - 0.85 * c.h;
+    const dotCY = g ? g.y - 0.33 * g.h : c.y - 0.15 * c.h;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'hotspot';
+    b.dataset.letter = L;
+    b.title = 'Choice ' + L + ' - right-click to strike out';
+    b.setAttribute('aria-label', 'Choice ' + L);
+    b.style.left = (left / pageW * 100) + '%';
+    b.style.top = ((thisTop - sy) / sh * 100) + '%';
+    b.style.width = (hw / pageW * 100) + '%';
+    b.style.height = (rowH / sh * 100) + '%';
+    b.style.setProperty('--dotx', ((dotCX - left) / hw * 100) + '%');
+    b.style.setProperty('--doty', ((dotCY - thisTop) / rowH * 100) + '%');
+    b.style.setProperty('--midy', ((midY - thisTop) / rowH * 100) + '%');
+    b.onclick = () => selectAnswer(L);
+    b.oncontextmenu = (e) => { e.preventDefault(); toggleStrike(L); };
+    wrap.appendChild(b);
+  }
+}
+function paintHotspots() {
+  const n = S.current;
+  for (const b of document.querySelectorAll('#pages .hotspot')) {
+    const L = b.dataset.letter;
+    b.classList.toggle('sel', S.answers[n] === L);
+    b.classList.toggle('struck', (S.struck[n] || []).includes(L));
+  }
+}
+
+// Phones: first visit defaults to a readable zoom; the user's own choice
+// persists in the session afterwards.
+if (!localStorage.getItem(SKEY) && window.matchMedia('(max-width: 500px)').matches) {
+  S.settings.zoom = 150;
+}
+// Mobile Question Status drawer (off-canvas under 700px, see nbme.css)
+$('navToggle').onclick = () => document.querySelector('#exam nav').classList.toggle('open');
+function closeNavDrawer() { document.querySelector('#exam nav').classList.remove('open'); }
 
 // ---------- theme + resize (NBME mechanism: class on <html>) ----------
 function applyTheme() {
@@ -118,6 +212,10 @@ function applyResize() {
   $('zoom').style.width = S.settings.zoom + '%';
   const f = S.settings.zoom / 100;
   for (const b of document.querySelectorAll('#choices .choice')) b.style.fontSize = (16 * f) + 'px';
+  // NBME hides the Question Status rail at 300% and 400% zoom.
+  const ex = $('exam');
+  ['zoom100','zoom125','zoom150','zoom200','zoom300','zoom400'].forEach(c => ex.classList.remove(c));
+  ex.classList.add('zoom' + S.settings.zoom);
 }
 
 // ---------- views ----------
@@ -211,28 +309,32 @@ async function loadForm(f) {
   $('fetchProg').classList.remove('hidden');
   const msg = $('fetchMsg'), bar = $('fetchBar');
   try {
-    const files = [['qpdf', `forms/${f.dir}/questions.pdf`], ['apdf', `forms/${f.dir}/answers.pdf`]];
+    // Only the question PDF is downloaded up front. The answer PDF - key and
+    // explanations - is not delivered to the browser until the block is
+    // submitted, so there is no correctness signal to peek at, not even in
+    // the network tab or IndexedDB.
+    const qSize = f.q_mb || f.size_mb;
+    const r = await fetch(`forms/${f.dir}/questions.pdf`);
+    if (!r.ok || !r.body) throw new Error('fetch failed: questions.pdf');
+    const reader = r.body.getReader();
+    const chunks = [];
     let got = 0;
-    const blobs = [];
-    for (const [key, url] of files) {
-      const r = await fetch(url);
-      if (!r.ok || !r.body) throw new Error('fetch failed: ' + url);
-      const reader = r.body.getReader();
-      const chunks = [];
-      for (;;) {
-        const { done, value } = await reader.read();
-        if (done) break;
-        chunks.push(value); got += value.length;
-        bar.value = Math.min(99, Math.round(100 * got / (f.size_mb * 1e6)));
-        msg.textContent = `Downloading... ${(got / 1e6).toFixed(0)} MB of ~${f.size_mb} MB`;
-      }
-      blobs.push([key, new Blob(chunks, { type: 'application/pdf' })]);
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      chunks.push(value); got += value.length;
+      bar.value = Math.min(99, Math.round(100 * got / (qSize * 1e6)));
+      msg.textContent = `Downloading questions... ${(got / 1e6).toFixed(0)} MB of ~${qSize} MB`;
     }
     msg.textContent = 'Saving to this device...';
-    for (const [key, blob] of blobs) await idbSet(key, blob);
+    await idbSet('qpdf', new Blob(chunks, { type: 'application/pdf' }));
+    await idbSet('apdf', null);
     await idbSet('key', null); await idbSet('amap', null);
     S = blankSession(); S.dir = f.dir; save();
     await openDocs();
+    msg.textContent = '';
+    bar.value = 0;
+    $('fetchProg').classList.add('hidden');
     homeView();
   } catch (e) {
     bar.value = 0;
@@ -283,31 +385,63 @@ function tick() {
 }
 
 // ---------- Question Status Panel ----------
-const FLAG_SVG = '<svg viewBox="0 0 16 16"><path d="M0.5 0.75a.5.5 0 0 1 .5-.58 1 1 0 0 1 .989.752.5.5 0 0 1-.491.548L1.25 8.511a1 1 0 0 0 .499.662 9 9 0 0 0 2.187.516.5.5 0 0 1 .442.491c.012.187.143.312.296.384A12.7 12.7 0 0 0 8 10.511c.013.02.028.039.045.057.048.05.107.112.19.169.205.135.48.248.86.302.512.072 1.075.143 1.672.143a.5.5 0 0 1 .01 1.002A10 10 0 0 1 1 11.511.5.5 0 0 1 .5 11.012 1 1 0 0 0 1.25 8.511z"></path></svg>';
-const PENCIL_SVG = '<svg viewBox="0 0 16 16"><path d="M12.854.146a.5.5 0 0 0-.707 0L10.5 1.793 14.207 5.5l1.647-1.646a.5.5 0 0 0 0-.708z"></path></svg>';
+// Glyph paths are from upstream Bootstrap Icons 1.10.5 (MIT), not copied out of
+// the proprietary NBME client. The examinee rail uses Bootstrap Icons class
+// names (bi-*); Font Awesome 6.2.1 belongs to the other NBME client.
+const CIRCLE_FILL = '<svg class="bi bi-circle-fill" viewBox="0 0 16 16"><circle cx="8" cy="8" r="8"></circle></svg>';
+const FLAG_SVG = '<svg class="bi bi-flag-fill" viewBox="0 0 16 16"><path d="M14.778.085A.5.5 0 0 1 15 .5V8a.5.5 0 0 1-.314.464L14.5 8l.186.464-.003.001-.006.003-.023.009a12.435 12.435 0 0 1-.397.15c-.264.095-.631.223-1.047.35-.816.252-1.879.523-2.71.523-.847 0-1.548-.28-2.158-.525l-.028-.01C7.68 8.71 7.14 8.5 6.5 8.5c-.7 0-1.638.23-2.437.477A19.626 19.626 0 0 0 3 9.342V15.5a.5.5 0 0 1-1 0V.5a.5.5 0 0 1 1 0v.282c.226-.079.496-.17.79-.26C4.606.272 5.67 0 6.5 0c.84 0 1.524.277 2.121.519l.043.018C9.286.788 9.828 1 10.5 1c.7 0 1.638-.23 2.437-.477a19.587 19.587 0 0 0 1.349-.476l.019-.007.004-.002h.001"/>';
+const PENCIL_SVG = '<svg class="bi bi-pencil-fill" viewBox="0 0 16 16"><path d="M12.854.146a.5.5 0 0 0-.707 0L10.5 1.793 14.207 5.5l1.647-1.646a.5.5 0 0 0 0-.708l-3-3zm.646 6.061L9.793 2.5 3.293 9H3.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.207l6.5-6.5zm-7.468 7.468A.5.5 0 0 1 6 13.5V13h-.5a.5.5 0 0 1-.5-.5V12h-.5a.5.5 0 0 1-.5-.5V11h-.5a.5.5 0 0 1-.5-.5V10h-.5a.499.499 0 0 1-.175-.032l-.179.178a.5.5 0 0 0-.11.168l-2 5a.5.5 0 0 0 .65.65l5-2a.5.5 0 0 0 .168-.11l.178-.178z"/></svg>';
+const SLASH_SVG = '<svg class="bi bi-slash-circle" viewBox="0 0 16 16"><path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/><path d="M11.354 4.646a.5.5 0 0 0-.708 0l-6 6a.5.5 0 0 0 .708.708l6-6a.5.5 0 0 0 0-.708z"/></svg>';
 
+// Real sub-element order: .navans FIRST, then .navseq, .navmark, .navnotes.
+// Dot semantics: unanswered shows the dot, answered replaces it with whitespace.
 function paintNav() {
-  const list = $('navList');
+  const list = document.querySelector('#leftnav ol');
+  if (!list) return;
   list.innerHTML = '';
   const ov = document.createElement('li');
   ov.className = 'tutorial' + (S.status === 'idle' ? ' selected' : '');
   ov.tabIndex = 0;
   ov.innerHTML = '<div title="Overview"><nobr>Overview</nobr></div>';
-  ov.onclick = showOverview;
+  ov.onclick = () => { closeNavDrawer(); showOverview(); };
   list.appendChild(ov);
+
+  // Itemsets group items sharing a stem; the client marks start/middle/end.
+  const sets = CFG.itemsets || [];
+  const setOf = {};
+  sets.forEach((s, idx) => { s.items.forEach(n => { setOf[n] = idx; }); });
 
   for (let i = 1; i <= N; i++) {
     const li = document.createElement('li');
-    li.className = 'itemset sequential' + (S.answers[i] ? '' : ' unanswered')
-      + (i === S.current && S.status !== 'idle' ? ' selected' : '');
+    // Live client state classes; answered removes unanswered AND incomplete.
+    let cls = S.answers[i] ? 'answered' : 'unanswered';
+    if (S.marked.includes(i)) cls += ' marked';
+    if (S.notes[i]) cls += ' noted';
+    if ((CFG.skipped || []).includes(i)) cls += ' incomplete locked skipped';
+    if (i === S.current && S.status !== 'idle') cls += ' selected';
+    if (setOf[i] !== undefined) {
+      const s = sets[setOf[i]];
+      const pos = s.items.indexOf(i);
+      cls += ' itemset ' + (pos === 0 ? 'start' : (pos === s.items.length - 1 ? 'end' : 'middle'));
+      cls += ' sequential';
+      li.setAttribute('sequentialseq', String(pos + 1));
+      li.setAttribute('parentname', s.name || ('MDB' + i));
+    }
+    li.className = cls;
     li.tabIndex = 0;
     li.id = 'Question_' + i;
-    let html = '<div title="Question ' + i + '"><span class="navseq">' + i + '</span>';
-    if (S.marked.includes(i)) html += '<span class="navmark">' + FLAG_SVG + '</span>';
-    if (S.notes[i]) html += '<span class="navnotes">' + PENCIL_SVG + '</span>';
+
+    let html = '<div title="Question ' + i + '">';
+    // Answered items carry NO icon in .navans; incomplete/locked show the slash.
+    const ansCell = S.answers[i] ? '&nbsp;&nbsp;'
+      : (cls.indexOf('incomplete') >= 0 ? SLASH_SVG : CIRCLE_FILL);
+    html += '<div class="navans">' + ansCell + '</div>';
+    html += '<div class="navseq" title="' + i + '">' + i + '</div>';
+    html += '<div class="navmark">' + (S.marked.includes(i) ? FLAG_SVG : '&nbsp;') + '</div>';
+    html += '<div class="navnotes">' + (S.notes[i] ? PENCIL_SVG : '&nbsp;') + '</div>';
     html += '</div>';
     li.innerHTML = html;
-    li.onclick = () => showItem(i);
+    li.onclick = () => { closeNavDrawer(); showItem(i); };
     list.appendChild(li);
   }
 }
@@ -345,7 +479,7 @@ async function showItem(n) {
   $('Mark').classList.toggle('on', S.marked.includes(n));
   $('Previous').disabled = n <= 1;
   const pages = CFG.qpages[String(n)];
-  await renderPages(qDoc, pages, $('pages'));
+  await renderPages(qDoc, pages, $('pages'), { interactive: true });
   drawHl();
   renderChoices();
   applyResize();
@@ -356,6 +490,24 @@ async function showItem(n) {
 // ---------- options: select, strikeout, keyboard ----------
 let lastFocusedOption = null;
 
+function selectAnswer(L) {
+  const n = S.current;
+  // NBME rule: an answer can be changed until the block ends, but an answered
+  // item can never be returned to its unanswered state.
+  S.answers[n] = L;
+  lastFocusedOption = L;
+  markDirty(); renderChoices(); paintNav();
+}
+function toggleStrike(L) {
+  const n = S.current;
+  const arr = S.struck[n] || [];
+  const i = arr.indexOf(L);
+  if (i >= 0) arr.splice(i, 1); else arr.push(L);
+  S.struck[n] = arr;
+  lastFocusedOption = L;
+  markDirty(); renderChoices();
+}
+
 function renderChoices() {
   const n = S.current;
   const letters = (CFG.options[String(n)] || 'ABCDE').split('');
@@ -365,23 +517,16 @@ function renderChoices() {
     const b = document.createElement('button');
     b.className = 'choice'
       + (S.answers[n] === L ? ' sel' : '')
+      + (S.notes[n] ? ' noted' : '')
       + ((S.struck[n] || []).includes(L) ? ' struck' : '');
     b.textContent = L;
     b.title = 'Right-click to strike out / un-strike';
     b.onfocus = () => { lastFocusedOption = L; };
-    // NBME rule: an answer can be changed until the block ends, but an answered
-    // item can never be returned to its unanswered state.
-    b.onclick = () => { S.answers[n] = L; lastFocusedOption = L; markDirty(); renderChoices(); paintNav(); };
-    b.oncontextmenu = (e) => {
-      e.preventDefault();
-      const arr = S.struck[n] || [];
-      const i = arr.indexOf(L);
-      if (i >= 0) arr.splice(i, 1); else arr.push(L);
-      S.struck[n] = arr; lastFocusedOption = L;
-      markDirty(); renderChoices();
-    };
+    b.onclick = () => selectAnswer(L);
+    b.oncontextmenu = (e) => { e.preventDefault(); toggleStrike(L); };
     box.appendChild(b);
   }
+  paintHotspots();
 }
 
 function strikeFocused() {
@@ -515,7 +660,7 @@ function renderNotes() {
   $('noteSave').onclick = () => {
     const v = $('noteText').value.trim();
     if (v) S.notes[S.current] = v; else delete S.notes[S.current];
-    markDirty(); paintNav();
+    markDirty(); renderChoices(); paintNav();
     $('noteSave').textContent = 'Saved';
   };
   $('noteText').focus();
@@ -630,14 +775,60 @@ $('confirmYes').onclick = async () => {
   S.status = 'finished';
   S.submittedAt = new Date().toISOString();
   save();
+  doneView();      // show the submitted view first so the answer fetch has a visible progress bar
   await scoreNow();
-  doneView();
+  doneView();      // fill in the score once the key is in
 };
 
 // ---------- scoring ----------
+function formMeta(dir) {
+  for (const r of CATALOG.rotations)
+    for (const f of (r.forms || [])) if (f.dir === dir) return f;
+  return null;
+}
+
+// The answer PDF is fetched only after the block is submitted. Until then it
+// is not in the browser at all: no fetch, no IndexedDB copy, no key.
+async function fetchAnswers() {
+  if (aDoc) return aDoc;
+  const stored = await idbGet('apdf');
+  if (stored) {
+    aDoc = await pdfjsLib.getDocument({ data: await stored.arrayBuffer() }).promise;
+    return aDoc;
+  }
+  const meta = formMeta(S.dir);
+  const aSize = (meta && meta.a_mb) || 50;
+  const prog = $('ansProg'), bar = $('ansBar'), msg = $('ansMsg');
+  if (prog) prog.classList.remove('hidden');
+  try {
+    const r = await fetch(`forms/${S.dir}/answers.pdf`);
+    if (!r.ok || !r.body) throw new Error('fetch failed: answers.pdf');
+    const reader = r.body.getReader();
+    const chunks = [];
+    let got = 0;
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      chunks.push(value); got += value.length;
+      if (bar) bar.value = Math.min(99, Math.round(100 * got / (aSize * 1e6)));
+      if (msg) msg.textContent = `Unlocking answers and explanations... ${(got / 1e6).toFixed(0)} MB of ~${aSize} MB`;
+    }
+    const blob = new Blob(chunks, { type: 'application/pdf' });
+    await idbSet('apdf', blob);
+    aDoc = await pdfjsLib.getDocument({ data: await blob.arrayBuffer() }).promise;
+    return aDoc;
+  } catch (e) {
+    if (msg) msg.textContent = 'Answers could not be loaded - check your connection, then open Review again.';
+    return null;
+  } finally {
+    if (bar) bar.value = 0;
+    if (prog) prog.classList.add('hidden');
+  }
+}
+
 async function ensureKey() {
   if (keyCache) return keyCache;
-  if (!aDoc) return null;
+  if (!aDoc) { const d = await fetchAnswers(); if (!d) return null; }
   const map = {}, key = {};
   let cur = null;
   for (let p = 1; p <= aDoc.numPages; p++) {
@@ -648,7 +839,7 @@ async function ensureKey() {
     const m = text.match(/Item\s+(\d+)\s+of\s+\d+/);
     if (m) cur = parseInt(m[1], 10);
     if (cur) (map[cur] = map[cur] || []).push(p);
-    const k = text.match(/Correct Answer:\s*([A-H])/);
+    const k = text.match(/Correct Answer:\s*([A-M])/);
     if (k && cur && !key[cur]) key[cur] = k[1];
   }
   keyCache = key; aPagesCache = map;
@@ -659,9 +850,22 @@ async function ensureKey() {
 async function scoreNow() {
   const key = await ensureKey();
   if (!key) { S.score = null; save(); return; }
+  // Items with no answer key parsed from the answer PDF are not scorable:
+  // excluded from the denominator and never counted wrong. A missing
+  // explanation page does NOT exclude an item whose key is known.
+  const unscored = [];
+  for (let i = 1; i <= N; i++) if (!key[String(i)]) unscored.push(i);
   let correct = 0;
-  for (let i = 1; i <= N; i++) if (S.answers[i] && S.answers[i] === key[String(i)]) correct++;
-  S.score = { correct, total: N, pct: Math.round(1000 * correct / N) / 10 };
+  for (let i = 1; i <= N; i++) {
+    if (unscored.includes(i)) continue;
+    if (S.answers[i] && S.answers[i] === key[String(i)]) correct++;
+  }
+  const total = N - unscored.length;
+  S.score = { correct, total, pct: total ? Math.round(1000 * correct / total) / 10 : 0,
+             unscored, note: unscored.length
+               ? unscored.length + ' item' + (unscored.length > 1 ? 's' : '') +
+                 ' (#' + unscored.join(', #') + ') excluded - no answer key in the answer PDF'
+               : '' };
   save();
 }
 
@@ -671,9 +875,10 @@ function doneView() {
   const sb = $('scoreBox');
   if (S.score) {
     sb.innerHTML = `<div class="score-big">${S.score.correct} / ${S.score.total}</div>
-      <p class="muted">${S.score.pct}% correct (raw)</p>`;
+      <p class="muted">${S.score.pct}% correct (raw)</p>` +
+      (S.score.note ? `<p class="muted">${S.score.note}</p>` : '');
   } else {
-    sb.innerHTML = '<p class="muted">No answers PDF loaded, so no score.</p>';
+    sb.innerHTML = '<p class="muted">Unlocking the answer key and explanations for this block...</p>';
   }
   $('reviewBtn').disabled = !S.score;
 }
@@ -691,6 +896,11 @@ async function showReview(n) {
   const timeTxt = '  (' + Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0') + ' spent)';
   const banner = $('revBanner');
   if (!key) { banner.className = 'rev-banner skip'; banner.textContent = 'No answer key loaded.'; }
+  else if (!right) {
+    banner.className = 'rev-banner skip';
+    banner.textContent = 'Not scored - no answer key for this item in the answer PDF. '
+      + (mine ? 'You chose ' + mine + '.' : 'Not answered.') + timeTxt;
+  }
   else if (!mine) { banner.className = 'rev-banner skip'; banner.textContent = 'Not answered. Correct answer: ' + right + '.' + timeTxt; }
   else if (mine === right) { banner.className = 'rev-banner ok'; banner.textContent = 'Correct - you chose ' + mine + '.' + timeTxt; }
   else { banner.className = 'rev-banner no'; banner.textContent = 'You chose ' + mine + '; correct answer: ' + right + '.' + timeTxt; }
@@ -702,7 +912,7 @@ async function showReview(n) {
     const b = document.createElement('button');
     b.className = 'choice'; b.textContent = L; b.disabled = true;
     if (key && L === right) { b.style.borderColor = '#1e7d32'; b.style.background = '#d7dcED'; }
-    if (L === mine && mine !== right) { b.style.borderColor = '#c62828'; b.style.background = '#fdecea'; }
+    if (right && L === mine && mine !== right) { b.style.borderColor = '#c62828'; b.style.background = '#fdecea'; }
     rc.appendChild(b);
   }
   if (aDoc && aPagesCache && aPagesCache[n]) await renderPages(aDoc, aPagesCache[n], $('revExp'));
@@ -752,13 +962,11 @@ document.addEventListener('keydown', e => {
   const t = e.target;
   if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA')) return;
   if (e.key === 'Escape') { closeDrawer(); $('tools-menu1').classList.add('hidden'); return; }
-  if (/^[A-Ha-h]$/.test(e.key)) {
+  if (/^[A-Ma-m]$/.test(e.key)) {
     const L = e.key.toUpperCase();
     const letters = (CFG.options[String(S.current)] || 'ABCDE').split('');
     if (letters.includes(L)) {
-      S.answers[S.current] = L;
-      lastFocusedOption = L;
-      markDirty(); renderChoices(); paintNav();
+      selectAnswer(L);
       e.preventDefault();
     }
   }

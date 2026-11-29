@@ -1,7 +1,7 @@
 {
   "rotations": [
     { "id": "familymedicine", "name": "Family Medicine", "forms": [
-      { "n": 3, "dir": "fm-shelf-3", "items": 50, "loaded": true, "size_mb": 69.7 }
+      { "n": 3, "dir": "fm-shelf-3", "items": 50, "loaded": true, "size_mb": 69.7, "q_mb": 20.1, "a_mb": 49.6 }
     ] },
     { "id": "medicine", "name": "Internal Medicine", "forms": [] },
     { "id": "surgery", "name": "Surgery", "forms": [] },
@@ -10,5 +10,5 @@
     { "id": "neurology", "name": "Neurology", "forms": [] },
     { "id": "psychiatry", "name": "Psychiatry", "forms": [] }
   ],
-  "note": "Add a form by placing questions.pdf and answers.pdf in test/forms/<dir>/ and adding an entry here. form-config.js must carry the item count, option letters and page map for that form."
+  "note": "Add a form by placing questions.pdf and answers.pdf in test/forms/<dir>/ and adding an entry here. form-config.js must carry the item count, option letters and page map for that form. q_mb and a_mb are the separate question and answer PDF sizes: questions download up front, answers only after the block is submitted."
 }
