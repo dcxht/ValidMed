@@ -36,6 +36,13 @@
           "items": 50,
           "loaded": true,
           "structured": "data/peds3"
+        },
+        {
+          "n": 4,
+          "dir": "peds-4",
+          "items": 50,
+          "loaded": true,
+          "structured": "data/peds4"
         }
       ]
     },
