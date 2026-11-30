@@ -353,6 +353,13 @@
      "items": 50,
      "loaded": true,
      "structured": "data/neuro7"
+    },
+    {
+     "n": 8,
+     "dir": "neuro-8",
+     "items": 50,
+     "loaded": true,
+     "structured": "data/neuro8"
     }
    ]
   },
