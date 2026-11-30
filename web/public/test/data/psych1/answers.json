@@ -414,10 +414,11 @@
   },
   {
    "number": 20,
-   "correct": "A",
+   "correct": null,
    "correct_discussion": "",
    "incorrect_discussion": "",
    "educational_objective": "",
+   "unscored_reason": "source capture is clipped at the bottom: only choices A-D are visible (printed key A is among them) - excluded from scoring so an incomplete item cannot move the score",
    "explanation_images": [
     {
      "file": "figures/psych1_item20_fig1.jpg",
