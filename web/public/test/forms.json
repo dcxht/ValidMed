@@ -408,6 +408,13 @@
      "items": 50,
      "loaded": true,
      "structured": "data/psych7"
+    },
+    {
+     "n": 8,
+     "dir": "psych-8",
+     "items": 50,
+     "loaded": true,
+     "structured": "data/psych8"
     }
    ]
   }
