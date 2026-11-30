@@ -140,6 +140,8 @@
   /* bars fill the exam column; the column itself shrinks when the drawer opens */
   #examColumn { flex: 1; min-width: 0; margin-left: 104px }
   /* Rail: NBME's real nav is unclassed and absolutely positioned at 104px */
+  /* overflow:auto lets the sidebar scroll internally, so every item stays
+     reachable now that the page no longer scrolls past the docked bar. */
   #exam nav { width: 104px; position: absolute; top: 0; height: calc(100%);
     border-right: 1px solid black; overflow: auto }
   html.default #exam nav { background: #fff }
@@ -436,9 +438,13 @@ html.white-on-black #review .ITSMCOptionTable.rev-wrong .ITSMCOptionMarker { acc
      inner scroll frames; we don't run it, so structured items taller than the
      viewport were clipped behind the fixed control bar with no way to scroll.
      Let the page scroll naturally; the top bar is already sticky, and the
-     padding keeps the last answer choice clear of the fixed bottom bar. */
+     padding keeps the last answer choice clear of the fixed bottom bar.
+     The clearance lives inside #qview (before the in-flow sticky bar):
+     padding on #exam put it after the bar, which made the page scroll
+     72px past the bar's dock point so the bar visibly un-stuck and
+     floated above a blank strip. */
   body { overflow: auto !important; height: auto !important; }
-  #exam { padding-bottom: 72px; }
+  #examColumn #qview { padding-bottom: 72px; }
 
   /* Selection-based highlighting on structured question text: drag-select
      paints persistent NBME yellow; single click on a highlight removes it.
