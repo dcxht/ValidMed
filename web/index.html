@@ -1,29 +1,314 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <meta name="theme-color" content="#F5F5F4" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
-    <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16" />
-    <link rel="shortcut icon" href="/favicon.ico" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="manifest" href="/site.webmanifest" />
-    <meta name="apple-mobile-web-app-title" content="ValidMed" />
-    <title>ValidMed</title>
-    <meta name="description" content="Shelf exams and Step 2 CK" />
-    <meta property="og:title" content="ValidMed" />
-    <meta property="og:description" content="Shelf exams and Step 2 CK" />
-    <meta property="og:type" content="website" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+<!DOCTYPE html>
+<html lang="en" class="default">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<base href="/test/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
+<link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="apple-mobile-web-app-title" content="ValidMed" />
+<meta name="theme-color" content="#F5F5F4" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="description" content="Shelf exams and Step 2 CK" />
+<meta property="og:title" content="ValidMed" />
+<meta property="og:description" content="Shelf exams and Step 2 CK" />
+<meta property="og:type" content="website" />
+<title>Practice Exams - ValidMed</title>
+<!--
+  Exam chrome is built from the NBME examinee interface source captured from the
+  public sample assessment (starttest.com ITDVersions/25.1.0.0), including its
+  element ids, class names, Bootstrap Icons 1.10.5 nav sprites, plus Font Awesome 6.2.1 for other controls, and theme mechanism
+  (html.default / html.white-on-black). Colors are from the live in-block capture:
+  selected and hover both fill rgb(0,73,118) with white text; even rows stripe
+  lightgray rgb(211,211,211) via :nth-child (no odd/even classes); #e8e7e7 applies
+  only to .navseq of even itemset rows; option hover #D7DCED; lab table #D7DCED;
+  active lab tab #2D3588; incomplete text #625955 lightening to #A9BBC6 on hover.
+  Dark theme fills rgb(148,234,255) with black text and stripes rgb(68,68,68).
+  Rail is 104px, absolutely positioned, and hidden at 300/400 zoom.
+  Rail dot semantics: unanswered shows bi-circle-fill, answered shows whitespace.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<!-- Captured NBME client stylesheets (verbatim from Chet's authorized capture): real exam chrome rules -->
+<link rel="stylesheet" href="/test/nbme/itd-inline-styles-all.css">
+<link rel="stylesheet" href="/test/nbme/pool_styles.css">
+<link rel="stylesheet" href="/test/nbme/leftnav-css.css">
+<!-- Our adapter layer: JSON render, session, zero-tint, reveal overrides -->
+<link rel="stylesheet" href="/test/nbme.css">
 </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<body>
+<header class="vm-header">
+  <h1>ValidMed</h1><span class="tag">practice exams</span>
+  <a href="/">Home</a>
+</header>
+
+<!-- ============ EXAM HOME: rotation + form picker ============ -->
+<div id="home" class="wrap">
+  <div class="card">
+    <h2>Shelf exam practice</h2>
+    <p class="muted">Pick a rotation, then a form. Form data downloads once and stays on this device; your answers never leave it.</p>
+    <label class="fld">Rotation</label>
+    <select id="rotSel" style="padding:8px;font-size:14px;font-family:inherit"></select>
+    <label class="fld">Form</label>
+    <div id="formList"></div>
+    <div id="fetchProg" class="hidden" style="margin-top:10px">
+      <progress id="fetchBar" max="100" value="0" style="width:100%"></progress>
+      <p class="muted" id="fetchMsg"></p>
+    </div>
+    <div id="formStatus"></div>
+  </div>
+  <div class="card">
+    <h2 id="uploadTitle">Or load a form from files</h2>
+    <label class="fld">Questions PDF (required)</label>
+    <input type="file" id="qFile" accept="application/pdf">
+    <label class="fld">Answer + explanations PDF (optional, needed for score and review)</label>
+    <input type="file" id="aFile" accept="application/pdf">
+    <div class="row" style="margin-top:10px">
+      <button class="btn" id="loadBtn">Save to this device</button>
+      <span class="muted" id="loadMsg"></span>
+    </div>
+    <p class="fineprint">Answer key and explanations are read on this device only after you submit the whole test.</p>
+  </div>
+</div>
+
+<!-- ============ EXAM ============ -->
+<div id="exam" class="hidden">
+  <div id="shell">
+
+    <nav>
+      <h2 style="font-size:10pt" aria-hidden="true">Question Status</h2>
+      <div id="leftnav"><ol></ol></div>
+    </nav>
+
+    <div id="examColumn">
+      <!-- INFO PANEL -->
+      <div id="InfoPanelFrameID" aria-label="Info Panel">
+        <button id="navToggle" type="button" aria-label="Open question status panel">
+          <svg viewBox="0 0 16 16" style="height:18px;width:18px;fill:currentColor"><path d="M1 3h14v2H1zM1 7h14v2H1zM1 11h14v2H1z"/></svg>
+          <span>Questions</span>
+        </button>
+        <div id="TestInfoDiv" role="button" title="Click for more information..."
+             aria-controls="timeStatusContainer" tabindex="0">
+          <div id="TestInfo">
+            <div class="ItemQuestionNumber"><span id="ItemQuestionNumber">Item: 1 of 50</span></div>
+            <div class="BlockQuestionNumber"><span class="BlockNumber">Block: 1 of 1</span></div>
+          </div>
+        </div>
+        <span class="form-name" id="formName" style="font-size:11px"></span>
+        <span class="spacer"></span>
+
+        <div class="navButtons left">
+          <button class="cpButton Previous" role="button" id="Previous" title="Previous"
+                  tabindex="-1" disabled>
+            <div class="cpButtonIcon"><svg class="bi bi-arrow-left-circle-fill" viewBox="0 0 16 16"><path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0m3.5 7.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z"></path></svg></div>
+            <div class="cpButtonText">Previous</div>
+          </button>
+        </div>
+        <span class="posInd" id="PosInd" style="font-weight:700;min-width:52px;text-align:center">1 / 50</span>
+        <div class="navButtons right">
+          <button class="cpButton Next" role="button" id="Next" title="Next" tabindex="0">
+            <div class="cpButtonIcon"><svg class="bi bi-arrow-right-circle-fill" viewBox="0 0 16 16"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0M4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5z"></path></svg></div>
+            <div class="cpButtonText">Next</div>
+          </button>
+        </div>
+
+        <button class="cpButton Mark" role="button" id="Mark" title="Mark" tabindex="0">
+          <div class="cpButtonIcon"><svg class="bi bi-bookmark-fill" viewBox="0 0 16 16"><path d="M2 1v14.483a.75.75 0 0 0 1.154.646l5.346-3.27a.5.5 0 0 1 .602 0l5.346 3.27a.75.75 0 0 0 1.154-.646V1.5a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 1"></path></svg></div>
+          <div class="cpButtonText">Mark</div>
+        </button>
+        <button class="cpButton LabValues collapse" role="button" id="LabValues" title="Lab Values" tabindex="0">
+          <div class="cpButtonIcon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" style="height:26px;width:26px;fill:currentColor"><path d="M288 0L160 0 128 0C110.3 0 96 14.3 96 32s14.3 32 32 32l0 132.8c0 11.8-3.3 23.5-9.5 33.5L10.3 406.2C3.6 417.2 0 429.7 0 442.6C0 480.9 31.1 512 69.4 512l309.2 0c38.3 0 69.4-31.1 69.4-69.4c0-12.8-3.6-25.4-10.3-36.4L329.5 230.4c-6.2-10.1-9.5-21.7-9.5-33.5L320 64c17.7 0 32-14.3 32-32s-14.3-32-32-32L288 0zM192 196.8L192 64l64 0 0 132.8c0 23.7 6.6 46.9 19 67.1L309.5 320l-171 0L173 263.9c12.4-20.2 19-43.4 19-67.1z"></path></svg></div>
+          <div class="cpButtonText">Lab Values</div>
+        </button>
+        <button class="cpButton Note collapse" role="button" id="Note" title="Notes" tabindex="0">
+          <div class="cpButtonIcon"><svg class="bi bi-pencil-fill" viewBox="0 0 16 16"><path d="M12.854.146a.5.5 0 0 0-.707 0L10.5 1.793 14.207 5.5l1.647-1.646a.5.5 0 0 0 0-.708zm.646 6.061L9.793 2.5 3.293 9H3.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.207zm-7.468 7.468A.5.5 0 0 1 6 13.5V13h-.5a.5.5 0 0 1-.5-.5V12h-.5a.5.5 0 0 1-.5-.5V11h-.5a.5.5 0 0 1-.5-.5V10h-.5a.5.5 0 0 1-.175-.032l-.179.178a.5.5 0 0 0-.11.168l-2 5a.5.5 0 0 0 .65.65l5-2a.5.5 0 0 0 .168-.11z"></path></svg></div>
+          <div class="cpButtonText">Notes</div>
+        </button>
+        <button class="cpButton Calculator collapse" role="button" id="Calculator" title="Calculator" tabindex="0">
+          <div class="cpButtonIcon"><svg class="bi bi-calculator-fill" viewBox="0 0 16 16" style="height:26px;width:26px;fill:currentColor"><path d="M12 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM3 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"></path><path d="M4 6a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zm6 0a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1zM4.5 10.5a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1z"></path></svg></div>
+          <div class="cpButtonText">Calculator</div>
+        </button>
+        <button class="cpButton Tools" id="Tools" type="button" role="button" title="Settings"
+                aria-controls="tools-menu1" aria-expanded="false" aria-haspopup="true" tabindex="0">
+          <div class="cpButtonIcon" style="width:45px">
+            <svg class="bi bi-gear-fill" viewBox="0 0 16 16" style="height:26px;width:26px;fill:currentColor"><path d="M9.405 1.05c-.413-1.4-2.397-1.4-2.81 0l-.1.34a1.464 1.464 0 0 1-2.105.872l-.31-.17c-1.283-.698-2.686.705-1.987 1.987l.169.311c.446.82.023 1.841-.872 2.105l-.34.1c-1.4.413-1.4 2.397 0 2.81l.34.1a1.464 1.464 0 0 1 .872 2.105l-.17.31c-.698 1.283.705 2.686 1.987 1.987l.311-.169a1.464 1.464 0 0 1 2.105.872l.1.34c.413 1.4 2.397 1.4 2.81 0l.1-.34a1.464 1.464 0 0 1 2.105-.872l.31.17c1.283.698 2.686-.705 1.987-1.987l-.169-.311a1.464 1.464 0 0 1 .872-2.105l.34-.1c1.4-.413 1.4-2.397 0-2.81l-.34-.1a1.464 1.464 0 0 1-.872-2.105l.17-.31c.698-1.283-.705-2.686-1.987-1.987l-.311.169a1.464 1.464 0 0 1-2.105-.872zM8 10.93a2.929 2.929 0 1 1 0-5.86 2.929 2.929 0 0 1 0 5.858z"></path></svg>
+            <span aria-hidden="true">&nbsp;|&nbsp;</span>
+            <svg class="bi bi-caret-down-fill" viewBox="0 0 16 16" style="position:absolute;right:1px;top:6px;width:15px;height:15px;fill:currentColor"><path d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592c.86 0 1.319 1.013.753 1.658l-4.796 5.482a1 1 0 0 1-1.506 0z"></path></svg>
+          </div>
+          <div class="cpButtonText">Settings</div>
+        </button>
+
+        <ul class="tools-menu__overlay tools-menu__items hidden" id="tools-menu1" role="menu">
+          <li class="tools-menu__item Zoom" role="menuitem" data-action="zoom"
+              aria-haspopup="true" aria-controls="tools-zoom-menu1" aria-expanded="false" id="tools-zoom">
+            <span>Resize Text</span>
+            <ul id="tools-zoom-menu1" role="menu" class="tools-menu__overlay tools-menu__items">
+              <li class="tools-menu__item active" data-action="zoom100" role="menuitem">100%</li>
+              <li class="tools-menu__item" data-action="zoom125" role="menuitem">125%</li>
+              <li class="tools-menu__item" data-action="zoom150" role="menuitem">150%</li>
+              <li class="tools-menu__item" data-action="zoom200" role="menuitem">200%</li>
+              <li class="tools-menu__item" data-action="zoom300" role="menuitem">300%</li>
+              <li class="tools-menu__item" data-action="zoom400" role="menuitem">400%</li>
+            </ul>
+          </li>
+          <li class="tools-menu__item Colorscheme" role="menuitem" data-action="colorscheme"
+              aria-haspopup="true" aria-controls="tools-colorscheme-menu1" aria-expanded="false" id="tools-colorscheme">
+            <span>Color Theme</span>
+            <ul id="tools-colorscheme-menu1" role="menu" class="tools-menu__overlay tools-menu__items">
+              <li class="tools-menu__item active" data-action="colorscheme-default" role="menuitem">Default</li>
+              <li class="tools-menu__item" data-action="colorscheme-white-on-black" role="menuitem">Dark Theme</li>
+            </ul>
+          </li>
+          <li class="tools-menu__item Strikeout" role="menuitem" data-action="strikeout" id="tools-strikeout">
+            <span>Show/Hide Strikeout</span>
+          </li>
+          <li class="tools-menu__item Help" role="menuitem" data-action="help" id="tools-help">
+            <span>Help</span>
+          </li>
+        </ul>
+      </div>
+
+      <div id="qview"><div id="zoom"><div id="pages"></div><div id="hlayer"></div></div></div>
+      <div class="choices" id="choices"></div>
+
+      <!-- CONTROL PANEL -->
+      <div id="ControlPanelFrameID" aria-label="Info Panel">
+        <div id="TimerDiv" aria-label="Time Remaining">
+          <div id="Clock" role="button" title="Click for more information..." tabindex="0">
+            <div id="block">
+              <span class="text">Block Time Remaining:</span>
+              <span class="timeA" id="timerText">1:15:00</span>
+            </div>
+            <div id="Day">
+              <span class="text">Day Time Remaining:</span>
+              <span class="timeB" id="dayTimerText">1:15:00</span>
+            </div>
+          </div>
+        </div>
+        <div class="ControlPanelSpacer"></div>
+        <div class="lockDiv">
+          <button class="cpButton Pause" role="button" id="Pause" title="Pause" tabindex="0">
+            <div class="cpButtonIcon"><svg class="bi bi-pause-circle-fill" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M6.25 5C5.56 5 5 5.56 5 6.25v3.5a1.25 1.25 0 1 0 2.5 0v-3.5C7.5 5.56 6.94 5 6.25 5m3.5 0c-.69 0-1.25.56-1.25 1.25v3.5a1.25 1.25 0 1 0 2.5 0v-3.5C11 5.56 10.44 5 9.75 5"></path></svg></div>
+            <div class="cpButtonText">Pause</div>
+          </button>
+        </div>
+        <div id="cpRight">
+          <button class="cpButton EndBlockIncomplete hidden" role="button" id="EndBlockIncomplete"
+                  title="End Block" tabindex="-1">
+            <div class="cpButtonIcon"><svg class="bi bi-x-octagon-fill" viewBox="0 0 16 16"><path d="M11.46.146A.5.5 0 0 0 11.107 0H4.893a.5.5 0 0 0-.353.146L.146 4.54A.5.5 0 0 0 0 4.893v6.214a.5.5 0 0 0 .146.353l4.394 4.394a.5.5 0 0 0 .353.146h6.214a.5.5 0 0 0 .353-.146l4.394-4.394a.5.5 0 0 0 .146-.353V4.893a.5.5 0 0 0-.146-.353zm-6.106 4.5L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 1 1 .708-.708"></path></svg></div>
+            <div class="cpButtonText">End Block</div>
+          </button>
+          <button class="cpButton EndBlockComplete" role="button" id="EndBlockComplete"
+                  title="End Block" tabindex="0">
+            <div class="cpButtonIcon"><svg class="bi bi-caret-right-square" viewBox="0 0 16 16"><path d="M14 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"></path><path d="M5.795 12.456A.5.5 0 0 1 5.5 12V4a.5.5 0 0 1 .832-.374l4.5 4a.5.5 0 0 1 0 .748l-4.5 4a.5.5 0 0 1-.537.082"></path></svg></div>
+            <div class="cpButtonText">End Block</div>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="drawer" class="hidden"></div>
+  </div>
+</div>
+
+<!-- ============ OVERVIEW ============ -->
+<div id="overview" class="wrap hidden">
+  <div class="card">
+    <h2 id="ovName">Exam overview</h2>
+    <table class="ov-table" id="ovTable"></table>
+    <div class="note-box">
+      <b>Please note:</b> Once a block is closed or its time has expired, the answers in it
+      cannot be reviewed or changed.
+    </div>
+    <div class="row">
+      <button class="btn" id="ovStartTimed">Start - standard-paced (1:15:00)</button>
+      <button class="btn secondary" id="ovStartPaced">Start - self-paced (5:00:00)</button>
+      <button class="btn secondary" id="ovHome">Exam home</button>
+    </div>
+    <p class="fineprint">Standard-paced matches NBME (1 hr 15 min per 50-item block). Self-paced is 4x, as NBME's self-paced option is.</p>
+  </div>
+</div>
+
+<!-- ============ SCORE / REVIEW ============ -->
+<div id="done" class="wrap hidden">
+  <div class="card">
+    <h2>Test submitted</h2>
+    <div id="ansProg" class="hidden" style="margin-top:10px">
+      <progress id="ansBar" max="100" value="0" style="width:100%"></progress>
+      <p class="muted" id="ansMsg"></p>
+    </div>
+    <div id="scoreBox"></div>
+    <div class="row" style="margin-top:10px">
+      <button class="btn" id="reviewBtn">Review questions</button>
+      <button class="btn secondary" id="homeBtn2">Exam home</button>
+    </div>
+    <p class="fineprint">Raw percent correct on this practice form. Not an official NBME score and not a predicted scaled score.</p>
+  </div>
+</div>
+
+<div id="review" class="hidden">
+  <div class="nbme-infopanel">
+    <div class="ItemQuestionNumber"><span id="revInd">Review 1 of 50</span></div>
+    <span class="spacer" style="flex:1"></span>
+    <button class="cpButton" id="revDoneBtn"><div class="cpButtonText">Back to score</div></button>
+  </div>
+  <div id="revBanner" class="rev-banner"></div>
+  <div id="revQ"></div>
+  <div class="choices" id="revChoices"></div>
+  <h3 style="max-width:1000px;margin:14px auto 4px;padding:0 10px;font-size:14px">Explanation</h3>
+  <div id="revExp"></div>
+  <div class="nbme-controlpanel">
+    <button class="cpButton Previous" id="revPrev" title="Previous" tabindex="0">
+      <div class="cpButtonIcon"><svg class="bi bi-arrow-left-circle-fill" viewBox="0 0 16 16"><path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0m3.5 7.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z"></path></svg></div>
+      <div class="cpButtonText">Previous</div>
+    </button>
+    <span class="ControlPanelSpacer"></span>
+    <button class="cpButton Next" id="revNext" title="Next" tabindex="0">
+      <div class="cpButtonIcon"><svg class="bi bi-arrow-right-circle-fill" viewBox="0 0 16 16"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0M4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5z"></path></svg></div>
+      <div class="cpButtonText">Next</div>
+    </button>
+  </div>
+</div>
+
+<!-- overlays -->
+<div id="gridOverlay" class="overlay hidden">
+  <div class="sheet">
+    <h3>Question Status</h3>
+    <div class="legend"><span>Shaded = answered</span><span>Red flag = marked</span><span>Tap a number to jump</span></div>
+    <div id="gridWarn"></div>
+    <div class="grid" id="gridCells"></div>
+    <div class="row">
+      <button class="btn" id="endExamBtn">End Block and submit</button>
+      <button class="btn secondary" id="gridClose">Back to exam</button>
+    </div>
+  </div>
+</div>
+
+<div id="confirmOverlay" class="overlay hidden">
+  <div class="sheet" style="max-width:480px">
+    <h3>End Block and submit?</h3>
+    <p class="muted" id="confirmText"></p>
+    <div class="row">
+      <button class="btn" id="confirmYes">Submit</button>
+      <button class="btn secondary" id="confirmNo">Keep working</button>
+    </div>
+  </div>
+</div>
+
+<div id="pauseCover" class="pause-cover hidden">
+  <h2>Paused</h2>
+  <p class="muted" style="color:#cfe0f5">Timer stopped. Question hidden.</p>
+  <button class="btn" id="resumeBtn">Resume</button>
+</div>
+
+<script src="/test/labs.js"></script>
+<script src="/test/form-config.js"></script>
+<script type="module" src="/test/test.js"></script>
+</body>
 </html>
