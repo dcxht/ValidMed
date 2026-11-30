@@ -1,0 +1,1002 @@
+{
+ "form": "Psych1",
+ "answers": [
+  {
+   "number": 1,
+   "correct": null,
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "unscored_reason": "item 1 is missing in the source (P1Q.pdf page 1 prints \"Q 1 (missing)\") - nothing reconstructed",
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "Item 1 is missing in the source: the question document page prints \"Q 1 (missing)\" and the answer document has no section for it. Excluded from scoring; nothing was reconstructed. The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 2,
+   "correct": null,
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "unscored_reason": "item 2 is missing in the source (P1Q.pdf page 2 prints \"Q 2 (missing)\") - nothing reconstructed",
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "Item 2 is missing in the source: the question document page prints \"Q 2 (missing)\" and the answer document has no section for it. Excluded from scoring; nothing was reconstructed. The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 3,
+   "correct": "A",
+   "correct_discussion": "\uf0b7 \uf0b7 \uf0b7 \uf0b7 Amounts of alcohol that increase health risks have been estimated in terms of a \u201cstandard drink\u201d (approximately 12 grams of ethanol, 5 ounces of wine, 12 ounces of beer, or 1.5 ounces of 80 proof spirits) For men under age 65, unhealthy use is more than 14 standard drinks per week or more than 4 drinks on any day For women and the elderly, unhealthy use is more than 7 standard drinks per week or more than 3 drinks on any day \uf0b7 Brief intervention is the standard treatment for adult patients in primary care who are identified through screening to have non-dependent, unhealthy alcohol use. \uf0b7 The goal of brief intervention in primary care will differ according to severity and type of substance use. \uf0b7 Cutting down is appropriate for those using amounts of alcohol that risk health consequences but who have experienced few or no problems. \uf0b7 Abstinence is the best goal for patients who have failed attempts to reduce alcohol use, have contraindications to alcohol use, have alcohol dependence, and generally for any illegal drug use. \uf0b7 For those with substance dependence (who do not abstain after brief intervention) other treatments for addiction in primary care, or by referral, are the optimal goals. \uf0b7 B is wrong because: Clonidine, an alpha-2 adrenergic receptor agonist, reduces catecholamine release in the sympathetic nervous system and may decrease withdrawal symptoms in patients taking low doses of opioids. No role in alcohol withdrawal or dependence managements. \uf0b7 Cis wrong because: Patient is exhibiting signs of withdrawal in the question stem; but we can only use Lorazepam due to his liver impairment. UWScreenshot \uf0b7 D is wrong because: Patient is needed to be admitted first to do that! Here are some concepts from Uptodate. \uf0b7 \uf0b7 Medications to treat alcohol abuse and dependence are needed despite the availability of effective psychosocial interventions. As many as 70 percent of individuals relapse after psychosocial treatment alone. We suggest naltrexone for most patients with alcohol dependence. Depot naltrexone should be used when there is a significant risk of non-adherence with daily administration; patients should be monitored for injection site reactions. Naltrexone is not appropriate for patients with liver disease. \uf0b7 Use of disulfiram should be reserved for individuals who are highly motivated to maintain abstinence, and are either treatment adherent or take the medication in a supervised setting. \uf0b7 E is wrong because: You may be get confused by the patient high blood pressure in the question stem; here are some concepts: \uf0b7 Severe hypertension (systolic blood pressure \u2265180 mmHg or diastolic blood pressure \u2265120 mmHg), with no acute signs of end-organ damage, is often called hypertensive urgency \uf0b7 If there are signs or symptoms of acute end-organ damage, the condition is considered a hypertensive emergency and is treated more aggressively. \uf0b7 For most previously untreated patients, we suggest beginning a low dose of a calcium channel blocker, beta blocker or ACE inhibitor, but not a diuretic alone. \uf0b7 F is wrong because: \uf0b7Contraindications to Liver transplant include cardiopulmonary disease that cannot be corrected and is a prohibitive risk for surgery, malignancy outside of the liver within five years of evaluation (not including superficial skin cancers) or not meeting oncologic criteria for cure,and active alcohol or drug use.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item03_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item03_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item03_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 4,
+   "correct": "C",
+   "correct_discussion": "The only drug that explains all the findings in the question stem (confusion, seizure, tremors, nystagmus, AV block) Adverse Reactions Significant Cardiovascular: Cardiac arrhythmia, hypotension, sinus node dysfunction, flattened or inverted T waves (reversible), edema, bradycardia, syncope Central nervous system: Blackout spells, coma, confusion, dizziness, dystonia, fatigue, headache, lethargy, pseudotumorcerebri, psychomotor retardation, restlessness, sedation, seizure, slowed intellectual functioning, slurred speech, stupor, tics, vertigo Neuromuscular & skeletal: Tremor, muscle hyperirritability, ataxia, choreoathetoid movements, hyperactive deep tendon reflexes, myasthenia gravis (rare) Ocular: Nystagmus, blurred vision, transient scotoma. A is wrong because: Bupropion is an antidepressant; not used in bipolar management. UW Screenshot B is wrong because: Haloperidol can be used only in acute mania management; it is not used as maintance. In addition, it cannot explain all the findings in the question stem. It does not cause AV block or nystugmus. UW Screenshot Adverse Reactions Significant Cardiovascular: Abnormal T waves with prolonged ventricular repolarization, arrhythmia, hyper-/hypotension, QT prolongation, sudden death, tachycardia, torsade de pointes Central nervous system: Agitation, akathisia, altered central temperature regulation, anxiety, confusion, depression, drowsiness, dystonic reactions, euphoria, extrapyramidal reactions, headache, insomnia, lethargy, neuroleptic malignant syndrome (NMS), pseudoparkinsonian signs and symptoms, restlessness, seizure, tardive dyskinesia, tardive dystonia, vertigo D is wrong because: Risperidone does not explain CNS or ocular findings in the question stem. Central nervous system: Sedation (children 12% to 63%; adults 5% to 11%), parkinsonian-like syndrome (children 6% to 62%; adults 8% to 25%), drowsiness (adults 5% to 41%; children 4% to 11%), insomnia (\u226432%), fatigue (children 18% to 31%; adults 1% to 9%), headache (12% to 21%), anxiety (\u22648% to 16%), dizziness (3% to 16%), drooling (children 12%; adults <4%), akathisia (5% to 11%) Neuromuscular & skeletal: Tremor (adults \u226424%; children \u226411%) Cardiovascular: Bradycardia (<4%), bundle branch block (<4%), buttock pain (<4%), chest pain (<4%), ECG changes (<4%), facial edema (<4%), first degree atrioventricular block (<4%), hypotension (<4%), orthostatic hypotension (<4%), palpitations (<4%), paresthesia (<4%), prolonged Q-T interval on ECG (<4%), tachycardia (adults <4%; children <1%), hypertension (\u22643%), peripheral edema (\u22643%), syncope (1% to 2%) Ophthalmic: Blurred vision (2% to 7%), conjunctivitis (<4%), reduced visual acuity (<4%) E is wrong answer because: Valproic acid does not explain the AV block Adverse Reactions Significant >10%: Central nervous system: Headache (\u226431%), somnolence (\u226430%), dizziness (12% to 25%), insomnia (>1% to 15%), nervousness (>1% to 11%), pain (1% to 11%) Neuromuscular & skeletal: Tremor (\u226457%), weakness (6% to 27%) 1% to 10%: Cardiovascular: Peripheral edema (>1% to 8%), chest pain (>1% to <5%), edema (>1% to <5%), facial edema (>1% to <5%), hypertension (>1% to <5%), hypotension (>1% to <5%), orthostatic hypotension (>1% to <5%), palpitation (>1% to <5%), tachycardia (>1% to <5%), vasodilation (>1% to <5%), arrhythmia) Ocular: Nystagmus (1% to 8%), dry eyes (>1% to 5%), eye pain (>1% to 5%), abnormal vision (>1% to <5%), conjunctivitis (>1% to <5%)",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item04_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item04_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item04_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 5,
+   "correct": "A",
+   "correct_discussion": "UW Screenshot B is the wrong answer because: Neuropsychological evaluation (NPE) is a testing method through which aneuropsychologist can acquire data about a subject's cognitive, motor, behavioral, linguistic, and executive functioning. It is used when Alzheimer's is suspected which is unlikely as this patient scored 28/30 on the mini mental. In addition sleep patterns with this patient does not match with Alzheimer's UW screenshot C, E & F are wrong because: UW screenshot Also, Spouse denied any snoring; vitals including blood pressure were normal. D is wrong because: UW screenshot",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item05_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item05_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item05_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 6,
+   "correct": "F",
+   "correct_discussion": "FA Screenshot C is wrong because: UW Screenshots",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item06_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item06_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item06_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item06_fig4.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item06_fig5.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 7,
+   "correct": "A",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item07_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item07_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item07_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The annotator's key line reads \"Right answer is A - Confirmed Online.\" The \"Confirmed Online\" claim is the annotator's and could not be verified. The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 8,
+   "correct": "B",
+   "correct_discussion": "UW Screenshot A is wrong because: UW Screenshot",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item08_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item08_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item08_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 9,
+   "correct": "A",
+   "correct_discussion": "B is wrong because: FA Screenshot",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item09_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item09_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 10,
+   "correct": "A",
+   "correct_discussion": "FA Screenshot D is wrong because: UW Screenshot",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item10_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item10_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item10_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 11,
+   "correct": "D",
+   "correct_discussion": "UW Screenshot",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item11_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item11_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 12,
+   "correct": "B",
+   "correct_discussion": "UW Screenshot A is wrong because UW Screenshot C & F are wrong because D is wrong because E is wrong because",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item12_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item12_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item12_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item12_fig4.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item12_fig5.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item12_fig6.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 13,
+   "correct": "B",
+   "correct_discussion": "A & D are wrong because C is wrong because E is wrong because",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item13_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item13_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item13_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item13_fig4.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item13_fig5.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 14,
+   "correct": "C",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item14_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item14_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item14_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 15,
+   "correct": "C",
+   "correct_discussion": "I believe that adjustment disorder is the diagnosis here. However, not sure if the I'll go with C to address the patient C/O Here is an UW Screenshot that might help Update: It\u2019s C HERE \u2013 Confirmed online. SSRI will work after weeks. Also the patient is restless, unable to sleep, so a benzodiazepine will help here.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item15_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item15_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "This item's key is stated nonstandardly by the annotator: \"I believe that adjustment disorder is the diagnosis here. However, not sure if the answer is c or H. I'll go with C ... Update: It's C HERE - Confirmed online.\" The key shown is the annotator's final printed choice. The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 16,
+   "correct": "B",
+   "correct_discussion": "A is wrong because: Fentanyl use may cause hallucinations as a side effect; however, patient in the question stem is moaning, which indicates that she is in pain most probably due to sub-therapeutic does or something. All opiates share common side effects. These include depression of the respiratory drive, depressed consciousness, hallucinations, hypotension (more common in hypovolemic patients and following rapid injection), nausea and vomiting due to direct stimulation of the chemoreceptor trigger zone, ileus and urinary retention. C is wrong because It does not cause hallucinations. NEUROPSYCHIATRIC DISTURBANCES \u2014 a number of mild neuropsychiatric disturbances have been associated with hypercalcemia, mostly in patients with primary hyperparathyroidism. The most common symptoms have been anxiety, depression, and cognitive dysfunction. Improvement in some or all of these symptoms has been described after correction of the hyperparathyroidism, but these reports are of uncontrolled cases and therefore difficult to evaluate. More severe symptoms, including lethargy, confusion, stupor, and coma may occur in patients with severe hypercalcemia (calcium >14 mg/dL [3.5 mmol/L]) from any cause. These symptoms are more likely to occur in the elderly and in those with rapidly rising calcium concentrations D is wrong because: Patient does not fit the criteria. E is wrong because: Normal Vitals; normal exam; normal WBC",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item16_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item16_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "DISPUTED PRINTED KEY: the printed key is B (Alcohol withdrawal), but the printed laboratory values on the question page show Ca2+ 12.5 mg/dL with Albumin 1.5 g/dL - marked hypercalcemia, which is choice C (Hypercalcemia) and fits the presentation. The key shown is the annotator's printed key, kept per pipeline rule (keys come only from printed key lines); the dispute is disclosed here, not resolved. The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 17,
+   "correct": "E",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item17_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item17_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item17_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 18,
+   "correct": "B",
+   "correct_discussion": "E is wrong because:",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item18_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item18_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 19,
+   "correct": "D",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item19_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 20,
+   "correct": "A",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item20_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item20_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item20_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The source capture of this item is clipped at the bottom: only choices A-D are visible. If the original item had more choices, they are cut off. The printed key (A) is among the visible choices. The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 21,
+   "correct": "A",
+   "correct_discussion": "This girl BMI is less than 16 kg/m2 !!",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item21_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 22,
+   "correct": "A",
+   "correct_discussion": "And the other choices are wrong because:",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item22_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item22_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 23,
+   "correct": "E",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item23_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 24,
+   "correct": "B",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item24_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item24_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 25,
+   "correct": "C",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item25_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item25_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item25_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The annotator's key line reads \"Right answer is c ..\" (lowercase, trailing dots, as printed). The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 26,
+   "correct": "B",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item26_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 27,
+   "correct": "E",
+   "correct_discussion": "D is wrong because All are not here! G is wrong because",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item27_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item27_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item27_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item27_fig4.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item27_fig5.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item27_fig6.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 28,
+   "correct": "B",
+   "correct_discussion": "F.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item28_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 29,
+   "correct": "D",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item29_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 30,
+   "correct": null,
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "unscored_reason": "no printed key and no explanation in the source answer document (empty section) - not inferred",
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "This item has no printed key and no explanation in the source answer document; it is excluded from scoring. Three annotator screenshots sit between this item's section separators in the source; the source gives no text to attribute them to this item (they may belong to item 29's or 31's notes), so they are not shown. The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 31,
+   "correct": "E",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item31_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item31_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 32,
+   "correct": "A",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item32_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item32_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 33,
+   "correct": "B",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item33_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item33_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 34,
+   "correct": "E",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item34_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item34_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item34_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 35,
+   "correct": "A",
+   "correct_discussion": "the patient is fulfilling the criteria for depression Constricted affect + anhedonia+ sleep disturbance + weight gain + fatigue. here ..add buproprion here will have no side affects and added his sexual dysfunction it\u2019s the right choice here. Also Bupropion has stimulant effect which will help with patient increased sleep.",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item35_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item35_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 36,
+   "correct": "A",
+   "correct_discussion": "does not cause it. UW Uptodate",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item36_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item36_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item36_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item36_fig4.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 37,
+   "correct": "D",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item37_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item37_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item37_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 38,
+   "correct": "D",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 39,
+   "correct": "C",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item39_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item39_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 40,
+   "correct": "C",
+   "correct_discussion": "Surely we're not going to punish his for his past history of drug abuse! I believe choice C is the right answer.( yes its c)",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item40_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "This item's key is stated nonstandardly by the annotator: \"I believe choice C is the right answer.( yes its c)\". The key shown is the annotator's printed choice. The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 41,
+   "correct": "C",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item41_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item41_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 42,
+   "correct": "B",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item42_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item42_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item42_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 43,
+   "correct": "D",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item43_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 44,
+   "correct": "A",
+   "correct_discussion": "44 For questions 44 & 45, I could not make the distinction between amphetamine and Hallucinogen intoxications. Uptodate: Stimulant (eg, cocaine, amphetamines, MDMA) intoxication may produce signs and symptoms similar to hallucinogen intoxication. Differentiation may be possible based upon the character of the hallucinations: stimulantinduced hallucinations are usually auditory, whereas hallucinogen-induced hallucinations are usually visual. Also, stimulants tend to be associated with more severe tachycardia (compare the HR in the 2 vignettes) and hypertension. Also, in 45, Toxicology screening is negative so this excludes amphetamines intoxication. On the other hand, Common hallucinogens are not detected by standard drugs-of-abuse screens (Source Uptodate). Also, Amphetamine causes Paranoia (Followed by FBI)",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item44_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item44_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item44_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "This item's key is printed nonstandardly by the annotator: \"44>>> A >>Amphetamine intoxication\". The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 45,
+   "correct": "D",
+   "correct_discussion": "44 For questions 44 & 45, I could not make the distinction between amphetamine and Hallucinogen intoxications. Uptodate: Stimulant (eg, cocaine, amphetamines, MDMA) intoxication may produce signs and symptoms similar to hallucinogen intoxication. Differentiation may be possible based upon the character of the hallucinations: stimulantinduced hallucinations are usually auditory, whereas hallucinogen-induced hallucinations are usually visual. Also, stimulants tend to be associated with more severe tachycardia (compare the HR in the 2 vignettes) and hypertension. Also, in 45, Toxicology screening is negative so this excludes amphetamines intoxication. On the other hand, Common hallucinogens are not detected by standard drugs-of-abuse screens (Source Uptodate). Also, Amphetamine causes Paranoia (Followed by FBI)",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "This item's key is printed nonstandardly by the annotator: \"45: is d>>>.Hallucinogen intoxication\". The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 46,
+   "correct": "A",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 47,
+   "correct": "E",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item47_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item47_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item47_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 48,
+   "correct": "D",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item48_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item48_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 49,
+   "correct": "B",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item49_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  },
+  {
+   "number": 50,
+   "correct": "B",
+   "correct_discussion": "UW Screenshots",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "explanation_images": [
+    {
+     "file": "figures/psych1_item50_fig1.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item50_fig2.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item50_fig3.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item50_fig4.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item50_fig5.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    },
+    {
+     "file": "figures/psych1_item50_fig6.jpg",
+     "title": "Screenshot embedded in the source answer document (annotator reference image; labeled in the source as UW/FA/UpToDate screenshot)"
+    }
+   ],
+   "key_note_title": "Key note - key printed in an unverified source document",
+   "key_note": "The key for this item is the key line printed in the user-supplied answer document (1A.pdf, a third-party answers file annotated by an unknown author). Every key comes only from a printed key line in that document; the yellow/red highlights on the question captures are the annotator's marks and were never used for any key. The document's authorship and accuracy are unverified: the printed key is not established as an official NBME key, and the annotator's occasional \"Confirmed online\" claims could not be verified. The notes below, where present, are the annotator's own informal notes, not official NBME explanations; many items have no notes at all. Images shown below the notes are screenshots the annotator pasted into the source document (labeled UW/FA/UpToDate); their content was not transcribed or verified. Question wording was extracted from screen captures by OCR with rule-based corrections and a full word-by-word pixel comparison by the extractor (2026-11-29), spot-verified by the integrator against the source pages. The source document has no Educational Objective lines."
+  }
+ ]
+}

@@ -1321,7 +1321,20 @@ async function showReview(n) {
         exp.appendChild(h); exp.appendChild(d);
       };
       if (ans.key_note) mk(ans.key_note_title || 'Key note - independently researched, not from the printed source', ans.key_note);
-      mk(ans.correct ? 'Correct Answer: ' + ans.correct : (ans.discussion_title || 'Explanation'), ans.correct_discussion);
+      // The printed key letter heads the review even when the source carries no
+      // discussion text for the item (annotated sources often note keys only).
+      if (ans.correct) {
+        const kh = document.createElement('h3'); kh.className = 'rev-exp-h';
+        kh.textContent = 'Correct Answer: ' + ans.correct;
+        exp.appendChild(kh);
+        if (ans.correct_discussion) {
+          const kd = document.createElement('div'); kd.className = 'rev-exp-text';
+          for (const para of String(ans.correct_discussion).split(/\n+/)) {
+            const p = document.createElement('p'); p.textContent = para; kd.appendChild(p);
+          }
+          exp.appendChild(kd);
+        }
+      } else mk(ans.discussion_title || 'Explanation', ans.correct_discussion);
       mk('Incorrect Options', ans.incorrect_discussion);
       // Reference images embedded in the source notes (e.g. teaching tables);
       // rendered only here, post-submission, never in the question view.
