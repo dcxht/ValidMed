@@ -435,6 +435,13 @@
      "items": 50,
      "loaded": true,
      "structured": "data/em2"
+    },
+    {
+     "n": 3,
+     "dir": "em-3",
+     "items": 50,
+     "loaded": true,
+     "structured": "data/em3"
     }
    ]
   }
