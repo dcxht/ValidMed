@@ -318,6 +318,13 @@
      "loaded": true,
      "structured": "data/neuro2",
      "unscored_note": "This form is not scored: the answer letters shown after submission are proposed answers from a personal third-party study-notes file whose printed heading reads \"Form 1\" although its entries match this form's items, not a printed key; authorship and accuracy are unverified."
+    },
+    {
+     "n": 3,
+     "dir": "neuro-3",
+     "items": 50,
+     "loaded": true,
+     "structured": "data/neuro3"
     }
    ]
   },
