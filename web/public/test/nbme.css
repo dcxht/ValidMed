@@ -75,7 +75,11 @@
     flex-wrap: wrap; row-gap: 2px; }
   html.default #ControlPanelFrameID { background: #004976; color: #fff }
   html.white-on-black #ControlPanelFrameID { background: #000; color: #fff }
-  #cpLeft, #cpRight { display: flex }
+  /* Adapter: the captured stylesheet pins #cpLeft/#cpRight position:fixed to the viewport
+     bottom corners; with page scroll enabled that detaches the End Block buttons from the
+     sticky control bar over the last 72px of scroll (ghost button floating below the
+     footer). Keep them in flow so they ride inside the bar at every scroll position. */
+  #cpLeft, #cpRight { display: flex; position: static }
   #cpLeft { order: 0 } .ControlPanelSpacer { flex: 1; order: 1 } .lockDiv { order: 2 } #cpRight { order: 3 }
 
   /* Review screen reuses the same panel styling without the exam ids */
