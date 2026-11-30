@@ -417,6 +417,19 @@
      "structured": "data/psych8"
     }
    ]
+  },
+  {
+   "id": "emergency-medicine",
+   "name": "Emergency Medicine",
+   "forms": [
+    {
+     "n": 1,
+     "dir": "em-1",
+     "items": 50,
+     "loaded": true,
+     "structured": "data/em1"
+    }
+   ]
   }
  ],
  "note": "Add a form by placing questions.pdf and answers.pdf in test/forms/<dir>/ and adding an entry here. form-config.js must carry the item count, option letters and page map for that form. q_mb and a_mb are the separate question and answer PDF sizes: questions download up front, answers only after the block is submitted. A form with \"structured\" renders from extracted JSON (questions.json up front; answers.json only after whole-test submit) instead of hosted PDFs."
