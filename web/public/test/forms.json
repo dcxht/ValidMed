@@ -325,6 +325,13 @@
      "items": 50,
      "loaded": true,
      "structured": "data/neuro3"
+    },
+    {
+     "n": 4,
+     "dir": "neuro-4",
+     "items": 50,
+     "loaded": true,
+     "structured": "data/neuro4"
     }
    ]
   },
