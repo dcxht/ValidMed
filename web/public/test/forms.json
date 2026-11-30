@@ -302,7 +302,16 @@
   {
    "id": "neurology",
    "name": "Neurology",
-   "forms": []
+   "forms": [
+    {
+     "n": 1,
+     "dir": "neuro-1",
+     "items": 50,
+     "loaded": true,
+     "structured": "data/neuro1",
+     "unscored_note": "This form is not scored: the answer letters shown after submission come from an unknown third party's personal study notes, not a printed key, and their accuracy is unverified."
+    }
+   ]
   },
   {
    "id": "psychiatry",

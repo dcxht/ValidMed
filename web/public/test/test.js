@@ -109,7 +109,8 @@ function structuredCfg(entry, qj) {
   const options = {};
   for (const it of qj.items) options[String(it.number)] = it.choices.map(c => c.letter).join('');
   return { name: entry.name || qj.title, items: qj.items.length, options,
-           structured: entry.structured, blocks: [{ name: 'Block 1', items: qj.items.length }] };
+           structured: entry.structured, unscored_note: entry.unscored_note || null,
+           blocks: [{ name: 'Block 1', items: qj.items.length }] };
 }
 async function loadStructured(entry) {
   if (QJ && CFG && CFG.structured === entry.structured) return;
@@ -480,7 +481,7 @@ function renderForms() {
     const wrap = document.createElement('div');
     wrap.className = 'row';
     wrap.style.marginBottom = '8px';
-    wrap.innerHTML = `<span class="pill">${f.items} items</span>`;
+    wrap.innerHTML = `<span class="pill">${f.items} items</span>` + (f.unscored_note ? ' <span class="pill">Unscored</span>' : '');
     wrap.prepend(btn);
     list.appendChild(wrap);
     if (sess) {
@@ -610,6 +611,9 @@ function showOverview() {
   const rows = (CFG.blocks || [{ name: 'Block 1', items: N }])
     .map((b, i) => `<tr><td>${b.name || 'Block ' + (i + 1)}</td><td>Standard-Paced</td><td>${b.items}</td></tr>`).join('');
   $('ovTable').innerHTML = '<tr><th>Block</th><th>Style</th><th>Number of Items</th></tr>' + rows;
+  const un = $('ovUnscored');
+  if (CFG.unscored_note) { un.textContent = CFG.unscored_note; un.classList.remove('hidden'); }
+  else un.classList.add('hidden');
 }
 
 // ---------- clock ----------
@@ -1236,7 +1240,9 @@ async function scoreNow() {
   const uReasons = unscored.map(i => ((AJ && AJ.answers.find(a => String(a.number) === String(i))) || {}).unscored_reason || 'no official answer key in the source');
   const uSame = uReasons.every(r => r === uReasons[0]);
   S.score = { correct, total, pct: total ? Math.round(1000 * correct / total) / 10 : 0,
-             unscored, note: unscored.length
+             unscored, note: unscored.length === N && N > 0
+               ? 'All ' + N + ' items unscored - ' + uReasons[0]
+               : unscored.length
                ? unscored.length + ' item' + (unscored.length > 1 ? 's' : '') +
                  ' (#' + unscored.join(', #') + ') excluded - ' + (uSame ? uReasons[0] : 'see item review for details')
                : '' };
@@ -1250,7 +1256,14 @@ async function doneView() {
   // attempts completed before a key correction show a consistent score.
   if (S.status === 'finished' && CFG.structured && S.score) await scoreNow();
   const sb = $('scoreBox');
-  if (S.score) {
+  if (S.score && S.score.total === 0 && S.score.unscored.length === N && N > 0) {
+    // Fully unscored form (e.g. proposed third-party letters): say so outright -
+    // a 0/0 or 0% would read as a correctness result.
+    sb.innerHTML = '<div class="score-big">Not scored</div><p class="muted">'
+      + (CFG.unscored_note || S.score.note) + '</p>';
+    $('scoreFineprint').classList.add('hidden');
+  } else if (S.score) {
+    $('scoreFineprint').classList.remove('hidden');
     sb.innerHTML = `<div class="score-big">${S.score.correct} / ${S.score.total}</div>
       <p class="muted">${S.score.pct}% correct (raw)</p>` +
       (S.score.note ? `<p class="muted">${S.score.note}</p>` : '');
@@ -1308,7 +1321,7 @@ async function showReview(n) {
         exp.appendChild(h); exp.appendChild(d);
       };
       if (ans.key_note) mk(ans.key_note_title || 'Key note - independently researched, not from the printed source', ans.key_note);
-      mk(ans.correct ? 'Correct Answer: ' + ans.correct : 'Explanation', ans.correct_discussion);
+      mk(ans.correct ? 'Correct Answer: ' + ans.correct : (ans.discussion_title || 'Explanation'), ans.correct_discussion);
       mk('Incorrect Options', ans.incorrect_discussion);
       // Reference images embedded in the source notes (e.g. teaching tables);
       // rendered only here, post-submission, never in the question view.
