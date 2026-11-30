@@ -1,0 +1,1726 @@
+{
+ "form": "EM4",
+ "title": "Emergency Medicine Self-Assessment, Form 4",
+ "item_count": 50,
+ "items": [
+  {
+   "number": 1,
+   "stem": "A 2-year-old girl is brought to the emergency department because of a 30-minute history of right elbow pain that began after she fell on her outstretched arm. She has no history of serious illness and receives no medications. Immunizations are up-to-date. Her temperature is 36.7\u00b0C (98.1\u00b0F), pulse is 100/min, respirations are 20/min, and blood pressure is 100/65 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 100%. The patient holds the elbow in flexion and refuses to move it. There is no gross deformity. Pulses are 2+ in the right hand. Grip strength is normal and she moves the fingers normally. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Emergent orthopaedic consultation"
+    },
+    {
+     "letter": "B",
+     "text": "Extension and pronation of the elbow"
+    },
+    {
+     "letter": "C",
+     "text": "Flexion and supination of the elbow"
+    },
+    {
+     "letter": "D",
+     "text": "Placement in a sling and schedule a follow-up with the primary care physician"
+    },
+    {
+     "letter": "E",
+     "text": "X-ray of the elbow"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "stem": "An otherwise healthy 40-year-old man is brought to the emergency department because of a 1-hour history of neck pain, headache, dizziness, nausea, and double vision that began suddenly. He says the headache is located in the back of his head. He was seen in the emergency department 1 week ago after he was thrown off a horse; a CT scan of the head and cervical spine at that time showed no abnormalities. He does not take any medications. Today, his temperature is 37\u00b0C (98.6\u00b0F), pulse is 72/min, respirations are 16/min, and blood pressure is 140/70 mm Hg. Physical examination shows dysarthria and a mildly ataxic gait. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cluster headache"
+    },
+    {
+     "letter": "B",
+     "text": "Meningitis"
+    },
+    {
+     "letter": "C",
+     "text": "Posterior cerebral artery infarction"
+    },
+    {
+     "letter": "D",
+     "text": "Subarachnoid hemorrhage"
+    },
+    {
+     "letter": "E",
+     "text": "Vertebral artery dissection"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "stem": "A 42-year-old woman with a history of ureterolithiasis is being treated in the emergency department for severe left flank pain and hematuria. While awaiting CT scan of the abdomen and pelvis without contrast, she receives morphine for pain. Five minutes later, the patient develops shortness of breath and pruritus. She says that she has a history of a similar episode after receiving an unknown medication. She becomes unresponsive. Her pulse is 120/min, respirations are 30/min, and palpable systolic blood pressure is 80 mm Hg. Examination shows a diffuse urticarial rash. The oropharynx is clear, and there is no evidence of angioedema. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Administration of supplemental oxygen by bag-valve-mask"
+    },
+    {
+     "letter": "B",
+     "text": "Intravenous administration of diphenhydramine"
+    },
+    {
+     "letter": "C",
+     "text": "Intravenous administration of epinephrine"
+    },
+    {
+     "letter": "D",
+     "text": "Intravenous administration of naloxone"
+    },
+    {
+     "letter": "E",
+     "text": "Intravenous administration of 0.9% saline at 75 mL/min"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "stem": "A 15-year-old boy with a history of asthma returns to the emergency department (ED) because of a 2-day history of progressively worsening shortness of breath and cough. He has had multiple prior exacerbations and was last seen in the ED 3 days ago for his asthma. At that time, he was discharged and provided with inhaled albuterol, which he reports using four times daily since prescribed. He has no other symptoms and is otherwise healthy. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 98/min, respirations are 22/min, and blood pressure is 123/76 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. Auscultation of the lungs discloses diffuse bilateral wheezes. The remainder of the physical examination shows no abnormalities. Which of the following medications would have most likely prevented this patient's return to the ED?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Dextromethorphan"
+    },
+    {
+     "letter": "B",
+     "text": "Doxycycline"
+    },
+    {
+     "letter": "C",
+     "text": "Ipratropium"
+    },
+    {
+     "letter": "D",
+     "text": "Magnesium sulfate"
+    },
+    {
+     "letter": "E",
+     "text": "Prednisone"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "stem": "A 23-year-old woman is brought to the emergency department by her friend 1 hour after an intentional overdose with acetaminophen. The friend reports that the patient has been depressed since her boyfriend broke up with her 1 week ago, and today the patient called her crying and upset. The patient states she ingested about 20 acetaminophen tablets 1 hour ago. She reports no abdominal pain, nausea, or vomiting. She is otherwise healthy and takes no medications. The patient is awake, alert, and visibly tearful. Temperature is 37.4\u00b0C (99.3\u00b0F), pulse is 76/min, respirations are 12/min, and blood pressure is 104/72 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Physical examination shows no abnormalities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Administer activated charcoal and repeat if the patient develops abdominal pain"
+    },
+    {
+     "letter": "B",
+     "text": "Administer ipecac"
+    },
+    {
+     "letter": "C",
+     "text": "Admit to the hospital for 24-hour observation"
+    },
+    {
+     "letter": "D",
+     "text": "Observation for 4 hours and arrange for outpatient psychiatric follow-up"
+    },
+    {
+     "letter": "E",
+     "text": "Obtain 4-hour post-ingestion acetaminophen concentration"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "stem": "A 68-year-old man is brought to the emergency department (ED) by paramedics 30 minutes after being found in an upstairs bedroom that was involved in a residential fire. He has a history of hypertension, type 1 diabetes mellitus, and asthma for which he takes amlodipine, insulin, inhaled albuterol, and inhaled fluticasone. On arrival to the ED, the patient is coughing carbonaceous sputum and appears anxious and confused with soot on his face. Temperature is 37.4\u00b0C (99.3\u00b0F), pulse is 116/min and regular, respirations are 18/min, and blood pressure is 174/102 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 95%. Physical examination shows carbonaceous deposits in the posterior pharynx. Lungs are clear to auscultation. Partial-thickness burns are noted over the upper portions of the upper extremities, upper chest, and upper back; the total body surface area burned is 20%. The remainder of the examination discloses no abnormalities. Which of the following factors in this patient's history has the most significant impact on his prognosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Elevated blood pressure"
+    },
+    {
+     "letter": "B",
+     "text": "History of asthma"
+    },
+    {
+     "letter": "C",
+     "text": "History of type 1 diabetes mellitus"
+    },
+    {
+     "letter": "D",
+     "text": "Smoke inhalation"
+    },
+    {
+     "letter": "E",
+     "text": "Tachycardia"
+    },
+    {
+     "letter": "F",
+     "text": "Total body surface area of the burn"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "stem": "A 52-year-old woman is brought to the emergency department 45 minutes after the onset of difficulty swallowing and substernal and epigastric pain while she was eating steak at a restaurant; the pain does not radiate. Her breathing and speech are normal; she is drooling saliva. Her temperature is 37.5\u00b0C (99.5\u00b0F), pulse is 82/min, respirations are 16/min, and blood pressure is 140/80 mm Hg. Abdominal examination shows mild epigastric tenderness. An ECG shows sinus tachycardia with nonspecific ST-T-segment changes. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Endoscopic removal of the impacted meat"
+    },
+    {
+     "letter": "B",
+     "text": "Heimlich maneuver"
+    },
+    {
+     "letter": "C",
+     "text": "Ingestion of oral meat tenderizer"
+    },
+    {
+     "letter": "D",
+     "text": "Intravenous diazepam therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Intravenous diphenhydramine therapy"
+    },
+    {
+     "letter": "F",
+     "text": "Intravenous metoclopramide therapy"
+    },
+    {
+     "letter": "G",
+     "text": "Observation only"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "stem": "A 57-year-old woman is brought to the emergency department 2 hours after the sudden onset of pain and progressive loss of sensation in her left leg. She said her symptoms began after she walked a few feet and that the loss of sensation has spread from her calf to just above her knee. She has no other history of pain or any other symptoms in her legs or buttocks with activity. She has mitral stenosis and has had palpitations during the past week. She currently takes no medications. She has smoked one pack of cigarettes daily for 40 years. On arrival, she is oriented to person, place, and time. She is 158 cm (5 ft 2 in) tall and weighs 85 kg (187 lb); BMI is 34 kg/m\u00b2. Her pulse is 105/min and irregularly irregular, respirations are 18/min, and blood pressure is 145/88 mm Hg. Examination shows normal hair growth over both lower extremities. The left lower extremity is cold below the knee with no voluntary movements. Pulses are absent distal to the femoral artery on the left and are 2+ on the right. Sensation to pinprick is absent from below the left knee. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Anticoagulation therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Cardioversion"
+    },
+    {
+     "letter": "C",
+     "text": "CT scan of the head"
+    },
+    {
+     "letter": "D",
+     "text": "Doppler ultrasonography of the left lower extremity"
+    },
+    {
+     "letter": "E",
+     "text": "MRI of the spine"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "stem": "An 83-year-old man is brought to the emergency department by ambulance immediately following a syncopal episode. The patient currently reports no symptoms other than feeling light-headed, and he states he was feeling well until earlier today. He has a history of gastroesophageal reflux disease, atrial fibrillation, peripheral vascular disease, constipation, and a myocardial infarction 11 months ago. Medications are omeprazole, metoprolol, simvastatin, polyethylene glycol, and daily aspirin. Temperature is 37.1\u00b0C (98.8\u00b0F), pulse is 108/min, respirations are 16/min, and blood pressure is 102/68 mm Hg. Physical examination shows dry mucous membranes and cracked skin over the lips. The abdomen is soft and nontender; bowel sounds are normal. Rectal examination shows bright red blood. Which of the following is the most likely explanation for these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Colon cancer"
+    },
+    {
+     "letter": "B",
+     "text": "Dehydration"
+    },
+    {
+     "letter": "C",
+     "text": "Diverticular disease"
+    },
+    {
+     "letter": "D",
+     "text": "Mesenteric ischemia"
+    },
+    {
+     "letter": "E",
+     "text": "Peptic ulcer disease"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "stem": "A 75-year-old woman is brought to the emergency department because of severe epigastric pain, shortness of breath, and vomiting that began 20 minutes ago. She was walking to her car when she first noted the pain. The emesis was nonbloody and nonbilious. She has never had these symptoms previously. She has type 2 diabetes mellitus, hypertension, and hypercholesterolemia. Her medications are metformin, lisinopril, and atorvastatin. On arrival, the patient is in moderate distress and diaphoretic. Her temperature is 36.5\u00b0C (97.7\u00b0F), pulse is 45/min and irregular, respirations are 30/min, and blood pressure is 110/85 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 95%. No murmurs are heard. The remainder of the examination shows no abnormalities. An ECG shows a third-degree atrioventricular block and 7 mm of ST-T segment elevation in leads II, III, and aVF. An intravenous catheter is inserted, and 4 L/min of supplemental oxygen by nasal cannula is begun. Which of the following is the most appropriate pharmacotherapy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Aspirin"
+    },
+    {
+     "letter": "B",
+     "text": "Epinephrine"
+    },
+    {
+     "letter": "C",
+     "text": "Lidocaine"
+    },
+    {
+     "letter": "D",
+     "text": "Morphine"
+    },
+    {
+     "letter": "E",
+     "text": "Nitroglycerin"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "stem": "A 28-year-old woman is brought to the emergency department by paramedics after police found her in an undamaged vehicle parked on the side of the road. No patient history is available. Paramedics began intravenous administration of fluids on the way to the emergency department. No other treatment has been initiated. On arrival, the patient is unconscious. Her temperature is 35\u00b0C (95\u00b0F), pulse is 92/min, respirations are 16/min, and blood pressure is 104/56 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Examination shows diaphoresis. The pupils are 5 mm, equal, and reactive. When the physician attempts a sternal rub, the patient moans and pushes his hand away. There are no external signs of trauma. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Administration of naloxone"
+    },
+    {
+     "letter": "B",
+     "text": "CT scan of the head"
+    },
+    {
+     "letter": "C",
+     "text": "Endotracheal intubation"
+    },
+    {
+     "letter": "D",
+     "text": "Measurement of fingerstick blood glucose concentration"
+    },
+    {
+     "letter": "E",
+     "text": "Urine toxicology screening"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "stem": "A 22-year-old man is brought to the emergency department (ED) by bystanders immediately after he was found unresponsive in his front yard with agonal respirations. No further information or history is available. On arrival to the ED, the patient remains unresponsive. Temperature is 36.5\u00b0C (97.7\u00b0F), pulse is 100/min, spontaneous respirations are 4/min, and blood pressure is 100/60 mm Hg. Bag-valve-mask ventilation with 15 L/min supplemental oxygen is initiated; pulse oximetry while ventilated shows an oxygen saturation of 96%. On examination, the pupils measure 2 mm bilaterally and are minimally reactive to light. The remainder of the physical examination shows no abnormalities. Fingerstick blood glucose concentration is 130 mg/dL (7.22 mmol/L). Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Administration of activated charcoal"
+    },
+    {
+     "letter": "B",
+     "text": "Flumazenil therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Naloxone therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Orotracheal intubation"
+    },
+    {
+     "letter": "E",
+     "text": "Whole bowel irrigation"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "stem": "Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Blood culture"
+    },
+    {
+     "letter": "B",
+     "text": "Complete blood count"
+    },
+    {
+     "letter": "C",
+     "text": "D-dimer test"
+    },
+    {
+     "letter": "D",
+     "text": "Sputum culture"
+    },
+    {
+     "letter": "E",
+     "text": "Ventilation-perfusion lung scans"
+    },
+    {
+     "letter": "F",
+     "text": "X-ray of the chest"
+    }
+   ],
+   "linked_set": {
+    "id": "em4-set-13-14",
+    "items": [
+     13,
+     14
+    ],
+    "header": [
+     "The following vignette applies to the next 2 items. The items in the set must be answered in sequential order. Once you click Proceed to Next Item, you will not be able to add or change an answer."
+    ]
+   },
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Five days after undergoing laparoscopic cholecystectomy, a 67-year-old woman comes to the emergency department because of a 12-hour history of cough productive of yellow sputum and a 2-hour history of shortness of breath on exertion. She remained in the hospital for 1 day after the operation because of nausea and difficulty controlling pain. She says she had been feeling fine until last night when the cough developed. Her temperature is 39.3\u00b0C (102.8\u00b0F), pulse is 90/min, respirations are 20/min, and blood pressure is 140/80 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 92%. Rhonchi are heard at the right lung base. The abdomen is soft with mild tenderness to palpation of the right upper quadrant. The incision sites are healing well with no erythema."
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most appropriate next step in diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "stem": "An x-ray of the chest is shown. Results of sputum culture are pending. Which of the following is the most appropriate treatment?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Administer amoxicillin-clavulanic acid and discharge"
+    },
+    {
+     "letter": "B",
+     "text": "Administer azithromycin and discharge"
+    },
+    {
+     "letter": "C",
+     "text": "Admit and administer azithromycin and rifampin"
+    },
+    {
+     "letter": "D",
+     "text": "Admit and administer cefepime and levofloxacin"
+    },
+    {
+     "letter": "E",
+     "text": "Admit and administer ceftriaxone"
+    },
+    {
+     "letter": "F",
+     "text": "Await culture results before administering antibiotics"
+    }
+   ],
+   "linked_set": {
+    "id": "em4-set-13-14",
+    "items": [
+     13,
+     14
+    ],
+    "header": [
+     "The following vignette applies to the next 2 items. The items in the set must be answered in sequential order. Once you click Proceed to Next Item, you will not be able to add or change an answer."
+    ]
+   },
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Five days after undergoing laparoscopic cholecystectomy, a 67-year-old woman comes to the emergency department because of a 12-hour history of cough productive of yellow sputum and a 2-hour history of shortness of breath on exertion. She remained in the hospital for 1 day after the operation because of nausea and difficulty controlling pain. She says she had been feeling fine until last night when the cough developed. Her temperature is 39.3\u00b0C (102.8\u00b0F), pulse is 90/min, respirations are 20/min, and blood pressure is 140/80 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 92%. Rhonchi are heard at the right lung base. The abdomen is soft with mild tenderness to palpation of the right upper quadrant. The incision sites are healing well with no erythema."
+    },
+    {
+     "type": "paragraph",
+     "text": "An x-ray of the chest is shown. Results of sputum culture are pending. Which of the following is the most appropriate treatment?"
+    }
+   ],
+   "figures": [
+    {
+     "file": "figures/em4-f14-1.png",
+     "caption": "Chest x-ray shown above the stem"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "stem": "Which of the following is the most appropriate initial step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Administer intravenous acyclovir"
+    },
+    {
+     "letter": "B",
+     "text": "Administer intravenous crystalloid"
+    },
+    {
+     "letter": "C",
+     "text": "Intubate the patient"
+    },
+    {
+     "letter": "D",
+     "text": "Obtain CT scan of the head"
+    },
+    {
+     "letter": "E",
+     "text": "Obtain psychiatric consultation"
+    },
+    {
+     "letter": "F",
+     "text": "Perform lumbar puncture for cerebrospinal fluid analysis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 63-year-old man who works as a long-haul truck driver is brought to the emergency department (ED) by paramedics after walking naked into a coffee shop near a highway. He is not oriented to person, place, or time and is unable to provide a medical history. On arrival to the ED, temperature is 36.4\u00b0C (97.5\u00b0F), pulse is 90/min, respirations are 12/min, and blood pressure is 154/92 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Physical examination shows no signs of trauma or other abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Serum",
+       "",
+       0
+      ],
+      [
+       "Ca\u00b2\u207a",
+       "19.9 mg/dL (4.98 mmol/L)",
+       1
+      ],
+      [
+       "Venous blood gas analysis",
+       "",
+       0
+      ],
+      [
+       "pH",
+       "7.58",
+       1
+      ],
+      [
+       "Pco\u2082",
+       "51 mm Hg (6.78 kPa)",
+       1
+      ],
+      [
+       "HCO\u2083\u207b",
+       "40 mEq/L (40 mmol/L)",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most appropriate initial step in management?"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "stem": "A 27-year-old woman comes to the emergency department because of a 2-day history of pain on urination and increased urinary frequency. She reports no fever, vomiting, or back pain. Her last menstrual period was 1 week ago. She has no history of serious illness and takes no medications. The patient is awake and alert. Temperature is 37.2\u00b0C (99.0\u00b0F), pulse is 82/min, respirations are 14/min, and blood pressure is 124/86 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. Palpation of the abdomen discloses mild suprapubic tenderness; the remainder of the examination shows no abnormalities. Urine pregnancy test is negative. Urinalysis shows 10\u201320 WBC/hpf and 1\u20132 epithelial casts/hpf. Which of the following is the most appropriate pharmacotherapy at this time?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Azithromycin"
+    },
+    {
+     "letter": "B",
+     "text": "Clindamycin"
+    },
+    {
+     "letter": "C",
+     "text": "Doxycycline"
+    },
+    {
+     "letter": "D",
+     "text": "Metronidazole"
+    },
+    {
+     "letter": "E",
+     "text": "Nitrofurantoin"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "stem": "A 45-year-old woman is brought to the emergency department by her husband because of a 4-day history of muscle aches, joint pain, and headache and a 1-day history of confusion and severe headache. The husband says that this morning, she could not remember what day it was or what happened to her yesterday. She has inflammatory bowel disease and generalized anxiety disorder. Her medications are sulfasalazine and clonazepam. She has no known drug allergies. She drinks one to two glasses of wine monthly. She does not smoke cigarettes. On arrival, she is oriented to person but not to place or time. She appears uncomfortable. Her eyes are closed; opening her eyes elicits pain. Her temperature is 37.6\u00b0C (99.7\u00b0F), pulse is 98/min, respirations are 23/min, and blood pressure is 134/78 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. When the neck is passively flexed, she winces in pain and draws her legs up. Cardiopulmonary examination shows no abnormalities. Neurologic examination shows slightly slurred speech. A photograph of the arm is shown. Which of the following is the most likely infectious agent?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Borrelia burgdorferi"
+    },
+    {
+     "letter": "B",
+     "text": "Cryptococcus neoformans"
+    },
+    {
+     "letter": "C",
+     "text": "Herpes simplex virus"
+    },
+    {
+     "letter": "D",
+     "text": "Neisseria meningitidis"
+    },
+    {
+     "letter": "E",
+     "text": "Streptococcus pneumoniae"
+    }
+   ],
+   "figures": [
+    {
+     "file": "figures/em4-f17-1.png",
+     "caption": "Photograph of the arm shown above the stem"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "stem": "A previously healthy 11-year-old girl is brought to the emergency department 1 hour after the sudden onset of left lower abdominal pain, nausea, and vomiting. She has not had fever, diarrhea, or pain with urination. Her last bowel movement this morning was normal. She takes no medications. The patient appears to be in moderate distress and is unable to find a comfortable position. Her temperature is 36.7\u00b0C (98\u00b0F), pulse is 90/min, respirations are 16/min, and blood pressure is 110/70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 100%. Abdominal examination shows tenderness to palpation of the left lower quadrant. The remainder of the examination shows no abnormalities. Serum \u03b2-hCG testing is negative. Which of the following is most likely to confirm the diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Complete blood count"
+    },
+    {
+     "letter": "B",
+     "text": "CT scan of the abdomen"
+    },
+    {
+     "letter": "C",
+     "text": "Ultrasonography of the pelvis"
+    },
+    {
+     "letter": "D",
+     "text": "Urinalysis"
+    },
+    {
+     "letter": "E",
+     "text": "X-ray of the abdomen"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "stem": "A 74-year-old man is brought to the emergency department by paramedics because of a 1-hour history of increasingly severe shortness of breath. En route to the hospital, the paramedics initiated administration of 15 L/min oxygen via nonrebreather face mask. The patient has type 2 diabetes mellitus and hypertension. His medications are metformin and lisinopril. On arrival, he is in respiratory distress and can only speak two to three words per breath. His temperature is 36.7\u00b0C (98\u00b0F), pulse is 100/min, respirations are 30/min, and blood pressure is 220/110 mm Hg. Pulse oximetry on 15 L/min oxygen by nonrebreather face mask shows an oxygen saturation of 90%. Physical examination shows diaphoresis and jugular venous distention to the angle of the jaw. Auscultation of the lungs discloses bilateral crackles. The remainder of the examination shows no abnormalities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Administration of aspirin"
+    },
+    {
+     "letter": "B",
+     "text": "Administration of furosemide"
+    },
+    {
+     "letter": "C",
+     "text": "Administration of hydralazine"
+    },
+    {
+     "letter": "D",
+     "text": "Chest x-ray"
+    },
+    {
+     "letter": "E",
+     "text": "Noninvasive positive-pressure ventilation"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "stem": "A 62-year-old woman is brought to the emergency department because of a 30-minute history of palpitations, light-headedness, chest tightness, and nausea. She has no history of similar episodes. She has arthritis. Her only medication is acetaminophen. On examination, the patient appears pale and diaphoretic. Her temperature is 37.3\u00b0C (99.1\u00b0F), pulse is 180/min and irregular, respirations are 22/min, and blood pressure is 80/50 mm Hg. Pulse oximetry on 4 L/min of oxygen by nasal canula shows an oxygen saturation of 97%. The lungs are clear to auscultation. Cardiac examination discloses no murmurs. An ECG is shown. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Administration of adenosine"
+    },
+    {
+     "letter": "B",
+     "text": "Administration of amiodarone"
+    },
+    {
+     "letter": "C",
+     "text": "Administration of diltiazem"
+    },
+    {
+     "letter": "D",
+     "text": "Synchronized electrical cardioversion"
+    },
+    {
+     "letter": "E",
+     "text": "Vagal (Valsalva) maneuver"
+    }
+   ],
+   "figures": [
+    {
+     "file": "figures/em4-f20-1.png",
+     "caption": "ECG shown above the stem"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "stem": "A 55-year-old man is brought to the emergency department by paramedics because of a seizure. Medical history is unknown. On arrival, the patient is actively seizing despite administration of diazepam en route to the hospital. His temperature is 37.4\u00b0C (99.3\u00b0F), pulse is 125/min, respirations are 24/min, and blood pressure is 140/80 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. Physical examination shows generalized tonic-clonic seizure activity. There is no evidence of trauma. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Arterial blood gas analysis"
+    },
+    {
+     "letter": "B",
+     "text": "Cerebrospinal fluid analysis"
+    },
+    {
+     "letter": "C",
+     "text": "CT scan of the head"
+    },
+    {
+     "letter": "D",
+     "text": "Measurement of serum glucose concentration"
+    },
+    {
+     "letter": "E",
+     "text": "Measurement of serum sodium concentration"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "stem": "A previously healthy 14-year-old girl is brought to the emergency department (ED) 45 minutes after she struck her head on the pavement while skateboarding. She was not wearing a helmet. She takes no medications. She has no known allergies. She was immobilized on a backboard and a cervical collar was placed. Rapid sequence intubation was performed and mechanical ventilation was initiated on arrival to the ED. Prior to intubation, she was obtunded and flexing her arms. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 56/min, respirations are 8/min, and blood pressure is 170/95 mm Hg. Pulse oximetry on Fio\u2082 of 1.0 shows an oxygen saturation of 98%. Physical examination shows an abrasion to the left side of the head. No other injuries are noted. Which of the following is the most likely explanation for this patient's abnormal vital signs?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cervical spinal cord injury"
+    },
+    {
+     "letter": "B",
+     "text": "Effect of induction medication"
+    },
+    {
+     "letter": "C",
+     "text": "Inadequate pain control"
+    },
+    {
+     "letter": "D",
+     "text": "Increased intracranial pressure"
+    },
+    {
+     "letter": "E",
+     "text": "Reaction to paralytic agents"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "stem": "A 10-year-old boy is brought to the emergency department because of a 2-hour history of dizziness, palpitations, and fatigue. The patient was camping outdoors with friends last night and noticed his symptoms this morning. He has not had shortness of breath, chest pain, nausea, or vomiting. On arrival, his temperature is 37\u00b0C (98.6\u00b0F), pulse is 160/min, respirations are 20/min, and blood pressure is 110/70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Auscultation of the chest discloses clear lungs. ECG is shown. Administration of which of the following is the most appropriate next step in treatment?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Adenosine"
+    },
+    {
+     "letter": "B",
+     "text": "Esmolol"
+    },
+    {
+     "letter": "C",
+     "text": "Lidocaine"
+    },
+    {
+     "letter": "D",
+     "text": "Magnesium"
+    },
+    {
+     "letter": "E",
+     "text": "0.9% Saline"
+    }
+   ],
+   "figures": [
+    {
+     "file": "figures/em4-f23-1.png",
+     "caption": "ECG shown above the stem"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "stem": "A previously healthy 54-year-old woman comes to the emergency department because of a 3-day history of cough productive of green sputum and temperatures to 39.4\u00b0C (103\u00b0F). The patient has smoked one pack of cigarettes daily for the past 38 years. Her temperature is 38.4\u00b0C (101.2\u00b0F), pulse is 103/min, respirations are 18/min, and blood pressure is 106/75 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 96%. Pulmonary examination discloses rhonchi at the right lung base. Chest x-ray is shown. The remainder of the examination discloses no abnormalities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Discharge home with benzonatate and dextromethorphan therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Discharge home with oral levofloxacin therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Obtain bronchoscopy and admit for intravenous meropenem therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Obtain CT scan of the chest and admit for intravenous ceftriaxone and azithromycin therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Obtain thoracentesis and admit for intravenous piperacillin-tazobactam therapy"
+    }
+   ],
+   "figures": [
+    {
+     "file": "figures/em4-f24-1.png",
+     "caption": "Chest x-ray shown above the stem"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "stem": "A 43-year-old man with a history of intravenous drug use is brought to the emergency department because of a 10-day history of severe pain in his right hip. The pain has increased in intensity during this time and the patient now is unable to walk without severe pain. He also has had fever, chills, nausea, and occasional vomiting. His temperature is 38.7\u00b0C (101.7\u00b0F), pulse is 100/min, respirations are 20/min, and blood pressure is 110/70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Examination of the right hip discloses erythema, swelling, and exquisite tenderness to palpation. The patient refuses to move the joint. X-rays of the right hip show periosteal elevation and bone loss. Which of the following is the most appropriate initial pharmacotherapy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Aztreonam and metronidazole"
+    },
+    {
+     "letter": "B",
+     "text": "Ciprofloxacin and cefazolin"
+    },
+    {
+     "letter": "C",
+     "text": "Gentamicin and ampicillin"
+    },
+    {
+     "letter": "D",
+     "text": "Piperacillin-tazobactam and ceftriaxone"
+    },
+    {
+     "letter": "E",
+     "text": "Vancomycin and piperacillin-tazobactam"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "stem": "A 21-year-old man is brought to the emergency department by paramedics after he was found unconscious outside of his friend's house during a party. At the scene, he was obtunded, but paramedics were able to protect his airway. En route to the hospital, a nasopharyngeal airway was placed, and supplemental oxygen was administered by nonrebreather face mask. On arrival, he is somnolent but arousable. He opens his eyes to voice and follows simple commands. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 90/min, respirations are 16/min, and blood pressure is 95/60 mm Hg. Pulse oximetry on supplemental oxygen by nonrebreather facemask shows an oxygen saturation of 100%. Physical examination shows no evidence of trauma. Blood alcohol concentration (BAC) is 300 mg/dL. Intravenous fluids are administered. The patient asks when he can go home. Which of the following is the most appropriate response by the physician?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "After 6 hours of observation"
+    },
+    {
+     "letter": "B",
+     "text": "After a psychiatric consultation to assess competence"
+    },
+    {
+     "letter": "C",
+     "text": "After repeat BAC is less than 100 mg/dL"
+    },
+    {
+     "letter": "D",
+     "text": "The patient should be admitted to the hospital"
+    },
+    {
+     "letter": "E",
+     "text": "When the patient appears clinically sober"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "stem": "An ECG and a chest x-ray show no abnormalities. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Coronary angiography"
+    },
+    {
+     "letter": "B",
+     "text": "CT angiography of the chest"
+    },
+    {
+     "letter": "C",
+     "text": "Measurement of serum D-dimer concentration"
+    },
+    {
+     "letter": "D",
+     "text": "Measurement of serum troponin I concentration"
+    },
+    {
+     "letter": "E",
+     "text": "Sputum, urine, and blood cultures"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 47-year-old woman comes to the emergency department because of a 3-hour history of shortness of breath and severe left-sided chest pain. The pain is worse when she breathes deeply. During this time, she also has had mild nausea. Two weeks ago, she underwent an operation to remove a cancerous ovarian mass. Two days ago, she began chemotherapy. She has no other history of serious illness and takes no other medications. Her temperature is 38\u00b0C (100.4\u00b0F), pulse is 95/min, respirations are 22/min, and blood pressure is 105/60 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 92%. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hematocrit",
+       "36%",
+       1
+      ],
+      [
+       "Leukocyte count",
+       "3800/mm\u00b3 (3.8 \u00d7 10\u2079/L)",
+       1
+      ],
+      [
+       "Segmented neutrophils",
+       "35%",
+       2
+      ],
+      [
+       "Bands",
+       "3%",
+       2
+      ],
+      [
+       "Eosinophils",
+       "9%",
+       2
+      ],
+      [
+       "Basophils",
+       "2%",
+       2
+      ],
+      [
+       "Lymphocytes",
+       "35%",
+       2
+      ],
+      [
+       "Monocytes",
+       "16%",
+       2
+      ],
+      [
+       "Serum",
+       "",
+       1
+      ],
+      [
+       "Glucose",
+       "85 mg/dL (4.72 mmol/L)",
+       2
+      ],
+      [
+       "Creatinine",
+       "1.1 mg/dL (97.24 \u00b5mol/L)",
+       2
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "An ECG and a chest x-ray show no abnormalities. Which of the following is the most appropriate next step in diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "stem": "A previously healthy 19-year-old woman comes to the emergency department 3 hours after the sudden onset of severe abdominal cramps and moderate vaginal bleeding with clots. She has dizziness with standing. Her last menstrual period was 6 weeks ago. Menses previously occurred at regular 28-day intervals. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 122/min, respirations are 16/min, and blood pressure is 84/40 mm Hg while supine. Physical examination shows severe generalized abdominal tenderness. Bowel sounds are normal. Pelvic examination shows blood at the cervical os. Her hemoglobin concentration is 9.8 g/dL (98 g/L). A urine pregnancy test is positive. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Hysterosalpingography"
+    },
+    {
+     "letter": "B",
+     "text": "CT scan of the abdomen"
+    },
+    {
+     "letter": "C",
+     "text": "Intravenous administration of morphine"
+    },
+    {
+     "letter": "D",
+     "text": "Laparotomy"
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "stem": "A 65-year-old man comes to the emergency department 1 day after the onset of right-sided abdominal and flank pain and one episode of vomiting. He describes the pain as intermittent and severe, and it radiates to the back. He has a 20-year history of hypertension treated with hydrochlorothiazide. He is 178 cm (5 ft 10 in) tall and weighs 95 kg (209 lb); BMI is 30 kg/m\u00b2. His temperature is 37.2\u00b0C (99\u00b0F), pulse is 80/min, respirations are 22/min, and blood pressure is 160/100 mm Hg. Abdominal examination shows mild tenderness to palpation over the mid and right abdomen. Further abdominal examination is limited because of obesity. His leukocyte count is 12,000/mm\u00b3 (12 \u00d7 10\u2079/L). Urinalysis shows 20\u201330 RBC/hpf. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Urine culture"
+    },
+    {
+     "letter": "B",
+     "text": "Ultrasonography of the abdomen"
+    },
+    {
+     "letter": "C",
+     "text": "CT scan of the abdomen and pelvis"
+    },
+    {
+     "letter": "D",
+     "text": "HIDA scan"
+    },
+    {
+     "letter": "E",
+     "text": "Colonoscopy"
+    },
+    {
+     "letter": "F",
+     "text": "Intravenous pyelography"
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "stem": "A previously healthy 16-year-old boy is brought to the emergency department 2 hours after the sudden onset of right-sided pain in his groin that radiates to his right flank. He has had severe nausea and two episodes of vomiting during this time. He has not had urinary symptoms, abdominal pain, fever, or chills. He takes no medications. He is sexually active with one female partner; they use condoms inconsistently. On arrival, he appears to be in severe pain; he is actively retching. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 113/min, respirations are 22/min, and blood pressure is 134/67 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. The abdomen is soft and nontender to palpation. The right testis is swollen and tender. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Admission to the hospital for observation"
+    },
+    {
+     "letter": "B",
+     "text": "CT scan of the abdomen and pelvis"
+    },
+    {
+     "letter": "C",
+     "text": "Placement of the patient in the Trendelenburg position with application of gentle inward pressure"
+    },
+    {
+     "letter": "D",
+     "text": "Testing for Neisseria gonorrhoeae and Chlamydia trachomatis"
+    },
+    {
+     "letter": "E",
+     "text": "Ultrasonography of the scrotum"
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "stem": "A 32-year-old woman is brought to the emergency department (ED) by paramedics 30 minutes after being involved in a motor vehicle collision. She was the unrestrained driver of a car that was struck in the driver side by another vehicle. At the scene, she was found lying outside of the car reporting neck pain and the inability to move. A cervical collar was placed, and she was immobilized on a backboard. At the scene, her temperature was 36\u00b0C (97\u00b0F), pulse was 50/min, respirations were 20/min, and blood pressure was 80/50 mm Hg. Pulse oximetry on room air showed an oxygen saturation of 98%. Intravenous access was established and 2 L of 0.9% saline was administered at the scene. On arrival at the ED, her temperature is 37\u00b0C (98.6\u00b0F), pulse is 48/min, respirations are 20/min, and blood pressure is 82/60 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. There is tenderness to palpation of the cervical spine. Sensation is absent below the clavicle and she is unable to move her extremities. Rectal tone is diminished. Ultrasonography of the chest and abdomen shows no evidence of fluid collection around the heart or within the abdomen. Administration of which of the following is the most appropriate next step in this patient's management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Atropine"
+    },
+    {
+     "letter": "B",
+     "text": "Packed red blood cells"
+    },
+    {
+     "letter": "C",
+     "text": "Phenylephrine"
+    },
+    {
+     "letter": "D",
+     "text": "0.9% Saline"
+    },
+    {
+     "letter": "E",
+     "text": "Tranexamic acid"
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "stem": "A 65-year-old woman with anuric end-stage renal disease due to hypertension comes to the emergency department because of shortness of breath for 1 day. Her temperature is 36.1\u00b0C (97\u00b0F), pulse is 112/min, and blood pressure is 200/110 mm Hg. She appears in moderate respiratory distress. Examination shows jugular venous distention. Crackles are heard throughout all lung fields. There is an S\u2083 gallop. Which of the following is the most definitive next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Atenolol therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Lisinopril therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Digoxin therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Furosemide therapy only"
+    },
+    {
+     "letter": "E",
+     "text": "Verapamil therapy"
+    },
+    {
+     "letter": "F",
+     "text": "Furosemide and metolazone therapy"
+    },
+    {
+     "letter": "G",
+     "text": "Sublingual nitroglycerin therapy"
+    },
+    {
+     "letter": "H",
+     "text": "Hemodialysis"
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "stem": "A man whose age is estimated to be 20 years is brought to the emergency department by police immediately after he was found naked and screaming in the street. The patient is agitated, confused, and unable to provide any medical history. When questioned, he shouts \"Leave me alone! Leave me alone!\" At other times, he shouts incoherently. The patient is diaphoretic and tremulous. Temperature is 39.1\u00b0C (102.4\u00b0F), pulse is 130/min, respirations are 24/min, and blood pressure is 150/85 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 100%. The patient requires sedation to allow for a physical examination. The skin is flushed and there are no signs of trauma to the head or elsewhere. Pupils measure 6 mm and are equal bilaterally. Muscle strength is 5/5 in all extremities. Sensation to painful stimuli is intact. The most likely cause of this patient's current condition is ingestion of which of the following substances?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol"
+    },
+    {
+     "letter": "B",
+     "text": "Cannabis"
+    },
+    {
+     "letter": "C",
+     "text": "Diphenhydramine"
+    },
+    {
+     "letter": "D",
+     "text": "Heroin"
+    },
+    {
+     "letter": "E",
+     "text": "Methamphetamine"
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "stem": "A 42-year-old woman comes to the emergency department because of a 6-hour history of severe pain in the upper right quadrant of her abdomen. She has no history of serious illness and takes no medications. Her temperature is 37.3\u00b0C (99.1\u00b0F), pulse is 86/min, respirations are 18/min, and blood pressure 124/82 mm Hg. Physical examination discloses tenderness in the right upper quadrant without guarding or rebound. Bedside ultrasound shows multiple gallstones, wall thickening, and a dilated common bile duct. Laboratory studies are pending. Administration of 2 mg of intravenous hydromorphone has not improved her symptoms. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Admission for pain control"
+    },
+    {
+     "letter": "B",
+     "text": "Admission for parenteral antibiotics"
+    },
+    {
+     "letter": "C",
+     "text": "Cholecystectomy"
+    },
+    {
+     "letter": "D",
+     "text": "Discharge home with pain medication and outpatient follow up"
+    },
+    {
+     "letter": "E",
+     "text": "Endoscopic retrograde cholangiopancreatography"
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "stem": "A 32-year-old man comes to the emergency department in July because of a 1-hour history of exhaustion and profuse sweating that began while he was mountain biking. During a long ascent, he became extremely tired and had to stop multiple times. He turned back when he began shivering. During this time, he also experienced mild nausea, abdominal cramps, and dizziness. He repeats some of his statements and loses the thread of the conversation several times during the history-taking. Medical history is remarkable for major depressive disorder treated with citalopram. His temperature is 38.6\u00b0C (101.5\u00b0F), pulse is 119/min, respirations are 25/min, and blood pressure is 105/58 mm Hg. Physical examination shows profuse diaphoresis. The skin is flushed. The remainder of the examination shows no abnormalities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Administration of acetaminophen"
+    },
+    {
+     "letter": "B",
+     "text": "Intravenous administration of cefepime"
+    },
+    {
+     "letter": "C",
+     "text": "Intravenous administration of naloxone"
+    },
+    {
+     "letter": "D",
+     "text": "Intubation and paralysis"
+    },
+    {
+     "letter": "E",
+     "text": "Rapid external cooling"
+    }
+   ]
+  },
+  {
+   "number": 36,
+   "stem": "A 37-year-old woman and her 8-year-old son are brought to the emergency department 20 minutes after a motor vehicle collision. The mother is alert and oriented. Her temperature is 37.4\u00b0C (99.3\u00b0F), pulse is 110/min, respirations are 22/min, and blood pressure is 105/75 mm Hg. Examination of the mother shows decreased breath sounds over the right hemithorax; a thoracostomy tube was inserted at the scene and continues to drain blood. The son responds only to painful stimuli. He is intubated and mechanically ventilated. His temperature is 36\u00b0C (96.8\u00b0F), pulse is 144/min, and palpable systolic blood pressure is 50 mm Hg. Examination of the son shows a distended, tense abdomen. Blood transfusions are urgently recommended for both the mother and the son. The mother states that they are Jehovah's Witnesses and refuses blood products for both of them. Which of the following is the most appropriate next step?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Do not transfuse the mother or the son"
+    },
+    {
+     "letter": "B",
+     "text": "Obtain a court order to transfuse the mother and the son"
+    },
+    {
+     "letter": "C",
+     "text": "Obtain a court order to transfuse the son only"
+    },
+    {
+     "letter": "D",
+     "text": "Transfuse the mother and the son"
+    },
+    {
+     "letter": "E",
+     "text": "Transfuse the son only"
+    }
+   ]
+  },
+  {
+   "number": 37,
+   "stem": "A 9-year-old boy is brought to the emergency department 30 minutes after he collapsed and lost consciousness at home. Six hours ago, he had the onset of vomiting, muscle aches, and generalized weakness. He noticed a few tiny red dots on his chest on awakening this morning. He has a 3-day history of fever, cough, and runny nose. He has not had any other symptoms. On arrival, he is unresponsive to painful stimuli. His rectal temperature is 41\u00b0C (105.8\u00b0F), pulse is 130/min, respirations are 50/min, and blood pressure is 60/35 mm Hg. Examination shows warm, flushed skin. A photograph of the chest and abdomen is shown. The remainder of the examination shows no abnormalities. Which of the following is the most likely explanation for this patient's hypotension?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute myocardial infarction"
+    },
+    {
+     "letter": "B",
+     "text": "Bleeding into the skin"
+    },
+    {
+     "letter": "C",
+     "text": "Decreased systemic vascular resistance"
+    },
+    {
+     "letter": "D",
+     "text": "Hypovolemia"
+    },
+    {
+     "letter": "E",
+     "text": "Restriction of myocardial contraction"
+    }
+   ],
+   "figures": [
+    {
+     "file": "figures/em4-f37-1.png",
+     "caption": "Photograph of the chest and abdomen shown above the stem"
+    }
+   ]
+  },
+  {
+   "number": 38,
+   "stem": "An 82-year-old woman is brought to the emergency department from a nearby restaurant because of an episode of syncope. She was eating lunch with friends when she stood up to use the restroom and lost consciousness. A man next to her caught her, and she was not injured. She regained consciousness within 10 seconds. She did not have any symptoms before losing consciousness and is asymptomatic in the emergency department. She says she has a 3-week history of shortness of breath after walking 15 to 20 feet (5 to 6 meters). She has hypertension and osteoarthritis. Her medications are lisinopril, amlodipine, aspirin, and alendronic acid. Her temperature is 36.9\u00b0C (98.4\u00b0F), pulse is 96/min, respirations are 14/min, and blood pressure is 148/76 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 95%. The lungs are clear to auscultation. A grade 3/6, harsh systolic murmur is heard best at the upper right sternal border. Cardiac enzyme activity is within the reference range. An ECG shows no abnormalities. Which of the following is the most likely underlying cause of this patient's syncope?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute coronary syndrome"
+    },
+    {
+     "letter": "B",
+     "text": "Aortic stenosis"
+    },
+    {
+     "letter": "C",
+     "text": "Mitral valve prolapse"
+    },
+    {
+     "letter": "D",
+     "text": "Myocarditis"
+    },
+    {
+     "letter": "E",
+     "text": "Vasovagal episode"
+    }
+   ]
+  },
+  {
+   "number": 39,
+   "stem": "A 23-year-old primigravid woman at 6 weeks' gestation is brought to the emergency department by paramedics 20 minutes after a tonic-clonic seizure. She has a history of alcohol use disorder and typically consumed 14 to 16 alcoholic beverages daily. After discovering she was pregnant 2 days ago, the patient reports she immediately stopped drinking out of concern for the pregnancy. She reports experiencing nausea, tremors, and diaphoresis during the past 8 hours. Today, temperature is 37.9\u00b0C (100.2\u00b0F), pulse is 130/min, respirations are 16/min, and blood pressure is 160/92 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Which of the following is the greatest risk to the fetus during this pregnancy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol withdrawal"
+    },
+    {
+     "letter": "B",
+     "text": "Dehydration"
+    },
+    {
+     "letter": "C",
+     "text": "Elevated temperature"
+    },
+    {
+     "letter": "D",
+     "text": "Hypokalemia"
+    },
+    {
+     "letter": "E",
+     "text": "Hypomagnesemia"
+    }
+   ]
+  },
+  {
+   "number": 40,
+   "stem": "A 55-year-old man comes to the emergency department because of a 1-day history of fever, chills, and body aches. He has type 2 diabetes mellitus, end-stage renal disease, and coronary artery disease. His medications are labetalol, insulin, sevelamer, and a vitamin D supplement. He undergoes hemodialysis three times weekly. On arrival, the patient is alert and fully oriented; he does not appear to be in acute distress. Temperature is 38.9\u00b0C (102.0\u00b0F), pulse is 110/min, respirations are 20/min, and blood pressure is 150/90 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Physical examination shows a right subclavian dialysis catheter with mild erythema around the exit site. There are mild excoriations over all extremities. The remainder of the examination shows no abnormalities. Which of the following is the most likely cause of this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Ascension of bacteria from the bladder to the kidneys"
+    },
+    {
+     "letter": "B",
+     "text": "Migration of bacteria into the blood at the catheter exit site"
+    },
+    {
+     "letter": "C",
+     "text": "Phosphorus binding in the dermis"
+    },
+    {
+     "letter": "D",
+     "text": "Release of histamine in the epidermis"
+    },
+    {
+     "letter": "E",
+     "text": "Translocation of bacteria across the intestinal wall into the peritoneum"
+    }
+   ]
+  },
+  {
+   "number": 41,
+   "stem": "A 48-year-old man is brought to the emergency department because of a 2-day history of increasingly severe abdominal pain. He felt nauseated yesterday, and he has vomited twice today. He says that he initially had mild periumbilical abdominal cramps, but the pain has since spread throughout his abdomen. His last bowel movement was 3 days ago. He has chronic constipation and occasionally takes stool softeners or laxatives. He takes no daily medications. BMI is 25 kg/m\u00b2. His temperature is 37.1\u00b0C (98.8\u00b0F), pulse is 96/min and regular, respirations are 16/min, and blood pressure is 142/84 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. The abdomen is distended and diffusely tender; there is no guarding or rebound tenderness. Bowel sounds are decreased. The remainder of the examination shows no abnormalities. Test of the stool for occult blood is negative. An upright x-ray of the abdomen is shown. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Intussusception"
+    },
+    {
+     "letter": "B",
+     "text": "Pneumoperitoneum"
+    },
+    {
+     "letter": "C",
+     "text": "Sigmoid volvulus"
+    },
+    {
+     "letter": "D",
+     "text": "Small bowel obstruction"
+    },
+    {
+     "letter": "E",
+     "text": "Toxic megacolon"
+    }
+   ],
+   "figures": [
+    {
+     "file": "figures/em4-f41-1.png",
+     "caption": "Upright abdominal x-ray shown above the stem"
+    }
+   ]
+  },
+  {
+   "number": 42,
+   "stem": "A 74-year-old man with a 20-year history of chronic obstructive pulmonary disease is brought to the emergency department by his wife because of progressive shortness of breath during the past day. He also has a history of hypertension and coronary artery disease. He receives home oxygen therapy (2 L/min). Medications are albuterol, fluticasone-salmeterol, aspirin, metoprolol, and amlodipine. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 105/min, respirations are 24/min, and blood pressure is 164/92 mm Hg. Pulse oximetry on 2 L/min of oxygen via nasal cannula shows an oxygen saturation of 88%. After administration of 100% oxygen is begun, his oxygen saturation increases to 98% and his shortness of breath improves. One hour later, the patient is obtunded and becomes apneic during re-examination. Which of the following is the most likely explanation for the change in this patient's condition?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Hypercarbia"
+    },
+    {
+     "letter": "B",
+     "text": "Hypoxia"
+    },
+    {
+     "letter": "C",
+     "text": "Muscle fatigue"
+    },
+    {
+     "letter": "D",
+     "text": "Pneumothorax"
+    },
+    {
+     "letter": "E",
+     "text": "Ventilation-perfusion mismatch"
+    }
+   ]
+  },
+  {
+   "number": 43,
+   "stem": "A previously healthy 32-year-old woman comes to the emergency department because of a 2-day history of pain and swelling of an area near her buttocks. Her only medication is ibuprofen for the pain. Her temperature is 38.2\u00b0C (100.8\u00b0F), pulse is 88/min, respirations are 16/min, and blood pressure is 140/80 mm Hg. Examination shows a 4 \u00d7 5-cm, tender, indurated, erythematous mass at the apex of the intergluteal cleft. There are pits in the same area at the midline. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Sitz baths and topical application of hydrocortisone cream"
+    },
+    {
+     "letter": "B",
+     "text": "Topical antibiotic therapy only"
+    },
+    {
+     "letter": "C",
+     "text": "Fine-needle aspiration biopsy of the mass"
+    },
+    {
+     "letter": "D",
+     "text": "Surgical incision and drainage"
+    },
+    {
+     "letter": "E",
+     "text": "Wide excision of the mass"
+    }
+   ]
+  },
+  {
+   "number": 44,
+   "stem": "A 24-year-old man is brought to the emergency department by paramedics 20 minutes after he was stabbed in the left upper chest. On arrival, he is obtunded. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 110/min, respirations are 32/min, and blood pressure is 70/50 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 81%. Examination shows hyperresonance over the left thorax. Subcutaneous emphysema is palpated over the left chest. Breath sounds are absent in the left lung. Which of the following is the most appropriate initial step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Administration of intravenous fluids"
+    },
+    {
+     "letter": "B",
+     "text": "Emergency pericardiocentesis"
+    },
+    {
+     "letter": "C",
+     "text": "Needle decompression of the left chest"
+    },
+    {
+     "letter": "D",
+     "text": "Rapid sequence intubation"
+    },
+    {
+     "letter": "E",
+     "text": "Thoracostomy"
+    }
+   ]
+  },
+  {
+   "number": 45,
+   "stem": "Urinalysis is within the reference ranges. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol-associated hepatitis"
+    },
+    {
+     "letter": "B",
+     "text": "Cholangitis"
+    },
+    {
+     "letter": "C",
+     "text": "Cholelithiasis"
+    },
+    {
+     "letter": "D",
+     "text": "Gastritis"
+    },
+    {
+     "letter": "E",
+     "text": "Pancreatitis"
+    },
+    {
+     "letter": "F",
+     "text": "Peptic ulcer disease"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 75-year-old man is brought to the emergency department by his wife because of a 6-hour history of abdominal pain that radiates to his right shoulder and temperatures to 38.7\u00b0C (101.7\u00b0F). He also notes nausea and vomiting. His wife reports that he has had multiple episodes of right upper abdominal pain in the past but notes that they previously have resolved within 2 hours. She also reports that he has had mild confusion. He has a history of type 2 diabetes mellitus for which he takes insulin and metformin. He drinks two to three beers on weekends and does not smoke cigarettes. His temperature is 38.5\u00b0C (101.3\u00b0F), pulse is 98/min, respirations are 18/min, and blood pressure is 130/80 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Abdominal examination discloses severe tenderness to palpation of the right upper quadrant and epigastrium. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "14 g/dL (140 g/L)",
+       1
+      ],
+      [
+       "Hematocrit",
+       "42%",
+       1
+      ],
+      [
+       "Leukocyte count",
+       "17,500/mm\u00b3 (17.5 \u00d7 10\u2079/L)",
+       1
+      ],
+      [
+       "Platelet count",
+       "230,000/mm\u00b3 (230 \u00d7 10\u2079/L)",
+       1
+      ],
+      [
+       "Serum",
+       "",
+       1
+      ],
+      [
+       "Bilirubin, total",
+       "4.0 mg/dL (68.42 \u00b5mol/L)",
+       2
+      ],
+      [
+       "Alkaline phosphatase",
+       "250 U/L",
+       2
+      ],
+      [
+       "AST",
+       "140 U/L",
+       2
+      ],
+      [
+       "ALT",
+       "150 U/L",
+       2
+      ],
+      [
+       "Lipase",
+       "40 U/L (N=13\u201360)",
+       2
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Urinalysis is within the reference ranges. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 46,
+   "stem": "A 50-year-old man comes to the emergency department because of a 3-day history of abdominal pain. He also has had fever, pain with defecation, and streaks of bright red blood and mucus in his stool. He has a history of diverticulitis and says his current symptoms feel similar to past episodes. The patient takes no medications and has no history of operative procedures. His prior episodes of diverticulitis resolved with intravenous antibiotic therapy. His temperature is 38\u00b0C (100.4\u00b0F), pulse is 88/min, respirations are 16/min, and blood pressure is 125/75 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 99%. Physical examination shows tenderness to palpation over the left lower quadrant with rebound; there is no guarding. Which of the following is the most appropriate pharmacotherapy at this time?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cefazolin and doxycycline"
+    },
+    {
+     "letter": "B",
+     "text": "Ceftriaxone and azithromycin"
+    },
+    {
+     "letter": "C",
+     "text": "Clindamycin"
+    },
+    {
+     "letter": "D",
+     "text": "Metronidazole-ciprofloxacin"
+    },
+    {
+     "letter": "E",
+     "text": "Piperacillin-tazobactam"
+    }
+   ]
+  },
+  {
+   "number": 47,
+   "stem": "A 45-year-old man is brought to the emergency department by paramedics 30 minutes after being found outside during a snowstorm. The patient says the last thing he remembers was being assaulted and struck in the head. He has no history of serious illness and takes no medications. On arrival, he appears to be uncomfortable and is wearing wet clothes. His temperature is 35\u00b0C (95\u00b0F), pulse is 60/min, respirations are 24/min, and blood pressure is 110/70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. Physical examination shows a small hematoma to the left parietal scalp. The left foot appears gray and is cold and hard to palpation. Blistering of the skin over the dorsal surface of the left foot is also noted. The remainder of the examination shows no abnormalities. The patient's wet clothes are removed and warm intravenous fluids are administered. He is placed under a warm, forced-ventilation blanket. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Administration of heparin"
+    },
+    {
+     "letter": "B",
+     "text": "Administration of hyperbaric oxygen"
+    },
+    {
+     "letter": "C",
+     "text": "Amputation of the foot"
+    },
+    {
+     "letter": "D",
+     "text": "Application of a plaster splint to the foot"
+    },
+    {
+     "letter": "E",
+     "text": "Fasciotomy of the foot"
+    },
+    {
+     "letter": "F",
+     "text": "Placement of the foot in 37.7\u00b0C (100\u00b0F) water"
+    }
+   ]
+  },
+  {
+   "number": 48,
+   "stem": "Which of the following is the most likely underlying cause of this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Influenza virus"
+    },
+    {
+     "letter": "B",
+     "text": "Klebsiella pneumoniae"
+    },
+    {
+     "letter": "C",
+     "text": "Legionella pneumophila"
+    },
+    {
+     "letter": "D",
+     "text": "Mycoplasma pneumoniae"
+    },
+    {
+     "letter": "E",
+     "text": "Nocardia brasiliensis"
+    },
+    {
+     "letter": "F",
+     "text": "Parainfluenza virus"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 75-year-old woman comes to the emergency department because of a 3-day history of cough productive of blood-tinged sputum, nausea, vomiting, diffuse muscle pain, and general malaise. Her symptoms began after she returned from visiting a friend in the southeastern United States. The patient has chronic obstructive pulmonary disease and type 2 diabetes mellitus for which she takes fluticasone-salmeterol, tiotropium, metformin, and inhaled albuterol as needed. She smoked one pack of cigarettes daily for 50 years but quit 10 years ago. Her temperature is 39\u00b0C (102.2\u00b0F), pulse is 65/min, respirations are 24/min, and blood pressure is 140/80 mm Hg. Pulse oximetry on 2 L/min of oxygen via nasal cannula shows an oxygen saturation of 94%. Auscultation of the lungs discloses bilateral basilar rhonchi. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "12.5 g/dL (125 g/L)",
+       1
+      ],
+      [
+       "Leukocyte count",
+       "20,000/mm\u00b3 (20 \u00d7 10\u2079/L)",
+       1
+      ],
+      [
+       "Segmented neutrophils",
+       "90%",
+       2
+      ],
+      [
+       "Platelet count",
+       "244,000/mm\u00b3 (244 \u00d7 10\u2079/L)",
+       1
+      ],
+      [
+       "Serum",
+       "",
+       1
+      ],
+      [
+       "Na\u207a",
+       "125 mEq/L (125 mmol/L)",
+       2
+      ],
+      [
+       "Cl\u207b",
+       "95 mEq/L (95 mmol/L)",
+       2
+      ],
+      [
+       "K\u207a",
+       "4.0 mEq/L (4 mmol/L)",
+       2
+      ],
+      [
+       "HCO\u2083\u207b",
+       "23 mEq/L (23 mmol/L)",
+       2
+      ],
+      [
+       "Urea nitrogen",
+       "22 mg/dL (7.85 mmol/L)",
+       2
+      ],
+      [
+       "Creatinine",
+       "1.3 mg/dL (114.9 \u00b5mol/L)",
+       2
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely underlying cause of this patient's symptoms?"
+    }
+   ]
+  },
+  {
+   "number": 49,
+   "stem": "A 23-year-old man is brought to the emergency department by his father 1 hour after the onset of agitation and abnormal behavior. On arrival, the patient is paranoid, confused, and combative. Temperature is 37.3\u00b0C (99.1\u00b0F), pulse is 113/min, respirations are 28/min, and blood pressure is 184/102 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Examination shows diaphoresis. The pupils are 8 mm bilaterally. Cardiopulmonary and neurologic examinations show no abnormalities. Fingerstick blood glucose concentration is 142 mg/dL (7.88 mmol/L). Administration of which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Atropine"
+    },
+    {
+     "letter": "B",
+     "text": "Benztropine"
+    },
+    {
+     "letter": "C",
+     "text": "Haloperidol"
+    },
+    {
+     "letter": "D",
+     "text": "Lorazepam"
+    },
+    {
+     "letter": "E",
+     "text": "Naloxone"
+    }
+   ]
+  },
+  {
+   "number": 50,
+   "stem": "Urinalysis shows no abnormalities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute abdominal series"
+    },
+    {
+     "letter": "B",
+     "text": "Appendectomy"
+    },
+    {
+     "letter": "C",
+     "text": "Intravenous ceftriaxone therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Oral oxycodone therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Serial abdominal examinations"
+    },
+    {
+     "letter": "F",
+     "text": "Ultrasonography of the testes"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A previously healthy 30-year-old man comes to the emergency department because of a 1-day history of worsening periumbilical pain that has migrated to the right lower quadrant and right groin and testicle. He says he has no appetite. BMI is 27 kg/m\u00b2. His temperature is 38.3\u00b0C (100.9\u00b0F), pulse is 90/min, respirations are 18/min, and blood pressure is 132/84 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Physical examination discloses tenderness to palpation of the right lower quadrant with voluntary guarding. Genitourinary examination shows no abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "12.6 g/dL (126 g/L)",
+       1
+      ],
+      [
+       "Hematocrit",
+       "38%",
+       1
+      ],
+      [
+       "Leukocyte count",
+       "18,000/mm\u00b3 (18 \u00d7 10\u2079/L)",
+       1
+      ],
+      [
+       "Platelet count",
+       "186,000/mm\u00b3 (186 \u00d7 10\u2079/L)",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Urinalysis shows no abnormalities. Which of the following is the most appropriate next step in management?"
+    }
+   ]
+  }
+ ]
+}
