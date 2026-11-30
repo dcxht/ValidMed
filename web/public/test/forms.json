@@ -144,6 +144,13 @@
      "items": 50,
      "loaded": true,
      "structured": "data/su7"
+    },
+    {
+     "n": 8,
+     "dir": "su-8",
+     "items": 50,
+     "loaded": true,
+     "structured": "data/su8"
     }
    ]
   },
