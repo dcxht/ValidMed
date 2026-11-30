@@ -428,6 +428,13 @@
      "items": 50,
      "loaded": true,
      "structured": "data/em1"
+    },
+    {
+     "n": 2,
+     "dir": "em-2",
+     "items": 50,
+     "loaded": true,
+     "structured": "data/em2"
     }
    ]
   }
