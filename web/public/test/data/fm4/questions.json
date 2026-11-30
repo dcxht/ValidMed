@@ -1,0 +1,1683 @@
+{
+ "form": "FM4",
+ "title": "Family Medicine Self-Assessment, Form 4",
+ "item_count": 50,
+ "items": [
+  {
+   "number": 1,
+   "stem": "A 16-year-old boy is brought to the office because of a 1-month history of intermittent sharp pain of the ring and small fingers of his right hand. He does not recall any trauma to the hand and has not had fever, weakness, chills, or rash. He has no history of serious illness and takes no medications. He is right-hand dominant. He plays varsity basketball and pitches for the varsity baseball team. He has a part-time after-school job bagging groceries at a local store. His mother has moderately severe rheumatoid arthritis. The patient's vital signs are within normal limits. Both wrists and hands appear normal. Muscle strength is 5/5 in the upper extremities. Range of motion of the shoulders, elbows, wrists, and finger joints is full bilaterally. Which of the following is the most likely cause of this patient's pain?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Occupational tasks"
+    },
+    {
+     "letter": "B",
+     "text": "Osteoarthritis"
+    },
+    {
+     "letter": "C",
+     "text": "Sports activities"
+    },
+    {
+     "letter": "D",
+     "text": "Synovial crystal deposition"
+    },
+    {
+     "letter": "E",
+     "text": "The cause is idiopathic"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "stem": "Six hours after a 10-year-old boy undergoes operative repair of a humerus fracture, his parents notice that he is unresponsive and barely breathing and notify the nursing staff. The patient has no history of serious illness. His only medication is intravenous morphine. On evaluation, he is unconscious. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 120/min, respirations are 10/min, and blood pressure is 90/50 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 88%. The pupils are 2 mm. The remainder of the examination shows no abnormalities. Intravenous naloxone is administered, and the patient regains consciousness. His respirations now are 18/min. It is most appropriate for the hospital to investigate this incident as which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Act of negligence"
+    },
+    {
+     "letter": "B",
+     "text": "Improper hand-off"
+    },
+    {
+     "letter": "C",
+     "text": "Perioperative risk"
+    },
+    {
+     "letter": "D",
+     "text": "Quality indicator"
+    },
+    {
+     "letter": "E",
+     "text": "Sentinel event"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "stem": "An 82-year-old man comes to the physician because of an 8-month history of progressive urinary frequency and decreased urinary stream. He underwent transurethral resection of the prostate 11 years ago because of benign hyperplasia. He takes no medications. Examination shows a moderately enlarged prostate. His serum creatinine concentration has increased from 1.3 mg/dL 10 months ago to 2.4 mg/dL today. Which of the following is the most appropriate initial step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Measurement of postvoid residual volume"
+    },
+    {
+     "letter": "B",
+     "text": "Urine cytology"
+    },
+    {
+     "letter": "C",
+     "text": "Intravenous pyelography"
+    },
+    {
+     "letter": "D",
+     "text": "Retrograde urethrography"
+    },
+    {
+     "letter": "E",
+     "text": "CT scan of the abdomen"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "stem": "An 80-year-old woman comes to the office for a routine examination. She has osteoarthritis, hypertension, and peptic ulcer disease. Her medications are acetaminophen, lisinopril, and omeprazole. She says she has joint pain and stiffness, which limit her mobility and make it difficult for her to open her medication bottles, shop for groceries, cook, and clean. She lives alone. Vital signs are within normal limits. Examination shows bony enlargement of the shoulders, joints of the hands, and knees. There is crepitus. Range of motion is limited by joint tenderness. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Addition of a nonsteroidal anti-inflammatory drug to the medication regimen"
+    },
+    {
+     "letter": "B",
+     "text": "Intra-articular administration of a corticosteroid"
+    },
+    {
+     "letter": "C",
+     "text": "Multidisciplinary geriatrics assessment"
+    },
+    {
+     "letter": "D",
+     "text": "Orthopaedic consultation"
+    },
+    {
+     "letter": "E",
+     "text": "Placement in a nursing care facility"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "stem": "A 32-year-old man comes to the physician because of a 6-week history of mild headaches and fatigue. He has no history of serious illness and takes no medications. He does not smoke cigarettes. He drinks two to three beers nightly. Four months ago, he began a highly stressful new job, in which he has a verbally abusive boss. He says he has financial concerns and is worried about job security. He used to exercise three times weekly but stopped exercising 3 months ago because he is \"too busy.\" He lives alone and is not in a romantic relationship. He appears tired and withdrawn and responds to questions with short phrases. Physical examination shows no abnormalities. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol use disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Antisocial personality disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Generalized anxiety disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Major depressive disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Post-traumatic stress disorder"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "stem": "A 55-year-old woman comes to the office as a new patient because she was dissatisfied with her last physician. Four months ago, she had the onset of moderate chest pain. Cardiac stress scintigraphy showed a small area of reversible ischemia. The patient was diagnosed with stable angina; after beginning metoprolol therapy, her chest pain decreased from twice to once weekly. She has no other history of serious illness and takes no other medications. Her temperature is 36.9\u00b0C (98.4\u00b0F), pulse is 62/min, respirations are 16/min, and blood pressure is 115/70 mm Hg. Examination shows no abnormalities. Her previous physician recommended that she undergo cardiac catheterization, but she declined after researching the procedure on the Internet. She says she has read that medication alone is an acceptable alternative to cardiac catheterization and that she is unwilling to accept the risks associated with the procedure. She agrees to add atorvastatin to her medication regimen. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Attempting to persuade the patient to undergo catheterization"
+    },
+    {
+     "letter": "B",
+     "text": "Referral to a cardiologist"
+    },
+    {
+     "letter": "C",
+     "text": "Repeat cardiac stress scintigraphy"
+    },
+    {
+     "letter": "D",
+     "text": "Stress echocardiography"
+    },
+    {
+     "letter": "E",
+     "text": "No further management is indicated at this time"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "stem": "A 19-year-old woman comes to the office because of a 1-month history of frequent nausea and feeling hot when others do not. During the past year, she has had a 4.5-kg (10-lb) weight gain despite no change in appetite; her weight is unchanged since her last visit 1 month ago. Menarche was at the age of 13 years. Since then, menses have occurred at irregular 28- to 42-day intervals with varying amount of flow. Her last menstrual period was 3 weeks ago and was \"much lighter\" than she expected. She is sexually active with one male partner; they use condoms inconsistently. She is 168 cm (5 ft 6 in) tall and weighs 77 kg (170 lb); BMI is 27 kg/m\u00b2. Vital signs are within normal limits. Examination shows no abnormalities. Which of the following is most likely to confirm the diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Determination of serum estrogen:progesterone ratio"
+    },
+    {
+     "letter": "B",
+     "text": "Measurement of serum free thyroxine concentration"
+    },
+    {
+     "letter": "C",
+     "text": "Measurement of serum prolactin concentration"
+    },
+    {
+     "letter": "D",
+     "text": "Measurement of serum thyroid-stimulating hormone concentration"
+    },
+    {
+     "letter": "E",
+     "text": "Measurement of urine \u03b2-hCG concentration"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "stem": "A 45-year-old man, who was diagnosed with type 2 diabetes mellitus 5 years ago, comes to the office for a routine follow-up visit. His diabetes mellitus has been fairly well controlled with metformin. At his last visit 3 months ago, his hemoglobin A1c was 7.8%, and his metformin was increased from 850 mg twice daily to 1000 mg twice daily. He also takes glipizide and atorvastatin. Laboratory studies, including a complete metabolic panel, serum lipid studies, and screening of the urine for microalbumin done during the previous visit 3 months ago, were all within the reference ranges. In addition to measuring this patient's hemoglobin A1c, which of the following is the most appropriate next step in evaluation at today's visit?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Examination of the patient's feet"
+    },
+    {
+     "letter": "B",
+     "text": "Fasting serum glucose concentration"
+    },
+    {
+     "letter": "C",
+     "text": "Liver function tests"
+    },
+    {
+     "letter": "D",
+     "text": "Serum lipid studies"
+    },
+    {
+     "letter": "E",
+     "text": "Urine microalbumin concentration"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "stem": "A 15-month-old girl is brought to the physician by her mother because of a 5-day history of fever, difficulty sleeping, decreased appetite, and fussiness. She has no history of serious illness or known allergies. She receives no medications. She appears mildly ill but is interactive. She is at the 75th percentile for length and 50th percentile for weight. Her temperature is 38.3\u00b0C (101\u00b0F). Examination shows purulent nasal drainage. The left tympanic membrane is edematous and erythematous. The right tympanic membrane and oropharynx are normal. Which of the following is the most appropriate pharmacotherapy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Amoxicillin"
+    },
+    {
+     "letter": "B",
+     "text": "Azithromycin"
+    },
+    {
+     "letter": "C",
+     "text": "Cefuroxime"
+    },
+    {
+     "letter": "D",
+     "text": "Clindamycin"
+    },
+    {
+     "letter": "E",
+     "text": "Tetracycline"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "stem": "A 13-year-old boy is brought to the office by his mother for a well-child examination. He has no history of serious illness and takes no medications. Growth and development have been normal. His medical records indicate that vaccinations were up-to-date through age 9 years; he has not received any vaccinations since that time. Vital signs are within normal limits and physical examination shows no abnormalities. Administration of which of the following vaccines is most appropriate at this time?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Hepatitis B"
+    },
+    {
+     "letter": "B",
+     "text": "Inactivated poliovirus"
+    },
+    {
+     "letter": "C",
+     "text": "Measles-mumps-rubella"
+    },
+    {
+     "letter": "D",
+     "text": "Meningococcal"
+    },
+    {
+     "letter": "E",
+     "text": "Pneumococcal"
+    },
+    {
+     "letter": "F",
+     "text": "Varicella"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "stem": "A 42-year-old man comes to the physician for a routine life insurance examination. He feels well. He has smoked one pack of cigarettes daily for 25 years and drinks two to four alcoholic beverages daily. His work as a journalist sometimes takes him to developing countries, but he has not traveled abroad during the past year. He has not had any immunizations during adulthood except for tetanus toxoid 12 years ago. He has never had a blood transfusion. Examination shows no abnormalities. Laboratory studies show: Which of the following is most likely to have prevented these laboratory abnormalities?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Abstinence from alcohol"
+    },
+    {
+     "letter": "B",
+     "text": "Administration of diphtheria-tetanus toxoid"
+    },
+    {
+     "letter": "C",
+     "text": "Administration of hepatitis A vaccine"
+    },
+    {
+     "letter": "D",
+     "text": "Low-protein, branched-chain amino acid-enriched diet"
+    },
+    {
+     "letter": "E",
+     "text": "Smoking cessation"
+    },
+    {
+     "letter": "F",
+     "text": "Weekly phlebotomy"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 42-year-old man comes to the physician for a routine life insurance examination. He feels well. He has smoked one pack of cigarettes daily for 25 years and drinks two to four alcoholic beverages daily. His work as a journalist sometimes takes him to developing countries, but he has not traveled abroad during the past year. He has not had any immunizations during adulthood except for tetanus toxoid 12 years ago. He has never had a blood transfusion. Examination shows no abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "16.2 g/dL",
+       0
+      ],
+      [
+       "Serum",
+       "",
+       0
+      ],
+      [
+       "Albumin",
+       "3.8 g/dL",
+       1
+      ],
+      [
+       "Total bilirubin",
+       "1.1 mg/dL",
+       1
+      ],
+      [
+       "Alkaline phosphatase",
+       "95 U/L",
+       1
+      ],
+      [
+       "AST",
+       "68 U/L",
+       1
+      ],
+      [
+       "ALT",
+       "44 U/L",
+       1
+      ],
+      [
+       "Ferritin",
+       "50 ng/mL",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is most likely to have prevented these laboratory abnormalities?"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "stem": "An asymptomatic 27-year-old woman comes for a routine health maintenance examination. She works as a lawyer. Her temperature is 37.2\u00b0C (98.9\u00b0F), pulse is 96/min, respirations are 16/min, and blood pressure is 144/82 mm Hg. Serum studies show a thyroxine (T\u2084) concentration of 14 \u00b5g/dL, a triiodothyronine (T\u2083) concentration of 250 ng/dL, and a thyroid-stimulating hormone concentration of 0.1 \u00b5U/mL. A radioactive thyroid scan shows increased uptake and a diffusely enlarged gland. Which of the following is the most likely cause of this patient's findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute suppurative thyroiditis"
+    },
+    {
+     "letter": "B",
+     "text": "Chronic lymphocytic thyroiditis (Hashimoto disease)"
+    },
+    {
+     "letter": "C",
+     "text": "Drug-induced hypothyroidism"
+    },
+    {
+     "letter": "D",
+     "text": "Euthyroid sick syndrome"
+    },
+    {
+     "letter": "E",
+     "text": "Exogenous administration of thyroid hormone"
+    },
+    {
+     "letter": "F",
+     "text": "Hyperthyroidism"
+    },
+    {
+     "letter": "G",
+     "text": "Multiple endocrine neoplasia syndrome"
+    },
+    {
+     "letter": "H",
+     "text": "Subacute thyroiditis"
+    },
+    {
+     "letter": "I",
+     "text": "Thyroid cancer"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "stem": "A 45-year-old man with type 2 diabetes mellitus and hypertension comes to the physician as a new patient. He has no other history of serious illness. He takes metformin and hydrochlorothiazide. He has smoked one pack of cigarettes daily for 20 years. His blood pressure is 142/82 mm Hg. The remainder of the examination shows no abnormalities. Laboratory studies from 1 month ago show: Which of the following modifications would be most beneficial to this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Smoking cessation"
+    },
+    {
+     "letter": "B",
+     "text": "Adding lisinopril therapy to the medication regimen"
+    },
+    {
+     "letter": "C",
+     "text": "Adding pravastatin therapy to the medication regimen"
+    },
+    {
+     "letter": "D",
+     "text": "Increasing the dosage of hydrochlorothiazide"
+    },
+    {
+     "letter": "E",
+     "text": "Increasing the dosage of metformin"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 45-year-old man with type 2 diabetes mellitus and hypertension comes to the physician as a new patient. He has no other history of serious illness. He takes metformin and hydrochlorothiazide. He has smoked one pack of cigarettes daily for 20 years. His blood pressure is 142/82 mm Hg. The remainder of the examination shows no abnormalities. Laboratory studies from 1 month ago show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin A1c",
+       "7.8%",
+       0
+      ],
+      [
+       "Serum",
+       "",
+       0
+      ],
+      [
+       "Na\u207a",
+       "142 mEq/L",
+       1
+      ],
+      [
+       "K\u207a",
+       "4.3 mEq/L",
+       1
+      ],
+      [
+       "Cl\u207b",
+       "109 mEq/L",
+       1
+      ],
+      [
+       "Urea nitrogen",
+       "14 mg/dL",
+       1
+      ],
+      [
+       "Glucose",
+       "135 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "0.7 mg/dL",
+       1
+      ],
+      [
+       "Cholesterol, total",
+       "214 mg/dL",
+       1
+      ],
+      [
+       "HDL-cholesterol",
+       "50 mg/dL",
+       1
+      ],
+      [
+       "LDL-cholesterol",
+       "120 mg/dL",
+       1
+      ],
+      [
+       "Triglycerides",
+       "142 mg/dL",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following modifications would be most beneficial to this patient?"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "stem": "A 72-year-old woman comes to the clinic because of a 6-year history of increasingly severe pain and progressively decreasing mobility of her left shoulder. She has congestive heart failure, coronary artery disease, kidney disease, and type 2 diabetes mellitus. Her medications are metoprolol, enalapril, and glipizide. Vital signs are within normal limits. Range of motion of the left shoulder is decreased and causes crepitus. Examination shows no other abnormalities. X-ray of the left shoulder is shown. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Celecoxib therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Glucosamine supplementation"
+    },
+    {
+     "letter": "C",
+     "text": "Ibuprofen therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Physical therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Recommendation for an anti-inflammatory diet"
+    }
+   ],
+   "figures": [
+    {
+     "file": "figures/fm4-f14-1.png",
+     "caption": "X-ray of the left shoulder shown above the stem"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "stem": "A 17-year-old boy comes to the physician because of a 3-day history of increasingly severe pain of his right testicle. He also has had sweating, chills, and burning pain with urination during this time. He has no history of serious illness and takes no medications. His temperature is 38.5\u00b0C (101.3\u00b0F); other vital signs are within normal limits. Examination shows edema and tenderness to palpation behind the right testicle. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Antibiotic therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Scrotal elevation and warm baths"
+    },
+    {
+     "letter": "C",
+     "text": "Ultrasonography of the scrotum"
+    },
+    {
+     "letter": "D",
+     "text": "Referral to a urologist"
+    },
+    {
+     "letter": "E",
+     "text": "Bed rest and reassurance"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "stem": "A randomized, double-blind trial is performed to assess the efficacy of a new drug for the treatment of streptococcal pharyngitis. A total of 590 women between the ages of 20 and 34 years, who have culture-confirmed streptococcal pharyngitis, are enrolled; 295 women receive treatment with penicillin V potassium, and 295 receive treatment with the new drug. Results show bacteria eradication of 94.2% in the group treated with penicillin V potassium compared with 99.4% in the group treated with the new drug (P=0.04). Which of the following is the most accurate conclusion based on these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "The new drug should be the gold standard for treatment of streptococcal pharyngitis"
+    },
+    {
+     "letter": "B",
+     "text": "The results are not statistically significant"
+    },
+    {
+     "letter": "C",
+     "text": "The study does not have a control group"
+    },
+    {
+     "letter": "D",
+     "text": "The study has good internal validity"
+    },
+    {
+     "letter": "E",
+     "text": "The study uses a case-control study design"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "stem": "A 64-year-old woman comes to the office because of a 1-year history of a nonhealing lesion on her left lower leg. She reports that the lesion does not itch, bleed, or drain. She has not attempted any treatments or remedies, and she does not wear any clothing or other items that rub the affected area. Vital signs are within normal limits. Examination of the left lower extremity discloses the findings shown in the photograph. The remainder of the physical examination shows no abnormalities. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Atypical melanoma"
+    },
+    {
+     "letter": "B",
+     "text": "Basal cell carcinoma"
+    },
+    {
+     "letter": "C",
+     "text": "Malignant melanoma"
+    },
+    {
+     "letter": "D",
+     "text": "Psoriasis"
+    },
+    {
+     "letter": "E",
+     "text": "Squamous cell carcinoma"
+    }
+   ],
+   "figures": [
+    {
+     "file": "figures/fm4-f17-1.png",
+     "caption": "Photograph of the left lower leg shown above the stem"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "stem": "A 4-month-old breast-fed male infant is brought to the clinic by his parents for a well-child examination. His birth weight was 3500 g (7 lb 11 oz) and his current weight is 7000 g (15 lb 7 oz). The parents ask if their child's weight gain is appropriate. The patient's growth and development are as shown in the growth chart. Vital signs are within normal limits and physical examination shows no abnormalities. Which of the following is the most appropriate statement to the parents about this patient's weight at this time?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "He should be switched from breast-feeding to bottle-feeding"
+    },
+    {
+     "letter": "B",
+     "text": "He should be taken to a nutritionist for further evaluation"
+    },
+    {
+     "letter": "C",
+     "text": "His thyroid-stimulating hormone concentration should be checked"
+    },
+    {
+     "letter": "D",
+     "text": "His weight gain is appropriate"
+    },
+    {
+     "letter": "E",
+     "text": "His weight gain is too rapid for his age"
+    }
+   ],
+   "figures": [
+    {
+     "file": "figures/fm4-f18-1.png",
+     "caption": "Growth chart shown above the stem"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "stem": "A 56-year-old postmenopausal woman with type 2 diabetes mellitus and hypertension comes to the clinic for a routine follow-up examination. Her parents immigrated from Libya. She says she has been feeling more tired than usual for the past 2 months; she has been sleeping well but becomes fatigued as the day progresses. She otherwise has no symptoms. Vital signs are within normal limits. Physical examination shows no abnormalities. Laboratory studies show: Which of the following is the most likely cause of this patient's current condition?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Anemia of chronic disease"
+    },
+    {
+     "letter": "B",
+     "text": "Colon cancer"
+    },
+    {
+     "letter": "C",
+     "text": "Folic acid deficiency"
+    },
+    {
+     "letter": "D",
+     "text": "Iron deficiency anemia"
+    },
+    {
+     "letter": "E",
+     "text": "Thalassemia minor"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 56-year-old postmenopausal woman with type 2 diabetes mellitus and hypertension comes to the clinic for a routine follow-up examination. Her parents immigrated from Libya. She says she has been feeling more tired than usual for the past 2 months; she has been sleeping well but becomes fatigued as the day progresses. She otherwise has no symptoms. Vital signs are within normal limits. Physical examination shows no abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "10.5 g/dL",
+       0
+      ],
+      [
+       "Hematocrit",
+       "33%",
+       0
+      ],
+      [
+       "Mean corpuscular volume",
+       "75 \u00b5m\u00b3",
+       0
+      ],
+      [
+       "Red cell distribution width",
+       "17% (N=11.5\u201314.5)",
+       0
+      ],
+      [
+       "Serum",
+       "",
+       0
+      ],
+      [
+       "Ferritin",
+       "45 ng/mL",
+       1
+      ],
+      [
+       "Thyroid-stimulating hormone",
+       "2.7 \u00b5U/mL",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely cause of this patient's current condition?"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "stem": "A 50-year-old woman comes to the physician because of a 3-day history of swelling, redness, and aching pain from her right foot to just above her knee. There is no history of trauma. She has a 10-year history of hypertension and a 3-year history of type 2 diabetes mellitus. Her medications are metformin and hydrochlorothiazide. She works as a bus driver. Her temperature is 37.3\u00b0C (99.2\u00b0F), pulse is 88/min, respirations are 12/min, and blood pressure is 148/92 mm Hg. Examination shows an edematous, erythematous, tender right leg. The remainder of the examination shows no abnormalities. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Complete blood count"
+    },
+    {
+     "letter": "B",
+     "text": "Measurement of serum hemoglobin A1c"
+    },
+    {
+     "letter": "C",
+     "text": "Duplex ultrasonography of the right lower extremity"
+    },
+    {
+     "letter": "D",
+     "text": "Spiral CT scan of the chest"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "stem": "A 25-year-old woman who is a schoolteacher has a positive PPD skin test at a routine examination. She was exposed to a person with active tuberculosis when she was a child; however, all previous PPD skin tests since that time have been negative. Her last PPD skin test was 5 years ago. An x-ray of the chest shows no abnormalities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Repeat PPD skin test in 10 weeks"
+    },
+    {
+     "letter": "B",
+     "text": "Repeat PPD skin test in 1 year"
+    },
+    {
+     "letter": "C",
+     "text": "Second strength PPD skin test (250 tuberculin units) now"
+    },
+    {
+     "letter": "D",
+     "text": "Treatment of latent tuberculosis now"
+    },
+    {
+     "letter": "E",
+     "text": "Treatment of active tuberculosis now"
+    },
+    {
+     "letter": "F",
+     "text": "No testing or therapy indicated"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "stem": "A 22-year-old woman comes to the office because of a 3-year history of episodes of abdominal discomfort and frequent diarrhea. During this time, she also has had a 4.5-kg (10-lb) weight loss. Two months ago, she decided to eliminate wheat products from her diet, which has improved her symptoms. She has no history of serious illness and takes no medications. She appears mildly anxious. She is 168 cm (5 ft 6 in) tall and weighs 52 kg (115 lb); BMI is 19 kg/m\u00b2. Her pulse is 90/min, respirations are 16/min, and blood pressure is 102/58 mm Hg. Examination shows no other abnormalities. Which of the following is the most likely cause of this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Increased serum triiodothyronine (T\u2083) concentration"
+    },
+    {
+     "letter": "B",
+     "text": "Laxative abuse"
+    },
+    {
+     "letter": "C",
+     "text": "Transmural intestinal inflammation"
+    },
+    {
+     "letter": "D",
+     "text": "Ulceration of colonic mucosa"
+    },
+    {
+     "letter": "E",
+     "text": "Villous atrophy"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "stem": "An 81-year-old woman who recently emigrated from Ethiopia comes to the office because of a 1-year history of knee pain. The patient does not speak English and is accompanied by her son; a medical interpreter is used. Two weeks ago, she was evaluated by another provider in the practice. Results of laboratory screening studies ordered at that time were positive for syphilis, tuberculosis, and hepatitis C. CT scan of the liver obtained 1 week ago was suspicious for late-stage hepatocellular carcinoma. A biopsy is scheduled for next week. The patient's son asks to speak with the physician alone. He says that he has not told the patient about the possible cancer diagnosis for cultural reasons. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Ask the patient how much she desires to know about her medical condition"
+    },
+    {
+     "letter": "B",
+     "text": "Cancel the biopsy appointment"
+    },
+    {
+     "letter": "C",
+     "text": "Do not discuss the results with the patient or her son to respect their cultural practices"
+    },
+    {
+     "letter": "D",
+     "text": "Honor the stated cultural wishes of the son and speak to him instead of the patient"
+    },
+    {
+     "letter": "E",
+     "text": "Treat the patient's latent syphilis"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "stem": "An asymptomatic 37-year-old man with alcohol use disorder comes for an initial examination. He drinks approximately 12 cans of beer daily. Examination shows palmar erythema and multiple spider angiomata over the upper back and chest. The spleen is palpated 3 cm below the left costal margin. Abdominal examination shows shifting dullness. Despite the physician's strong recommendation for the patient to stop drinking alcohol, he says he has no intention of abstaining. Which of the following is the most appropriate immunization for this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acellular pertussis"
+    },
+    {
+     "letter": "B",
+     "text": "Haemophilus influenzae type b, conjugated"
+    },
+    {
+     "letter": "C",
+     "text": "Live Salmonella typhi"
+    },
+    {
+     "letter": "D",
+     "text": "Meningococcal"
+    },
+    {
+     "letter": "E",
+     "text": "23-Valent pneumococcal"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "stem": "Which of the following screening tests is most appropriate at this time?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "DEXA scan"
+    },
+    {
+     "letter": "B",
+     "text": "Measurement of serum CA-125 concentration"
+    },
+    {
+     "letter": "C",
+     "text": "Pap smear"
+    },
+    {
+     "letter": "D",
+     "text": "Test of the stool for occult blood"
+    },
+    {
+     "letter": "E",
+     "text": "Ultrasonography of the abdominal aorta"
+    }
+   ],
+   "linked_set": {
+    "id": "fm4-set-25-26",
+    "items": [
+     25,
+     26
+    ],
+    "header": [
+     "The following vignette applies to the next 2 items. The items in the set must be answered in sequential order. Once you click Proceed to Next Item, you will not be able to add or change an answer."
+    ]
+   },
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 66-year-old woman comes to the office for a routine health maintenance examination. Her last menstrual period was 10 years ago. She has no history of serious illness and takes no medications. Five years ago, a routine Pap smear showed no abnormalities and human papillomavirus testing was negative. A mammogram obtained 1 year ago showed no abnormalities. A colonoscopy done 8 years ago showed no abnormalities. She does not smoke cigarettes. She has been in a monogamous relationship for the past 40 years. Vital signs are within normal limits and physical examination shows no abnormalities."
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following screening tests is most appropriate at this time?"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "stem": "The patient returns to the office 2 weeks later to discuss the results of her screening tests. She has started calcium and vitamin D supplementation. Results of the DEXA scan show a lumbar spine T-score of -2.8. Serum lipid studies show a total cholesterol concentration of 230 mg/dL and HDL-cholesterol concentration of 60 mg/dL. Her estimated 10-year arteriosclerotic cardiovascular disease risk is 5.7%. Which of the following is the most appropriate next step in treatment?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alendronate therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Atorvastatin therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Calcitonin therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Omega-3 fish oil supplementation"
+    },
+    {
+     "letter": "E",
+     "text": "Raloxifene therapy"
+    },
+    {
+     "letter": "F",
+     "text": "No further treatment is indicated at this time"
+    }
+   ],
+   "linked_set": {
+    "id": "fm4-set-25-26",
+    "items": [
+     25,
+     26
+    ],
+    "header": [
+     "The following vignette applies to the next 2 items. The items in the set must be answered in sequential order. Once you click Proceed to Next Item, you will not be able to add or change an answer."
+    ]
+   },
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 66-year-old woman comes to the office for a routine health maintenance examination. Her last menstrual period was 10 years ago. She has no history of serious illness and takes no medications. Five years ago, a routine Pap smear showed no abnormalities and human papillomavirus testing was negative. A mammogram obtained 1 year ago showed no abnormalities. A colonoscopy done 8 years ago showed no abnormalities. She does not smoke cigarettes. She has been in a monogamous relationship for the past 40 years. Vital signs are within normal limits and physical examination shows no abnormalities."
+    },
+    {
+     "type": "paragraph",
+     "text": "The patient returns to the office 2 weeks later to discuss the results of her screening tests. She has started calcium and vitamin D supplementation. Results of the DEXA scan show a lumbar spine T-score of -2.8. Serum lipid studies show a total cholesterol concentration of 230 mg/dL and HDL-cholesterol concentration of 60 mg/dL. Her estimated 10-year arteriosclerotic cardiovascular disease risk is 5.7%. Which of the following is the most appropriate next step in treatment?"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "stem": "A 62-year-old man comes to the physician because of a 2-month history of shortness of breath with exertion. He also has had paroxysmal nocturnal dyspnea and orthopnea. He has type 2 diabetes mellitus and coronary artery disease; he had a myocardial infarction 3 years ago. Current medications include simvastatin and aspirin. His pulse is 100/min, respirations are 12/min, and blood pressure is 100/60 mm Hg. Crackles are heard on auscultation. There is an S\u2083. An x-ray of the chest shows cardiomegaly, cephalization of blood flow, and Kerley B lines. Which of the following is the most appropriate pharmacotherapy to improve this patient's chances of survival?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Angiotensin-converting enzyme (ACE) inhibitor"
+    },
+    {
+     "letter": "B",
+     "text": "Calcium-channel blocking agent"
+    },
+    {
+     "letter": "C",
+     "text": "Digitalis"
+    },
+    {
+     "letter": "D",
+     "text": "Diuretic"
+    },
+    {
+     "letter": "E",
+     "text": "Nitrates"
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "stem": "A 65-year-old man comes to the office because of a 5-year history of slowly worsening constipation. During this time, his stools have been hard and have decreased in frequency. He reports often having to strain and a sensation of incomplete evacuation following bowel movements. This is the first time he has sought treatment. Colonoscopy 5 years ago showed no abnormalities. He has a history of hypertension for which he takes hydrochlorothiazide. Vital signs are within normal limits. Physical examination discloses a palpable colon with hard stool over the left of the abdomen; the remainder of the physical examination shows no other abnormalities. Results of laboratory studies are within the reference ranges. In addition to increasing fluid intake, which of the following is the most appropriate initial pharmacotherapy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Lactulose"
+    },
+    {
+     "letter": "B",
+     "text": "Linaclotide"
+    },
+    {
+     "letter": "C",
+     "text": "Lubiprostone"
+    },
+    {
+     "letter": "D",
+     "text": "Magnesium citrate"
+    },
+    {
+     "letter": "E",
+     "text": "Psyllium"
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "stem": "A 65-year-old man comes to the physician to request prostate cancer screening. He has not had urinary symptoms. He has no history of serious illness and takes no medications. His father had prostate cancer at the age of 85 years. Examination of the patient shows no abnormalities. Which of the following is the most appropriate next step regarding prostate cancer screening for this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Digital rectal examination and measurement of serum prostate-specific antigen (PSA) concentration"
+    },
+    {
+     "letter": "B",
+     "text": "Digital rectal examination only"
+    },
+    {
+     "letter": "C",
+     "text": "Discussing the risks and benefits of prostate cancer screening options and allowing the patient to decide"
+    },
+    {
+     "letter": "D",
+     "text": "Measurement of serum PSA concentration only"
+    },
+    {
+     "letter": "E",
+     "text": "Prostate cancer screening is not indicated for this patient"
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "stem": "A 55-year-old man comes to the office for a routine examination. Eighteen months ago, he had progressive difficulty reading and \"seeing small things.\" His symptoms initially improved with the use of weak reading glasses; he then required stronger reading glasses. He reports no other current problems with his vision and is otherwise asymptomatic. He has hypertension treated with hydrochlorothiazide. Vital signs are within normal limits. Visual acuity is 20/30 in the left eye and 20/20 in the right eye. No other abnormalities are noted. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Glaucoma screening"
+    },
+    {
+     "letter": "B",
+     "text": "Measurement of fasting serum glucose concentration"
+    },
+    {
+     "letter": "C",
+     "text": "Referral to an ophthalmologist"
+    },
+    {
+     "letter": "D",
+     "text": "Ultrasonography of the carotid arteries"
+    },
+    {
+     "letter": "E",
+     "text": "No further management is indicated"
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "stem": "A 72-year-old man has had increasing shortness of breath for 6 months. He has lost 1.4 kg (3 lb) in the last 3 months, but his appetite has not decreased. He has had a nonproductive cough for more than 40 years. He has smoked two packs of cigarettes daily for 50 years and worked from age 30 to 40 years in a factory making automobile brake linings. He is afebrile and not cyanotic. There is dullness to percussion; on auscultation, diminished breath sounds and egophony over the right lower chest are noted. X-rays of the chest show a right pleural effusion and a mass contiguous with the pleura in the right lateral chest. There are diffuse irregular linear opacities that are most dense in the lower lung fields. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Anthracosis"
+    },
+    {
+     "letter": "B",
+     "text": "Asbestosis"
+    },
+    {
+     "letter": "C",
+     "text": "Berylliosis"
+    },
+    {
+     "letter": "D",
+     "text": "Byssinosis"
+    },
+    {
+     "letter": "E",
+     "text": "Silicosis"
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "stem": "A 52-year-old Egyptian woman comes to the office with her adult daughter because of a 5-day history of headaches. The patient is visiting her daughter in the United States for 3 months and does not speak much English. The daughter offers to translate for her mother and reports that the patient has a history of hypertension. She says that the patient's medications are amlodipine, lisinopril, and hydrochlorothiazide, and further explains that the patient ran out of her medications 2 weeks ago. Blood pressure is 175/105 mm Hg; remaining vital signs are within normal limits. Physical examination shows no abnormalities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Arrange for telephone interpreter services"
+    },
+    {
+     "letter": "B",
+     "text": "Ask the daughter to step out of the room so the patient can be fully examined"
+    },
+    {
+     "letter": "C",
+     "text": "Obtain an ECG"
+    },
+    {
+     "letter": "D",
+     "text": "Refill the patient's prescriptions and schedule a follow-up appointment in 2 days"
+    },
+    {
+     "letter": "E",
+     "text": "Send the patient to the emergency department for further evaluation"
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "stem": "A 35-year-old man comes to the office because of a 3-month history of fatigue, increased sleepiness, and feeling that he cannot enjoy his usual activities. During this time, he also has had decreased appetite, resulting in a 4.5-kg (10-lb) weight loss. He has no history of serious illness and takes no prescribed medications. Three weeks ago, he was fired from his job because of decreased productivity. He describes his marriage as \"good\" but says there have been recent marital strains because of financial concerns. Which of the following is the most appropriate additional history to obtain from this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Frequency of the couple's sexual activity during the past month"
+    },
+    {
+     "letter": "B",
+     "text": "The patient's alcohol consumption"
+    },
+    {
+     "letter": "C",
+     "text": "Whether the patient has a financial advisor"
+    },
+    {
+     "letter": "D",
+     "text": "Whether the patient has sought other means of employment"
+    },
+    {
+     "letter": "E",
+     "text": "Whether the patient takes over-the-counter medications"
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "stem": "A 48-year-old woman with mitral valve prolapse and mild mitral regurgitation comes to the physician for a follow-up examination. At her last visit 12 weeks ago, her pulse was 76/min, and blood pressure was 138/82 mm Hg. She says she feels well. Eight months ago, she began a low-sodium diet and exercise program to decrease her blood pressure. She takes no medications. She is allergic to penicillin. Her pulse is 72/min, and blood pressure is 124/76 mm Hg. On cardiac examination, a grade 2/6 systolic murmur is heard best at the apex. The remainder of the examination shows no abnormalities. In 1 week, she will undergo a dental cleaning. Which of the following is the most appropriate prophylaxis for this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Amoxicillin"
+    },
+    {
+     "letter": "B",
+     "text": "Cefazolin"
+    },
+    {
+     "letter": "C",
+     "text": "Clarithromycin"
+    },
+    {
+     "letter": "D",
+     "text": "Clindamycin"
+    },
+    {
+     "letter": "E",
+     "text": "No prophylaxis is required"
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "stem": "A 24-year-old woman, gravida 1, para 1, comes to the office because of a 1-day history of moderate right lower abdominal pain and vaginal bleeding. One year ago, her uncomplicated pregnancy ended in a spontaneous vaginal delivery of a healthy newborn at term. Her last menstrual period was 7 weeks ago; previously, menses occurred at regular 28-day intervals. Five years ago, she had pelvic inflammatory disease, which resolved with cefoxitin and doxycycline therapy. She has smoked one pack of cigarettes daily for 7 years; 4 days ago, she began varenicline therapy. She takes no other medications. Prior to her pregnancy, she used a copper IUD; she currently uses no contraception. She is 163 cm (5 ft 4 in) tall and weighs 66 kg (145 lb); BMI is 25 kg/m\u00b2. Her temperature is 37.2\u00b0C (99.0\u00b0F), pulse is 88/min, respirations are 16/min, and blood pressure is 114/76 mm Hg. Abdominal examination shows moderate tenderness to palpation of the right lower quadrant; there are no palpable masses. Pelvic examination shows a closed cervical os; there is no blood or discharge. There is mild cervical motion tenderness. No adnexal masses are palpated. A urine pregnancy test is positive. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Culdocentesis"
+    },
+    {
+     "letter": "B",
+     "text": "Laparoscopy"
+    },
+    {
+     "letter": "C",
+     "text": "Measurement of serum \u03b2-hCG concentration"
+    },
+    {
+     "letter": "D",
+     "text": "Testing for Chlamydia trachomatis and Neisseria gonorrhoeae"
+    },
+    {
+     "letter": "E",
+     "text": "Transvaginal ultrasonography"
+    }
+   ]
+  },
+  {
+   "number": 36,
+   "stem": "A 36-year-old man is brought to the office by his running partner after he completed a 26.2-mile marathon. Shortly after the race, the patient reported nausea, moderate headache, and dizziness. He also had difficulty maintaining his balance and was oriented to person but not place or time. His running partner reports that the patient drank \"a lot of fluids\" during the race because the ambient temperature during the race was 94.0\u00b0F. The patient has no history of serious illness and takes no medications. He appears pale and is diaphoretic. He is oriented to day and time but not to place. His temperature is 37.0\u00b0C (98.6\u00b0F), pulse is 90/min, respirations are 16/min, and blood pressure is 144/84 mm Hg. Examination shows no other abnormalities. Which of the following laboratory findings is most likely to be noted in this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Hyperkalemia"
+    },
+    {
+     "letter": "B",
+     "text": "Hypernatremia"
+    },
+    {
+     "letter": "C",
+     "text": "Hypoglycemia"
+    },
+    {
+     "letter": "D",
+     "text": "Hypokalemia"
+    },
+    {
+     "letter": "E",
+     "text": "Hyponatremia"
+    }
+   ]
+  },
+  {
+   "number": 37,
+   "stem": "A 46-year-old man with thrombocytopenia comes to the office for a preoperative evaluation prior to the extraction of four wisdom teeth. The patient says he feels well. He takes no medications. Vital signs are within normal limits and physical examination shows no abnormalities. A complete blood count discloses a platelet count of 110,000/mm\u00b3. Which of the following is the most appropriate recommendation for this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Begin desmopressin therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Cancel the dental extraction"
+    },
+    {
+     "letter": "C",
+     "text": "Proceed with dental extraction"
+    },
+    {
+     "letter": "D",
+     "text": "Reschedule another appointment to establish platelet count prior to the dental extraction"
+    },
+    {
+     "letter": "E",
+     "text": "Transfuse platelets prior to dental extraction"
+    }
+   ]
+  },
+  {
+   "number": 38,
+   "stem": "A 26-year-old woman comes to the office because of a 12-hour history of moderate chest pain and cough productive of blood-tinged sputum. She has no other history of serious illness. Her only medication is an oral contraceptive. She took a 10-hour airplane flight 2 days ago. She appears to be in mild respiratory distress. Her temperature is 37.3\u00b0C (99.1\u00b0F), pulse is 110/min and regular, respirations are 18/min, and blood pressure is 132/94 mm Hg. There is no cyanosis. Cardiopulmonary examination shows no abnormalities. There is erythema and edema of the right calf. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "CT angiography of the chest"
+    },
+    {
+     "letter": "B",
+     "text": "Determination of mixed venous oxygen saturation"
+    },
+    {
+     "letter": "C",
+     "text": "Serum D-dimer assay"
+    },
+    {
+     "letter": "D",
+     "text": "Venography of the right lower extremity"
+    },
+    {
+     "letter": "E",
+     "text": "Venous duplex ultrasonography of the right lower extremity"
+    }
+   ]
+  },
+  {
+   "number": 39,
+   "stem": "A 15-year-old boy is brought to the physician by his mother for examination prior to participation in school sports. He has no history of serious illness and takes no medications. There is a strong family history of obesity, and his mother struggles to keep her weight in the normal range. His father, maternal aunt, and maternal grandmother have type 2 diabetes mellitus. The patient says he eats healthy food, but on questioning, he reports that yesterday he ate 12 oz of frosted cereal with whole milk for breakfast; a hot dog, potato chips, cookie, fruit cocktail, and soda for lunch; a candy bar for an after-school snack; and a large fast-food cheeseburger, extra large French fries, and a chocolate milkshake for dinner. He watches television and plays video games when he is not in school. He is popular and socially active, but he does not have a girlfriend. He is obese but otherwise appears healthy. He is 160 cm (5 ft 3 in) tall and weighs 90 kg (198 lb); BMI is 35 kg/m\u00b2. His temperature is 37.1\u00b0C (98.8\u00b0F), pulse is 87/min, respirations are 22/min, and blood pressure is 128/90 mm Hg. Examination shows moderate acne over the face. Genital and pubic hair development are sexual maturity rating stage 4. His hemoglobin A1c is 6.3%, and his fingerstick blood glucose concentration is 128 mg/dL. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Counseling the patient on the importance of aerobic exercise"
+    },
+    {
+     "letter": "B",
+     "text": "Recommending an intensive weight-lifting regimen"
+    },
+    {
+     "letter": "C",
+     "text": "ACE inhibitor therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Combination insulin therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Hypoglycemic agent therapy"
+    }
+   ]
+  },
+  {
+   "number": 40,
+   "stem": "A 72-year-old woman is brought to the physician by her son because of a 5-day history of mild left arm pain. She reports that she \"must have bumped the wall\" when she was getting off the toilet. She has mild dementia, Alzheimer type, and rate-controlled atrial fibrillation. Her only medication is warfarin. She lives with her son. Her two other children live in the same city as the patient and visit her regularly. The patient's pulse is 84/min and irregularly irregular. Physical examination shows several ecchymoses over the upper extremities and older, healing ecchymoses over the forearms. On mental status examination, she has a slightly depressed mood and normal affect. She recalls 0 of 3 items after 5 minutes and is oriented to self and place only. X-rays of the upper extremities show no abnormalities. On further questioning, the patient's son says he does not know how she got the bruises. Without her son present, the patient is asked if anyone has hurt her; she appears uncomfortable and says she is clumsy. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Call the patient's other children to inquire about the injuries"
+    },
+    {
+     "letter": "B",
+     "text": "Call the police and have them come to the office immediately"
+    },
+    {
+     "letter": "C",
+     "text": "Contact senior protective services"
+    },
+    {
+     "letter": "D",
+     "text": "Document the physical findings in the patient's medical record and ask the patient again about the injuries at her next routine examination"
+    },
+    {
+     "letter": "E",
+     "text": "Order a complete skeletal series"
+    }
+   ]
+  },
+  {
+   "number": 41,
+   "stem": "A 5-year-old boy is brought to the office by his mother for a well-child examination. The patient's mother reports that he has been more fidgety lately and has not been able to focus on his school work for more than a few minutes at a time. He also does not multitask well. The patient is otherwise healthy, sleeps well, and has a happy demeanor. He has no history of serious illness and receives no medications. Vaccinations are up-to-date. Vital signs are within normal limits, and physical examination discloses no abnormalities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Ask parents and teachers to complete validated behavioral rating scales"
+    },
+    {
+     "letter": "B",
+     "text": "Initiate methylphenidate therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Obtain genetic testing"
+    },
+    {
+     "letter": "D",
+     "text": "Recommend decreasing dietary sugar intake"
+    },
+    {
+     "letter": "E",
+     "text": "Reassure the patient's mother this is normal behavior at this age"
+    }
+   ]
+  },
+  {
+   "number": 42,
+   "stem": "Over the past 4 days, an 8-year-old girl has had joint pain, first in her right knee and then in her left ankle. She had a severe sore throat 2 weeks ago after a camping trip in Georgia. Her temperature is 38.9\u00b0C (102\u00b0F), pulse is 128/min, and blood pressure is 108/70 mm Hg. The right knee and left ankle are red, swollen, and exquisitely tender. The lungs are clear to auscultation. A grade 3/6, holosystolic apical murmur is heard. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute rheumatic fever"
+    },
+    {
+     "letter": "B",
+     "text": "Juvenile idiopathic arthritis"
+    },
+    {
+     "letter": "C",
+     "text": "Lyme disease"
+    },
+    {
+     "letter": "D",
+     "text": "Rocky Mountain spotted fever"
+    },
+    {
+     "letter": "E",
+     "text": "Serum sickness"
+    }
+   ]
+  },
+  {
+   "number": 43,
+   "stem": "A 22-year-old man comes to the physician because of a 3-month history of thick, flaky fingernails. During this time, he also has had dry, scaly, red patches of skin on his forearms and chest. He has no history of serious illness and takes no medications. During the past 2 years, he has worked as a restaurant dishwasher. A photograph of the left hand and right forearm is shown; similar findings are seen over the left forearm and trunk. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Atopic dermatitis"
+    },
+    {
+     "letter": "B",
+     "text": "Hydradenitis suppurativa"
+    },
+    {
+     "letter": "C",
+     "text": "Nummular eczema"
+    },
+    {
+     "letter": "D",
+     "text": "Psoriasis"
+    },
+    {
+     "letter": "E",
+     "text": "Tinea corporis"
+    }
+   ],
+   "figures": [
+    {
+     "file": "figures/fm4-f43-1.png",
+     "caption": "Photograph of the hand and forearm shown above the stem"
+    }
+   ]
+  },
+  {
+   "number": 44,
+   "stem": "An 11-year-old boy is brought to the physician because of a 2-day history of nasal congestion and mild sore throat; he has coughing and sneezing productive of green mucus. He has not had fever or ear pain. He has had no sick contacts. His temperature is 37\u00b0C (98.6\u00b0F), and pulse is 84/min and regular. Examination shows clear and mobile tympanic membranes. The tonsils are mildly enlarged and erythematous; there is no exudate. There is postnasal drainage in the posterior pharynx and copious yellow-green nasal drainage. The lungs are clear to auscultation. Heart sounds are normal. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Provide symptomatic care only"
+    },
+    {
+     "letter": "B",
+     "text": "Recommend sinus lavage in the clinic"
+    },
+    {
+     "letter": "C",
+     "text": "Culture of the nasal discharge"
+    },
+    {
+     "letter": "D",
+     "text": "X-ray of the sinuses"
+    },
+    {
+     "letter": "E",
+     "text": "Antiviral therapy"
+    },
+    {
+     "letter": "F",
+     "text": "Broad-spectrum antibiotic therapy"
+    }
+   ]
+  },
+  {
+   "number": 45,
+   "stem": "A 77-year-old man with coronary artery disease comes to the physician for a follow-up examination. He underwent coronary artery bypass grafting 4 years ago. He has a 3-year history of intermittent claudication. His blood pressure measurements from his last eight visits show: Current medications include aspirin and atorvastatin. His temperature is 36.5\u00b0C (97.7\u00b0F), pulse is 80/min, and blood pressure is 180/110 mm Hg. Heart sounds are normal. Dorsalis pedis and posterior tibial pulses are not palpable bilaterally. Serum studies show: Which of the following is the most likely cause of this patient's increased blood pressure?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Dissecting abdominal aortic aneurysm"
+    },
+    {
+     "letter": "B",
+     "text": "Essential hypertension"
+    },
+    {
+     "letter": "C",
+     "text": "Renal artery stenosis"
+    },
+    {
+     "letter": "D",
+     "text": "Renal failure"
+    },
+    {
+     "letter": "E",
+     "text": "White-coat hypertension"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 77-year-old man with coronary artery disease comes to the physician for a follow-up examination. He underwent coronary artery bypass grafting 4 years ago. He has a 3-year history of intermittent claudication. His blood pressure measurements from his last eight visits show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Number of Months Ago",
+       "Blood Pressure (mm Hg)",
+       0
+      ],
+      [
+       "24",
+       "130/80",
+       0
+      ],
+      [
+       "21",
+       "130/60",
+       0
+      ],
+      [
+       "15",
+       "140/70",
+       0
+      ],
+      [
+       "12",
+       "130/80",
+       0
+      ],
+      [
+       "8",
+       "160/90",
+       0
+      ],
+      [
+       "6",
+       "170/96",
+       0
+      ],
+      [
+       "4",
+       "180/110",
+       0
+      ],
+      [
+       "2",
+       "180/100",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Current medications include aspirin and atorvastatin. His temperature is 36.5\u00b0C (97.7\u00b0F), pulse is 80/min, and blood pressure is 180/110 mm Hg. Heart sounds are normal. Dorsalis pedis and posterior tibial pulses are not palpable bilaterally. Serum studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "K\u207a",
+       "3.1 mEq/L",
+       0
+      ],
+      [
+       "HCO\u2083\u207b",
+       "28 mEq/L",
+       0
+      ],
+      [
+       "Urea nitrogen",
+       "20 mg/dL",
+       0
+      ],
+      [
+       "Glucose",
+       "90 mg/dL",
+       0
+      ],
+      [
+       "Creatinine",
+       "1.1 mg/dL",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely cause of this patient's increased blood pressure?"
+    }
+   ]
+  },
+  {
+   "number": 46,
+   "stem": "A 76-year-old man comes to the physician because of a 5-year history of progressive redness and scaling over bald areas of his scalp. He has hypertension, hypercholesterolemia, and psoriasis over his arms. His medications are lisinopril, hydrochlorothiazide, lovastatin, clobetasol, and aspirin. He is a retired high school sports coach. Vital signs are within normal limits. A photograph of the scalp is shown. There are large areas of scaly, dry rash over the upper extremities. Which of the following is the most likely diagnosis of this patient's scalp findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Actinic keratosis"
+    },
+    {
+     "letter": "B",
+     "text": "Basal cell carcinoma"
+    },
+    {
+     "letter": "C",
+     "text": "Melanoma"
+    },
+    {
+     "letter": "D",
+     "text": "Psoriasis"
+    },
+    {
+     "letter": "E",
+     "text": "Seborrheic dermatitis"
+    }
+   ],
+   "figures": [
+    {
+     "file": "figures/fm4-f46-1.png",
+     "caption": "Photograph of the scalp shown above the stem"
+    }
+   ]
+  },
+  {
+   "number": 47,
+   "stem": "A 56-year-old man comes to the office because of a 1-month history of a nonhealing lesion on his tongue. He says he thinks the lesion may have appeared when he bit his tongue while sleeping. He has a 2-year history of type 2 diabetes mellitus well controlled with metformin and diet. He works as an electrician at a shipyard. He has smoked one pack of cigarettes daily for 17 years. He drinks three 12-oz beers weekly. Vital signs are within normal limits. There is a 2-cm, ulcerated lesion over the left aspect of the tongue. The remainder of the examination, including that of the head and neck, shows no abnormalities. Which of the following is most likely to have prevented this patient's lesion?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol abstinence"
+    },
+    {
+     "letter": "B",
+     "text": "Human papillomavirus vaccination"
+    },
+    {
+     "letter": "C",
+     "text": "Smoking cessation"
+    },
+    {
+     "letter": "D",
+     "text": "Use of a mask at work"
+    },
+    {
+     "letter": "E",
+     "text": "Use of a mouth guard at night"
+    }
+   ]
+  },
+  {
+   "number": 48,
+   "stem": "A 37-year-old woman comes to the physician because of a 3-month history of frequent headaches. She has no history of serious illness and takes no medications. Her last health maintenance examination 3 years ago showed no abnormalities. There is no family history of serious illness. She is 165 cm (5 ft 5 in) tall and weighs 66 kg (145 lb); BMI is 24 kg/m\u00b2. Her temperature is 37.1\u00b0C (98.8\u00b0F), pulse is 88/min, respirations are 16/min, and blood pressure is 190/120 mm Hg. The remainder of the examination shows no abnormalities except for an epigastric bruit. Arteriography shows fibromuscular hyperplasia of the left renal artery. The underlying mechanism of this patient's condition was most likely initiated by the release of which of the following substances?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Aldosterone"
+    },
+    {
+     "letter": "B",
+     "text": "Angiotensin I"
+    },
+    {
+     "letter": "C",
+     "text": "Angiotensin II"
+    },
+    {
+     "letter": "D",
+     "text": "Angiotensin III"
+    },
+    {
+     "letter": "E",
+     "text": "Renin"
+    }
+   ]
+  },
+  {
+   "number": 49,
+   "stem": "A 47-year-old woman comes to the physician because of right wrist pain that began 2 days ago when she fell on her outstretched arm while playing tennis. She has had limited use of her hand and wrist since the injury occurred. She is otherwise healthy. There is tenderness to palpation over the radial and dorsal aspect of the right anatomic snuffbox. Muscle strength of the right fingers is 5/5, and sensation throughout the hand is intact. Plain x-rays of the hand and wrist show mild degenerative changes at the first carpometacarpal joint. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Reassurance that the pain should subside within 1 week"
+    },
+    {
+     "letter": "B",
+     "text": "Arthrography"
+    },
+    {
+     "letter": "C",
+     "text": "Cast immobilization"
+    },
+    {
+     "letter": "D",
+     "text": "Arthroscopy"
+    },
+    {
+     "letter": "E",
+     "text": "Surgical exploration and repair"
+    }
+   ]
+  },
+  {
+   "number": 50,
+   "stem": "A 9-year-old boy is brought to the physician by his mother because of a 1-month history of intermittent wheezing and mild shortness of breath. The mother reports that his symptoms occur once or twice weekly, occasionally before exercise, and never at night. When his symptoms occur, he must sit and rest. He has no history of serious illness or known allergies. He receives no medications. His older brother and younger sister have asthma. His parents do not smoke cigarettes. The patient's temperature is 37\u00b0C (98.6\u00b0F), pulse is 92/min, respirations are 16/min, and blood pressure is 90/50 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 99%. Examination shows enlarged, pale nasal turbinates; mildly enlarged tonsils; and shotty cervical lymphadenopathy. Cardiopulmonary examination shows no abnormalities. Spirometry shows a peak expiratory flow rate of 200 L/min (88% of predicted). In addition to short-acting \u03b2\u2082-adrenergic agonist therapy, which of the following is the most appropriate pharmacotherapy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Leukotriene therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Low-dose corticosteroid and long-acting \u03b2\u2082-adrenergic agonist therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Low-dose corticosteroid therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Medium-dose corticosteroid therapy"
+    },
+    {
+     "letter": "E",
+     "text": "No additional pharmacotherapy is indicated"
+    }
+   ]
+  }
+ ]
+}

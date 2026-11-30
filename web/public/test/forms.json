@@ -27,6 +27,13 @@
      "q_mb": 20.1,
      "a_mb": 49.6,
      "structured": "data/fm3"
+    },
+    {
+     "n": 4,
+     "dir": "fm-4",
+     "items": 50,
+     "loaded": true,
+     "structured": "data/fm4"
     }
    ]
   },
