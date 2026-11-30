@@ -1,0 +1,1591 @@
+{
+ "form": "Neuro6",
+ "title": "Neurology Self-Assessment, Form 6",
+ "item_count": 50,
+ "items": [
+  {
+   "number": 1,
+   "stem": "A 7-year-old girl is brought to the physician because of progressive sleepiness, ataxia, and double vision over the past 2 days. She has a 2-year history of complex partial seizures treated with carbamazepine. One week ago, she developed fever and received erythromycin for pharyngitis. Her brother has attention-deficit/hyperactivity disorder treated with methylphenidate. Her temperature is 37\u00b0C (98.6\u00b0F). She appears sleepy. Ocular movements appear full. She has no weakness, but is moderately ataxic. Which of the following is the most likely cause of her current symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Carbamazepine-erythromycin interaction"
+    },
+    {
+     "letter": "B",
+     "text": "Cerebellar astrocytoma"
+    },
+    {
+     "letter": "C",
+     "text": "Erythromycin allergy"
+    },
+    {
+     "letter": "D",
+     "text": "Methylphenidate ingestion"
+    },
+    {
+     "letter": "E",
+     "text": "Viral encephalitis"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "stem": "A 52-year-old man comes to the physician because of progressive bilateral leg pain over the past year. The pain is located on the posterior aspect of the thighs and calves, occurs only when he is standing, and resolves within 30 seconds of sitting or lying down. He has noticed that the pain is less intense if he leans on something as he walks, such as a grocery cart. He can still ride an exercise bicycle without developing any pain. He has hypertension, hyperlipidemia, and a small abdominal aortic aneurysm. He had a left carotid endarterectomy 3 years ago after several transient ischemic attacks in the left hemisphere. Medications include lisinopril, lovastatin, and aspirin. He has smoked one pack of cigarettes daily for 30 years. He is 180 cm (5 ft 11 in) tall and weighs 110 kg (242 lb); BMI is 34 kg/m\u00b2. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 70/min, respirations are 12/min, and blood pressure is 150/90 mm Hg. Examination shows a right femoral bruit and diminished pedal pulses. Which of the following is the most likely cause of this patient's lower extremity pain?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cerebrovascular disease"
+    },
+    {
+     "letter": "B",
+     "text": "Lumbar spinal stenosis"
+    },
+    {
+     "letter": "C",
+     "text": "Lumbosacral plexopathy"
+    },
+    {
+     "letter": "D",
+     "text": "Peripheral vascular disease"
+    },
+    {
+     "letter": "E",
+     "text": "Trochanteric bursitis"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "stem": "A 57-year-old woman comes to the physician because of a 2-day history of dribbling fluid from her mouth every time she drinks. She has not had difficulty swallowing or any other symptoms. She has no history of serious illness and takes no medications. She has an active lifestyle. Vital signs are within normal limits. Examination shows drooping of the lower lip on the left. The left forehead does not wrinkle on upward gaze. The remainder of the examination shows no abnormalities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Echocardiography"
+    },
+    {
+     "letter": "B",
+     "text": "MRI of the brain"
+    },
+    {
+     "letter": "C",
+     "text": "Doxycycline therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Prednisone therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Lumbar puncture"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "stem": "A 72-year-old man comes to the physician because of a 1-week history of imbalance and leg weakness and a 3-day history of difficulty initiating urination. He also has had mild midthoracic back pain for 5 months, but during the past 2 weeks, the pain has worsened and frequently awakens him. He has had a 9-kg (20-lb) weight loss since an episode of bronchitis 6 months ago. He has smoked one pack of cigarettes daily for 50 years. He is cachectic and appears chronically ill. Examination shows scleral icterus. Muscle strength in the lower extremities is decreased in the proximal and distal muscles bilaterally. There is no muscle atrophy, but tone is increased. Deep tendon reflexes are hyperactive, and Babinski sign is present bilaterally. Sensation is decreased to pinprick to the umbilicus. Muscle strength, sensation, and reflexes in the upper extremities are normal. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Epidural spinal cord compression"
+    },
+    {
+     "letter": "B",
+     "text": "Myasthenic (Lambert-Eaton) syndrome"
+    },
+    {
+     "letter": "C",
+     "text": "Spinal cord infarction"
+    },
+    {
+     "letter": "D",
+     "text": "Syringomyelia"
+    },
+    {
+     "letter": "E",
+     "text": "Transverse myelitis"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "stem": "A 67-year-old woman comes to the physician because of a 6-month history of buttock and leg pain. The pain occurs when she walks for more than two blocks or stands for more than 10 minutes; sitting or bending forward provides relief within 1 minute. She has not had weakness or loss of sensation. Bladder function has been normal. She has a 20-year history of lower back pain relieved with rest. She has type 2 diabetes mellitus well controlled with metformin. Muscle strength is full. Deep tendon reflexes are 2+ except for absent ankle reflexes. Sensation is intact. There is decreased lumbar lordosis; lumbar flexion is full and extension is limited. Straight-leg raising is negative. Peripheral pulses are intact. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Femoropopliteal arterial stenosis"
+    },
+    {
+     "letter": "B",
+     "text": "Lumbar spinal stenosis"
+    },
+    {
+     "letter": "C",
+     "text": "Piriformis syndrome"
+    },
+    {
+     "letter": "D",
+     "text": "Sacroiliac arthritis"
+    },
+    {
+     "letter": "E",
+     "text": "Trochanteric bursitis"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "stem": "An otherwise healthy 77-year-old woman comes to the physician because of a 1-month history of severe dizziness. Several times every day she has the sudden onset of a spinning sensation and loss of equilibrium that lasts for 20 to 30 seconds. The episodes begin most frequently after she rolls over in bed or turns her head to the right. Her pulse is 76/min, and blood pressure is 140/80 mm Hg. Neurologic examination shows no abnormalities. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Positional oculovestibular testing"
+    },
+    {
+     "letter": "B",
+     "text": "Tilt table test"
+    },
+    {
+     "letter": "C",
+     "text": "Holter monitoring"
+    },
+    {
+     "letter": "D",
+     "text": "Doppler ultrasonography of the carotid arteries"
+    },
+    {
+     "letter": "E",
+     "text": "EEG"
+    },
+    {
+     "letter": "F",
+     "text": "Electronystagmography"
+    },
+    {
+     "letter": "G",
+     "text": "Magnetic resonance angiography"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "stem": "A 35-year-old woman has had constant burning pain in her right hand since closing her hand in a car door 1 year ago. Examination immediately following the injury showed extensive ecchymosis and swelling. No fractures were identified, but the hand was placed in a cast for 1 month. She is unable to tolerate light touch or any motion of the wrist or finger joints during the current examination. Which of the following is the most likely explanation for these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Abnormal sympathetic neural response"
+    },
+    {
+     "letter": "B",
+     "text": "Increased intracarpal canal pressure"
+    },
+    {
+     "letter": "C",
+     "text": "Median nerve fibrosis"
+    },
+    {
+     "letter": "D",
+     "text": "Post-traumatic arthritis"
+    },
+    {
+     "letter": "E",
+     "text": "Radial artery thrombosis"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "stem": "A 25-year-old woman has had generalized weakness for 2 days. On questioning, she reports numerous hospital admissions for abdominal pain. One episode occurred after treatment of a urinary tract infection with a sulfonamide. Examination shows global weakness and areflexia; Babinski sign is absent. Sensation to pinprick is mildly decreased in a stocking-glove distribution, and sensation to vibration is decreased over the feet. She has tachycardia that does not slow with carotid massage. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute intermittent porphyria"
+    },
+    {
+     "letter": "B",
+     "text": "Alcoholic neuropathy"
+    },
+    {
+     "letter": "C",
+     "text": "Charcot-Marie-Tooth disease"
+    },
+    {
+     "letter": "D",
+     "text": "Diabetic radiculopathy"
+    },
+    {
+     "letter": "E",
+     "text": "Guillain-Barr\u00e9 syndrome"
+    },
+    {
+     "letter": "F",
+     "text": "Leprosy"
+    },
+    {
+     "letter": "G",
+     "text": "Paraneoplastic neuropathy"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "stem": "A 62-year-old woman comes to the physician because of a 6-week history of stiffness and pain of her neck, shoulders, and hips. She has difficulty dressing herself and combing her hair in the morning. She also has had generalized weakness, malaise, and a low-grade fever. She has had a 2.3-kg (5-lb) weight loss during the past month despite no changes in diet. She has no history of serious illness. Her only medication is occasional acetaminophen for pain. Vital signs are within normal limits. Examination shows pitting edema of the hands and the dorsal aspects of the feet. Range of motion of the neck, shoulders, and hips is limited. Her erythrocyte sedimentation rate is 110 mm/h. Additional laboratory findings, including her serum thyroid-stimulating hormone concentration, are within the reference ranges. X-rays of the shoulders and feet show no abnormalities. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bursitis"
+    },
+    {
+     "letter": "B",
+     "text": "Dermatomyositis"
+    },
+    {
+     "letter": "C",
+     "text": "Fibromyalgia"
+    },
+    {
+     "letter": "D",
+     "text": "Polymyalgia rheumatica"
+    },
+    {
+     "letter": "E",
+     "text": "Polymyositis"
+    },
+    {
+     "letter": "F",
+     "text": "Rheumatoid arthritis"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "stem": "A 57-year-old woman comes to the physician because of daily headaches for 8 months. The headaches are localized to the right temple and usually worsen throughout the day. At times, the headaches are exacerbated by chewing. She has a history of migraines but has not had one since menopause 6 years ago. She recently divorced and is under a great deal of stress at work. She has smoked one-half pack of cigarettes daily for 25 years. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 82/min, and blood pressure is 144/86 mm Hg. Examination shows pain with movement of the jaw and tenderness under the right zygomatic arch. The nasal mucosa is normal. Erythrocyte sedimentation rate is 20 mm/h. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bacterial meningitis"
+    },
+    {
+     "letter": "B",
+     "text": "Cluster headache"
+    },
+    {
+     "letter": "C",
+     "text": "Migraine"
+    },
+    {
+     "letter": "D",
+     "text": "Sinusitis"
+    },
+    {
+     "letter": "E",
+     "text": "Temporal arteritis"
+    },
+    {
+     "letter": "F",
+     "text": "Temporomandibular joint syndrome"
+    },
+    {
+     "letter": "G",
+     "text": "Tension-type headache"
+    },
+    {
+     "letter": "H",
+     "text": "Trigeminal neuralgia"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "stem": "A 42-year-old man comes to the physician with his wife because of a 6-month history of increasing clumsiness and a 1-month history of irritability. His wife has noticed jerkiness of his limbs when he walks down stairs or walks quickly. During the past month, he has had the same involuntary movements at rest after stressful days at work. He has not had fever, chills, or night sweats. He does not smoke cigarettes, drink alcohol, or use illicit drugs. He goes camping several times yearly. He does not appear to be in distress. Examination shows involuntary movements of the right upper extremity, which the patient is able to suppress when made aware of them. His gait is ataxic. Additional testing is most likely to show which of the following abnormalities?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Atrophy of the caudate nucleus on brain imaging"
+    },
+    {
+     "letter": "B",
+     "text": "Decreased serum methylmalonic acid concentration"
+    },
+    {
+     "letter": "C",
+     "text": "Dilated ventricles on brain imaging"
+    },
+    {
+     "letter": "D",
+     "text": "Increased oligoclonal bands in cerebrospinal fluid"
+    },
+    {
+     "letter": "E",
+     "text": "Increased serum acetylcholine esterase inhibitor concentration"
+    },
+    {
+     "letter": "F",
+     "text": "Positive serum IgM Lyme titer"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "stem": "A previously healthy 82-year-old man is brought to the emergency department because of a 3-hour history of difficulty communicating. His wife reports that when he awoke this morning, he seemed slightly confused and \"did not make sense.\" He has hyperlipidemia treated with simvastatin. He does not appear to be in distress. He is 170 cm (5 ft 7 in) tall and weighs 100 kg (220 lb); BMI is 35 kg/m\u00b2. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 85/min and irregular, respirations are 15/min, and blood pressure is 145/90 mm Hg. Examination shows mild right pronator drift. During the examination, he is attentive but has some difficulty naming objects correctly and following two-step commands. An ECG shows atrial fibrillation. Which of the following is this patient's greatest risk factor for his neurologic condition?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Age"
+    },
+    {
+     "letter": "B",
+     "text": "Dysrhythmia"
+    },
+    {
+     "letter": "C",
+     "text": "Hyperlipidemia"
+    },
+    {
+     "letter": "D",
+     "text": "Increased blood pressure"
+    },
+    {
+     "letter": "E",
+     "text": "Weight"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "stem": "A 77-year-old man is brought to the physician by his daughter because he has become increasingly forgetful during the past 6 months. His daughter states that his short-term memory is quite impaired, and he says that he is frustrated with his memory. He lives alone and is able to perform activities of daily living independently. On questioning, he reports a 1-month history of a mild nonproductive cough, constipation, mild pain in his hips with movement, mild numbness of the toes of both feet, and a few episodes of urinary incontinence. He has hypertension, hyperlipidemia, and well-controlled type 2 diabetes mellitus. Current medications include metformin, lisinopril, atorvastatin, and aspirin. His wife died 6 years ago. He does not smoke or drink alcohol. His temperature is 36.8\u00b0C (98.2\u00b0F), pulse is 72/min, respirations are 14/min, and blood pressure is 128/72 mm Hg. Muscle strength is normal. Cranial nerves are intact. Deep tendon reflexes are normal. Sensation to vibration is mildly decreased over the distal lower extremities. Proprioception is intact. His gait is wide based, and he has impaired tandem walking. His Mini-Mental State Examination score is 24/30; he recalls one of three objects after 5 minutes. An MRI of the brain shows slightly enlarged ventricles with minimal cortical atrophy. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Recommendation that the patient move to an assisted living community"
+    },
+    {
+     "letter": "B",
+     "text": "Discontinuation of atorvastatin therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Discontinuation of metformin therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Addition of donepezil therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Addition of paroxetine therapy"
+    },
+    {
+     "letter": "F",
+     "text": "Lumbar puncture"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "stem": "A previously healthy 42-year-old man comes to the physician because of a 6-week history of intermittent pain and tingling that radiates from his right shoulder blade to his right thumb and index finger. These symptoms worsen with coughing and sneezing. There is no history of neck, shoulder, or arm injury. His pulse is 72/min, and blood pressure is 120/70 mm Hg. Physical examination shows no abnormalities. The cranial nerves are intact. Muscle strength is normal in all extremities. Deep tendon reflexes are 1+ in the right biceps muscle and 2+ elsewhere. Babinski sign is absent. Sensation to pinprick is decreased over the dorsal aspect of the right thumb and index finger. Which of the following is the most likely mechanism of this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Brachial plexus compression"
+    },
+    {
+     "letter": "B",
+     "text": "Central nervous system compression"
+    },
+    {
+     "letter": "C",
+     "text": "Central nervous system demyelination"
+    },
+    {
+     "letter": "D",
+     "text": "Central nervous system ischemia"
+    },
+    {
+     "letter": "E",
+     "text": "Cervical nerve root compression"
+    },
+    {
+     "letter": "F",
+     "text": "Median nerve compression at the elbow"
+    },
+    {
+     "letter": "G",
+     "text": "Median nerve compression at the wrist"
+    },
+    {
+     "letter": "H",
+     "text": "Radial nerve compression at the elbow"
+    },
+    {
+     "letter": "I",
+     "text": "Radial nerve compression at the spiral groove"
+    },
+    {
+     "letter": "J",
+     "text": "Ulnar nerve compression at the elbow"
+    },
+    {
+     "letter": "K",
+     "text": "Ulnar nerve compression at the wrist"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "stem": "A 67-year-old man with hypertension is brought to the emergency department 30 minutes after a stroke. Examination shows Horner syndrome and paralysis of the palate on the right. Sensation is decreased to pain over the right side of the face and left side of the body, and sensation is absent to hot and cold over the right face and left side of the body. There is no paralysis of the extremities. Which of the following is the most likely site of infarction?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Right brachium pontis"
+    },
+    {
+     "letter": "B",
+     "text": "Right lateral medulla"
+    },
+    {
+     "letter": "C",
+     "text": "Right midbrain"
+    },
+    {
+     "letter": "D",
+     "text": "Right temporal lobe"
+    },
+    {
+     "letter": "E",
+     "text": "Right thalamus"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "stem": "A 5-year-old girl is brought to the emergency department by her parents because of a 4-hour history of unsteady gait and two episodes of vomiting. Three weeks ago, she had an upper respiratory tract infection that did not require treatment. There is no history of trauma or evidence of toxic ingestion. She takes no medications. Her temperature is 36.7\u00b0C (98\u00b0F), pulse is 120/min, respirations are 24/min, and blood pressure is 95/60 mm Hg. Examination shows slight horizontal nystagmus. Funduscopic examination shows no abnormalities. The patient is able to sit without support but is unable to walk without support. Deep tendon reflexes are normal, and sensation is intact. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Re-examination in 24 hours"
+    },
+    {
+     "letter": "B",
+     "text": "Complete blood count"
+    },
+    {
+     "letter": "C",
+     "text": "CT scan of the head"
+    },
+    {
+     "letter": "D",
+     "text": "EEG"
+    },
+    {
+     "letter": "E",
+     "text": "Lumbar puncture"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "stem": "A 37-year-old woman with a 10-year history of HIV infection comes to the physician because of headache and fever for 2 days. Her temperature is 38.9\u00b0C (102\u00b0F). Examination shows confusion and mild weakness of the left upper and lower extremities. Deep tendon reflexes are increased, and Babinski sign is present on the left. Her CD4+ T-lymphocyte count is 4/mm\u00b3 (Normal\u2265500), and plasma HIV viral load is 60,000 copies/mL. Which of the following is the most likely finding on MRI of the brain?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Diffuse leukoaraiosis with periventricular white matter changes"
+    },
+    {
+     "letter": "B",
+     "text": "Markedly enlarged sulci with generalized loss of brain matter"
+    },
+    {
+     "letter": "C",
+     "text": "Markedly enlarged ventricles with minimal changes in sulci"
+    },
+    {
+     "letter": "D",
+     "text": "Mass lesion within the substance of the right frontal cortex with shift to the left of midline structures"
+    },
+    {
+     "letter": "E",
+     "text": "Opaque mass over convexity of left frontal cortex with compression of brain substance"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "stem": "An 87-year-old man comes to the physician because of headaches over the past 6 weeks; they fluctuate in severity during the day and occasionally awaken him from sleep. He describes the pain as an aching pressure that is worse in the front. His vision is unchanged. He takes aspirin for cervical osteoarthritis. His son died 3 months ago. He is lethargic and yawns during the interview. His temperature is 36.6\u00b0C (97.8\u00b0F), pulse is 88/min and regular, and blood pressure is 140/90 mm Hg. Funduscopic examination shows cataracts. There is moderate stiffness of the neck with flexion and when the head is turned to the left and right. There is a pronator drift of the right upper extremity. Reflexes are 3+ at the biceps and triceps muscles and knees and 1+ at the ankles. Babinski sign is present bilaterally. He has a slow unsteady gait with short steps. No other abnormalities are noted. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Craniopharyngioma"
+    },
+    {
+     "letter": "B",
+     "text": "Hypertensive encephalopathy"
+    },
+    {
+     "letter": "C",
+     "text": "Major depressive disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Migraine"
+    },
+    {
+     "letter": "E",
+     "text": "Subdural hematoma"
+    },
+    {
+     "letter": "F",
+     "text": "Temporal arteritis"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "stem": "A 67-year-old woman is brought to the physician because of progressive imbalance and memory difficulties over the past year. Two years ago, she began to have episodes of sudden imbalance with a tendency to fall backwards. She has developed progressive slowness of thought and movement and has had brief episodes of double vision. Examination shows mildly decreased short-term memory and slowness of verbal responses. Downward gaze and upward gaze are markedly impaired. There is marked rigidity of the neck and mild rigidity of the limbs. The gait is broad based with short shuffling steps, and she easily loses her balance, falling backwards. All movements are performed slowly. A CT scan of the head without contrast shows moderate, diffuse atrophy. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Creutzfeldt-Jakob disease"
+    },
+    {
+     "letter": "B",
+     "text": "Dementia, Alzheimer type"
+    },
+    {
+     "letter": "C",
+     "text": "Hydrocephalus"
+    },
+    {
+     "letter": "D",
+     "text": "Hypothyroidism"
+    },
+    {
+     "letter": "E",
+     "text": "Multi-infarct (vascular) dementia"
+    },
+    {
+     "letter": "F",
+     "text": "Parkinson disease with dementia"
+    },
+    {
+     "letter": "G",
+     "text": "Progressive supranuclear palsy"
+    },
+    {
+     "letter": "H",
+     "text": "Syphilis"
+    },
+    {
+     "letter": "I",
+     "text": "Wernicke-Korsakoff syndrome"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "stem": "An 80-year-old man briefly loses consciousness and falls to the floor in a grocery store. He awakens within 1 minute and feels dizzy, but after several minutes the dizziness passes. His pulse is 80/min; his blood pressure is 160/90 mm Hg while supine and 150/86 mm Hg while standing. Cardiac examination and ECG show no abnormalities. During the physical examination, when his head is turned to the right, he suddenly loses consciousness and motor tone. While unconscious, his pulse is 40/min. He awakens within 20 seconds and feels slightly dazed, but this feeling passes after 1 minute. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Carotid sinus hypersensitivity"
+    },
+    {
+     "letter": "B",
+     "text": "Complex partial seizure disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Idiopathic orthostatic hypotension"
+    },
+    {
+     "letter": "D",
+     "text": "Vasodepressor syncope"
+    },
+    {
+     "letter": "E",
+     "text": "Vertebrobasilar insufficiency"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "stem": "An 18-year-old woman is brought to the emergency department 30 minutes after a 5-minute generalized tonic-clonic seizure. She has a 1-year history of sudden jerking movements of her hands and arms; the episodes frequently occur while she is getting ready for work in the morning. On arrival, she is confused but gradually becomes oriented to person, place, and time. Her temperature is 36.9\u00b0C (98.4\u00b0F), pulse is 80/min, respirations are 20/min, and blood pressure is 114/68 mm Hg. On examination, ocular movements are full. The remainder of the examination shows no abnormalities. Deep tendon reflexes are 2+ throughout. In addition to valproic acid therapy, supplementation with which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Folic acid"
+    },
+    {
+     "letter": "B",
+     "text": "Riboflavin"
+    },
+    {
+     "letter": "C",
+     "text": "Vitamin B\u2081 (thiamine)"
+    },
+    {
+     "letter": "D",
+     "text": "Vitamin B\u2086 (pyridoxine)"
+    },
+    {
+     "letter": "E",
+     "text": "Vitamin D"
+    },
+    {
+     "letter": "F",
+     "text": "Vitamin E"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "stem": "A 67-year-old man with a 30-year history of alcoholism is brought to the emergency department 1 hour after he was found confused and lethargic by his daughter. He appears malnourished and ill. His temperature is 36\u00b0C (96.8\u00b0F), pulse is 96/min, and blood pressure is 150/80 mm Hg. Scattered rhonchi are heard. Abdominal examination shows no tenderness, a liver span of 18 cm, and a palpable spleen tip. Neurologic examination shows a disconjugate gaze. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Intensive physical therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Intravenous glucose therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Intravenous vitamin B\u2081 (thiamine) therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Intravenous vitamin B\u2081\u2082 (cyanocobalamin) therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Oral lactulose therapy"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "stem": "A 62-year-old woman is brought to the emergency department after an episode of flaccid paralysis and numbness of the left upper and lower extremities that lasted 2 hours. During the episode, she was unable to see objects in her left visual field. Neurologic examination now shows no abnormalities. A CT scan of the head shows no lesions. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Arteriovenous malformation"
+    },
+    {
+     "letter": "B",
+     "text": "Cerebellar glioma"
+    },
+    {
+     "letter": "C",
+     "text": "Cerebral embolus"
+    },
+    {
+     "letter": "D",
+     "text": "Frontal lobe meningioma"
+    },
+    {
+     "letter": "E",
+     "text": "Lacunar infarct"
+    },
+    {
+     "letter": "F",
+     "text": "Migraine"
+    },
+    {
+     "letter": "G",
+     "text": "Rupture of a cerebral artery aneurysm"
+    },
+    {
+     "letter": "H",
+     "text": "Temporal lobe astrocytoma"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "stem": "A 25-year-old farm worker is brought to the emergency department because of the sudden onset of headache, dizziness, nausea, and vomiting while picking peaches. His pulse is 52/min, and blood pressure is 90/60 mm Hg. He has generalized weakness, diaphoresis, and pinpoint pupils. Which of the following precautions should medical professionals take while caring for this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Wearing protective goggles"
+    },
+    {
+     "letter": "B",
+     "text": "Wearing rubber gloves"
+    },
+    {
+     "letter": "C",
+     "text": "Wearing a surgical mask"
+    },
+    {
+     "letter": "D",
+     "text": "No precautions necessary"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "stem": "A 62-year-old man with amyotrophic lateral sclerosis comes to the physician because of a 1-month history of progressive shortness of breath. The shortness of breath is exacerbated when he is supine. His only medication is an 81-mg aspirin tablet daily. He has smoked two packs of cigarettes daily for 30 years but stopped 10 years ago. His pulse is 76/min and regular, respirations are 18/min while sitting and 26/min while supine, and blood pressure is 112/78 mm Hg. There is no jugular venous distention. Scattered rhonchi are heard on auscultation; they resolve with coughing. An S\u2084 is heard. Abdominal examination shows retractions of the abdominal walls with inspiration. There is no peripheral edema. Which of the following is the most likely cause of his shortness of breath?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bronchospasm"
+    },
+    {
+     "letter": "B",
+     "text": "Diaphragmatic paralysis"
+    },
+    {
+     "letter": "C",
+     "text": "Failure of intercostal muscle"
+    },
+    {
+     "letter": "D",
+     "text": "Left ventricular failure"
+    },
+    {
+     "letter": "E",
+     "text": "Panacinar emphysema"
+    },
+    {
+     "letter": "F",
+     "text": "Pleural effusions"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "stem": "A 14-month-old infant is brought to the physician because of four episodes of loss of consciousness over the past month. While in the office, the infant has a typical episode. Prior to onset, the infant became fretful when his pacifier was taken away. He cried for 30 seconds, then stopped crying and breathing and became rigid and cyanotic. There are no clonic movements and no response to noxious stimuli. His eyes deviate upward conjugately; the pupils do not respond to direct or consensual light. Faint heart sounds are heard on apical auscultation; a pulse cannot be located. He recovers without intervention and returns to normal behavior within 10 minutes. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Absence seizure"
+    },
+    {
+     "letter": "B",
+     "text": "Adverse effect of medication"
+    },
+    {
+     "letter": "C",
+     "text": "Breath-holding episode"
+    },
+    {
+     "letter": "D",
+     "text": "Carotid artery trauma"
+    },
+    {
+     "letter": "E",
+     "text": "Narcolepsy-cataplexy"
+    },
+    {
+     "letter": "F",
+     "text": "Ventricular tachyarrhythmia"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "stem": "A 22-year-old woman comes to the physician because she has had a black spot that occludes her vision in her right eye for 1 day. She also has pain in the right eye. There is no history of trauma. Examination shows visual acuity of 20/20 in the left eye; the best corrected vision in the right eye is 20/200. The left pupil is normal; the right reacts sluggishly to direct light but consensually. Funduscopic examination shows no abnormalities. The eyes are not injected. Which of the following is the most likely site of the lesion?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cerebellum"
+    },
+    {
+     "letter": "B",
+     "text": "Cranial nerve II"
+    },
+    {
+     "letter": "C",
+     "text": "Cranial nerve III"
+    },
+    {
+     "letter": "D",
+     "text": "Cranial nerve IV"
+    },
+    {
+     "letter": "E",
+     "text": "Cranial nerve VI"
+    },
+    {
+     "letter": "F",
+     "text": "Extraocular muscles"
+    },
+    {
+     "letter": "G",
+     "text": "Medial longitudinal fasciculus"
+    },
+    {
+     "letter": "H",
+     "text": "Neuromuscular junction"
+    },
+    {
+     "letter": "I",
+     "text": "Retina"
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "stem": "A 22-year-old college student comes to the student health center after an episode during which he found himself unable to move for several seconds after awakening. The episode occurred during the college's spring break 2 weeks ago, when he awoke after having fallen asleep on the beach. He has no history of similar symptoms. The patient is not having academic difficulties, although he admits to recent stress caused by the examinations that he took just before the spring break. His medical history is noncontributory. Vital signs are within normal limits. Examination shows no abnormalities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Reassurance"
+    },
+    {
+     "letter": "B",
+     "text": "Polysomnography and multiple sleep latency test"
+    },
+    {
+     "letter": "C",
+     "text": "Psychiatric assessment"
+    },
+    {
+     "letter": "D",
+     "text": "Toxicology screening"
+    },
+    {
+     "letter": "E",
+     "text": "Sleep-deprived EEG"
+    },
+    {
+     "letter": "F",
+     "text": "MRI of the brain"
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "stem": "An 82-year-old woman is brought to the physician because of a 6-month history of neck pain radiating to her left hand. She has also had neck stiffness and difficulty maintaining her balance while walking. She has osteoarthritis, Crohn disease, gastroesophageal reflux disease, and hyperlipidemia. Current medications include ranitidine, cholestyramine, mesalamine, and ibuprofen. Examination shows moderately decreased range of motion of the neck. There is mild weakness and atrophy of the hands and forearms and increased muscle tone of the lower extremities. The triceps reflexes are absent, the biceps and brachioradialis reflexes are intact, and the knee and ankle jerk reflexes are increased. Babinski sign is present bilaterally. Sensation to pinprick and temperature is decreased over the dorsal forearms and hands. Her gait is broad based and stiff. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bilateral brachial plexopathy"
+    },
+    {
+     "letter": "B",
+     "text": "Bilateral median and ulnar mononeuropathy"
+    },
+    {
+     "letter": "C",
+     "text": "Cervical spondylotic myelopathy"
+    },
+    {
+     "letter": "D",
+     "text": "Parasagittal meningioma"
+    },
+    {
+     "letter": "E",
+     "text": "Subacute combined degeneration"
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "stem": "A 62-year-old man is brought to the emergency department because of a 1-week history of urinary hesitancy, leg weakness, and difficulty walking; he says that he falls occasionally. He has a 1-month history of sharp right-sided abdominal pain that is exacerbated by coughing, sneezing, and lying flat; the pain now radiates posteriorly to the interscapular region. At his last examination 3 days ago, testing for gallbladder disease was negative. He has hypertension treated with atenolol. His temperature is 37.1\u00b0C (98.8\u00b0F), pulse is 80/min, and blood pressure is 140/70 mm Hg. Examination shows tenderness to percussion over the midthoracic spine. Muscle strength is 4/5 in the iliopsoas, hamstrings, and anterior tibialis muscles bilaterally; it is otherwise full. Deep tendon reflexes are 2+ in the upper extremities and 3+ in the knees and ankles. Babinski sign is present bilaterally. Sensation to pinprick and temperature is decreased below the costal margin, and sensation to vibration is absent below the ankles. Intravenous administration of which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Ceftriaxone"
+    },
+    {
+     "letter": "B",
+     "text": "Dexamethasone"
+    },
+    {
+     "letter": "C",
+     "text": "Furosemide"
+    },
+    {
+     "letter": "D",
+     "text": "Heparin"
+    },
+    {
+     "letter": "E",
+     "text": "Mannitol"
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "stem": "A 67-year-old woman is brought to the emergency department 1 hour after the sudden onset of right facial weakness. She has hypertension treated with lisinopril and hyperlipidemia treated with atorvastatin. She has smoked one pack of cigarettes daily for 35 years. Her pulse is 76/min, and blood pressure is 168/90 mm Hg. Examination shows right facial weakness of the forehead and lower face. There is decreased hearing and tinnitus on the right. Finger-nose testing shows mild ataxia on the right. An MRI of the brain is most likely to show an infarction in which of the following areas?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Internal capsule"
+    },
+    {
+     "letter": "B",
+     "text": "Medulla"
+    },
+    {
+     "letter": "C",
+     "text": "Midbrain"
+    },
+    {
+     "letter": "D",
+     "text": "Pons"
+    },
+    {
+     "letter": "E",
+     "text": "Temporal lobe"
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "stem": "A 52-year-old man is brought to the emergency department from work 30 minutes after the sudden onset of blindness. He is unable to remember all the events leading up to his visual loss, but he states that earlier in the day he saw his boss in a compromising position; he is uncomfortable speaking about this and quickly changes the subject. He has not had any eye pain but says that he has a headache. He has a history of migraines treated with sumatriptan. Ophthalmic examination shows no evidence of trauma, erythema, or infection. He flinches when the physician rapidly raises her hand toward his face. Funduscopic examination shows no evidence of papilledema, optic neuritis, or retinal hemorrhage or detachment. A CT scan of the head shows no abnormalities. On mental status examination, he appears unaffected by his vision loss. His speech is normal, and he does not have any delusional behavior. When his wife arrives at the emergency department, he asks if he can go home and inquires about when he can return to work. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute stress disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Brief psychotic disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Conversion disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Malingering"
+    },
+    {
+     "letter": "E",
+     "text": "Migraine"
+    },
+    {
+     "letter": "F",
+     "text": "Occipital lobe infarct"
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "stem": "A 72-year-old woman is brought to the physician because of a 24-hour history of severe right ear pain, drooping of the right side of her face, and tearing of the right eye. She had a mild upper respiratory tract infection 1 week ago. She has type 2 diabetes mellitus currently treated with glyburide. She is in distress. Her temperature is 37\u00b0C (98.6\u00b0F). Examination shows rotatory nystagmus on lateral gaze. There is severe palsy of the right peripheral facial nerve with an inability to close the right eye. Examination shows a rash in the external auditory canal and hearing loss on the right. There is no nuchal rigidity. Which of the following is the most likely cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Borrelia burgdorferi infection"
+    },
+    {
+     "letter": "B",
+     "text": "Herpes zoster"
+    },
+    {
+     "letter": "C",
+     "text": "Measles"
+    },
+    {
+     "letter": "D",
+     "text": "Mucormycosis"
+    },
+    {
+     "letter": "E",
+     "text": "Pseudomonas aeruginosa infection"
+    },
+    {
+     "letter": "F",
+     "text": "Staphylococcal infection"
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "stem": "A 47-year-old woman is brought to the emergency department 1 hour after the onset of a severe headache that began suddenly while she was exercising at the gym. She rates her pain as a 10 on a 10-point scale and says it is present over her entire head. She has type 2 diabetes mellitus controlled with metformin. She is 172 cm (5 ft 7 in) tall and weighs 72 kg (158 lb); BMI is 25 kg/m\u00b2. She is alert and oriented. Vital signs are within normal limits. On examination, the right pupil is 5 mm and not reactive to light. Meningismus is present. The remainder of the examination, including neurologic examination, shows no abnormalities. The most likely cause of these findings is a lesion in which of the following arteries?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Anterior cerebral"
+    },
+    {
+     "letter": "B",
+     "text": "Basilar"
+    },
+    {
+     "letter": "C",
+     "text": "Middle cerebral"
+    },
+    {
+     "letter": "D",
+     "text": "Posterior communicating"
+    },
+    {
+     "letter": "E",
+     "text": "Proximal internal carotid"
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "stem": "A 37-year-old man comes to the physician because of a 6-month history of difficulty walking and a tremor of the right arm. He says that his movements have been slower. He has hypertension, schizophrenia, and gastroesophageal reflux disease. Current medications include hydrochlorothiazide, fluphenazine, benztropine, and ranitidine. His blood pressure is 108/72 mm Hg. Examination shows increased muscle tone in the right upper extremity; there is a resting tremor of the right hand and decreased right arm swing. His gait is short based. Mental status examination shows a restricted affect. Which of the following is most likely to improve this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Adding donepezil to the medication regimen"
+    },
+    {
+     "letter": "B",
+     "text": "Adding risperidone to the medication regimen"
+    },
+    {
+     "letter": "C",
+     "text": "Discontinuing benztropine"
+    },
+    {
+     "letter": "D",
+     "text": "Discontinuing fluphenazine"
+    },
+    {
+     "letter": "E",
+     "text": "Discontinuing ranitidine"
+    }
+   ]
+  },
+  {
+   "number": 36,
+   "stem": "A 25-year-old woman comes to the physician because of a 1-year history of depressed mood and episodes of daytime sleepiness despite getting an adequate amount of sleep at night. She takes daily naps that are marked by visions of bloody bodies before she falls asleep or upon awakening. She is frightened by these visions but cannot control her urge to sleep; she wakes up refreshed. She has smoked one pack of cigarettes daily for 8 years and drinks one to two cups of coffee daily. She does not use illicit drugs. She is 180 cm (5 ft 11 in) tall and weighs 75 kg (165 lb); BMI is 23 kg/m\u00b2. Her temperature is 36\u00b0C (96.8\u00b0F), pulse is 80/min, and blood pressure is 120/80 mm Hg. Neurologic examination shows no focal findings. Mental status examination shows anxiety and a mildly depressed mood. An ECG shows no abnormalities. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Brief psychotic disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Major depressive disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Narcolepsy"
+    },
+    {
+     "letter": "D",
+     "text": "Nightmare disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Sleep apnea"
+    }
+   ]
+  },
+  {
+   "number": 37,
+   "stem": "A 56-year-old woman is brought to the emergency department 20 minutes after a simple partial seizure. A CT scan of the head shows a 1.5-cm, uniformly and intensely enhancing parasagittal mass in the left frontal region. Further evaluation for a primary lesion is negative. Examination shows mild weakness of the right lower extremity. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Astrocytoma"
+    },
+    {
+     "letter": "B",
+     "text": "Ependymoma"
+    },
+    {
+     "letter": "C",
+     "text": "Glioblastoma multiforme"
+    },
+    {
+     "letter": "D",
+     "text": "Meningioma"
+    },
+    {
+     "letter": "E",
+     "text": "Schwannoma"
+    }
+   ]
+  },
+  {
+   "number": 38,
+   "stem": "A 72-year-old man with a history of atrial fibrillation comes to the emergency department 2 hours after the sudden onset of visual problems. He states that he was fine until this afternoon when he started walking into objects that were located on his right side. While driving himself to the hospital, he sideswiped a parked car. His only medication is daily aspirin. On arrival, his pulse is 68/min and irregular, and blood pressure is 140/70 mm Hg. Neurologic examination shows a right homonymous hemianopia. Pupils are equal and reactive, and funduscopic examination shows no abnormalities. Muscle strength and sensation are normal. Mental status examination shows no abnormalities. Which of the following arteries is most likely to be occluded?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Basilar"
+    },
+    {
+     "letter": "B",
+     "text": "Left anterior cerebral"
+    },
+    {
+     "letter": "C",
+     "text": "Left internal carotid"
+    },
+    {
+     "letter": "D",
+     "text": "Left middle cerebral"
+    },
+    {
+     "letter": "E",
+     "text": "Left ophthalmic"
+    },
+    {
+     "letter": "F",
+     "text": "Left posterior cerebral"
+    },
+    {
+     "letter": "G",
+     "text": "Right anterior cerebral"
+    },
+    {
+     "letter": "H",
+     "text": "Right internal carotid"
+    },
+    {
+     "letter": "I",
+     "text": "Right middle cerebral"
+    },
+    {
+     "letter": "J",
+     "text": "Right ophthalmic"
+    },
+    {
+     "letter": "K",
+     "text": "Right posterior cerebral"
+    }
+   ]
+  },
+  {
+   "number": 39,
+   "stem": "A 35-year-old woman comes to the physician because of a 14-day history of progressively severe headaches, mild neck soreness, and photophobia. Twelve weeks ago, she was treated with x-ray radiation therapy and methotrexate, vincristine, procarbazine, and prednisone for stage IVB Hodgkin disease with a large anterior mediastinal mass; the only complication of therapy was a brief episode of fever and neutropenia. Her temperature now is 37.8\u00b0C (100\u00b0F). She does not appear acutely ill. Examination shows a mildly rigid neck. Neurologic examination shows no papilledema. Lymph nodes, liver, and spleen are not palpable. Cardiopulmonary examination and x-rays of the chest show normal findings. Serum glucose concentration is 70 mg/dL. Results of lumbar puncture show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Intramuscular meperidine"
+    },
+    {
+     "letter": "B",
+     "text": "Intravenous amphotericin B"
+    },
+    {
+     "letter": "C",
+     "text": "Intravenous ceftriaxone"
+    },
+    {
+     "letter": "D",
+     "text": "Intravenous methylprednisolone"
+    },
+    {
+     "letter": "E",
+     "text": "Intravenous penicillin G"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 35-year-old woman comes to the physician because of a 14-day history of progressively severe headaches, mild neck soreness, and photophobia. Twelve weeks ago, she was treated with x-ray radiation therapy and methotrexate, vincristine, procarbazine, and prednisone for stage IVB Hodgkin disease with a large anterior mediastinal mass; the only complication of therapy was a brief episode of fever and neutropenia. Her temperature now is 37.8\u00b0C (100\u00b0F). She does not appear acutely ill. Examination shows a mildly rigid neck. Neurologic examination shows no papilledema. Lymph nodes, liver, and spleen are not palpable. Cardiopulmonary examination and x-rays of the chest show normal findings. Serum glucose concentration is 70 mg/dL. Results of lumbar puncture show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Glucose",
+       "15 mg/dL"
+      ],
+      [
+       "Protein",
+       "120 mg/dL"
+      ],
+      [
+       "Leukocyte count",
+       "500/mm\u00b3"
+      ],
+      [
+       "Segmented neutrophils",
+       "10%",
+       1
+      ],
+      [
+       "Monocytes",
+       "90%",
+       1
+      ],
+      [
+       "Erythrocyte count",
+       "0/mm\u00b3"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most appropriate pharmacotherapy?"
+    }
+   ]
+  },
+  {
+   "number": 40,
+   "stem": "A 52-year-old woman comes to the physician because of a 2-week history of moderate pain, numbness, and tingling in her right hand. She states that the pain is worse at night and is not relieved with acetaminophen or ibuprofen. She has a 10-year history of chronic lymphocytic (Hashimoto) thyroiditis treated with thyroid hormone therapy. Vital signs are within normal limits. On examination, tapping the palmar surface of the right wrist elicits a tingling sensation in the thumb and index fingers. Her serum thyroid-stimulating hormone concentration is 2 \u00b5U/mL. Which of the following is the most likely mechanism of this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Immunologic damage to the brachial nerve"
+    },
+    {
+     "letter": "B",
+     "text": "Immunologic damage to the median nerve"
+    },
+    {
+     "letter": "C",
+     "text": "Immunologic damage to the radial nerve"
+    },
+    {
+     "letter": "D",
+     "text": "Immunologic damage to the ulnar nerve"
+    },
+    {
+     "letter": "E",
+     "text": "Mechanical entrapment of the brachial nerve"
+    },
+    {
+     "letter": "F",
+     "text": "Mechanical entrapment of the median nerve"
+    },
+    {
+     "letter": "G",
+     "text": "Mechanical entrapment of the radial nerve"
+    },
+    {
+     "letter": "H",
+     "text": "Mechanical entrapment of the ulnar nerve"
+    }
+   ]
+  },
+  {
+   "number": 41,
+   "stem": "After falling from a horse during a steeplechase, a 42-year-old man has immediate paralysis in all four extremities and has loss of sensation below the clavicles bilaterally. On examination by paramedics, he is alert, dyspneic, and unable to move his extremities or trunk. His pulse is 98/min, respirations are 28/min, and blood pressure is 150/90 mm Hg. After transport to a trauma center, his sensory examination returns to normal, and he regains normal strength of the arms and forearms, although the hands and lower extremities remain weak. Examination shows bladder distention. An MRI of the cervical spine shows contusion with edema of the spinal cord at C3 and C4. Plain x-rays of the cervical spine show a nondisplaced fracture of the vertebral body of C3. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Intravenous ceftriaxone therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Intravenous labetalol therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Intravenous mannitol therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Intravenous methylprednisolone therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Oral prednisone therapy"
+    },
+    {
+     "letter": "F",
+     "text": "Surgical exploration of the cervical spine"
+    }
+   ]
+  },
+  {
+   "number": 42,
+   "stem": "A 47-year-old man is brought to the emergency department by police after he was found in a state of confusion outside a convenience store. He says he feels anxious. He has not had fever, headache, abdominal pain, nausea, or vomiting. He has a 3-year history of uncontrolled hypertension. He has no allergies and takes no medications. He does not smoke. He usually drinks 12 to 14 beers daily. He says he has never used illicit drugs. He is disheveled and agitated and picks at imaginary things in the air. He is disoriented to person, place, and time. His temperature is 37.5\u00b0C (99.5\u00b0F), pulse is 110/min, and blood pressure is 160/105 mm Hg. Examination shows diaphoresis and tremulousness. There is seborrhea and rosacea of the face. There are no signs of head trauma. The neck is supple. There is diffuse hyperreflexia. Babinski sign is absent bilaterally. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute subdural hematoma"
+    },
+    {
+     "letter": "B",
+     "text": "Alcohol intoxication"
+    },
+    {
+     "letter": "C",
+     "text": "Brief psychotic disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Cocaine intoxication"
+    },
+    {
+     "letter": "E",
+     "text": "Delirium tremens"
+    },
+    {
+     "letter": "F",
+     "text": "Encephalitis"
+    },
+    {
+     "letter": "G",
+     "text": "Hypoglycemia"
+    },
+    {
+     "letter": "H",
+     "text": "Meningitis"
+    }
+   ]
+  },
+  {
+   "number": 43,
+   "stem": "A 6-month-old boy is admitted to the hospital for evaluation of spasms. The child's father and a paternal aunt are mildly retarded and have seizures. The father has acneiform lesions on his cheeks, but without comedones. Examination of the patient shows five 1- to 2-cm depigmented areas on the chest and flexor surfaces of the upper and lower extremities. A CT scan of the head shows a subependymal calcification near the foramen of Monro on the left. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Idiopathic hypercalcemia"
+    },
+    {
+     "letter": "B",
+     "text": "Neurofibromatosis"
+    },
+    {
+     "letter": "C",
+     "text": "Sturge-Weber syndrome"
+    },
+    {
+     "letter": "D",
+     "text": "TORCH syndrome"
+    },
+    {
+     "letter": "E",
+     "text": "Tuberous sclerosis"
+    }
+   ]
+  },
+  {
+   "number": 44,
+   "stem": "A 62-year-old man comes to the physician because of a 4-month history of progressive difficulty climbing stairs, generalized muscle pain, and dry mouth. He has hypertension, type 2 diabetes mellitus, and hyperlipidemia. Current medications include atorvastatin, atenolol, and glyburide. He has smoked two packs of cigarettes daily for 30 years. At his last visit 6 weeks ago, an x-ray of the chest showed a solitary lung nodule. Today, his pulse is 80/min, respirations are 14/min, and blood pressure is 136/82 mm Hg. Examination of the lower extremities shows bilateral proximal weakness and hyporeflexia. Electromyography and nerve conduction studies show an incremental increase in the amplitude of evoked motor response. Which of the following is most likely to have prevented these symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Smoking cessation"
+    },
+    {
+     "letter": "B",
+     "text": "Daily aspirin therapy"
+    },
+    {
+     "letter": "C",
+     "text": "Discontinuing atenolol therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Discontinuing atorvastatin therapy"
+    },
+    {
+     "letter": "E",
+     "text": "More aggressive treatment of high blood pressure"
+    }
+   ]
+  },
+  {
+   "number": 45,
+   "stem": "A 30-year-old construction worker comes to the physician because of constant midlower back pain for 1 month. He has no leg pain. Straight-leg raising causes discomfort only in the low back. Sensorimotor examination is normal. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Restriction of heavy lifting until the pain resolves and instruction in proper body mechanics"
+    },
+    {
+     "letter": "B",
+     "text": "Bed rest and oral analgesics"
+    },
+    {
+     "letter": "C",
+     "text": "Vocational rehabilitation and change in occupation"
+    },
+    {
+     "letter": "D",
+     "text": "Epidural injection of corticosteroids and nonsteroidal anti-inflammatory drugs"
+    },
+    {
+     "letter": "E",
+     "text": "Intervertebral disc excision and fusion"
+    }
+   ]
+  },
+  {
+   "number": 46,
+   "stem": "A 32-year-old man comes to the physician because of a 6-month history of deep aching neck and shoulder pain, progressive weakness of his hands, and poor coordination. Two years ago, he had a whiplash injury that resolved without treatment over a 3-month period. Neurologic examination shows hyporeflexia of the upper extremities. He has atrophy of intrinsic hand muscles bilaterally. There is asymmetric decreased strength of grip and finger abduction and extension. Sensation to pinprick is decreased over the upper torso and shoulders. Which of the following is the most likely cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Amyotrophic lateral sclerosis"
+    },
+    {
+     "letter": "B",
+     "text": "Anterior spinal artery syndrome"
+    },
+    {
+     "letter": "C",
+     "text": "Brown-S\u00e9quard syndrome"
+    },
+    {
+     "letter": "D",
+     "text": "Posterior cord syndrome"
+    },
+    {
+     "letter": "E",
+     "text": "Subacute combined degeneration"
+    },
+    {
+     "letter": "F",
+     "text": "Syringomyelia"
+    }
+   ]
+  },
+  {
+   "number": 47,
+   "stem": "A previously healthy 13-year-old girl is brought to the emergency department 1 hour after a generalized tonic-clonic seizure that occurred at school. Her teacher noted that the seizure was preceded by jerking of the right arm. She had a similar episode 8 months ago. Examination at that time showed no abnormalities, and no treatment was begun. She was born in Mexico, and she and her parents have made occasional trips to rural Mexico; their last visit was 2 years ago. She was lethargic on arrival to the emergency department, but she is now awake and alert. Her temperature is 37\u00b0C (98.6\u00b0F). The neck is supple. Neurologic examination shows no abnormalities. Her leukocyte count is 6400/mm\u00b3. A CT scan of the head is shown. Which of the following is the most appropriate screening test for family members of this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Examination of the stool for ova and parasites"
+    },
+    {
+     "letter": "B",
+     "text": "Rapid plasma reagin"
+    },
+    {
+     "letter": "C",
+     "text": "Stool culture for Coccidioides immitis"
+    },
+    {
+     "letter": "D",
+     "text": "Stool culture for Histoplasma capsulatum"
+    },
+    {
+     "letter": "E",
+     "text": "Stool culture for Toxoplasma gondii"
+    },
+    {
+     "letter": "F",
+     "text": "Urine culture for cytomegalovirus"
+    },
+    {
+     "letter": "G",
+     "text": "CT scan of the head"
+    }
+   ],
+   "figure": {
+    "file": "figures/neuro6_item47_fig1.png",
+    "caption": "CT scan of the head, shown right of the stem"
+   }
+  },
+  {
+   "number": 48,
+   "stem": "A 6-year-old girl is brought to the physician because of a 1-week history of progressive weakness and numbness of the legs. This morning, she had urinary incontinence. One year ago, she underwent resection of a medulloblastoma and placement of a ventriculoperitoneal shunt for residual hydrocephalus; her postoperative course had been uncomplicated. Currently, she is drowsy and irritable. Her temperature is 37.5\u00b0C (99.5\u00b0F), pulse is 82/min, respirations are 24/min, and blood pressure is 126/54 mm Hg. Funduscopic examination shows no abnormalities. Examination of the lower extremities shows weakness and diffuse sensory loss; deep tendon reflexes are decreased. Which of the following is the most likely underlying mechanism for these symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Local recurrence of the medulloblastoma"
+    },
+    {
+     "letter": "B",
+     "text": "Metastatic spread of the cancer hematogenously"
+    },
+    {
+     "letter": "C",
+     "text": "Metastatic spread of the cancer through cerebrospinal fluid pathways"
+    },
+    {
+     "letter": "D",
+     "text": "Radiation necrosis of the brain stem"
+    },
+    {
+     "letter": "E",
+     "text": "Thrombosis of the anterior spinal artery"
+    },
+    {
+     "letter": "F",
+     "text": "Thrombosis of the superior sagittal sinus"
+    }
+   ]
+  },
+  {
+   "number": 49,
+   "stem": "A 45-year-old woman is brought to the emergency department 30 minutes after a generalized tonic-clonic seizure lasting 1 minute. She had a headache 6 hours ago and nausea and vomiting 2 hours ago. She has no history of seizures and has had no medical problems other than hypertension treated with enalapril and hydrochlorothiazide. Her temperature is 37.2\u00b0C (99\u00b0F), pulse is 100/min and regular, respirations are 16/min, and blood pressure is 230/140 mm Hg. She appears drowsy but is responsive to commands. Examination shows no abnormalities other than the funduscopic findings shown. Which of the following is the most appropriate initial pharmacotherapy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Clonidine"
+    },
+    {
+     "letter": "B",
+     "text": "Furosemide"
+    },
+    {
+     "letter": "C",
+     "text": "Lisinopril"
+    },
+    {
+     "letter": "D",
+     "text": "Nitroprusside"
+    },
+    {
+     "letter": "E",
+     "text": "Propranolol"
+    }
+   ],
+   "figure": {
+    "file": "figures/neuro6_item49_fig1.png",
+    "caption": "Funduscopic photograph, shown right of the stem"
+   }
+  },
+  {
+   "number": 50,
+   "stem": "A 42-year-old woman comes to the physician because of a 4-day history of progressive weakness and numbness in her legs and blurred vision and discomfort in both eyes. She has no history of serious illness and takes no medications. Visual acuity is 20/80 bilaterally. Examination shows bilateral optic disc edema. Muscle strength is 5/5 in the upper extremities and 4/5 in the lower extremities. Deep tendon reflexes are 2+ in the upper extremities and 4+ in the lower extremities. Babinski sign is present bilaterally. A lumbar puncture is performed. Analysis of the cerebrospinal fluid shows:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Abnormal echocardiography"
+    },
+    {
+     "letter": "B",
+     "text": "Antinuclear antibodies in the serum"
+    },
+    {
+     "letter": "C",
+     "text": "Aquaporin-4 autoantibodies in the cerebrospinal fluid"
+    },
+    {
+     "letter": "D",
+     "text": "Decreased peripheral nerve conduction velocities"
+    },
+    {
+     "letter": "E",
+     "text": "Decreased serum copper concentration"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 42-year-old woman comes to the physician because of a 4-day history of progressive weakness and numbness in her legs and blurred vision and discomfort in both eyes. She has no history of serious illness and takes no medications. Visual acuity is 20/80 bilaterally. Examination shows bilateral optic disc edema. Muscle strength is 5/5 in the upper extremities and 4/5 in the lower extremities. Deep tendon reflexes are 2+ in the upper extremities and 4+ in the lower extremities. Babinski sign is present bilaterally. A lumbar puncture is performed. Analysis of the cerebrospinal fluid shows:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Glucose",
+       "80 mg/dL"
+      ],
+      [
+       "Total protein",
+       "105 mg/dL"
+      ],
+      [
+       "WBC",
+       "50/mm\u00b3"
+      ],
+      [
+       "RBC",
+       "5/mm\u00b3"
+      ],
+      [
+       "Oligoclonal bands",
+       "0 bands"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "An MRI of the brain shows multiple periventricular white matter lesions. An MRI of the thoracic spine shows an abnormal T2 signal and mild enhancement within the thoracic cord spanning T3 to T6. Which of the following abnormalities is most likely to be noted on further testing in this patient?"
+    }
+   ]
+  }
+ ]
+}

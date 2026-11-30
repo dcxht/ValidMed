@@ -339,6 +339,13 @@
      "items": 50,
      "loaded": true,
      "structured": "data/neuro5"
+    },
+    {
+     "n": 6,
+     "dir": "neuro-6",
+     "items": 50,
+     "loaded": true,
+     "structured": "data/neuro6"
     }
    ]
   },
