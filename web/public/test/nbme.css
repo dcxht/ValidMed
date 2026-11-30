@@ -382,6 +382,7 @@ html.structured #exam .choices { display: none; }
 .qfig { display: block; max-width: 100%; max-height: 320px; width: auto; height: auto;
   object-fit: contain; margin: .6em 0; cursor: zoom-in; }
 .qfig.qfig-right { float: right; max-width: 42%; max-height: none; margin: 0 0 .8em 16px; }
+.qfig.qfig-right.qfig-multi { max-width: 24%; }
 .qfig.qfig-zoom { max-width: 100%; max-height: none; cursor: zoom-out; }
 .optionOutline { clear: both; }
 /* Structured options use the captured client markup (its-item-table ITSMCOptionTable,

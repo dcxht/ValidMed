@@ -136,20 +136,25 @@ function renderStructured(n, container, opts) {
   container.dataset.item = n;
   const wrap = document.createElement('div');
   wrap.className = 'qitem';
-  const fig = it.figure;
-  const figAbove = fig && /above/i.test(fig.caption || '');
-  const figRight = fig && /right of/i.test(fig.caption || '');
+  const figs = (it.figures && it.figures.length) ? it.figures : (it.figure ? [it.figure] : []);
+  const figAbove = figs.length > 0 && figs.every(f => /above/i.test(f.caption || ''));
+  const figRight = figs.length > 0 && figs.every(f => /right of/i.test(f.caption || ''));
   const addFig = () => {
-    const img = document.createElement('img');
-    img.className = 'qfig' + (figRight ? ' qfig-right' : '');
-    img.src = CFG.structured + '/' + fig.file;
-    img.alt = fig.caption || ('Figure for item ' + n);
-    img.title = 'Click to view full size';
-    img.addEventListener('click', () => {
-      const zoomed = img.classList.toggle('qfig-zoom');
-      img.title = zoomed ? 'Click to return to fit size' : 'Click to view full size';
-    });
-    wrap.appendChild(img);
+    // Right-floated figures stack right-to-left; reverse DOM order so the
+    // source's left-to-right figure order is preserved on screen.
+    const ordered = figRight ? [...figs].reverse() : figs;
+    for (const fig of ordered) {
+      const img = document.createElement('img');
+      img.className = 'qfig' + (figRight ? ' qfig-right' : '') + (figRight && figs.length > 1 ? ' qfig-multi' : '');
+      img.src = CFG.structured + '/' + fig.file;
+      img.alt = fig.caption || ('Figure for item ' + n);
+      img.title = 'Click to view full size';
+      img.addEventListener('click', () => {
+        const zoomed = img.classList.toggle('qfig-zoom');
+        img.title = zoomed ? 'Click to return to fit size' : 'Click to view full size';
+      });
+      wrap.appendChild(img);
+    }
   };
   if (it.linked_set && it.linked_set.header) {
     const h = document.createElement('div');
@@ -198,7 +203,7 @@ function renderStructured(n, container, opts) {
   }
   if (figRight) addFig();
   wrap.appendChild(stem);
-  if (fig && !figAbove && !figRight) addFig();
+  if (figs.length && !figAbove && !figRight) addFig();
   if (it.choice_columns) {
     const c = document.createElement('div');
     c.className = 'qcols';
