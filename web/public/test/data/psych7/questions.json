@@ -1,0 +1,1444 @@
+{
+ "form": "Psych7",
+ "title": "Psychiatry Self-Assessment, Form 7",
+ "item_count": 50,
+ "items": [
+  {
+   "number": 1,
+   "stem": "A 14-year-old girl is brought to the physician by her mother for a routine well-child examination. Her mother expresses concern that her daughter refuses to comply with her usual bedtime and frequently stays awake reading well past the time that her parents have set for her to go to sleep. Occasionally, she wakes up tired and does not want to go to school. Her mother reports that her daughter has become more argumentative lately and has begun to question the family rules. She was treated with methylphenidate for 2 years beginning at the age of 7 years for attention-deficit/hyperactivity disorder. Her pulse is 64/min, and blood pressure is 102/70 mm Hg. Physical examination shows mild acneiform lesions over the face and neck. There is no evidence of jaundice. On mental status examination, she is mildly anxious. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Family therapy"
+    },
+    {
+     "letter": "B",
+     "text": "Individual psychotherapy"
+    },
+    {
+     "letter": "C",
+     "text": "Measurement of serum thyrotropin-releasing hormone concentration"
+    },
+    {
+     "letter": "D",
+     "text": "Parental education about adolescent development"
+    },
+    {
+     "letter": "E",
+     "text": "Polysomnography"
+    },
+    {
+     "letter": "F",
+     "text": "Reinstitute methylphenidate therapy"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "stem": "A 25-year-old woman comes to the physician because of a 3-month history of daily thoughts of attacking her 2-year-old son with a knife. She is very distressed by these thoughts and cannot get the images out of her mind, but she is convinced that she would never actually harm her child. She has no history of serious medical or psychiatric illness and takes no medications. She does not smoke cigarettes, drink alcohol, or use illicit drugs. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 80/min, respirations are 12/min, and blood pressure is 135/85 mm Hg. Physical examination shows no other abnormalities. On mental status examination, she is cooperative. She has an anxious mood; she says she is not depressed. She is oriented to person, place, and time. Her thought process is logical and coherent. There is no evidence of auditory or visual hallucinations. Which of the following is the most appropriate pharmacotherapy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Buspirone"
+    },
+    {
+     "letter": "B",
+     "text": "Cyproheptadine"
+    },
+    {
+     "letter": "C",
+     "text": "Lorazepam"
+    },
+    {
+     "letter": "D",
+     "text": "Paroxetine"
+    },
+    {
+     "letter": "E",
+     "text": "Risperidone"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "stem": "One day after undergoing an elective cholecystectomy, a 72-year-old woman becomes confused and belligerent. She has a 2-year history of mild dementia, Alzheimer type. She takes no medications. Intramuscular haloperidol is administered, and 1 hour later, she begins to repetitively hyperextend her neck. She also has repetitive conjugate upward movements of the eyes that she says she cannot control. Examination shows no other abnormalities. Which of the following is the most likely cause of this patient's current symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acetylcholine blockade"
+    },
+    {
+     "letter": "B",
+     "text": "Acetylcholine excess"
+    },
+    {
+     "letter": "C",
+     "text": "Dopamine blockade"
+    },
+    {
+     "letter": "D",
+     "text": "Dopamine excess"
+    },
+    {
+     "letter": "E",
+     "text": "Serotonin blockade"
+    },
+    {
+     "letter": "F",
+     "text": "Serotonin excess"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "stem": "A 27-year-old man comes to the physician because of sadness and difficulty falling asleep since he and his wife separated 3 weeks ago. He has had no changes in energy or appetite. He enjoys spending time with friends, which he says distracts him from the separation. He is hopeful that he and his wife will work through their conflicts with therapy and time apart. He has no history of serious illness. His sister has major depressive disorder well controlled with sertraline. Physical examination of the patient shows no abnormalities. On mental status examination, his mood is sad, and he is tearful. His thought process is logical. There is no evidence of suicidal ideation or hallucinations. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute stress disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Adjustment disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Bereavement"
+    },
+    {
+     "letter": "D",
+     "text": "Conversion disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Major depressive disorder"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "stem": "An 18-year-old woman is brought to the office by her mother for a pregnancy test because the patient claims that she is carrying the child of a famous rock star. She says she had not told her parents about the relationship because of her boyfriend's need for privacy. She also says that he cannot call her at home but has regularly talked to her through a television newscaster during the past week. Her excitement at becoming pregnant prompted her to tell her parents. During the past 2 months, they have noticed behavior changes in their daughter, including collecting pictures of the star, spending excessive amounts of money on makeup and clothing, sleeping little, and becoming increasingly impatient and demanding with her family and friends. There is a family history of type 1 diabetes mellitus and major depressive disorder. The patient's temperature is 37\u00b0C (98.6\u00b0F), pulse is 73/min, and blood pressure is 105/68 mm Hg. Examination shows no abnormalities. Results of laboratory studies are within the reference ranges. A pregnancy test is negative. Toxicology screening is negative. When told that she is not pregnant, the patient is adamant that the test results are wrong. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute stress disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Bipolar disorder, manic"
+    },
+    {
+     "letter": "C",
+     "text": "Dissociative identity disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Obsessive-compulsive disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Schizophrenia"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "stem": "A 47-year-old man with alcohol use disorder is brought to the emergency department because of double vision and an inability to walk for 1 day. Examination shows sluggish pupillary response and horizontal nystagmus. There are palsies of the lateral rectus muscles bilaterally. He is disoriented to place and time. He falls when he attempts to walk. The most likely underlying cause of these findings is a deficiency of which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Folic acid"
+    },
+    {
+     "letter": "B",
+     "text": "Niacin"
+    },
+    {
+     "letter": "C",
+     "text": "Vitamin B\u2081 (thiamine)"
+    },
+    {
+     "letter": "D",
+     "text": "Vitamin B,"
+    },
+    {
+     "letter": "E",
+     "text": "Vitamin B , (cobalamin)"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "stem": "A 42-year-old man is brought to the office by his wife because of a 1-month history of progressive irritability and paranoia. His e-mail to her yesterday contained violent song lyrics and uncharacteristically rambling, paranoid statements about his parents. Four months ago, he bought a handgun. He has never threatened to harm anyone. His wife says she feels safe but worries that he will unintentionally \"do something stupid.\" She says he has always acted grandiose and promotes himself as a rock band manager, but he is \"really just a groupie.\" He is currently angry at a local rock band that he says owes him money for his services. His parents financially support him, his wife, and two children. He has no history of serious illness and takes no medications. On examination, he is cooperative, occasionally scans the room, and blinks every 3 seconds. Vital signs are within normal limits. Physical examination shows no abnormalities. On mental status examination, he has an annoyed mood and blunted affect. His thought process is circumferential; his answers are long and complex. When asked about the e-mail to his wife, he laughs and says she misunderstood it. He reports no hallucinations or suicidal or homicidal thoughts. He is able to recall three out of three items after 2 minutes and is fully oriented. Which of the following is the most appropriate next step to reduce this patient's potential danger to himself or to others?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Administer aripiprazole"
+    },
+    {
+     "letter": "B",
+     "text": "Arrange to remove the weapon from the patient's home"
+    },
+    {
+     "letter": "C",
+     "text": "Have the patient sign a contract for safety"
+    },
+    {
+     "letter": "D",
+     "text": "Notify the patient's parents and the rock band about his potential for danger"
+    },
+    {
+     "letter": "E",
+     "text": "Report the patient's behavior to child protective services"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "stem": "A 19-year-old man, who is a college student, comes to the office because of a 1-year history of progressive feelings of anxiety when he uses stairs or drives an automobile. He reports that when he climbs a flight of stairs at school, he becomes afraid that he will kick something onto the stairs that will cause someone else to fall. When he drives over a bump in his car, he is afraid that he ran someone over. In both situations, his anxiety and fear build until he returns and checks to ensure that no one is hurt. He often has to repeat this behavior several times. He says that he has been late for class on numerous occasions because he avoids staircases. He reports that he has few friends and prefers the company of his parents. His parents are aware of his symptoms and have encouraged him to seek help. Physical examination shows no abnormalities. On mental status examination, he appears mildly anxious and expresses concern about accidentally hurting someone. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Generalized anxiety disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Obsessive-compulsive disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Panic disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Social anxiety disorder (social phobia)"
+    },
+    {
+     "letter": "E",
+     "text": "Specific phobia"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "stem": "A 14-year-old girl comes to the clinic for a pregnancy test. She is not sure about the date of her last menstrual period. She has been sexually active for 6 months, and she and her sexual partner occasionally use condoms. She does not use contraception because, \"It hasn't happened yet, and I don't really think it could happen to me.\" She thinks that she cannot get pregnant without an orgasm. She will not use contraceptive jellies or spermicidal foams because \"they are gross.\" This patient's behavior and statements illustrate which of the following characteristics of adolescent development?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Abstract thinking"
+    },
+    {
+     "letter": "B",
+     "text": "Concrete thinking"
+    },
+    {
+     "letter": "C",
+     "text": "Delusional thinking"
+    },
+    {
+     "letter": "D",
+     "text": "Mature sexuality"
+    },
+    {
+     "letter": "E",
+     "text": "Sense of invulnerability"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "stem": "An 18-year-old girl is brought to the emergency department by her friends 20 minutes after losing consciousness at a party. Just before losing consciousness, she began to slur her words. Her friends say that there were alcohol, benzodiazepines, hallucinogens, narcotics, and stimulants at the party. They think that she was using one of these substances, but they do not know which one. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 68/min, respirations are 9/min, and blood pressure is 90/60 mm Hg. She responds to sternal rub with moaning and is unable to answer questions. The pupils are 1 to 2 mm and minimally reactive to light. Examination shows no nystagmus or involuntary movements. Use of which of the following substances is the most likely cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol"
+    },
+    {
+     "letter": "B",
+     "text": "Clonazepam"
+    },
+    {
+     "letter": "C",
+     "text": "Cocaine"
+    },
+    {
+     "letter": "D",
+     "text": "Heroin"
+    },
+    {
+     "letter": "E",
+     "text": "LSD"
+    },
+    {
+     "letter": "F",
+     "text": "PCP"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "stem": "Four days after open reduction and internal fixation of a tibial fracture, a 57-year-old woman becomes agitated. She believes that the nurses are experimenting on her and are not letting her sleep. She has hypertension and systemic lupus erythematosus. She has no history of psychiatric illness or substance abuse. Her medications include chloroquine, hydrochlorothiazide, meperidine, propranolol, and thyroxine. She appears tremulous. On mental status examination, she is oriented to person and place but not to time. She says that the nurses are trying to poison her. Which of the following medications is most likely responsible for this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Chloroquine"
+    },
+    {
+     "letter": "B",
+     "text": "Hydrochlorothiazide"
+    },
+    {
+     "letter": "C",
+     "text": "Meperidine"
+    },
+    {
+     "letter": "D",
+     "text": "Propranolol"
+    },
+    {
+     "letter": "E",
+     "text": "Thyroxine"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "stem": "A 32-year-old woman comes to the office as a new patient because of a 3-year history of constant abdominal pain, nausea and vomiting, and diarrhea that have become acutely more severe during the past 2 weeks. She also reports constant headache; painful, irregular, menstrual periods with heavy bleeding; occasional chest pain; and pain during intercourse. She reports, \"I am in pain 24 hours a day.\" Sometimes her headaches are so intense during times of stress that she becomes \"temporarily blind.\" She states that she has seen nearly a dozen physicians since her symptoms started because \"they don't seem to know what's wrong with me. I am a really complicated case. I need someone of your caliber and education.\" Vital signs are within normal limits. Physical examination shows shifting areas of tenderness throughout the abdomen. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Functional neurologic symptom disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Histrionic personality disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Illness anxiety disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Major depressive disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Psychological factors affecting medical condition"
+    },
+    {
+     "letter": "F",
+     "text": "Somatic symptom disorder"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "stem": "A 74-year-old widower comes to the physician because of gradually increasing insomnia over the past 2 years. He goes to bed at 11:30 PM and awakens at 5:00 AM. He sleeps soundly except for awakening to go to the bathroom once during the night. He is concerned because he used to sleep 8 hours daily. He is active and prepares his own meals. Medications include ranitidine at bedtime for gastroesophageal reflux disease and verapamil for hypertension. His pulse today is 88/min, and blood pressure is 160/88 mm Hg. He appears mildly anxious. Examination shows no other abnormalities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Reassure the patient that his sleep pattern is normal for his age"
+    },
+    {
+     "letter": "B",
+     "text": "Recommend staying up later to avoid getting up so early"
+    },
+    {
+     "letter": "C",
+     "text": "Recommend warm milk before bedtime"
+    },
+    {
+     "letter": "D",
+     "text": "Recommend an over-the-counter drug containing diphenhydramine at bedtime"
+    },
+    {
+     "letter": "E",
+     "text": "Prescribe temazepam at bedtime, as needed"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "stem": "A 37-year-old man comes to the physician because he is worried about speaking at a convention in a few weeks. He reports that he ruminates constantly about disappointing his boss. He says that when he practices his speech, he blushes, has sweaty hands and a racing pulse, and feels embarrassed. He does not go to parties or date because he is uncomfortable talking with people he does not know. He says that he feels conspicuous eating at restaurants because he imagines that other patrons are amused by him, and he has difficulty signing checks in front of a bank teller. His pulse is 86/min, respirations are 16/min, and blood pressure is 130/70 mm Hg. Examination shows hyperhidrosis. The hands are chapped, and the fingernails are extensively bitten. Results of laboratory studies are within the reference ranges. An ECG shows no abnormalities. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Delusional disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Generalized anxiety disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Obsessive-compulsive disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Agoraphobia"
+    },
+    {
+     "letter": "E",
+     "text": "Paranoid personality disorder"
+    },
+    {
+     "letter": "F",
+     "text": "Social anxiety disorder (social phobia)"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "stem": "A 26-year-old woman comes to the emergency department (ED) because of a broken arm that she says happened from a fall she sustained. The patient's medical record shows that this is her third visit to the ED during the past 6 months; the previous two visits were for a broken ankle and a concussion. When asked about her recent injuries, she states, \"I am sorry, but I am so clumsy.\" She states that she used to work as teacher but has stayed home since the birth of her third child 8 months ago. She says that the loss of her income has put a significant financial strain on the family and has required her husband to work two jobs. She has no history of psychiatric illness or significant medical history. She is alert and slightly disheveled. Her mood is mildly anxious and she often looks at her husband before answering any questions. Vital signs are within normal limits. Physical examination shows a swollen right forearm and several bruises on her upper extremities and stomach; when asked about these bruises, the patient says that she often bumps into things. Which of the following is the most appropriate first course of action for the physician to take?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Admit the patient to an inpatient psychiatric facility"
+    },
+    {
+     "letter": "B",
+     "text": "Contact the police"
+    },
+    {
+     "letter": "C",
+     "text": "Develop an emergency safety plan with the patient"
+    },
+    {
+     "letter": "D",
+     "text": "Recommend anger management therapy to the patient's husband"
+    },
+    {
+     "letter": "E",
+     "text": "Recommend the patient file an order of protection from her husband"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "stem": "A 59-year-old man comes to the office because of a 6-month history of increased difficulty maintaining an erection during sexual intercourse. One year ago, he was diagnosed with type 2 diabetes mellitus. He also has a 40-year history of obsessive-compulsive disorder. Medications are sertraline, clomipramine, risperidone, and metformin. He has been married for the past 28 years. The patient drinks five beers weekly. He is 190 cm (6 ft 3 in) tall and weighs 97 kg (215 lb); BMI is 27 kg/m\u00b2. Temperature is 37.0\u00b0C (98.6\u00b0F), pulse is 72/min, respirations are 10/min, and blood pressure is 130/88 mm Hg. Physical examination shows mild gynecomastia. Which of the following is the most likely cause of this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol consumption"
+    },
+    {
+     "letter": "B",
+     "text": "Diabetic neuropathy"
+    },
+    {
+     "letter": "C",
+     "text": "Metformin therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Risperidone therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Sertraline therapy"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "stem": "An 8-year-old boy is brought to the physician because of a 3-month history of falling asleep during school. He has mucopolysaccharidosis III and attends special education classes. His teacher notes that she has found him asleep at his desk on two occasions and is concerned that he may have had unwitnessed seizures. He has hyperactive and aggressive behavior treated with haloperidol. He also receives diphenhydramine at bedtime to help him fall asleep. He snores loudly and tosses and turns throughout the night. He awakens with a headache each morning that resolves quickly after arising. Examination shows multiple joint contractures and coarse facial features and hair. Which of the following is the most appropriate next step in evaluation?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Complete blood count"
+    },
+    {
+     "letter": "B",
+     "text": "EEG"
+    },
+    {
+     "letter": "C",
+     "text": "Polysomnography"
+    },
+    {
+     "letter": "D",
+     "text": "CT scan of the head"
+    },
+    {
+     "letter": "E",
+     "text": "Lumbar puncture"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "stem": "An 82-year-old man comes to the physician for a routine examination. For the past 2 months, he has felt fatigued and has slept only 4 to 5 hours nightly. He has stopped taking part in church and social activities. He reports that his appetite is \"pretty good, but food just doesn't taste the same.\" He has had a 2.3-kg (5-lb) weight loss since his last visit 6 months ago. He has hypertension, benign prostatic hyperplasia, and peptic ulcer disease. Current medications include ranitidine, terazosin, and hydrochlorothiazide. He is 185 cm (6 ft 1 in) tall and weighs 70 kg (155 lb); BMI is 20 kg/m\u00b2. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 82/min and regular, respirations are 18/min, and blood pressure is 160/96 mm Hg. Examination shows 1+ pedal edema. There is a mild tremor of the outstretched hands. The remainder of the physical examination shows no abnormalities. On mental status examination, his eyes are downcast. He speaks slowly and softly with a prolonged response latency and has difficulty concentrating on the questions. His mood is nonreactive. He is oriented to person and place. He knows the month, year, and day of the week but not the day of the month. He recalls two of three words after 5 minutes and can draw an intact clock face correctly. Which of the following is the most likely explanation for these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Adjustment disorder with depressed mood"
+    },
+    {
+     "letter": "B",
+     "text": "Dysthymic disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Major depressive disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Mood disorder secondary to a general medical condition"
+    },
+    {
+     "letter": "E",
+     "text": "Normal aging"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "stem": "A 52-year-old man is brought to the emergency department by police because of strange behavior after he was arrested for disturbing the residents in his neighborhood. For the past 6 months, he has been aggressively advertising for his New Age healing business by distributing leaflets. He runs the business from his house and claims that he has special abilities to cure all kinds of physical and mental ailments. He is extremely upset about being arrested and believes that the physician and police are conspiring against him and his business. He says, \"You don't understand doc! I really have special powers, and I can heal all the people in the waiting room.\" Physical examination shows no abnormalities. On mental status examination, he says that he has not had any psychiatric problems, depression, elevated mood, or auditory hallucinations. He sleeps 6 to 8 hours nightly. Laboratory studies are within the reference range. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bipolar disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Brief psychotic disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Delusional disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Schizoaffective disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Schizophrenia"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "stem": "A 10-year-old boy is brought to the physician as a new patient for a routine health maintenance examination. His mother reports that he was diagnosed with \"mild autism\" at the age of 4 years and has notable problems with attention. He attends special classes in public school and has mild intellectual disability disorder. She adds that he has a maternal cousin with similar symptoms. Physical examination shows large ears, head, and testes. Which of the following is the most likely cause of this patient's condition?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Congenital rubella"
+    },
+    {
+     "letter": "B",
+     "text": "FMR1 gene repeat"
+    },
+    {
+     "letter": "C",
+     "text": "MECP2 gene mutation"
+    },
+    {
+     "letter": "D",
+     "text": "Microdeletion on chromosome 7"
+    },
+    {
+     "letter": "E",
+     "text": "Prenatal alcohol exposure"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "stem": "A 24-year-old woman is brought to the emergency department 30 minutes after she was involved in a motor vehicle collision. She was the restrained front-seat passenger in a car that was struck from behind by a truck traveling at 5 mph. She remembers no significant jolting of her body as a result of the collision. Ten minutes after the collision, she developed weakness and loss of sensation on the left side of her body. Examination shows decreased visual acuity in the left eye. Senses of hearing, olfaction, and taste are decreased on the left side. She does not voluntarily move the left side of her face, and she has no voluntary movement of her left extremities. Deep tendon reflexes are 2+ bilaterally in all extremities. Babinski sign is absent. Sensation to vibration is decreased more on the left side of the forehead than on the right. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Carotid artery dissection"
+    },
+    {
+     "letter": "B",
+     "text": "Conversion disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Somatization disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Subdural hematoma"
+    },
+    {
+     "letter": "E",
+     "text": "Vertebral artery dissection"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "stem": "A 37-year-old woman comes to the physician for advice about a weight loss program. She has a history of major depressive disorder. Her last episode was 16 months ago, and she was treated with bupropion until 7 months ago. She currently takes no medications. She has been employed as a bank manager for the past 10 years. She is wearing multiple rings on each hand and has four piercings in each ear; she states that six of the piercings were done in the past 3 weeks. She is 160 cm (5 ft 3 in) tall and weighs 54 kg (119 lb); BMI is 21 kg/m\u00b2. Physical examination shows no abnormalities. On mental status examination, her eye contact is intense, and her speech is pressured. She says, \"Your nurse tells me my blood pressure and weight are perfect, but I want to make some changes in my life, including slimming down. I've become bored at the bank. I know your sister is a designer, and I love design. Can I call her and ask her where I can get top-notch training?\" Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bipolar disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Bulimia nervosa"
+    },
+    {
+     "letter": "C",
+     "text": "Cyclothymic disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Delusional disorder, erotomanic type"
+    },
+    {
+     "letter": "E",
+     "text": "Histrionic personality disorder"
+    },
+    {
+     "letter": "F",
+     "text": "Narcissistic personality disorder"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "stem": "A 40-year-old woman comes to the physician because of a 1-week history of severe anxiety, palpitations, and the sensation of a racing heart. Two months ago, she had the onset of anxiety and insomnia after she and her husband separated. She received a prescription for lorazepam at that time. She reports that the medication calmed her and helped her sleep. She says she occasionally took extra pills and finished the prescription before she could obtain a refill. She has no other history of serious illness and takes no other medications. She does not drink alcohol or use illicit drugs. She is diaphoretic. Her pulse is 90/min, respirations are 16/min, and blood pressure is 140/90 mm Hg. Physical examination shows bilateral hand tremors. On mental status examination, she has an anxious mood and irritable affect. Dysregulation of which of the following neurotransmitters is the most likely cause of this patient's condition?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acetylcholine"
+    },
+    {
+     "letter": "B",
+     "text": "\u03b3-Aminobutyric acid"
+    },
+    {
+     "letter": "C",
+     "text": "Dopamine"
+    },
+    {
+     "letter": "D",
+     "text": "Endogenous opioid"
+    },
+    {
+     "letter": "E",
+     "text": "Serotonin"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "stem": "A 37-year-old woman comes to the office because of a 2-month history of constipation. During this time, she has had two bowel movements weekly; they are uncomfortably hard and require straining. Prior to 2 months ago, her bowel movements were normal. The patient says she is in the midst of a divorce and has not been sleeping well because of \"stress.\" She has no other history of serious illness, and her only medication is diphenhydramine as a sleep aid. She follows a well-balanced diet that consists of at least four servings of fresh fruit and vegetables daily. The patient does not smoke cigarettes, drink alcoholic beverages, or use illicit drugs. She appears anxious. She is 170 cm (5 ft 7 in) tall and weighs 64 kg (141 lb); BMI is 23 kg/m\u00b2. Vital signs are within normal limits. Physical examination shows no abnormalities. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Anorectal manometry"
+    },
+    {
+     "letter": "B",
+     "text": "Colon transit study"
+    },
+    {
+     "letter": "C",
+     "text": "Discontinuation of diphenhydramine"
+    },
+    {
+     "letter": "D",
+     "text": "Initiation of fiber supplementation"
+    },
+    {
+     "letter": "E",
+     "text": "X-ray of the abdomen"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "stem": "A 27-year-old man with schizophrenia comes to the physician for a haloperidol injection he receives every 3 weeks. He is cooperative and friendly but appears anxious and jittery. He says that he has been hearing voices more frequently over the past week, and that this is affecting his job performance. He works at a local sheltered workshop and lives with his parents. Ten days ago, he got into an argument with his parents about his illness. They repeatedly tell him that he needs to get a regular job or he will \"never amount to anything.\" They say that the voices he hears are an excuse not to meet new people, and they worry that he will never marry. Which of the following is the most appropriate intervention?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Recommend partial hospital program"
+    },
+    {
+     "letter": "B",
+     "text": "Recommend that he move to a halfway house"
+    },
+    {
+     "letter": "C",
+     "text": "Begin family therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Add lithium carbonate to his current regimen"
+    },
+    {
+     "letter": "E",
+     "text": "Add lorazepam to his current regimen"
+    },
+    {
+     "letter": "F",
+     "text": "Discontinue haloperidol and begin clozapine"
+    },
+    {
+     "letter": "G",
+     "text": "Increase the dosage of haloperidol"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "stem": "An 82-year-old man with end-stage renal disease is brought to the physician because he wants to discontinue hemodialysis therapy. He says his quality of life has declined since he entered a skilled nursing care facility 6 months ago. He also has type 2 diabetes mellitus, hypertension, and spinal stenosis. His medications are metformin and lisinopril. His wife and children live nearby, and his wife visits him daily. He has designated his eldest son, who is an attorney, as durable power of attorney for health care and estate decisions. His daughter is a physician. The patient is cooperative, polite, and in no acute distress. On mental status examination, he says he is \"tired of this dialysis and all my other medical problems.\" He has a full range of affect, but it is primarily serious. His thought process is linear and goal directed. His cognitive function is intact. He confirms that he wants to end hemodialysis. Which of the following is the most appropriate next step in addressing this patient's desire to end therapy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Contact the patient's daughter"
+    },
+    {
+     "letter": "B",
+     "text": "Contact the patient's son"
+    },
+    {
+     "letter": "C",
+     "text": "Contact the patient's wife"
+    },
+    {
+     "letter": "D",
+     "text": "Consult the state probate court"
+    },
+    {
+     "letter": "E",
+     "text": "Discontinue hemodialysis"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "stem": "A 30-year-old woman comes to the office because of a 6-month history of a mole on her left shoulder that she fears could be a malignant melanoma. She noticed the mole \"looked different\" yesterday. This is her fourth visit during the past 6 months for the same concern. Previous examinations and one biopsy of a mole have not disclosed any abnormalities. The patient acknowledges the negative pathology report from the biopsy, but she says, \"They must have read it wrong or lost my results.\" She visually checks her moles several times daily to \"make sure they are not changing in shape or size.\" She has not had any difficulty falling asleep, or excessive worry or similar concern regarding other aspects of her life. She has no significant medical history but comes to the office several times yearly for various concerns. She drinks two to three glasses of wine weekly. She does not use illicit drugs. Vital signs are within normal limits and physical examination discloses no abnormalities. Dermatologic examination shows several benign nevi over the upper extremities and upper torso that range from 1 to 3 mm in diameter. Mental status examination shows the patient has a \"worried\" mood and an anxious affect. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Body dysmorphic disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Generalized anxiety disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Illness anxiety disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Obsessive-compulsive disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Somatic symptom disorder"
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "stem": "A 50-year-old woman is brought to the emergency department because of speech difficulty and an inability to walk. She is mildly agitated, not orientated to place, and uncooperative. According to her husband, she has been taking lithium for 20 years for bipolar disorder. Recently she has been complaining of increased thirst and urination. The patient has no family history of renal disease or endocrine problems. She is 163 cm (5 ft 4 in) tall and weighs 77 kg (169 lb); BMI is 29 kg/m\u00b2. Temperature is 36.8\u00b0C (98.2\u00b0F), pulse is 84/min, and blood pressure is 110/75 mm Hg. Physical examination shows speech difficulty, muscle weakness, and the above-mentioned cognitive difficulties, but no other abnormalities. Laboratory studies show:",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute lithium toxicity"
+    },
+    {
+     "letter": "B",
+     "text": "Lithium-induced diabetes insipidus"
+    },
+    {
+     "letter": "C",
+     "text": "Lithium-induced hypothyroidism"
+    },
+    {
+     "letter": "D",
+     "text": "Routine side effects due to lithium treatment"
+    },
+    {
+     "letter": "E",
+     "text": "Type 2 diabetes mellitus"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 50-year-old woman is brought to the emergency department because of speech difficulty and an inability to walk. She is mildly agitated, not orientated to place, and uncooperative. According to her husband, she has been taking lithium for 20 years for bipolar disorder. Recently she has been complaining of increased thirst and urination. The patient has no family history of renal disease or endocrine problems. She is 163 cm (5 ft 4 in) tall and weighs 77 kg (169 lb); BMI is 29 kg/m\u00b2. Temperature is 36.8\u00b0C (98.2\u00b0F), pulse is 84/min, and blood pressure is 110/75 mm Hg. Physical examination shows speech difficulty, muscle weakness, and the above-mentioned cognitive difficulties, but no other abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Serum",
+       "",
+       0
+      ],
+      [
+       "Na\u207a",
+       "150 mEq/L",
+       1
+      ],
+      [
+       "Thyroid-stimulating hormone",
+       "5.5 \u00b5U/mL",
+       0
+      ],
+      [
+       "Urine",
+       "",
+       0
+      ],
+      [
+       "Specific gravity",
+       "1.005",
+       1
+      ],
+      [
+       "Osmolality",
+       "200 mOsmol/kg H\u2082O",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely cause of this patient's symptoms?"
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "stem": "A 52-year-old man comes to the office because of a 6-month history of tingling and numbness in his feet. He has no history of serious illness and takes no medications. He does not exercise regularly. He does not smoke cigarettes. He drinks six to eight 12-oz beers nightly after work. He knows that he should drink less and has tried to limit his drinking, but he has not been able to go more than a week without drinking an alcoholic beverage. He attended a single meeting of a 12-step program but says it was stressful because he felt that he was surrounded by people who were \"much worse off than me.\" The patient attributes his drinking to boredom and loneliness. He appears subdued. He is 191 cm (6 ft 3 in) tall and weighs 97 kg (215 lb); BMI is 27 kg/m\u00b2. Temperature is 37.2\u00b0C (99.0\u00b0F), pulse is 80/min, respirations are 10/min, and blood pressure is 130/84 mm Hg. There is decreased sensation to pinprick over the lower extremities bilaterally. Results of laboratory studies are within the reference ranges. Which of the following is the most appropriate next step in pharmacotherapy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Amitriptyline"
+    },
+    {
+     "letter": "B",
+     "text": "Clonazepam"
+    },
+    {
+     "letter": "C",
+     "text": "Disulfiram"
+    },
+    {
+     "letter": "D",
+     "text": "Naltrexone"
+    },
+    {
+     "letter": "E",
+     "text": "Sertraline"
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "stem": "A 37-year-old man comes to the physician because of bizarre incidents that started 2 weeks ago. His symptoms began after his supervisor fired him even though he expected to receive a promotion. A security guard accompanied him while he cleaned out his desk and then escorted him from the building. He then went to a bar and had six drinks over the next 4 hours. He felt that people in the bar knew he had just been fired and were looking at him and talking about him. These feelings persisted when he awoke the next morning. He closed all the curtains in his apartment and tried watching television, but he thought the people on the television were mocking him. Over the next week, he heard a male voice telling him he was a failure and would never amount to anything. He only left his apartment to buy food and wore dark glasses outside so that he would not be recognized. By the end of the week, his symptoms had resolved. He has no history of serious illness and takes no medications. He drinks two to three beers each night and smokes marijuana once monthly. Physical examination shows no abnormalities. On mental status examination, there is no evidence of hallucinations. His thought process is logical and goal directed. He is alert and oriented to person, place, and time. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Adjustment disorder with mixed disturbance of emotions and conduct"
+    },
+    {
+     "letter": "B",
+     "text": "Brief psychotic disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Delusional disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Post-traumatic stress disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Schizophreniform disorder"
+    },
+    {
+     "letter": "F",
+     "text": "Substance-induced psychotic disorder"
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "stem": "A 37-year-old man, who is a federal prisoner, is admitted to the hospital because of a 4-day history of increasing shortness of breath. The patient has a history of hepatitis C, traumatic brain injury, and stimulant and opioid use disorders that are both now in remission. He was taking no medications in prison. The patient is a thin, tattooed man who appears ill. Temperature is 37.8\u00b0C (100.0\u00b0F), pulse is 88/min, respirations are 12/min, and blood pressure is 114/68 mm Hg. Auscultation of the chest discloses mild crackles in the left lung base and a decrescendo diastolic murmur. On mental status examination, the patient makes reasonable eye contact and speaks in a soft but audible voice. He has a dysphoric and weary mood and irritable affect. He is fully oriented. He recalls three of five objects after 5 minutes. He accurately recites the months of the year backward and is able to recite five digits forward and three backward. He refuses to complete a clock-drawing exercise or interpret proverbs. Further evaluation discloses severe aortic regurgitation and infective endocarditis. The patient is advised he will require at least 6 weeks of intravenous antibiotics and eventual aortic valve replacement. He responds that he does not want antibiotics and will not consent to valvular replacement. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Contact the hospital ethics committee for a clinical decision"
+    },
+    {
+     "letter": "B",
+     "text": "Defer the decision to prison authorities"
+    },
+    {
+     "letter": "C",
+     "text": "Determine the patient's informed decision-making capacity"
+    },
+    {
+     "letter": "D",
+     "text": "Obtain complete neurocognitive testing"
+    },
+    {
+     "letter": "E",
+     "text": "Transition the patient to comfort care only"
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "stem": "An 87-year-old man who resides in a skilled nursing care facility is brought to the physician by staff nurses because of increasing anxiety during the past 2 days. They report that he frequently uses his call bell and requests medications. One week ago, he was prescribed lorazepam 1 mg as necessary for frequent nervousness, and since then he has requested it three to four times daily. He states that the recent addition of lorazepam alleviates his anxiety only mildly and seems to make him more tired. He is exhausted all the time but often has difficulty falling asleep. He has had a decreased appetite. He has hypertension and atherosclerosis. Additional medications include hydrochlorothiazide. His temperature is 36.9\u00b0C (98.4\u00b0F), pulse is 80/min, respirations are 21/min, and blood pressure is 155/85 mm Hg. He appears nervous. Physical examination shows no abnormalities. On mental status examination, he says that he worries constantly, is frequently sad, and cries often. He becomes frustrated and says that he used to be a very active person but now feels as though he is just a burden on his family. Laboratory findings are within the reference range. Which of the following is the most appropriate next step in pharmacotherapy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Continue current regimen for 3 weeks and reassure the patient"
+    },
+    {
+     "letter": "B",
+     "text": "Continue lorazepam and add amitriptyline"
+    },
+    {
+     "letter": "C",
+     "text": "Discontinue lorazepam and begin mirtazapine"
+    },
+    {
+     "letter": "D",
+     "text": "Discontinue lorazepam and reevaluate after 1 week"
+    },
+    {
+     "letter": "E",
+     "text": "Increase the dosage of lorazepam to 2 mg as necessary"
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "stem": "A 20-year-old woman is brought to the emergency department by her parents 30 minutes after being found unresponsive. Her temperature is 36\u00b0C (96.8\u00b0F), pulse is 135/min, respirations are 20/min and shallow, and palpable systolic blood pressure is 60 mm Hg. Physical examination shows no other abnormalities. Neurologic examination shows no focal findings. Her serum glucose concentration is 20 mg/dL, and serum C-peptide concentration is decreased. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Autoimmune hypothyroidism"
+    },
+    {
+     "letter": "B",
+     "text": "Diabetes insipidus"
+    },
+    {
+     "letter": "C",
+     "text": "Exogenous hyperinsulinemia"
+    },
+    {
+     "letter": "D",
+     "text": "Hyperparathyroidism"
+    },
+    {
+     "letter": "E",
+     "text": "Insulin resistance syndrome"
+    },
+    {
+     "letter": "F",
+     "text": "Insulinoma"
+    },
+    {
+     "letter": "G",
+     "text": "Type 1 diabetes mellitus"
+    },
+    {
+     "letter": "H",
+     "text": "Type 2 diabetes mellitus"
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "stem": "A 23-year-old woman comes to the clinic for a follow-up visit to request a refill of her oral contraceptives. She is sexually active with two male partners but has been unable to have vaginal intercourse because of pain. She experiences anxiety in anticipation of sexual activity and feels that her pelvic floor muscles contract and prevent vaginal penetration. She also has been unable to use tampons. The patient has no history of sexual trauma. Vital signs are within normal limits. Pelvic examination shows difficulty advancing the speculum into the vagina. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Generalized anxiety disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Somatic symptom disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Vaginal candidiasis"
+    },
+    {
+     "letter": "D",
+     "text": "Vaginismus"
+    },
+    {
+     "letter": "E",
+     "text": "Vulvodynia"
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "stem": "A previously healthy 23-year-old man is brought to the emergency department by friends 20 minutes after the onset of bizarre behavior that began at a party. His friends say that he became paranoid and started threatening them. His temperature is 38.3\u00b0C (100.9\u00b0F). Physical examination shows agitation, diaphoresis, horizontal nystagmus, and occasional myoclonus. Mental status examination shows dysarthric speech and combativeness. His thoughts are disorganized, and he is unable to give a coherent history. He believes that the physician is trying to kill him. Thirty minutes later, he becomes somnolent. Administration of naloxone does not improve his condition. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol intoxication"
+    },
+    {
+     "letter": "B",
+     "text": "Amphetamine intoxication"
+    },
+    {
+     "letter": "C",
+     "text": "Opioid intoxication"
+    },
+    {
+     "letter": "D",
+     "text": "PCP intoxication"
+    },
+    {
+     "letter": "E",
+     "text": "Schizophrenia"
+    }
+   ]
+  },
+  {
+   "number": 36,
+   "stem": "A 24-year-old woman is brought to the emergency department by police because she had been shouting obscenities at a rental car agent. Police report that the agent called them for help because the patient became \"out of control\" when told that the company did not have luxury sports car rentals. She is employed as a receptionist at a local accounting firm. Physical examination shows no abnormalities. During the examination, the patient asks for the physician's phone number, winks, and says, \"I could really show you a good time.\" She then attempts to kiss the physician. On mental status examination, she is agitated and declares that she feels \"absolutely fantastic!\" Her speech is loud and rapid. On questioning about the incident at the rental car office, she says, \"Anyone can see that I'm fabulously wealthy! Those rental people will regret it if I'm late for my upcoming television interview!\" Urine toxicology screening is negative. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Attention-deficit/hyperactivity disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Bipolar disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Delusional disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Histrionic personality disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Schizophrenia"
+    }
+   ]
+  },
+  {
+   "number": 37,
+   "stem": "A 35-year-old man is brought to the emergency department (ED) by paramedics who were called by his neighbor, who reported he was \"speaking nonsense and holding his abdomen.\" The patient appears lethargic and falls asleep multiple times on arrival in the ED. The patient's speech is rambling, and he is not oriented to place or time; he is cooperative but occasionally becomes mildly agitated until the interviewer clarifies where the patient is and what is happening. The patient describes a visual hallucination of mice crawling up the wall. He has a history of hypertension for which he takes amlodipine. The patient does not use illicit drugs and drinks 2 alcoholic beverages daily. Temperature is 40.0\u00b0C (104.0\u00b0F), pulse is 100/min, respirations are 20/min, and blood pressure is 140/85 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 99%. Abdominal examination discloses right upper quadrant tenderness. Mental status examination shows decreased attention, decreased concentration, and a moderately impaired new memory formation ability. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol withdrawal"
+    },
+    {
+     "letter": "B",
+     "text": "Cerebral infarction"
+    },
+    {
+     "letter": "C",
+     "text": "Delirium"
+    },
+    {
+     "letter": "D",
+     "text": "Porphyria"
+    },
+    {
+     "letter": "E",
+     "text": "Schizophreniform disorder"
+    }
+   ]
+  },
+  {
+   "number": 38,
+   "stem": "A 7-year-old boy is brought for a well-child examination. His mother says that he has a high energy level and sleeps only 6 hours nightly. He has been expelled from two day-care centers and is unable to read or pay attention in first grade. He has no friends. He has a history of frequent accidents and has previously been treated for sprains and lacerations. He is at the 50th percentile for height and weight. His vital signs are within normal limits. Physical examination shows a large ecchymosis over the right knee. During the examination, he picks his nose. Laboratory studies are within normal limits. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Parent and teacher behavior rating scales"
+    },
+    {
+     "letter": "B",
+     "text": "Allergy skin tests"
+    },
+    {
+     "letter": "C",
+     "text": "Clotting factor tests"
+    },
+    {
+     "letter": "D",
+     "text": "X-rays of the long bones for fractures"
+    },
+    {
+     "letter": "E",
+     "text": "EEG"
+    }
+   ]
+  },
+  {
+   "number": 39,
+   "stem": "A 42-year-old woman is brought to the emergency department by police 30 minutes after she was arrested for throwing trash on her neighbors' lawn and yelling at them. On arrival, she is indignant, alert, and fully oriented. She says her neighbors are harassing her and talking about her behind her back; she notes she has moved twice, and each time her neighbors have followed her to the new location. The police say they spoke to the neighbors, who have lived in their home their whole lives. The patient's husband reports that he first noticed his wife's strange behavior 3 years ago when she had an argument with a neighbor over property lines. The patient has a stable work history as a retail clerk. She has no history of serious illness and takes no medications. Physical examination shows no abnormalities. Mental status examination shows an angry mood. She has a full range of affect appropriate to the content of her conversation. Her thought process is linear. Thought content involves preoccupation with persecution. She provides abstract, personalized interpretation of a proverb. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bipolar disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Borderline personality disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Delusional disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Paranoid personality disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Schizophrenia"
+    }
+   ]
+  },
+  {
+   "number": 40,
+   "stem": "A 23-year-old woman comes to the office for a follow-up examination. She was evaluated 1 year ago for an initial major depressive episode and began fluoxetine therapy (40 mg daily). She says that her depression is well controlled and notes increased enjoyment of social activities and greater productivity at work. She reports no suicidal ideation. The patient is concerned because she recently started a new relationship but has limited sexual desire. Vital signs are within normal limits. On mental status examination, the patient is smiling and has a euthymic affect. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Decrease the dosage of fluoxetine"
+    },
+    {
+     "letter": "B",
+     "text": "Initiate propranolol"
+    },
+    {
+     "letter": "C",
+     "text": "Initiate sildenafil"
+    },
+    {
+     "letter": "D",
+     "text": "Recommend weekend drug holidays"
+    },
+    {
+     "letter": "E",
+     "text": "Replace fluoxetine with citalopram"
+    }
+   ]
+  },
+  {
+   "number": 41,
+   "stem": "A 25-year-old woman comes to the physician because of a 2-month history of episodes of sudden anxiety. During the episodes, she has chest pain, shortness of breath, palpitations, and a fear of losing control and going crazy. The episodes occur several times weekly and \"come out of the blue.\" She has not been depressed or had changes in sleep pattern or appetite. She is 170 cm (5 ft 7 in) tall and weighs 60 kg (132 lb); BMI is 21 kg/m\u00b2. Her pulse is 88/min, and blood pressure is 130/86 mm Hg. Physical and mental status examinations show no abnormalities. Laboratory findings are within the reference range. Urine toxicology screening is negative. This patient is most likely to have which of the following abnormalities?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Abnormal eye tracking"
+    },
+    {
+     "letter": "B",
+     "text": "Delayed REM sleep on polysomnography"
+    },
+    {
+     "letter": "C",
+     "text": "Enlarged third and lateral ventricles on CT scan of the head"
+    },
+    {
+     "letter": "D",
+     "text": "Increased sensitivity to lactate infusions"
+    },
+    {
+     "letter": "E",
+     "text": "Nonsuppression of cortisol after administration of 1 mg of dexamethasone"
+    }
+   ]
+  },
+  {
+   "number": 42,
+   "stem": "A 37-year-old man comes to the physician with his wife because of four nocturnal episodes of violent behavior during the past 3 months. His wife reports that she awoke to hear him shouting. During one episode, he tried to choke her. She no longer sleeps in the same bed with him. The patient does not recall these episodes. He does not snore or have daytime fatigue. He has no history of serious illness and takes no medications. There is no family history of similar behavior. He does not drink alcohol or use illicit drugs. Physical examination shows no abnormalities. Mental status examination shows a euthymic mood and reactive affect. He is alert and oriented to person, place, and time. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Antisocial personality disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Complex partial seizures"
+    },
+    {
+     "letter": "C",
+     "text": "Nightmare disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Nocturnal panic attacks"
+    },
+    {
+     "letter": "E",
+     "text": "REM sleep behavior disorder"
+    }
+   ]
+  },
+  {
+   "number": 43,
+   "stem": "An 8-year-old boy is brought to the physician by his mother because of a 1-year history of worsening behavior problems at school and at home. His teachers report that he has difficulty following rules and is often angry and volatile. He argues frequently with his teachers and annoys others deliberately and blames them for his own mistakes. His behavior has begun to affect his school performance, and his mother has been told that he may need to repeat second grade. His mother says that he also argues with her at home and refuses to follow house rules. She is single and unemployed and has had several live-in boyfriends during the past year. His older brother recently dropped out of high school, and the children receive little supervision at home. He has adequate concentration and a normal appetite. He sleeps 9 hours each night. Physical examination shows no abnormalities. Mental status examination shows a neutral mood and normal thought processes. He is belligerent. Which of the following is the most appropriate initial treatment for this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Parent education and training"
+    },
+    {
+     "letter": "B",
+     "text": "Insight-oriented psychotherapy"
+    },
+    {
+     "letter": "C",
+     "text": "Psychoanalytic psychotherapy"
+    },
+    {
+     "letter": "D",
+     "text": "Lorazepam therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Methylphenidate therapy"
+    }
+   ]
+  },
+  {
+   "number": 44,
+   "stem": "A 23-year-old man comes to the clinic because of a 3-month history of sexual dysfunction and nightmares. The patient serves in the US Army Reserve and says that the nightmares began after he returned from his most recent deployment to a combat zone. He reports experiencing generalized anxiety, intrusive thoughts, nightmares, and hyperarousal to stimuli that remind him of his military service. He also says that he has experienced moderately depressed mood during the past month. During sexual intercourse with his girlfriend he typically ejaculates \"within seconds,\" causing embarrassment. He has no history of serious illness and takes no medications. The patient is open to any suggestions for treatment and would like to try medication \"if it would help.\" Vital signs are within normal limits, and physical examination shows no abnormalities. Which of the following is the most appropriate pharmacotherapy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bupropion"
+    },
+    {
+     "letter": "B",
+     "text": "Buspirone"
+    },
+    {
+     "letter": "C",
+     "text": "Lorazepam"
+    },
+    {
+     "letter": "D",
+     "text": "Mirtazapine"
+    },
+    {
+     "letter": "E",
+     "text": "Paroxetine"
+    }
+   ]
+  },
+  {
+   "number": 45,
+   "stem": "A 43-year-old man is hospitalized for treatment of superficial frostbite of his toes. He had been found by police 5 hours ago wandering in a snowstorm without shoes. He claims to be a god and to have the power to melt the snow and purify the heart. He correctly identifies the date and his location. He is asked to remember three words: red, penny, train; he laughs and playfully responds, \"color, coin, conveyance.\" His speech is rapid and incessant, and he paces the examination room with his arms extended over his head and his index fingers pointing at the ceiling. Vital signs and laboratory studies are within normal limits. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bipolar disorder, manic"
+    },
+    {
+     "letter": "B",
+     "text": "Brief psychotic disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Delirium, alcohol withdrawal"
+    },
+    {
+     "letter": "D",
+     "text": "Delusional disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Malingering"
+    },
+    {
+     "letter": "F",
+     "text": "Schizoid personality disorder"
+    },
+    {
+     "letter": "G",
+     "text": "Schizophrenia"
+    }
+   ]
+  },
+  {
+   "number": 46,
+   "stem": "A 17-year-old girl is brought to the physician for a follow-up examination 1 week after being raped by an unknown assailant. She has had flashbacks of the rape, difficulty sleeping, nightmares, early morning awakening, and impaired concentration. She has not been able to go to school and avoids the neighborhood where the rape occurred. She is tearful throughout the interview and says she feels depressed and guilty. She says she is easily frightened and does not leave the house at night. She feels like she is \"in a daze\" and detached from herself and others. Occasionally, she feels like she is having an out-of-body experience and has feelings of unreality. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute stress disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Adjustment disorder with mixed anxiety and depressed mood"
+    },
+    {
+     "letter": "C",
+     "text": "Brief psychotic disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Depersonalization disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Post-traumatic stress disorder"
+    }
+   ]
+  },
+  {
+   "number": 47,
+   "stem": "A 22-year-old woman is brought to the emergency department by police 1 hour after she yelled continuously at a security guard in a shopping center. On arrival, she is angry. She says that she has been fighting with her parents and brother during the past 2 days because they are \"out to get\" her. Ten days ago, she was admitted to the hospital after attempting suicide by cutting her wrists; she was discharged 1 week ago. She is 157 cm (5 ft 2 in) tall and weighs 45 kg (100 lb); BMI is 18 kg/m\u00b2. Her temperature is 37.4\u00b0C (99.3\u00b0F), pulse is 112/min, respirations are 18/min, and blood pressure is 154/92 mm Hg. Physical examination shows multiple excoriations over the upper extremities and well-healing wounds over the wrists. On examination of the mouth, the teeth are stained, and several teeth are missing. On mental status examination, she is agitated. She paces around the examination room shouting at staff. She says that she is infested with bugs and wants to die. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol intoxication"
+    },
+    {
+     "letter": "B",
+     "text": "Alcohol withdrawal"
+    },
+    {
+     "letter": "C",
+     "text": "Bipolar disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Delusional disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Generalized anxiety disorder"
+    },
+    {
+     "letter": "F",
+     "text": "Marijuana intoxication"
+    },
+    {
+     "letter": "G",
+     "text": "Marijuana withdrawal"
+    },
+    {
+     "letter": "H",
+     "text": "Methamphetamine intoxication"
+    },
+    {
+     "letter": "I",
+     "text": "Methamphetamine withdrawal"
+    }
+   ]
+  },
+  {
+   "number": 48,
+   "stem": "A 37-year-old woman comes to the emergency department because of feelings of sadness and thoughts of suicide for 1 day. Her symptoms began after an argument with her boyfriend over the fact that she sold his television set. When he became angry, she threatened him with a gun and said that she would hurt him. She is currently on probation after incarceration for assault. She has no history of serious illness and takes no medications. She wonders if she has attention-deficit/hyperactivity disorder because she used to feel better after taking her son's methylphenidate in the past. Menses occur at regular 30-day intervals; it is day 13 of her menstrual cycle. Review of old records shows a history of school truancy and time spent in a juvenile detention facility during adolescence. Physical examination shows no abnormalities. Mental status examination shows a dysphoric mood. There is evidence of suicidal ideation. She describes aggressive feelings toward her boyfriend for not being more understanding. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute intermittent porphyria"
+    },
+    {
+     "letter": "B",
+     "text": "Adjustment disorder with depressed mood"
+    },
+    {
+     "letter": "C",
+     "text": "Antisocial personality disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Paranoid personality disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Premenstrual dysphoric disorder"
+    },
+    {
+     "letter": "F",
+     "text": "Substance-induced mood disorder"
+    },
+    {
+     "letter": "G",
+     "text": "Temporal lobe epilepsy"
+    }
+   ]
+  },
+  {
+   "number": 49,
+   "stem": "A 75-year-old man is brought to the office by his wife because of a 1-year history of progressively worsening memory and more frequent falls. The patient reports also experiencing intermittent episodes of urinary urgency several times throughout the week. He has lost interest in his usual activities and is described by his wife as \"moody.\" During the past year, the patient's family has noticed that he appears to be walking significantly slower and has difficulty changing directions. The wife reports that at times, he would seem to \"stop moving altogether.\" He now uses a cane for support. The patient's wife has had to take over paying household bills and states that he \"keeps forgetting about things that just happened.\" The patient has hypertension, type 2 diabetes mellitus, and hyperlipidemia. Medications are metformin, atorvastatin, and metoprolol. Vital signs are within normal limits and physical examination shows no abnormalities. Gait is wide-based with slow, shuffling steps. Mental status examination shows the patient is able to recall three of three objects immediately, and one of three objects after 5 minutes. He is unable to perform serial sevens. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Dementia, vascular"
+    },
+    {
+     "letter": "B",
+     "text": "Frontotemporal dementia"
+    },
+    {
+     "letter": "C",
+     "text": "Normal-pressure hydrocephalus"
+    },
+    {
+     "letter": "D",
+     "text": "Parkinson disease"
+    },
+    {
+     "letter": "E",
+     "text": "Pseudodementia secondary to major depressive disorder"
+    }
+   ]
+  },
+  {
+   "number": 50,
+   "stem": "A 9-year-old boy is brought to the office because he has refused to eat meals with the family during the past month. His grandmother, who recently visited, noticed that he had lost weight. His mother started a new job 6 months ago and has been working long hours. She says that, although he has always been a \"worrier,\" he has been negativistic and irritable during the past 8 months. He often fails to do his chores after postponing them. He has become more withdrawn, and he quit the baseball team. His grades in school have dropped from B's to D's. He recently told his mother that he wished he were dead. He has complained of stomachaches on several occasions and has missed 28 days of school this year. There has been no change in bowel habits. Abdominal examination shows no abnormalities. He appears listless and replies to questions with one-word answers. When asked what he wants to be when he grows up, he says that he does not think he will grow up since he will probably die of a terminal illness first. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Adjustment disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Borderline personality disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Dissociative identity disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Histrionic personality disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Major depressive disorder"
+    },
+    {
+     "letter": "F",
+     "text": "Obsessive-compulsive disorder"
+    },
+    {
+     "letter": "G",
+     "text": "Psychoactive substance use disorder"
+    },
+    {
+     "letter": "H",
+     "text": "Somatic symptom disorder"
+    }
+   ]
+  }
+ ]
+}
