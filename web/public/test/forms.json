@@ -394,6 +394,13 @@
      "items": 50,
      "loaded": true,
      "structured": "data/psych5"
+    },
+    {
+     "n": 6,
+     "dir": "psych-6",
+     "items": 50,
+     "loaded": true,
+     "structured": "data/psych6"
     }
    ]
   }
