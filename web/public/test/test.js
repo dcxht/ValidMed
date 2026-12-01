@@ -478,7 +478,7 @@ function renderForms() {
     const sess = (isCur && S.status !== 'idle') ? S : readSessionSlot(f.dir);
     const btn = document.createElement('button');
     btn.className = 'btn' + (sess ? ' secondary' : '');
-    btn.textContent = (sess && (sess.status === 'active' || sess.status === 'paused')) ? 'Resume' : `Form ${f.n}`;
+    btn.textContent = (sess && (sess.status === 'active' || sess.status === 'paused')) ? 'Resume' : (f.label || `Form ${f.n}`);
     btn.onclick = () => {
       if (isCur && (qDoc || QJ) && (S.status === 'active' || S.status === 'paused')) { startExam(true); return; }
       loadForm(f);
@@ -498,7 +498,7 @@ function renderForms() {
       const q = (a) => extra.querySelector(`[data-act="${a}"]`);
       const clr = q('clear');
       if (clr) clr.onclick = () => {
-        if (confirm('Clear your saved answers for Form ' + f.n + ' on this device? The stored form stays.')) {
+        if (confirm('Clear your saved answers for ' + (f.label || ('Form ' + f.n)) + ' on this device? The stored form stays.')) {
           if (isCur) { S = blankSession(); S.dir = f.dir; save(); }
           else localStorage.removeItem(sessionKey(f.dir));
           homeView();

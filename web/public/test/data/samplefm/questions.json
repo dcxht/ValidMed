@@ -1,0 +1,171 @@
+{
+ "form": "SAMPLE-FM",
+ "title": "Family Medicine Sample Items",
+ "item_count": 5,
+ "items": [
+  {
+   "number": 1,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute stress disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Chronic lymphocytic thyroiditis (Hashimoto disease)"
+    },
+    {
+     "letter": "C",
+     "text": "Generalized anxiety disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Graves disease"
+    },
+    {
+     "letter": "E",
+     "text": "Panic disorder"
+    },
+    {
+     "letter": "F",
+     "text": "Pheochromocytoma"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 22-year-old college student comes to the physician because of a 2-month history of palpitations. She describes feeling shaky and nervous most of the time. She is a single mother and notes that her boyfriend has not helped with their infant daughter as much as he had promised. She is having difficulty taking care of her daughter and managing her schoolwork. She also has had a 4.5-kg (10-lb) weight loss despite a normal appetite. She is 165 cm (5 ft 5 in) tall and weighs 55 kg (120 lb); BMI is 20 kg/m\u00b2. Her temperature is 37.4\u00b0C (99.4\u00b0F), pulse is 120/ min, respirations are 18/min, and blood pressure is 150/70 mm Hg. Examination shows moist palms. The globes of the eyes are prominent with ptosis bilaterally. Neurologic examination shows a fine resting tremor of the hands. Deep tendon reflexes are 3+ with a shortened relaxation phase. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "stem": "Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Venous Doppler ultrasonography"
+    },
+    {
+     "letter": "B",
+     "text": "Indium-labeled white blood cell scan"
+    },
+    {
+     "letter": "C",
+     "text": "MRI of the right foot"
+    },
+    {
+     "letter": "D",
+     "text": "Technetium 99m bone scan"
+    },
+    {
+     "letter": "E",
+     "text": "Joint aspiration"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 62-year-old man comes to the physician because of pain and swelling of the right foot for 24 hours. There is no history of trauma. One month ago, he was diagnosed with hypertension and started treatment with hydrochlorothiazide. His temperature is 37.3\u00b0C (99.1\u00b0F), pulse is 86/min, and blood pressure is 150/90 mm Hg. Examination shows tenderness, swelling, erythema, and warmth of the right first metatarsophalangeal joint; range of motion is decreased. There is mild hallux valgus. Pedal pulses and sensation are intact. He walks with an antalgic gait. X-rays of the right foot show mild joint space narrowing and periarticular bony erosions of the metatarsophalangeal joint. Which of the following is the most appropriate next step in diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "stem": "Which of the following is the most likely explanation for this patient's current infection?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Concurrent infection with Neisseria gonorrhoeae"
+    },
+    {
+     "letter": "B",
+     "text": "Doxycycline-resistant strain of C. trachomatis"
+    },
+    {
+     "letter": "C",
+     "text": "Insufficient duration of therapy"
+    },
+    {
+     "letter": "D",
+     "text": "Reacquisition of infection from his partner"
+    },
+    {
+     "letter": "E",
+     "text": "Sequestration of C. trachomatis in the epididymis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 23-year-old man comes to the physician because of a 1-week history of painful urination and a clear urethral discharge. One month ago, he had similar symptoms and completed a course of doxycycline therapy for a chlamydial infection. He has no previous history of sexually transmitted diseases. He has been sexually active with one female partner for 2 years, and she takes an oral contraceptive. Examination shows no abnormalities. A urine polymerase chain reaction test is positive for Chlamydia trachomatis. Which of the following is the most likely explanation for this patient's current infection?"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "stem": "If this patient stops smoking, which of the following best describes the 5-year course of his FEV\u2081?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "The FEV\u2081 will return to normal within 6 months"
+    },
+    {
+     "letter": "B",
+     "text": "The FEV\u2081 will return to normal within 5 years"
+    },
+    {
+     "letter": "C",
+     "text": "The FEV\u2081 will remain the same over time"
+    },
+    {
+     "letter": "D",
+     "text": "The FEV\u2081 will decrease at the same rate as a nonsmoker"
+    },
+    {
+     "letter": "E",
+     "text": "The FEV\u2081 will decrease at the same rate as a smoker"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 60-year-old man has had mild shortness of breath with exertion for 6 months. He has smoked two packs of cigarettes daily for 40 years. Examination shows mildly decreased breath sounds and prolonged expiratory time. Pulmonary function tests show an FEV\u2081 of 70%. If this patient stops smoking, which of the following best describes the 5-year course of his FEV\u2081?"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "stem": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Reexamination in 12 months"
+    },
+    {
+     "letter": "B",
+     "text": "Antistreptolysin O titer"
+    },
+    {
+     "letter": "C",
+     "text": "Complete blood count"
+    },
+    {
+     "letter": "D",
+     "text": "Chest x-ray"
+    },
+    {
+     "letter": "E",
+     "text": "Echocardiography"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 4-year-old girl is brought to the physician for a well-child visit. She feels well. She is at the 75th percentile for height and weight. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 100/min, respirations are 18/min, and blood pressure is 90/60 mm Hg. Cardiac examination shows a normal S\u2081 and S\u2082. There is a grade 2/6, systolic, vibratory ejection murmur heard best at the fourth intercostal space in the left midclavicular line. Which of the following is the most appropriate next step in management?"
+    }
+   ]
+  }
+ ]
+}

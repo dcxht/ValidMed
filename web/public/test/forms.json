@@ -498,6 +498,92 @@
      "unscored_note": "No answer key exists in the source for this form (questions-only document); it is not scored."
     }
    ]
+  },
+  {
+   "id": "samples",
+   "name": "Sample Items",
+   "forms": [
+    {
+     "n": 1,
+     "dir": "sample-fm",
+     "label": "Family Medicine Sample Items",
+     "items": 5,
+     "loaded": true,
+     "structured": "data/samplefm"
+    },
+    {
+     "n": 2,
+     "dir": "sample-em",
+     "label": "Emergency Medicine Sample Items",
+     "items": 5,
+     "loaded": true,
+     "structured": "data/sampleem"
+    },
+    {
+     "n": 3,
+     "dir": "sample-im",
+     "label": "Internal Medicine Sample Items",
+     "items": 20,
+     "loaded": true,
+     "structured": "data/sampleim"
+    },
+    {
+     "n": 4,
+     "dir": "sample-surg",
+     "label": "Surgery Sample Items",
+     "items": 20,
+     "loaded": true,
+     "structured": "data/samplesurg"
+    },
+    {
+     "n": 5,
+     "dir": "sample-obgyn",
+     "label": "Obstetrics & Gynecology Sample Items",
+     "items": 20,
+     "loaded": true,
+     "structured": "data/sampleobgyn"
+    },
+    {
+     "n": 6,
+     "dir": "sample-peds",
+     "label": "Pediatrics Sample Items",
+     "items": 19,
+     "loaded": true,
+     "structured": "data/samplepeds"
+    },
+    {
+     "n": 7,
+     "dir": "sample-neuro",
+     "label": "Neurology Sample Items",
+     "items": 20,
+     "loaded": true,
+     "structured": "data/sampleneuro"
+    },
+    {
+     "n": 8,
+     "dir": "sample-psych",
+     "label": "Psychiatry Sample Items",
+     "items": 20,
+     "loaded": true,
+     "structured": "data/samplepsych"
+    },
+    {
+     "n": 9,
+     "dir": "sample-amb",
+     "label": "Ambulatory Care Sample Items",
+     "items": 20,
+     "loaded": true,
+     "structured": "data/sampleamb"
+    },
+    {
+     "n": 10,
+     "dir": "sample-ccs",
+     "label": "Comprehensive Clinical Science Sample Items",
+     "items": 19,
+     "loaded": true,
+     "structured": "data/sampleccs"
+    }
+   ]
   }
  ],
  "note": "Add a form by placing questions.pdf and answers.pdf in test/forms/<dir>/ and adding an entry here. form-config.js must carry the item count, option letters and page map for that form. q_mb and a_mb are the separate question and answer PDF sizes: questions download up front, answers only after the block is submitted. A form with \"structured\" renders from extracted JSON (questions.json up front; answers.json only after whole-test submit) instead of hosted PDFs."

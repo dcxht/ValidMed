@@ -1,0 +1,1007 @@
+{
+ "form": "SAMPLE-AMB",
+ "title": "Ambulatory Care Sample Items",
+ "item_count": 20,
+ "items": [
+  {
+   "number": 1,
+   "stem": "Which of the following parameters is most likely to be abnormal in this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Platelet function analyzer (PFA-100)"
+    },
+    {
+     "letter": "B",
+     "text": "Partial thromboplastin time"
+    },
+    {
+     "letter": "C",
+     "text": "Prothrombin time"
+    },
+    {
+     "letter": "D",
+     "text": "Serum factor VIII concentration"
+    },
+    {
+     "letter": "E",
+     "text": "Serum factor IX concentration"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 32-year-old woman comes to the office because of a 1-day history of easy bruising. During the past 3 days, she has had a temperature of 38.9\u00b0C (102.0\u00b0F), headache, runny nose, cough productive of white sputum, and muscle pain. She has treated her symptoms with aspirin, dextromethorphan, and pseudoephedrine. She has no other history of serious illness. Temperature is 38.0\u00b0C (100.4\u00b0F), pulse is 80/min, respirations are 12/min, and blood pressure is 100/60 mm Hg. On physical examination, the posterior oropharynx is erythematous without exudate. There are several ecchymoses noted over the lower extremities. Auscultation of the lungs discloses coarse upper airway sounds. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hematocrit",
+       "37%"
+      ],
+      [
+       "Leukocyte count",
+       "12,000/mm\u00b3"
+      ],
+      [
+       "Platelet count",
+       "180,000/mm\u00b3"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following parameters is most likely to be abnormal in this patient?"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Dementia, Alzheimer type"
+    },
+    {
+     "letter": "B",
+     "text": "Generalized anxiety disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Major depressive disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Post-traumatic stress disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Transient ischemic attacks"
+    },
+    {
+     "letter": "F",
+     "text": "Normal aging"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 72-year-old man comes to the office with his wife for a follow-up examination 2 months after undergoing coronary artery bypass grafting and reports a 5-week history of lethargy, difficulty sleeping, and an inability to read the newspaper. The patient's wife states that he seems distracted and forgetful and has lost interest in sexual intercourse since his operation. The patient says he is worried that sexual activity will kill him. He appears disheveled and unkempt and has poor hygiene. On mental status examination, he is oriented to person and place but misses the date by 2 days. He makes several errors on serial sevens. Results of laboratory studies are within the reference ranges. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "stem": "X-rays of the knees disclose osteopenia and subcartilaginous cysts around the joints. The joint spaces are intact. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "DEXA scan"
+    },
+    {
+     "letter": "B",
+     "text": "MRI of the knees"
+    },
+    {
+     "letter": "C",
+     "text": "Serum rheumatoid factor assay"
+    },
+    {
+     "letter": "D",
+     "text": "Serum uric acid concentration"
+    },
+    {
+     "letter": "E",
+     "text": "Synovial biopsy"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 52-year-old woman comes to the office because of a 2-month history of pain, swelling, and stiffness of her knees. She reports that the stiffness is worse in the morning. During the past month, she has had progressive, generalized fatigue. On examination, the knees are warm, swollen, and tender. Any attempt at passive movement of the knees produces pain. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "10 g/dL"
+      ],
+      [
+       "Leukocyte count",
+       "10,000/mm\u00b3"
+      ],
+      [
+       "Erythrocyte sedimentation rate",
+       "50 mm/h"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "X-rays of the knees disclose osteopenia and subcartilaginous cysts around the joints. The joint spaces are intact. Which of the following is the most appropriate next step in diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "stem": "Which of the following is the most likely cause of this patient's shoulder pain?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cholelithiasis"
+    },
+    {
+     "letter": "B",
+     "text": "Gastroesophageal reflux disease"
+    },
+    {
+     "letter": "C",
+     "text": "Ischemic heart disease"
+    },
+    {
+     "letter": "D",
+     "text": "Polymyalgia rheumatica"
+    },
+    {
+     "letter": "E",
+     "text": "Tendinitis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 67-year-old woman comes to the office because of a 2-week history of episodes of shoulder pain and nausea that are precipitated by climbing stairs or vacuuming and resolve in 5 to 10 minutes with rest. She has hypertension treated with hydrochlorothiazide. Temperature is 37.1\u00b0C (98.8\u00b0F), pulse is 88/min and regular, respirations are 16/min, and blood pressure is 148/94 mm Hg. Physical examination shows Heberden nodes at several distal interphalangeal joints of the hands. There is no thyromegaly, peripheral cyanosis, clubbing, or edema. The lungs are clear to auscultation. Cardiac examination discloses a normal S\u2081 and S\u2082; an S\u2084 gallop is heard. Active range of motion of the shoulders is normal without pain. Which of the following is the most likely cause of this patient's shoulder pain?"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "stem": "Which of the following is the most appropriate recommendation?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Avoid supplements containing ginkgo biloba"
+    },
+    {
+     "letter": "B",
+     "text": "Discontinue alcohol consumption"
+    },
+    {
+     "letter": "C",
+     "text": "Discontinue drinking caffeinated coffee"
+    },
+    {
+     "letter": "D",
+     "text": "Maintain a healthy weight through diet and exercise"
+    },
+    {
+     "letter": "E",
+     "text": "Take a multivitamin containing folic acid"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 27-year-old man comes to the office for a health maintenance examination. Family history includes hypertension in both parents. The patient drinks one glass of wine five times weekly and two cups of coffee daily. He is 173 cm (5 ft 8 in) tall and weighs 70 kg (154 lb); BMI is 23 kg/m\u00b2. Blood pressure is 120/82 mm Hg. Physical examination shows no abnormalities. The patient asks how he can prevent developing hypertension. Which of the following is the most appropriate recommendation?"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "stem": "Which of the following is the primary mechanism of this patient's hypertension?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Angiotensin II-induced vasoconstriction"
+    },
+    {
+     "letter": "B",
+     "text": "Hypernatremia"
+    },
+    {
+     "letter": "C",
+     "text": "Hypervolemia"
+    },
+    {
+     "letter": "D",
+     "text": "Increased ADH (vasopressin) concentration"
+    },
+    {
+     "letter": "E",
+     "text": "Increased catecholamine concentration"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 57-year-old woman comes to the office because of a 6-month history of fatigue and headaches. She takes no medications. Pulse is 95/min and regular and blood pressure is 215/115 mm Hg. Auscultation of the chest discloses clear lungs and normal heart sounds. The abdomen is soft with no masses or organomegaly. A bruit is heard best in the right flank. Serum urea nitrogen concentration is 24 mg/dL and serum creatinine concentration is 1.2 mg/dL. Arteriography shows 95% stenosis of the right renal artery with no significant narrowing of the left renal artery. Which of the following is the primary mechanism of this patient's hypertension?"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "stem": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Complete blood count"
+    },
+    {
+     "letter": "B",
+     "text": "Creatinine clearance"
+    },
+    {
+     "letter": "C",
+     "text": "Graded exercise stress test"
+    },
+    {
+     "letter": "D",
+     "text": "Echocardiography"
+    },
+    {
+     "letter": "E",
+     "text": "Serum lipid concentrations"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 42-year-old woman comes to the office for a health maintenance examination. She has an 8-year history of type 1 diabetes mellitus with no ocular changes. Physical examination shows no abnormalities. Serum creatinine concentration is 0.8 mg/dL. Urinalysis shows no protein. ECG shows no abnormalities. Which of the following is the most appropriate next step in management?"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "stem": "Which of the following is most likely to confirm the diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Arterial blood gas analysis"
+    },
+    {
+     "letter": "B",
+     "text": "Bronchoscopy"
+    },
+    {
+     "letter": "C",
+     "text": "CT scan of the sinuses"
+    },
+    {
+     "letter": "D",
+     "text": "Esophageal pH electrode"
+    },
+    {
+     "letter": "E",
+     "text": "Pulmonary function tests"
+    },
+    {
+     "letter": "F",
+     "text": "Serum \u03b1\u2081-antitrypsin concentration"
+    },
+    {
+     "letter": "G",
+     "text": "X-ray of the chest"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 35-year-old man comes to the office because of a 6-month history of a chronic daily dry cough. The patient reports that the cough is accompanied by a tight feeling in the chest. During the past 2 years, he has had similar episodes that lasted for several weeks at a time. He has noted that the cough is exacerbated by cold weather and playing basketball. He has allergic rhinitis that is well controlled with loratadine; he does not have postnasal drip or heartburn. Temperature is 37.0\u00b0C (98.6\u00b0F), pulse is 70/min, respirations are 18/min, and blood pressure is 110/80 mm Hg. Physical examination shows nontender sinuses, no erythema of the tympanic membranes, and no injection of the pharynx. The lungs are clear to auscultation. There is no epigastric tenderness. Which of the following is most likely to confirm the diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "stem": "Gram stain of the fluid shows lymphocytes. Cultures of the fluid are pending. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Chylothorax"
+    },
+    {
+     "letter": "B",
+     "text": "Congestive heart failure"
+    },
+    {
+     "letter": "C",
+     "text": "Empyema"
+    },
+    {
+     "letter": "D",
+     "text": "Mesothelioma"
+    },
+    {
+     "letter": "E",
+     "text": "Pulmonary embolus"
+    },
+    {
+     "letter": "F",
+     "text": "Tuberculous pleuritis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 47-year-old man comes to the office because of a 3-week history of progressive shortness of breath and fever and a 5-day history of pleuritic chest pain. During the past 2 months, he has had a 4.5-kg (10-lb) weight loss. He recently emigrated from Vietnam. Physical examination shows temporal muscle loss. Auscultation of the chest discloses dullness to percussion over the left lower lung field. An x-ray of the chest shows a left pleural effusion. Thoracentesis yields cloudy fluid. Results of laboratory studies are shown:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Serum"
+      ],
+      [
+       "Glucose",
+       "105 mg/dL",
+       1
+      ],
+      [
+       "Protein",
+       "7.2 g/dL",
+       1
+      ],
+      [
+       "Lactate dehydrogenase (LDH)",
+       "90 U/L",
+       1
+      ],
+      [
+       "Pleural fluid"
+      ],
+      [
+       "Erythrocyte count",
+       "250/mm\u00b3",
+       1
+      ],
+      [
+       "Leukocyte count",
+       "6000/mm\u00b3",
+       1
+      ],
+      [
+       "Segmented neutrophils",
+       "30%",
+       2
+      ],
+      [
+       "Lymphocytes",
+       "70%",
+       2
+      ],
+      [
+       "Glucose",
+       "95 mg/dL",
+       1
+      ],
+      [
+       "Protein",
+       "5.5 g/dL",
+       1
+      ],
+      [
+       "Triglycerides",
+       "20 mg/dL",
+       1
+      ],
+      [
+       "Amylase",
+       "10 U/L",
+       1
+      ],
+      [
+       "LDH",
+       "80 U/L",
+       1
+      ],
+      [
+       "pH",
+       "7.45",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Gram stain of the fluid shows lymphocytes. Cultures of the fluid are pending. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "stem": "Which of the following is the most likely explanation for this patient's diarrhea?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Abnormal intestinal motility"
+    },
+    {
+     "letter": "B",
+     "text": "Inflammatory process"
+    },
+    {
+     "letter": "C",
+     "text": "Malabsorption"
+    },
+    {
+     "letter": "D",
+     "text": "Secretory process"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 32-year-old woman comes to the office because of a 3-day history of temperatures to 39.0\u00b0C (102.2\u00b0F), chills, sweating, and diarrhea. Five days ago, she returned from a 2-week trip to rural Pakistan. Today, temperature is 36.0\u00b0C (96.8\u00b0F), pulse is 50/min, respirations are 12/min, and blood pressure is 110/70 mm Hg. On physical examination, the abdomen is soft and nontender; there are no masses or organomegaly. Hemoglobin concentration is 13 g/dL and leukocyte count is 5800/mm\u00b3. Test of the stool for occult blood is positive; microscopic examination shows leukocytes. Which of the following is the most likely explanation for this patient's diarrhea?"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "stem": "Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Colonoscopy"
+    },
+    {
+     "letter": "B",
+     "text": "Esophagogastroduodenoscopy"
+    },
+    {
+     "letter": "C",
+     "text": "Small-bowel enteroscopy"
+    },
+    {
+     "letter": "D",
+     "text": "Splenoportography"
+    },
+    {
+     "letter": "E",
+     "text": "Technetium 99m scan"
+    },
+    {
+     "letter": "F",
+     "text": "Upper gastrointestinal series"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 57-year-old man comes to the office because of a 2-week history of fatigue and light-headedness. He has hypertension treated with a long-acting calcium-channel blocking agent. Blood pressure is 150/90 mm Hg. Physical examination shows no other abnormalities. Hemoglobin concentration is 8.6 g/dL and serum creatinine concentration is 1.3 mg/dL. Test of the stool for occult blood is positive. Which of the following is the most appropriate next step in diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acetaminophen toxicity"
+    },
+    {
+     "letter": "B",
+     "text": "Alcoholic hepatitis"
+    },
+    {
+     "letter": "C",
+     "text": "Gilbert syndrome"
+    },
+    {
+     "letter": "D",
+     "text": "Glucose 6-phosphate dehydrogenase deficiency"
+    },
+    {
+     "letter": "E",
+     "text": "Hepatitis A"
+    },
+    {
+     "letter": "F",
+     "text": "Stevens-Johnson syndrome"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 27-year-old man comes to the office because of a 1-day history of yellow-colored eyes, a 3-day history of nasal congestion, and a 2-day history of a temperature of 38.9\u00b0C (102.0\u00b0F). The patient has had one previous episode of yellow-colored eyes after an episode of extreme binge-drinking during college. Treatment with acetaminophen and pseudoephedrine has resolved his fever and is improving his nasal congestion; he takes no other medications. He occasionally drinks alcoholic beverages; he consumed his most recent alcoholic beverage 7 days ago. He does not smoke cigarettes or use illicit drugs. Physical examination shows scleral icterus and mild jaundice. The pharynx is erythematous with no exudates; there is no lymphadenopathy. The liver span is 10 cm and the liver edge is nontender and palpated just below the right costal margin. Results of laboratory studies are shown:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hematocrit",
+       "44%"
+      ],
+      [
+       "Leukocyte count",
+       "4800/mm\u00b3"
+      ],
+      [
+       "Segmented neutrophils",
+       "50%",
+       1
+      ],
+      [
+       "Lymphocytes",
+       "45%",
+       1
+      ],
+      [
+       "Monocytes",
+       "5%",
+       1
+      ],
+      [
+       "Reticulocyte count",
+       "1%"
+      ],
+      [
+       "Serum"
+      ],
+      [
+       "Bilirubin",
+       1
+      ],
+      [
+       "Total",
+       "3.8 mg/dL",
+       2
+      ],
+      [
+       "Direct",
+       "0.3 mg/dL",
+       2
+      ],
+      [
+       "Alkaline phosphatase",
+       "50 U/L",
+       1
+      ],
+      [
+       "AST",
+       "14 U/L",
+       1
+      ],
+      [
+       "ALT",
+       "18 U/L",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "stem": "HIDA scan shows activity in the liver, common hepatic duct, and duodenum but no activity in the gallbladder. Ultrasonography shows cholelithiasis and a normal-diameter common duct. Which of the following is the most likely explanation for these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Impacted stone at the ampulla of Vater and pus in the biliary ducts"
+    },
+    {
+     "letter": "B",
+     "text": "Infected bile that has refluxed in the pancreatic duct"
+    },
+    {
+     "letter": "C",
+     "text": "Obstructed cystic duct and an acutely inflamed gallbladder wall"
+    },
+    {
+     "letter": "D",
+     "text": "Peristaltic activity of the gallbladder wall that is attempting to dislodge a calculus impacted at the cystic"
+    },
+    {
+     "letter": "E",
+     "text": "Primary infection of the subhepatic space produced by bacteria from the gastrointestinal tract"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 59-year-old man with obesity comes to the office because of a 24-hour history of severe, constant pain in the right upper quadrant of the abdomen. Temperature is 38.9\u00b0C (102.0\u00b0F). Physical examination shows signs of peritoneal irritation in the right upper quadrant. Results of laboratory studies are shown:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Leukocyte count",
+       "16,000/mm\u00b3"
+      ],
+      [
+       "Serum"
+      ],
+      [
+       "Bilirubin (total)",
+       "1.5 mg/dL",
+       1
+      ],
+      [
+       "Alkaline phosphatase",
+       "110 U/L",
+       1
+      ],
+      [
+       "AST",
+       "180 U/L",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "HIDA scan shows activity in the liver, common hepatic duct, and duodenum but no activity in the gallbladder. Ultrasonography shows cholelithiasis and a normal-diameter common duct. Which of the following is the most likely explanation for these findings?"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "stem": "Which of the following is the most appropriate pharmacotherapy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Intravenous ceftriaxone"
+    },
+    {
+     "letter": "B",
+     "text": "Intravenous vancomycin"
+    },
+    {
+     "letter": "C",
+     "text": "Oral amoxicillin"
+    },
+    {
+     "letter": "D",
+     "text": "Oral ciprofloxacin"
+    },
+    {
+     "letter": "E",
+     "text": "Oral trimethoprim-sulfamethoxazole"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 37-year-old woman, gravida 5, para 4, comes to the office at 27 weeks' gestation because of a 12-hour history of fever, chills, and bilateral flank pain. In the first trimester, the patient had two episodes of asymptomatic bacteriuria caused by Escherichia coli that were treated with 5-day courses of oral ampicillin therapy. During her third pregnancy, she was hospitalized for treatment of acute pyelonephritis. Temperature is 38.5\u00b0C (101.3\u00b0F), pulse is 120/min, respirations are 18/min, and blood pressure is 130/85 mm Hg. Physical examination shows bilateral costovertebral angle tenderness. The uterus is consistent in size with a 27-week gestation. Results of laboratory studies are shown:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hematocrit",
+       "38%"
+      ],
+      [
+       "Leukocyte count",
+       "16,000/mm\u00b3"
+      ],
+      [
+       "Segmented neutrophils",
+       "87%",
+       1
+      ],
+      [
+       "Bands",
+       "2%",
+       1
+      ],
+      [
+       "Lymphocytes",
+       "11%",
+       1
+      ],
+      [
+       "Platelet count",
+       "220,000/mm\u00b3"
+      ],
+      [
+       "Urine"
+      ],
+      [
+       "WBC",
+       "too numerous to count",
+       1
+      ],
+      [
+       "WBC casts",
+       "present",
+       1
+      ],
+      [
+       "Bacteria",
+       "numerous",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most appropriate pharmacotherapy?"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "stem": "This patient is most likely to have which of the following sets of urinalysis findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Blood: none; Protein: none; RBC (/hpf): none; WBC (/hpf): none; Casts: hyaline; Other microscopic findings: none"
+    },
+    {
+     "letter": "B",
+     "text": "Blood: none; Protein: 4+; RBC (/hpf): none; WBC (/hpf): none; Casts: none; Other microscopic findings: oval fat bodies"
+    },
+    {
+     "letter": "C",
+     "text": "Blood: trace; Protein: 1+; RBC (/hpf): 0\u20135; WBC (/hpf): >50; Casts: none; Other microscopic findings: WBC clumps"
+    },
+    {
+     "letter": "D",
+     "text": "Blood: 1+; Protein: 1+; RBC (/hpf): 0\u20135; WBC (/hpf): 0\u20135; Casts: pigmented granular; Other microscopic findings: renal tubular epithelial cells"
+    },
+    {
+     "letter": "E",
+     "text": "Blood: 1+; Protein: 1+; RBC (/hpf): 5\u201310; WBC (/hpf): 10\u201320; Casts: none; Other microscopic findings: eosinophils"
+    },
+    {
+     "letter": "F",
+     "text": "Blood: 3+; Protein: 1+; RBC (/hpf): >50; WBC (/hpf): none; Casts: RBC; Other microscopic findings: none"
+    },
+    {
+     "letter": "G",
+     "text": "Blood: 4+; Protein: 1+; RBC (/hpf): none; WBC (/hpf): none; Casts: pigmented granular; Other microscopic findings: squamous epithelial cells"
+    },
+    {
+     "letter": "H",
+     "text": "Blood: 4+; Protein: 1+; RBC (/hpf): 10\u201320 dysmorphic; WBC (/hpf): none; Casts: none; Other microscopic findings: none"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "An 18-year-old man comes to the office because of a 2-day history of headache, bilateral ankle swelling, and generalized fatigue. The patient reports that his urine is cola-colored. Ten days ago, he had a severe sore throat. Blood pressure is 174/104 mm Hg. Physical examination shows 2+ pedal edema bilaterally. This patient is most likely to have which of the following sets of urinalysis findings?"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cystitis"
+    },
+    {
+     "letter": "B",
+     "text": "Detrusor instability"
+    },
+    {
+     "letter": "C",
+     "text": "Multiple sclerosis"
+    },
+    {
+     "letter": "D",
+     "text": "Urethritis"
+    },
+    {
+     "letter": "E",
+     "text": "Urinary stress incontinence"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 47-year-old woman comes to the office because of a 2-year history of involuntary loss of urine when she moves suddenly, hears running water, puts her hands into water, or goes out into cold temperatures. The patient's symptoms are not associated with coughing, laughing, lifting, or straining. She reports no pain with urination or blood in her urine. Physical examination shows no abnormalities. There is no urethral hypermobility or genital prolapse. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "stem": "Which of the following is most likely to confirm the cause of this patient's confusion?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Arterial blood gas analysis"
+    },
+    {
+     "letter": "B",
+     "text": "CT scan of the head"
+    },
+    {
+     "letter": "C",
+     "text": "ECG"
+    },
+    {
+     "letter": "D",
+     "text": "Serum glucose concentration"
+    },
+    {
+     "letter": "E",
+     "text": "Urine toxicology screening"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "An 82-year-old man is brought to the office because of a 1-hour history of progressive confusion. During the past 3 days, the patient has had increased thirst and pain with urination. He has type 2 diabetes mellitus controlled with diet. He responds only to his name and does not follow commands. Temperature is 36.0\u00b0C (96.8\u00b0F), pulse is 90/min, respirations are 22/min, and blood pressure is 100/60 mm Hg. Physical examination shows poor skin turgor. Neurologic examination shows no focal findings. Which of the following is most likely to confirm the cause of this patient's confusion?"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Hypothyroidism"
+    },
+    {
+     "letter": "B",
+     "text": "Pituitary adenoma"
+    },
+    {
+     "letter": "C",
+     "text": "Polycystic ovarian syndrome"
+    },
+    {
+     "letter": "D",
+     "text": "Pregnancy"
+    },
+    {
+     "letter": "E",
+     "text": "Premature ovarian failure"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 22-year-old woman comes to the office for counseling prior to conception. During the past 6 months, she has had generalized fatigue and weight gain that she attributes to a new job that requires her to sit at a desk for long hours. She has not used contraception for 1 year and wishes to conceive soon. Menses occur at irregular 6- to 8-week intervals and last 4 to 6 days. She has no history of serious illness and takes no medications. She is 165 cm (5 ft 5 in) tall and weighs 82 kg (180 lb); BMI is 30 kg/m\u00b2. Vital signs are within normal limits. Physical examination, including pelvic examination, shows no abnormalities. Results of serum laboratory studies are shown:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Thyroid-stimulating hormone",
+       "12 \u03bcU/mL"
+      ],
+      [
+       "Dehydroepiandrosterone sulfate",
+       "1.5 \u03bcg/mL (N=0.5\u20135.4)"
+      ],
+      [
+       "Follicle-stimulating hormone",
+       "3.5 mIU/mL"
+      ],
+      [
+       "\u03b2-hCG",
+       "undetectable"
+      ],
+      [
+       "Luteinizing hormone",
+       "2.2 mIU/mL"
+      ],
+      [
+       "Prolactin",
+       "4.2 ng/mL"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Ankylosing spondylitis"
+    },
+    {
+     "letter": "B",
+     "text": "Bone metastases"
+    },
+    {
+     "letter": "C",
+     "text": "Degenerative joint disease"
+    },
+    {
+     "letter": "D",
+     "text": "Osteomyelitis"
+    },
+    {
+     "letter": "E",
+     "text": "Polymyalgia rheumatica"
+    },
+    {
+     "letter": "F",
+     "text": "Polymyositis"
+    },
+    {
+     "letter": "G",
+     "text": "Pulmonary osteoarthropathy"
+    },
+    {
+     "letter": "H",
+     "text": "Rheumatoid arthritis"
+    },
+    {
+     "letter": "I",
+     "text": "Systemic lupus erythematosus arthritis"
+    },
+    {
+     "letter": "J",
+     "text": "Systemic sclerosis (scleroderma)"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 66-year-old woman comes to the office because of a 1-month history of severe stiffness of the shoulders and hips. She has had generalized fatigue for the past 2 months and has had a 2.3-kg (5-lb) weight loss during this period. Examination of the shoulders and hips shows no abnormalities. There is no tenderness over the temporal arteries. Erythrocyte sedimentation rate is 80 mm/h. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "stem": "Which of the following is the most likely rationale for sequential screening tests in this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "High positive predictive value of RPR and high negative predictive value of FTA-ABS"
+    },
+    {
+     "letter": "B",
+     "text": "High sensitivity and low specificity of RPR and FTA-ABS"
+    },
+    {
+     "letter": "C",
+     "text": "High sensitivity of RPR and high specificity of FTA-ABS"
+    },
+    {
+     "letter": "D",
+     "text": "High specificity and low sensitivity of RPR and FTA-ABS"
+    },
+    {
+     "letter": "E",
+     "text": "High specificity of RPR and high sensitivity of FTA-ABS"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 23-year-old woman comes to the office for a follow-up examination. Two weeks ago, serologic testing for syphilis was positive, a rapid plasma reagin (RPR) was reactive at 1:8, and fluorescent treponemal antibody absorption (FTA- ABS) test was negative. The physician determines that the patient does not have syphilis. Which of the following is the most likely rationale for sequential screening tests in this patient?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "form": "SAMPLE-EM",
+ "answers": [
+  {
+   "number": 1,
+   "correct": "D",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Emergency Medicine Advanced Clinical Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 2,
+   "correct": "A",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Emergency Medicine Advanced Clinical Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 3,
+   "correct": "A",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Emergency Medicine Advanced Clinical Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 4,
+   "correct": "D",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Emergency Medicine Advanced Clinical Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 5,
+   "correct": "B",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Emergency Medicine Advanced Clinical Sample Questions\" page of the source booklet; the source prints no explanations or rationales. The question line is printed in the source with a stray \"CO\" artifact (\"Which of the following is the best explanation CO for this patient's hypoxemia?\"); preserved as printed."
+  }
+ ]
+}

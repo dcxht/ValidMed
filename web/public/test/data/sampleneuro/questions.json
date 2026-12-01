@@ -1,0 +1,965 @@
+{
+ "form": "SAMPLE-NEURO",
+ "title": "Neurology Sample Items",
+ "item_count": 20,
+ "items": [
+  {
+   "number": 1,
+   "stem": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Administration of an anticoagulant"
+    },
+    {
+     "letter": "B",
+     "text": "Administration of diazepam"
+    },
+    {
+     "letter": "C",
+     "text": "Administration of large doses of vitamin B\u2081 (thiamine), intravenously"
+    },
+    {
+     "letter": "D",
+     "text": "Administration of large doses of vitamin C,"
+    },
+    {
+     "letter": "E",
+     "text": "Continued administration of intravenous fluids with magnesium"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 39-year-old man is admitted to the hospital by his brother for evaluation of increasing forgetfulness and confusion during the past month. His brother reports that the patient has been drinking heavily and eating very little, and has been slightly nauseated and tremulous. He wanders at night because he cannot sleep. On admission to the hospital, intravenous administration of 5% dextrose in water is initiated. Two hours later, the patient has ophthalmoplegia and is completely confused. Which of the following is the most appropriate next step in management?"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "stem": "Which of the following is the most likely cause of this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Chronic Epstein-Barr virus infection"
+    },
+    {
+     "letter": "B",
+     "text": "Chronic fatigue syndrome"
+    },
+    {
+     "letter": "C",
+     "text": "Erythroleukemia"
+    },
+    {
+     "letter": "D",
+     "text": "Polycythemia vera"
+    },
+    {
+     "letter": "E",
+     "text": "Sleep apnea"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 47-year-old man comes to the physician because of a 2-year history of fatigue. He has had progressive difficulty with daytime sleepiness and has intermittently fallen asleep at work. He has no difficulty falling asleep or staying asleep at night but awakens in the morning not feeling well rested. His vital signs are within normal limits. Examination of the throat shows no abnormalities except for hypertrophied tonsils. His hemoglobin concentration is 17.9 g/dL, leukocyte count is 8700/mm\u00b3, and platelet count is 170,000/mm\u00b3. Which of the following is the most likely cause of this patient's symptoms?"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Carpal tunnel syndrome"
+    },
+    {
+     "letter": "B",
+     "text": "Cervical root compression"
+    },
+    {
+     "letter": "C",
+     "text": "Multiple sclerosis"
+    },
+    {
+     "letter": "D",
+     "text": "Thoracic outlet syndrome"
+    },
+    {
+     "letter": "E",
+     "text": "Ulnar nerve compression"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 45-year-old man has had a 1-week history of increasing neck pain when he turns his head to the right. He also has had a pins-and-needles sensation starting in the neck and radiating down the right arm into the thumb. His symptoms began 3 months ago when he developed severe pain in the neck and right shoulder. Neurologic examination shows limitation of motion on turning the neck to the right. There is 4+/5 weakness of the right biceps and decreased pinprick over the right thumb. Deep tendon reflexes are 1+ in the right biceps and brachioradialis; all others are 2+. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol intoxication"
+    },
+    {
+     "letter": "B",
+     "text": "Heavy metal poisoning"
+    },
+    {
+     "letter": "C",
+     "text": "Hypertensive encephalopathy"
+    },
+    {
+     "letter": "D",
+     "text": "Hyperthyroidism"
+    },
+    {
+     "letter": "E",
+     "text": "Panic disorder"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 29-year-old man is brought to the emergency department because he has a severe bilateral headache and irritability. His pulse is 120/min, respirations are 30/min, and blood pressure is 200/120 mm Hg. Ophthalmoscopic examination shows blurring of the optic discs. Deep tendon reflexes are 3+ and symmetric. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "stem": "On mental status examination, she is oriented to person, place, and time, but she recalls only one of three objects after 5 minutes.",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol-induced amnestic episode (blackout)"
+    },
+    {
+     "letter": "B",
+     "text": "Alcohol withdrawal"
+    },
+    {
+     "letter": "C",
+     "text": "Apathetic hyperthyroidism"
+    },
+    {
+     "letter": "D",
+     "text": "Bipolar disorder, depressed"
+    },
+    {
+     "letter": "E",
+     "text": "Delirium because of medical condition"
+    },
+    {
+     "letter": "F",
+     "text": "Dementia, alcohol-related"
+    },
+    {
+     "letter": "G",
+     "text": "Dementia, Alzheimer type"
+    },
+    {
+     "letter": "H",
+     "text": "Generalized anxiety disorder"
+    },
+    {
+     "letter": "I",
+     "text": "Masked depression"
+    },
+    {
+     "letter": "J",
+     "text": "Medication toxicity"
+    },
+    {
+     "letter": "K",
+     "text": "Normal age-associated memory decline"
+    },
+    {
+     "letter": "L",
+     "text": "Normal-pressure hydrocephalus"
+    },
+    {
+     "letter": "M",
+     "text": "Parkinson disease"
+    },
+    {
+     "letter": "N",
+     "text": "Pick disease"
+    },
+    {
+     "letter": "O",
+     "text": "Pseudodementia"
+    },
+    {
+     "letter": "P",
+     "text": "Residual schizophrenia"
+    },
+    {
+     "letter": "Q",
+     "text": "Vascular dementia"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "For each patient with a memory problem, select the most likely diagnosis."
+    },
+    {
+     "type": "paragraph",
+     "text": "A 29-year-old woman with an 11-year history of bipolar disorder comes to the physician because she is concerned about memory loss during the past 2 weeks. She has had difficulty remembering appointments that she has made, and on one occasion, she got lost going to the health club where she has been a member for years. She has taken lithium carbonate for 8 years, and she has been taking a friend's diuretic for perimenstrual weight gain during the past 3 months. Physical examination shows a resting tremor of both hands and mild ataxia. On mental status examination, she is oriented to person, place, and time, but she recalls only one of three objects after 5 minutes."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "stem": "Physical examination, laboratory studies, and thyroid function tests show no abnormalities.",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol-induced amnestic episode (blackout)"
+    },
+    {
+     "letter": "B",
+     "text": "Alcohol withdrawal"
+    },
+    {
+     "letter": "C",
+     "text": "Apathetic hyperthyroidism"
+    },
+    {
+     "letter": "D",
+     "text": "Bipolar disorder, depressed"
+    },
+    {
+     "letter": "E",
+     "text": "Delirium because of medical condition"
+    },
+    {
+     "letter": "F",
+     "text": "Dementia, alcohol-related"
+    },
+    {
+     "letter": "G",
+     "text": "Dementia, Alzheimer type"
+    },
+    {
+     "letter": "H",
+     "text": "Generalized anxiety disorder"
+    },
+    {
+     "letter": "I",
+     "text": "Masked depression"
+    },
+    {
+     "letter": "J",
+     "text": "Medication toxicity"
+    },
+    {
+     "letter": "K",
+     "text": "Normal age-associated memory decline"
+    },
+    {
+     "letter": "L",
+     "text": "Normal-pressure hydrocephalus"
+    },
+    {
+     "letter": "M",
+     "text": "Parkinson disease"
+    },
+    {
+     "letter": "N",
+     "text": "Pick disease"
+    },
+    {
+     "letter": "O",
+     "text": "Pseudodementia"
+    },
+    {
+     "letter": "P",
+     "text": "Residual schizophrenia"
+    },
+    {
+     "letter": "Q",
+     "text": "Vascular dementia"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "For each patient with a memory problem, select the most likely diagnosis."
+    },
+    {
+     "type": "paragraph",
+     "text": "A 63-year-old man is brought to the physician by his daughter because she is concerned about his memory loss during the past year. Yesterday he could not remember his 18-month-old granddaughter's name. Although he denies that there is any problem, she says he has been forgetful and becomes easily confused. There is no history of alcohol abuse. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 77/min, respirations are 12/min, and blood pressure is 118/84 mm Hg. On mental status examination, his mood is normal. He is oriented to person and place but initially gives the wrong month, which he is able to correct. He recalls memories from his youth in great detail but only recalls one of three words after 5 minutes. He has difficulty recalling the names of common objects and does not remember the name of the current US president. Physical examination, laboratory studies, and thyroid function tests show no abnormalities."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "stem": "Which of the following tests should be obtained next?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Measurement of erythrocyte sedimentation rate"
+    },
+    {
+     "letter": "B",
+     "text": "Antinuclear antibody assay"
+    },
+    {
+     "letter": "C",
+     "text": "Examination of cerebrospinal fluid"
+    },
+    {
+     "letter": "D",
+     "text": "CT scan of the head"
+    },
+    {
+     "letter": "E",
+     "text": "Electroencephalography"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 65-year-old man has had increasingly severe headaches and diffuse muscle aches during the past 3 months. He also has a 1-month history of jaw pain when chewing food and decreasing visual acuity in his left eye. His temperature is 38\u00b0C (100.4\u00b0F). Visual acuity in his left eye is 20/100, and the left optic disc is slightly atrophic. His muscle strength is normal. Which of the following tests should be obtained next?"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute intermittent porphyria"
+    },
+    {
+     "letter": "B",
+     "text": "Brain stem glioma"
+    },
+    {
+     "letter": "C",
+     "text": "Complex partial seizures"
+    },
+    {
+     "letter": "D",
+     "text": "Guillain-Barr\u00e9 syndrome"
+    },
+    {
+     "letter": "E",
+     "text": "Myasthenia gravis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 19-year-old woman comes to the physician because of a 3-month history of intermittent drooping of her left eyelid each evening and occasional difficulty chewing and swallowing. She also has had two episodes of double vision that occurred in the evening and resolved by the following morning. Examination shows no abnormalities except for slight ptosis on the right. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Delirium"
+    },
+    {
+     "letter": "B",
+     "text": "Dementia, Alzheimer type"
+    },
+    {
+     "letter": "C",
+     "text": "Major depressive disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Parkinson disease"
+    },
+    {
+     "letter": "E",
+     "text": "Vascular dementia"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 72-year-old man is brought to the physician by his daughter because of a 2-day history of confusion, disorientation, and lethargy. He has had no weakness. He had a cerebral infarction 1 year ago and has been treated with daily aspirin since then. He is awake but lethargic. His temperature is 38.9\u00b0C (102\u00b0F), pulse is 82/min, respirations are 16/min, and blood pressure is 144/88 mm Hg. Physical examination shows no other abnormalities. He is disoriented to place and time but recognizes his daughter. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "11.1 g/dL"
+      ],
+      [
+       "Leukocyte count",
+       "12,200/mm\u00b3"
+      ],
+      [
+       "Segmented neutrophils",
+       "60%",
+       1
+      ],
+      [
+       "Eosinophils",
+       "2%",
+       1
+      ],
+      [
+       "Lymphocytes",
+       "30%",
+       1
+      ],
+      [
+       "Monocytes",
+       "8%",
+       1
+      ],
+      [
+       "Serum"
+      ],
+      [
+       "Na\u207a",
+       "130 mEq/L",
+       1
+      ],
+      [
+       "Cl\u207b",
+       "92 mEq/L",
+       1
+      ],
+      [
+       "K\u207a",
+       "4.1 mEq/L",
+       1
+      ],
+      [
+       "HCO\u2083\u207b",
+       "21 mEq/L",
+       1
+      ],
+      [
+       "Urea nitrogen",
+       "29 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "1 mg/dL",
+       1
+      ],
+      [
+       "Urine"
+      ],
+      [
+       "pH",
+       "7",
+       1
+      ],
+      [
+       "Specific gravity",
+       "1.020",
+       1
+      ],
+      [
+       "WBC",
+       "10/hpf",
+       1
+      ],
+      [
+       "RBC",
+       "6/hpf",
+       1
+      ],
+      [
+       "Bacteria",
+       "positive",
+       1
+      ],
+      [
+       "Nitrates",
+       "positive",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Adjustment disorder with depressed mood"
+    },
+    {
+     "letter": "B",
+     "text": "Bipolar disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Circadian rhythm sleep disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Major depressive disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Malingering"
+    },
+    {
+     "letter": "F",
+     "text": "Primary insomnia"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 21-year-old college student comes to student health services requesting medication to help her sleep. Four days ago, she returned from a 1-year trip to India where she studied comparative religions. Since her return, she has been unable to fall asleep until 4 or 5 AM and has difficulty awakening before noon. She constantly feels tired, has difficulty concentrating, and does not feel ready to begin classes. Her appetite has not decreased, but she has an aversion to eating meat since following a vegetarian diet in India. She has no history of medical or psychiatric illness. She takes no medications and does not drink alcohol. She appears sleepy. She is 173 cm (5 ft 8 in) tall and weighs 54 kg (120 lb); BMI is 18 kg/m\u00b2. Her pulse is 60/min, and blood pressure is 115/70 mm Hg. She is alert and oriented to person, place, and time. When asked to subtract serial sevens from 100, she begins accurately but then repeatedly loses track of the sequence. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "stem": "Which of the following is the most likely cause of this patient's decreased sensation?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cerebral infarction during the hospitalization"
+    },
+    {
+     "letter": "B",
+     "text": "Complication of the IVC filter placement"
+    },
+    {
+     "letter": "C",
+     "text": "Compression of the lateral femoral cutaneous nerve"
+    },
+    {
+     "letter": "D",
+     "text": "Hematoma of the left thigh"
+    },
+    {
+     "letter": "E",
+     "text": "Spinal cord infarct"
+    },
+    {
+     "letter": "F",
+     "text": "Vitamin B\u2081\u2082 (cobalamin) deficiency"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 67-year-old woman comes to the physician for a follow-up examination. She had a pulmonary embolism and required treatment in the hospital for 3 weeks. She had a retroperitoneal hemorrhage; anticoagulant therapy was temporarily discontinued, and she underwent placement of an inferior vena cava (IVC) filter. She had a hematoma that was resolving on discharge from the hospital 2 weeks ago. Today, she says she has had a persistent sensation of tingling and numbness of her left thigh that she did not report in the hospital because she thought it would go away; the sensation has improved somewhat during the past week. Her only medication is warfarin. Vital signs are within normal limits. Examination of the skin shows no abnormalities. Muscle strength is normal. Sensation to light touch is decreased over a 5 \u00d7 5-cm area on the lateral aspect of the left anterior thigh. Which of the following is the most likely cause of this patient's decreased sensation?"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Diabetic neuropathy"
+    },
+    {
+     "letter": "B",
+     "text": "Hypothyroidism"
+    },
+    {
+     "letter": "C",
+     "text": "Pulmonary osteoarthropathy"
+    },
+    {
+     "letter": "D",
+     "text": "Spinal stenosis"
+    },
+    {
+     "letter": "E",
+     "text": "Vitamin B\u2081\u2082 (cobalamin) deficiency"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 77-year-old woman is admitted to the hospital because of difficulty walking. She has had progressive pain and paresthesia of both feet over the past 3 weeks. She has a history of mild hypertension treated with hydrochlorothiazide and hypothyroidism treated with thyroid replacement therapy. Her pulse is 80/min, respirations are 16/min, and blood pressure is 150/80 mm Hg. Neurologic examination shows decreased ankle jerk reflexes bilaterally and decreased vibratory sense and proprioception in the lower extremities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "10 g/dL"
+      ],
+      [
+       "Leukocyte count",
+       "11,000/mm\u00b3 with a normal differential"
+      ],
+      [
+       "Mean corpuscular volume",
+       "106 \u03bcm\u00b3"
+      ],
+      [
+       "Serum"
+      ],
+      [
+       "K\u207a",
+       "4.1 mEq/L",
+       1
+      ],
+      [
+       "Urea nitrogen",
+       "8 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "1.1 mg/dL",
+       1
+      ],
+      [
+       "Glucose",
+       "110 mg/dL",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "stem": "Which of the following is the most likely cause of this patient's current symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Adjustment disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Akathisia"
+    },
+    {
+     "letter": "C",
+     "text": "Dementia, Alzheimer type"
+    },
+    {
+     "letter": "D",
+     "text": "Drug-induced parkinsonism"
+    },
+    {
+     "letter": "E",
+     "text": "Major depressive disorder"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "An 82-year-old man is admitted to the hospital because nursing staff in his skilled nursing care facility report that he has appeared sad and depressed during the past 2 months. It is reported that he has a history of psychiatric illness, but details are not provided. He has been taking olanzapine, paroxetine, and haloperidol for 2 years. He does not appear to be in acute distress. He is 160 cm (5 ft 3 in) tall and weighs 48 kg (105 lb); BMI is 19 kg/m\u00b2. Physical examination shows 2+ cogwheel rigidity of the upper extremities. Neurologic examination shows psychomotor retardation. On mental status examination, he is alert and generally pleasant and cooperative. His affect has little intensity or range. He says he does not feel depressed or anxious. Laboratory findings are within the reference range. Which of the following is the most likely cause of this patient's current symptoms?"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "stem": "Compression of which of the following nerves is the most likely cause?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Median"
+    },
+    {
+     "letter": "B",
+     "text": "Musculocutaneous"
+    },
+    {
+     "letter": "C",
+     "text": "Posterior interosseous"
+    },
+    {
+     "letter": "D",
+     "text": "Radial"
+    },
+    {
+     "letter": "E",
+     "text": "Ulnar"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 25-year-old butcher has had severe episodic pain in his right thumb and right second and third digits for 2 months. The pain frequently awakens him from sleep. He has decreased sensation over the palmar surface of the thumb and index and long fingers of the right hand and atrophy of the thenar muscle mass. Compression of which of the following nerves is the most likely cause?"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Glioma"
+    },
+    {
+     "letter": "B",
+     "text": "Guillain-Barr\u00e9 syndrome"
+    },
+    {
+     "letter": "C",
+     "text": "Multiple sclerosis"
+    },
+    {
+     "letter": "D",
+     "text": "Systemic lupus erythematosus"
+    },
+    {
+     "letter": "E",
+     "text": "Toxoplasmosis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 27-year-old woman comes to the physician because of a 3-week history of fatigue and blurred vision. She occasionally has had double vision during this period. For the past year, she has had 3- to 4-day episodes of numbness and tingling of her arms and legs. She has no personal or family history of serious illness. Her only medication is an oral contraceptive. She has smoked one pack of cigarettes daily for 5 years. Vital signs are within normal limits. Funduscopic examination shows no abnormalities. Visual acuity is decreased in the left eye. Sensation to light touch is decreased over the hands and feet; sensation to pinprick is increased over the fingers and toes bilaterally. An MRI of the brain shows several hyperintense oval plaques in the periventricular region on T2-weighted images. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Benign fasciculations"
+    },
+    {
+     "letter": "B",
+     "text": "Major depressive disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Parkinson disease"
+    },
+    {
+     "letter": "D",
+     "text": "REM sleep behavior disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Restless legs syndrome"
+    },
+    {
+     "letter": "F",
+     "text": "Stiff-person syndrome"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 57-year-old woman comes to the physician because of a 2-year history of difficulty sleeping. After she gets into bed at night, her legs feel cold and crampy, and she cannot settle into a comfortable position. Walking around temporarily relieves her symptoms. She also has difficulty sitting for a prolonged period of time. She has a mild anxiety disorder but takes no medications. Vital signs are within normal limits. Examination shows no abnormalities. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "stem": "Which of the following is the most appropriate next step to prevent cerebral infarction in this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Prophylactic atorvastatin"
+    },
+    {
+     "letter": "B",
+     "text": "Prophylactic naproxen"
+    },
+    {
+     "letter": "C",
+     "text": "Prophylactic warfarin"
+    },
+    {
+     "letter": "D",
+     "text": "Carotid endarterectomy"
+    },
+    {
+     "letter": "E",
+     "text": "Extracranial-intracranial bypass surgery"
+    },
+    {
+     "letter": "F",
+     "text": "Percutaneous coronary intervention"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 77-year-old man comes to the emergency department 1 hour after a 15-minute episode of right arm weakness and an inability to speak in sentences; the symptoms have now resolved. He has a 30-year history of hypertension treated with hydrochlorothiazide. He does not have diabetes mellitus or coronary artery disease. During the past 8 weeks, he has walked 3 miles daily without symptoms. His pulse is 80/min, respirations are 14/min, and blood pressure is 144/88 mm Hg. Examination, including cardiopulmonary and neurologic examinations, shows no other abnormalities. A carotid bruit is heard on the left. An ECG shows a normal sinus rhythm with a ventricular rate of 76/min. Echocardiography shows no abnormalities. Carotid duplex ultrasonography and follow-up MR angiography show an 80% left internal carotid stenosis. Which of the following is the most appropriate next step to prevent cerebral infarction in this patient?"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "stem": "Which of the following is the most likely cause of this patient's acute neurologic symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol withdrawal"
+    },
+    {
+     "letter": "B",
+     "text": "Central pontine myelinolysis"
+    },
+    {
+     "letter": "C",
+     "text": "Hepatic encephalopathy"
+    },
+    {
+     "letter": "D",
+     "text": "Hepatorenal syndrome"
+    },
+    {
+     "letter": "E",
+     "text": "Vitamin B\u2081 (thiamine) deficiency"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 62-year-old man with alcoholism is admitted to the hospital because of somnolence and hepatic failure. On admission, his serum sodium concentration is 109 mEq/L. Hypertonic saline is administered, and the next day his serum sodium concentration is 138 mEq/L. Three days after admission, he has severe weakness; neurologic examination shows flaccid paresis of both the upper and lower extremities. Which of the following is the most likely cause of this patient's acute neurologic symptoms?"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "stem": "Which of the following is most likely to confirm the diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "X-rays of the sinuses"
+    },
+    {
+     "letter": "B",
+     "text": "Carotid duplex ultrasonography"
+    },
+    {
+     "letter": "C",
+     "text": "EEG"
+    },
+    {
+     "letter": "D",
+     "text": "CT scan of the head"
+    },
+    {
+     "letter": "E",
+     "text": "Biopsy of the temporal artery"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 32-year-old woman comes to the emergency department 3 hours after the sudden onset of a severe headache. The pain is associated with nausea and vomiting. Medical history is noncontributory. She is drowsy but easy to arouse. Her temperature is 37.1\u00b0C (98.8\u00b0F), pulse is 92/min, respirations are 10/min, and blood pressure is 130/70 mm Hg. Examination of the head shows no abnormalities. Flexion of the neck produces pain. The optic fundi are normal. Motor and sensory examinations show no abnormalities. Cranial nerves are intact. Deep tendon reflexes are symmetric. Babinski sign is present bilaterally. Which of the following is most likely to confirm the diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "stem": "A Gram stain of cerebrospinal fluid shows gram-negative diplococci. A CT scan of the head shows no abnormalities. Which of the following is the most likely causal organism?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cytomegalovirus"
+    },
+    {
+     "letter": "B",
+     "text": "Haemophilus influenzae"
+    },
+    {
+     "letter": "C",
+     "text": "Neisseria meningitidis"
+    },
+    {
+     "letter": "D",
+     "text": "Streptococcus agalactiae (group B)"
+    },
+    {
+     "letter": "E",
+     "text": "Varicella-zoster virus"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A previously healthy 4-year-old boy is brought to the emergency department 8 hours after the onset of fever and a diffuse, constant headache. He had been well until 2 days ago when he developed malaise. Yesterday, he slept more than usual and had temperatures to 39.2\u00b0C (102.5\u00b0F). Immunizations are up-to-date. He is lethargic and irritable when aroused. He holds his head extended and cries when his neck is flexed. Muscle strength is normal, and deep tendon reflexes are symmetrically increased. A lumbar puncture yields turbid cerebrospinal fluid. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Serum glucose",
+       "120 mg/dL"
+      ],
+      [
+       "Cerebrospinal fluid"
+      ],
+      [
+       "Opening pressure",
+       "250 mm H\u2082O",
+       1
+      ],
+      [
+       "Glucose",
+       "10 mg/dL",
+       1
+      ],
+      [
+       "Protein",
+       "85 mg/dL",
+       1
+      ],
+      [
+       "Leukocyte count",
+       "750/mm\u00b3",
+       1
+      ],
+      [
+       "Segmented neutrophils",
+       "95%",
+       2
+      ],
+      [
+       "Lymphocytes",
+       "5%",
+       2
+      ],
+      [
+       "Erythrocyte count",
+       "0/mm\u00b3",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "A Gram stain of cerebrospinal fluid shows gram-negative diplococci. A CT scan of the head shows no abnormalities. Which of the following is the most likely causal organism?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,668 @@
+{
+ "form": "SAMPLE-CCS",
+ "title": "Comprehensive Clinical Science Sample Items",
+ "item_count": 19,
+ "items": [
+  {
+   "number": 1,
+   "stem": "Which of the following is the most appropriate next step?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Proceed with the trial only with disclosure, because informed consent is an absolute requirement"
+    },
+    {
+     "letter": "B",
+     "text": "Proceed with the trial only with disclosure, because the trial will not directly benefit the subjects"
+    },
+    {
+     "letter": "C",
+     "text": "Proceed with the trial using only subjects who agree to participate without disclosure"
+    },
+    {
+     "letter": "D",
+     "text": "Proceed with the trial without disclosure, because the probability of long-term harm to subjects is remote"
+    },
+    {
+     "letter": "E",
+     "text": "Proceed with the trial without disclosure, because the risks to subjects are outweighed by the possible benefits to many patients"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A clinical trial of a potentially valuable medical treatment is planned. It is unlikely that it will directly benefit the study subjects but very likely that it will benefit future patients. There is a risk for short-term minor gastric discomfort but essentially no risk for long-term adverse effects. The investigator concludes that disclosure of the risks may discourage participation in the trial. Which of the following is the most appropriate next step?"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "stem": "This patient is most likely to have which of the following immunologic abnormalities?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Decreased B-lymphocyte count"
+    },
+    {
+     "letter": "B",
+     "text": "Decreased CD4+ T-lymphocyte count"
+    },
+    {
+     "letter": "C",
+     "text": "Decreased serum complement concentrations"
+    },
+    {
+     "letter": "D",
+     "text": "Decreased serum IgA concentration"
+    },
+    {
+     "letter": "E",
+     "text": "Decreased splenic opsonization"
+    },
+    {
+     "letter": "F",
+     "text": "IgG autoantibodies"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 25-year-old man comes to the emergency department because of a 1-month history of fever, chills, nonproductive cough, and progressive shortness of breath; he now becomes short of breath after walking 20 feet. He has had a 4.5-kg (10-lb) weight loss during this period. He has not seen a physician for 10 years, and he takes no medications. He has a 10-year history of intravenous heroin use and shares needles. He is in mild respiratory distress while sitting. His temperature is 38.6\u00b0C (101.4\u00b0F), pulse is 92/min, respirations are 24/min, and blood pressure is 110/70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 90%. There is no jugular venous distention. Diffuse crackles are heard bilaterally. There is no peripheral edema. An x-ray of the chest shows diffuse interstitial infiltrates bilaterally. This patient is most likely to have which of the following immunologic abnormalities?"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "stem": "Which of the following is the best explanation for this patient's hypoxemia?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Decreased inspired oxygen tension"
+    },
+    {
+     "letter": "B",
+     "text": "Hypoventilation"
+    },
+    {
+     "letter": "C",
+     "text": "Impaired diffusion capacity of the lung for carbon monoxide"
+    },
+    {
+     "letter": "D",
+     "text": "Right-to-left shunt"
+    },
+    {
+     "letter": "E",
+     "text": "Ventilation-perfusion mismatch"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 27-year-old man is brought to the emergency department 20 minutes after his roommate found him unconscious on their bathroom floor. The patient has a history of intravenous heroin use. He has no history of serious illness and takes no medications. On arrival, he appears cyanotic. He is unresponsive to verbal and painful stimuli. His temperature is 37.1\u00b0C (98.8\u00b0F), pulse is 80/min, respirations are 4/min, and blood pressure is 110/60 mm Hg. Examination shows new and old needle tracks over the upper and lower extremities. Cardiopulmonary examination shows no abnormalities. Arterial blood gas analysis on room air shows:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "pH",
+       "7.20"
+      ],
+      [
+       "PCO\u2082",
+       "80 mm Hg"
+      ],
+      [
+       "PO\u2082",
+       "50 mm Hg"
+      ],
+      [
+       "HCO\u2083\u207b",
+       "29 mEq/L"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the best explanation for this patient's hypoxemia?"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "stem": "Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Anteroposterior and lateral x-rays"
+    },
+    {
+     "letter": "B",
+     "text": "Arthrography"
+    },
+    {
+     "letter": "C",
+     "text": "Arthroscopy"
+    },
+    {
+     "letter": "D",
+     "text": "Measurement of serum calcium concentration"
+    },
+    {
+     "letter": "E",
+     "text": "Ultrasonography"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 15-year-old boy has had pain in the knee since sustaining an injury in a high school football game 6 weeks ago. The high school trainer has been treating him with heat and ultrasound, without significant improvement. Physical examination shows tenderness of the medial femur approximately 7.5 cm above the joint. There is no ligamentous instability, joint swelling, or effusion. Which of the following is the most appropriate next step in diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "stem": "Which of the following is the most likely mode of transmission of this patient's infection?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Aerosol exposure"
+    },
+    {
+     "letter": "B",
+     "text": "Contact with maternal cervical secretions"
+    },
+    {
+     "letter": "C",
+     "text": "Exposure to household pets"
+    },
+    {
+     "letter": "D",
+     "text": "Poor hand washing by caregivers"
+    },
+    {
+     "letter": "E",
+     "text": "Transplacental transmission"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 2-week-old boy is brought to the physician because of a 3-day history of persistent discharge from his eyes. He was born at term following an uncomplicated pregnancy and delivery. Examination of the eyes shows tarsal inflammation and a thin mucopurulent discharge. Testing of scrapings from the tarsal conjunctivae is positive for Chlamydia trachomatis. The remainder of the examination shows no abnormalities. Which of the following is the most likely mode of transmission of this patient's infection?"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "stem": "Abstinence from which of the following is most likely to have prevented this condition?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol"
+    },
+    {
+     "letter": "B",
+     "text": "Coffee"
+    },
+    {
+     "letter": "C",
+     "text": "Diet soda"
+    },
+    {
+     "letter": "D",
+     "text": "Tea"
+    },
+    {
+     "letter": "E",
+     "text": "Tobacco"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 62-year-old man comes to the physician because of blood in his urine for 24 hours. Vital signs are within normal limits. Examination shows no abnormalities. Tissue obtained on bladder biopsy shows transitional cell carcinoma. Abstinence from which of the following is most likely to have prevented this condition?"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "stem": "Which of the following is the most likely cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Adrenal adenoma"
+    },
+    {
+     "letter": "B",
+     "text": "Idiopathic hirsutism"
+    },
+    {
+     "letter": "C",
+     "text": "Ovarian tumor"
+    },
+    {
+     "letter": "D",
+     "text": "Pituitary adenoma"
+    },
+    {
+     "letter": "E",
+     "text": "Polycystic ovarian syndrome"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 21-year-old nulligravid woman who is not using contraception has had irregular menstrual periods since menarche at age 13 years. She has noted increased hair growth on her face and lower abdomen. On pelvic examination, there is copious cervical mucus and slightly enlarged irregular ovaries. Which of the following is the most likely cause of these findings?"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "stem": "Which of the following is the most appropriate initial step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Test of the stool for occult blood"
+    },
+    {
+     "letter": "B",
+     "text": "ECG"
+    },
+    {
+     "letter": "C",
+     "text": "X-ray series of the upper gastrointestinal tract"
+    },
+    {
+     "letter": "D",
+     "text": "Echocardiography"
+    },
+    {
+     "letter": "E",
+     "text": "Endoscopy of the upper gastrointestinal tract"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 50-year-old man has a 1-hour history of unremitting chest pressure and \"gassiness.\" He has no history of cardiac problems but does have a history of peptic ulcer disease. Physical examination shows no abnormalities except for a blood pressure of 140/80 mm Hg. Which of the following is the most appropriate initial step in diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Corticosteroid-induced arthritis"
+    },
+    {
+     "letter": "B",
+     "text": "Gonococcal arthritis"
+    },
+    {
+     "letter": "C",
+     "text": "Pulmonary embolism"
+    },
+    {
+     "letter": "D",
+     "text": "Steroid-induced asthma"
+    },
+    {
+     "letter": "E",
+     "text": "Systemic lupus erythematosus"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 32-year-old nulligravid woman comes to the physician because of a 20-minute episode of shortness of breath when she awoke this morning. Her only medication is an oral contraceptive. She has smoked one pack of cigarettes daily for 10 years. She is sexually active with multiple partners. Physical examination shows erythema, swelling, warmth, and tenderness behind the right knee; a cord-like mass can be palpated. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "stem": "Which of the following is the most likely underlying mechanism of this condition?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Anterior dislocation of the left shoulder"
+    },
+    {
+     "letter": "B",
+     "text": "An inherited skeletal dysostosis"
+    },
+    {
+     "letter": "C",
+     "text": "Intracerebral hemorrhage"
+    },
+    {
+     "letter": "D",
+     "text": "Posterior dislocation of the cervical vertebrae"
+    },
+    {
+     "letter": "E",
+     "text": "Traction on the brachial plexus during delivery"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 4030-g (8-lb 14-oz) newborn has internal rotation of the left upper extremity at the shoulder, extension at the elbow, pronation of the forearm, and flexion of the fingers following a low forceps delivery. He was born at term following an uncomplicated pregnancy. Passive range of motion of the left upper extremity is full; the newborn does not cry or grimace when the left arm, shoulder, or clavicle is palpated. Examination shows no other abnormalities. Which of the following is the most likely underlying mechanism of this condition?"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "stem": "Which of the following is the most likely cause of this patient's insomnia?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Hypertension"
+    },
+    {
+     "letter": "B",
+     "text": "Hyperthyroidism"
+    },
+    {
+     "letter": "C",
+     "text": "Major depressive disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Malignancy"
+    },
+    {
+     "letter": "E",
+     "text": "Sleep apnea"
+    },
+    {
+     "letter": "F",
+     "text": "Normal aging"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 72-year-old man comes for a routine health maintenance examination. He has a 5-year history of progressive difficulty falling asleep at night and waking up early in the morning. He has not had snoring, nightmares, or changes in appetite or weight. He has felt energized since starting a new business venture 8 months ago. He has hypertension treated with hydrochlorothiazide. He does not smoke cigarettes, drink alcohol, or use illicit drugs. His blood pressure is 145/88 mm Hg. The lungs are clear to auscultation. Cardiac examination shows an S\u2084 gallop. Laboratory studies are within normal limits. Which of the following is the most likely cause of this patient's insomnia?"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Crohn disease"
+    },
+    {
+     "letter": "B",
+     "text": "Irritable bowel syndrome"
+    },
+    {
+     "letter": "C",
+     "text": "Meckel diverticulum"
+    },
+    {
+     "letter": "D",
+     "text": "Peptic ulcer disease"
+    },
+    {
+     "letter": "E",
+     "text": "Ulcerative colitis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 22-year-old woman comes to the physician because of a 1-year history of intermittent lower abdominal cramps associated with bloating and mild nausea. The cramps are occasionally associated with constipation and bowel movements relieve the pain. She has not had any other symptoms. She has no history of serious illness and takes no medications. Her last menstrual period was 2 weeks ago. She appears well. Abdominal examination shows mild diffuse tenderness to palpation. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "stem": "Which of the following features of this study is most likely to affect the validity of this conclusion?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Assessment bias"
+    },
+    {
+     "letter": "B",
+     "text": "Case mix bias"
+    },
+    {
+     "letter": "C",
+     "text": "Random error"
+    },
+    {
+     "letter": "D",
+     "text": "Recall bias"
+    },
+    {
+     "letter": "E",
+     "text": "Selection bias"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 10-year retrospective study is conducted to determine factors that could predispose women to have children with complex congenital heart disease. A total of 1000 women were asked whether they had flu-like symptoms during their first trimester. The investigators found that women who had children with complex congenital heart disease were five times more likely than women with healthy newborns to report flu-like symptoms in their first trimester. Which of the following features of this study is most likely to affect the validity of this conclusion?"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "stem": "Which of the following is the most likely cause of this patient's hypertension?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Coarctation of the aorta"
+    },
+    {
+     "letter": "B",
+     "text": "Essential hypertension"
+    },
+    {
+     "letter": "C",
+     "text": "Hyperaldosteronism"
+    },
+    {
+     "letter": "D",
+     "text": "Hypercortisolism"
+    },
+    {
+     "letter": "E",
+     "text": "Hyperthyroidism"
+    },
+    {
+     "letter": "F",
+     "text": "Pheochromocytoma"
+    },
+    {
+     "letter": "G",
+     "text": "Pituitary adenoma"
+    },
+    {
+     "letter": "H",
+     "text": "Renal artery stenosis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "An asymptomatic 32-year-old woman comes to the physician for a follow-up examination. She has a 10-month history of hypertension that has been difficult to control with medication. Current medications include metoprolol, lisinopril, hydrochlorothiazide, and nifedipine. Her blood pressure today is 170/110 mm Hg. Abdominal examination shows a bruit in the left upper quadrant. Which of the following is the most likely cause of this patient's hypertension?"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute myocardial infarction"
+    },
+    {
+     "letter": "B",
+     "text": "Pleurodynia"
+    },
+    {
+     "letter": "C",
+     "text": "Purulent pericarditis"
+    },
+    {
+     "letter": "D",
+     "text": "Traumatic pericarditis"
+    },
+    {
+     "letter": "E",
+     "text": "Viral pericarditis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Five days after falling and hitting her chest, a 55-year-old woman has acute midsternal chest pain that radiates to the back and is exacerbated by deep inspiration. Immediately following the accident, she had acute sternal pain that resolved in 1 day. Her temperature today is 37.7\u00b0C (99.9\u00b0F). A three-component scratchy sound is heard across the precordium. An x-ray of the chest shows a normal cardiac silhouette. An ECG shows diffuse ST-segment elevation and T-wave inversion. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "stem": "This patient is at greatest risk for which of the following conditions?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Abruptio placentae"
+    },
+    {
+     "letter": "B",
+     "text": "Gestational diabetes"
+    },
+    {
+     "letter": "C",
+     "text": "Macrosomia"
+    },
+    {
+     "letter": "D",
+     "text": "Pituitary infarction"
+    },
+    {
+     "letter": "E",
+     "text": "Postdates pregnancy"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 19-year-old primigravid woman comes to the physician for her first prenatal visit. Her last menstrual period was 18 weeks ago. Her pregnancy has been complicated by cocaine use. She has no history of serious illness and takes no medications. Her temperature is 36.7\u00b0C (98\u00b0F), pulse is 90/min, respirations are 16/min, and blood pressure is 110/50 mm Hg. Examination shows scleral icterus and poor dentition. The fundal height is 20 cm. The remainder of the examination shows no abnormalities. This patient is at greatest risk for which of the following conditions?"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "stem": "In addition to intravenous 0.9% saline and an antihistamine, which of the following drugs should be administered immediately?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Diazepam"
+    },
+    {
+     "letter": "B",
+     "text": "Dobutamine"
+    },
+    {
+     "letter": "C",
+     "text": "Epinephrine"
+    },
+    {
+     "letter": "D",
+     "text": "Phentolamine"
+    },
+    {
+     "letter": "E",
+     "text": "No additional pharmacotherapy is indicated"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 37-year-old woman comes to the emergency department 40 minutes after the onset of shortness of breath, dizziness, and an itchy rash. She says she feels a lump in her throat. Her symptoms began while she was eating at a restaurant buffet. She has an allergy to peanuts. She is alert but anxious and in respiratory distress. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 120/min, respirations are 30/min, and blood pressure is 75/50 mm Hg. Examination shows an urticarial rash on the trunk and extremities. There is swelling of the lips but no swelling of the tongue or pharynx. Diffuse wheezing is heard bilaterally. In addition to intravenous 0.9% saline and an antihistamine, which of the following drugs should be administered immediately?"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "stem": "Which of the following is the most likely explanation for these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Decreased porphobilinogen deaminase activity"
+    },
+    {
+     "letter": "B",
+     "text": "Decreased production of \u03b2-globin chains"
+    },
+    {
+     "letter": "C",
+     "text": "Deficiency of glucose 6-phosphate dehydrogenase"
+    },
+    {
+     "letter": "D",
+     "text": "Deficiency of glycosylphosphatidylinositol"
+    },
+    {
+     "letter": "E",
+     "text": "Fragmentation of erythrocytes by fibrin strands"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Two days after beginning primaquine for malaria prophylaxis, a 17-year-old boy is brought to the physician because of dark urine and yellowing of his eyes. His pulse is 88/min, respirations are 12/min, and blood pressure is 124/68 mm Hg. Examination shows scleral icterus and pale mucous membranes. His hemoglobin concentration is 10 g/dL. A blood smear shows erythrocyte fragments and Heinz bodies. Which of the following is the most likely explanation for these findings?"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "stem": "On mental status examination, he appears embarrassed, and he describes his mood as \"okay.\" Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Body dysmorphic disorder"
+    },
+    {
+     "letter": "B",
+     "text": "Delusional disorder"
+    },
+    {
+     "letter": "C",
+     "text": "Hypoactive sexual desire disorder"
+    },
+    {
+     "letter": "D",
+     "text": "Narcissistic personality disorder"
+    },
+    {
+     "letter": "E",
+     "text": "Schizoid personality disorder"
+    },
+    {
+     "letter": "F",
+     "text": "Sexual aversion disorder"
+    },
+    {
+     "letter": "G",
+     "text": "Social phobia"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 17-year-old boy comes to the physician because he believes that his penis is too large. He has been uncomfortable with the size of his genitals since he underwent puberty 4 years ago. He is concerned that people will see the bulge of his genitals under his clothing. Although he has never had sexual intercourse, he is afraid that his size will make it difficult or painful for most women. He plays intramural basketball but no longer undresses in front of teammates or uses public showers. He has not had changes in sleep or appetite. He has no history of serious illness and takes no medications. He occasionally drinks one or two beers on weekends but uses no illicit drugs. He continues to receive mostly B and C grades in school. He is 183 cm (6 ft) tall and weighs 68 kg (150 lb); BMI is 20 kg/m\u00b2. Sexual maturity rating is stage 4 for genital development. Physical examination shows no abnormalities. On mental status examination, he appears embarrassed, and he describes his mood as \"okay.\" Which of the following is the most likely diagnosis?"
+    }
+   ]
+  }
+ ]
+}

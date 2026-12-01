@@ -1,0 +1,192 @@
+{
+ "form": "SAMPLE-EM",
+ "title": "Emergency Medicine Sample Items",
+ "item_count": 5,
+ "items": [
+  {
+   "number": 1,
+   "stem": "Which of the following is most likely to confirm the diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "X-rays of the sinuses"
+    },
+    {
+     "letter": "B",
+     "text": "Carotid duplex ultrasonography"
+    },
+    {
+     "letter": "C",
+     "text": "EEG"
+    },
+    {
+     "letter": "D",
+     "text": "CT scan of the head"
+    },
+    {
+     "letter": "E",
+     "text": "Biopsy of the temporal artery"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 32-year-old woman comes to the emergency department 3 hours after the sudden onset of a severe headache. The pain is associated with nausea and vomiting. Medical history is noncontributory. She is drowsy but easy to arouse. Her temperature is 37.1\u00b0C (98.8\u00b0F), pulse is 92/min, respirations are 10/min, and blood pressure is 130/70 mm Hg. Examination of the head shows no abnormalities. Flexion of the neck produces pain. The optic fundi are normal. Motor and sensory examinations show no abnormalities. Cranial nerves are intact. Deep tendon reflexes are symmetric. Babinski sign is present bilaterally. Which of the following is most likely to confirm the diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "stem": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Intravenous administration of fluids"
+    },
+    {
+     "letter": "B",
+     "text": "Intravenous administration of broad-spectrum antibiotics"
+    },
+    {
+     "letter": "C",
+     "text": "Transfusion of O-negative blood"
+    },
+    {
+     "letter": "D",
+     "text": "Transfusion of type-specific blood"
+    },
+    {
+     "letter": "E",
+     "text": "Culdocentesis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 24-year-old nulligravid woman is brought to the emergency department after a syncopal episode at work. She has had progressively severe cramps in the lower abdomen over the past 6 hours. She has had spotty vaginal bleeding for 2 days; her last menstrual period began 7 weeks ago. She is diaphoretic and anxious. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 130/min, respirations are 26/min, and blood pressure is 80/60 mm Hg. Examination shows blood in the vaginal vault and diffuse abdominal tenderness; there is pain with cervical motion. Which of the following is the most appropriate next step in management?"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "stem": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Reassurance"
+    },
+    {
+     "letter": "B",
+     "text": "CT scan of the head"
+    },
+    {
+     "letter": "C",
+     "text": "Oral administration of phenobarbital"
+    },
+    {
+     "letter": "D",
+     "text": "EEG"
+    },
+    {
+     "letter": "E",
+     "text": "Lumbar puncture"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 15-month-old girl is brought to the emergency department after a generalized tonic-clonic seizure at home. The seizure stopped spontaneously after 2 minutes, and she seemed sleepy afterward. Her temperature prior to arrival was 39.6\u00b0C (103.2\u00b0F), and paramedics administered rectal acetaminophen. Her parents state that yesterday she had a mild runny nose but otherwise has been well. There is no personal or family history of serious medical illness or seizures. Development has been appropriate for age. On arrival, she is afebrile, alert, and interactive. Physical examination shows a supple neck. Neurologic examination shows no focal findings. Which of the following is the most appropriate next step in management?"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "stem": "Which of the following is the most likely cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bronchial disruption"
+    },
+    {
+     "letter": "B",
+     "text": "Hemothorax"
+    },
+    {
+     "letter": "C",
+     "text": "Myocardial infarction"
+    },
+    {
+     "letter": "D",
+     "text": "Pericardial tamponade"
+    },
+    {
+     "letter": "E",
+     "text": "Tension pneumothorax"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "An 18-year-old man is brought to the emergency department 10 minutes after he sustained a stab wound to his chest. On arrival, he is unresponsive to painful stimuli. His pulse is 130/min, respirations are 8/min and shallow, and palpable systolic blood pressure is 60 mm Hg. He is intubated and mechanically ventilated, and infusion of 0.9% saline is begun. After 5 minutes, his pulse is 130/min, and blood pressure is 70/40 mm Hg. Examination shows a 2-cm wound at the left sixth intercostal space at the midclavicular line. There is jugular venous distention. Breath sounds are normal. The trachea is at the midline. Heart sounds are not audible. Which of the following is the most likely cause of these findings?"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "stem": "Which of the following is the best explanation CO for this patient's hypoxemia?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Decreased inspired oxygen tension"
+    },
+    {
+     "letter": "B",
+     "text": "Hypoventilation"
+    },
+    {
+     "letter": "C",
+     "text": "Impaired diffusion capacity of the lung for carbon monoxide"
+    },
+    {
+     "letter": "D",
+     "text": "Right-to-left shunt"
+    },
+    {
+     "letter": "E",
+     "text": "Ventilation-perfusion mismatch"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 27-year-old man is brought to the emergency department 20 minutes after his roommate found him unconscious on their bathroom floor. The patient has a history of intravenous heroin use. He has no history of serious illness and takes no medications. On arrival, he appears cyanotic. He is unresponsive to verbal and painful stimuli. His temperature is 37.1\u00b0C (98.8\u00b0F), pulse is 80/min, respirations are 4/min, and blood pressure is 110/60 mm Hg. Examination shows new and old needle tracks over the upper and lower extremities. Cardiopulmonary examination shows no abnormalities. Arterial blood gas analysis on room air shows:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "pH",
+       "7.18"
+      ],
+      [
+       "Pco\u2082",
+       "78 mm Hg"
+      ],
+      [
+       "Po\u2082",
+       "55 mm Hg"
+      ],
+      [
+       "HCO\u2083\u207b",
+       "29 mEq/L"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the best explanation CO for this patient's hypoxemia?"
+    }
+   ]
+  }
+ ]
+}

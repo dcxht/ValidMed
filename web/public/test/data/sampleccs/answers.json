@@ -1,0 +1,176 @@
+{
+ "form": "SAMPLE-CCS",
+ "answers": [
+  {
+   "number": 1,
+   "correct": "A",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 2,
+   "correct": "B",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 3,
+   "correct": "B",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 4,
+   "correct": "A",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 5,
+   "correct": "B",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales. The source prints \"Chlamydia trachomatis\" in the stem in italics; italics are not preserved in plain text."
+  },
+  {
+   "number": 6,
+   "correct": "E",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 7,
+   "correct": "E",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 8,
+   "correct": "B",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 9,
+   "correct": "C",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 10,
+   "correct": "E",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 11,
+   "correct": "F",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 12,
+   "correct": "B",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales. The source booklet skips printed item 12 (the numbering jumps from 11 to 13), so printed items 13-20 are renumbered 12-19 here (this is printed item 13); the printed answer key also lists an orphan entry for item 12 (A) that cannot belong to any question."
+  },
+  {
+   "number": 13,
+   "correct": "D",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 14,
+   "correct": "H",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales. The source prints 8 choices (A-H) for this item."
+  },
+  {
+   "number": 15,
+   "correct": "D",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 16,
+   "correct": "A",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 17,
+   "correct": "C",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 18,
+   "correct": "C",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 19,
+   "correct": "A",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Comprehensive Clinical Science Sample Questions\" page of the source booklet; the source prints no explanations or rationales. The source prints 7 choices (A-G) for this item."
+  }
+ ]
+}

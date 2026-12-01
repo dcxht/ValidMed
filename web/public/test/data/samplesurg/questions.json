@@ -1,0 +1,737 @@
+{
+ "form": "SAMPLE-SURG",
+ "title": "Surgery Sample Items",
+ "item_count": 20,
+ "items": [
+  {
+   "number": 1,
+   "stem": "Which of the following is the most appropriate consideration for her physician in deciding whether to operate?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Her age"
+    },
+    {
+     "letter": "B",
+     "text": "Her husband's request"
+    },
+    {
+     "letter": "C",
+     "text": "Her previously expressed wishes"
+    },
+    {
+     "letter": "D",
+     "text": "Her quality of life"
+    },
+    {
+     "letter": "E",
+     "text": "Medical indications for treatment"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 52-year-old woman with glioblastoma multiforme in the frontal lobe tells her physician that she does not want operative treatment. She is mentally competent and understands that an operation is the only effective treatment of her tumor, and that without an operation she will die. She is afraid of the adverse effects of an operation and says she has lived a long and happy life. Two weeks later, she lapses into a coma, and her husband requests that the operation be carried out. Which of the following is the most appropriate consideration for her physician in deciding whether to operate?"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "stem": "Which of the following is the most likely explanation for these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Degeneration of the valve"
+    },
+    {
+     "letter": "B",
+     "text": "Development of an ascending aortic aneurysm"
+    },
+    {
+     "letter": "C",
+     "text": "Development of mitral stenosis"
+    },
+    {
+     "letter": "D",
+     "text": "Development of a ventricular septal defect"
+    },
+    {
+     "letter": "E",
+     "text": "Embolus to the coronary circulation"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Ten years ago, a 60-year-old woman underwent an aortic valve replacement with a porcine heterograft. She now has shortness of breath with exertion. Examination and x-ray of the chest show evidence of congestive heart failure. Which of the following is the most likely explanation for these findings?"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "stem": "Which of the following is the most likely mechanism of this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Chronic postoperative infection"
+    },
+    {
+     "letter": "B",
+     "text": "Immunologic damage to the bowel wall due to exposure to occult antigens during the operation"
+    },
+    {
+     "letter": "C",
+     "text": "Inflammatory reaction to suture material left inside the abdomen"
+    },
+    {
+     "letter": "D",
+     "text": "Mechanical obstruction from implantation of leiomyomata uteri"
+    },
+    {
+     "letter": "E",
+     "text": "Proliferation of fibroblasts forming scar tissue in the area of the operation"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 42-year-old woman comes to the emergency department because of a 2-day history of intermittent lower abdominal pain and nausea and vomiting. She has not passed flatus or stool during this time. She describes the pain as waxing and waning. Initially, the vomitus was food that she had recently eaten, but it is now bilious; there has been no blood in the vomit. She underwent a hysterectomy 2 years ago for leiomyomata uteri. Vital signs are within normal limits. Examination shows a distended tympanitic abdomen with diffuse tenderness and no rebound. Bowel sounds are initially quiet but then become loud with the onset of pain. Abdominal x-rays show distended loops of bowel with air-fluid levels. Which of the following is the most likely mechanism of this patient's symptoms?"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Duchenne muscular dystrophy"
+    },
+    {
+     "letter": "B",
+     "text": "Juvenile idiopathic arthritis"
+    },
+    {
+     "letter": "C",
+     "text": "Lumbosacral radiculopathy"
+    },
+    {
+     "letter": "D",
+     "text": "Rhabdomyosarcoma"
+    },
+    {
+     "letter": "E",
+     "text": "Spina bifida"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 4-year-old boy is brought to the physician by his parents because of a 4-month history of difficulty running and frequent falls. His parents report that his calves have been gradually increasing in size during this period. Examination shows diffusely enlarged muscles of the calves and lumbar lordosis. Sensation is intact. He has difficulty arising from a supine position. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "stem": "Which of the following is the most likely cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bronchial disruption"
+    },
+    {
+     "letter": "B",
+     "text": "Hemothorax"
+    },
+    {
+     "letter": "C",
+     "text": "Myocardial infarction"
+    },
+    {
+     "letter": "D",
+     "text": "Pericardial tamponade"
+    },
+    {
+     "letter": "E",
+     "text": "Tension pneumothorax"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "An 18-year-old man is brought to the emergency department 10 minutes after he sustained a stab wound to his chest. On arrival, he is unresponsive to painful stimuli. His pulse is 130/min, respirations are 8/min and shallow, and palpable systolic blood pressure is 60 mm Hg. He is intubated and mechanically ventilated, and infusion of 0.9% saline is begun. After 5 minutes, his pulse is 130/min, and blood pressure is 70/40 mm Hg. Examination shows a 2-cm wound at the left sixth intercostal space at the midclavicular line. There is jugular venous distention. Breath sounds are normal. The trachea is at the midline. Heart sounds are not audible. Which of the following is the most likely cause of these findings?"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "stem": "Which of the following is the most appropriate immediate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Duplex scan of the neck"
+    },
+    {
+     "letter": "B",
+     "text": "CT scan of the head"
+    },
+    {
+     "letter": "C",
+     "text": "PET scan of the brain"
+    },
+    {
+     "letter": "D",
+     "text": "MRI of the brain"
+    },
+    {
+     "letter": "E",
+     "text": "Cerebral angiography"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 70-year-old man is admitted to the hospital for elective coronary artery bypass grafting. On the day of his operation, an asymptomatic carotid bruit is found. Which of the following is the most appropriate immediate next step in diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Pancreatic abscess"
+    },
+    {
+     "letter": "B",
+     "text": "Pancreatic insufficiency"
+    },
+    {
+     "letter": "C",
+     "text": "Perforated duodenal ulcer"
+    },
+    {
+     "letter": "D",
+     "text": "Retroperitoneal hemorrhage"
+    },
+    {
+     "letter": "E",
+     "text": "Splenic vein thrombosis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Ten days after admission to the hospital because of acute pancreatitis, a 56-year-old man with alcoholism develops chills and temperatures to 39.4\u00b0C (103\u00b0F). Examination shows a tender abdomen with hypoactive bowel sounds. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "stem": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Intravenous administration of fluids"
+    },
+    {
+     "letter": "B",
+     "text": "Intravenous administration of broad-spectrum antibiotics"
+    },
+    {
+     "letter": "C",
+     "text": "Transfusion of O-negative blood"
+    },
+    {
+     "letter": "D",
+     "text": "Transfusion of type-specific blood"
+    },
+    {
+     "letter": "E",
+     "text": "Culdocentesis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 24-year-old nulligravid woman is brought to the emergency department after a syncopal episode at work. She has had progressively severe cramps in the lower abdomen over the past 6 hours. She has had spotty vaginal bleeding for 2 days; her last menstrual period began 7 weeks ago. She is diaphoretic and anxious. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 130/min, respirations are 26/min, and blood pressure is 80/60 mm Hg. Examination shows blood in the vaginal vault and diffuse abdominal tenderness; there is pain with cervical motion. Which of the following is the most appropriate next step in management?"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "stem": "Which of the following is most likely to improve this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "High-impact aerobics program"
+    },
+    {
+     "letter": "B",
+     "text": "Weight loss program"
+    },
+    {
+     "letter": "C",
+     "text": "Daily colchicine prophylaxis"
+    },
+    {
+     "letter": "D",
+     "text": "Daily shark cartilage supplementation"
+    },
+    {
+     "letter": "E",
+     "text": "Daily vitamin D supplementation"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 52-year-old man comes to the physician because of a 5-month history of pain in his left knee that is exacerbated by walking long distances. There is no history of trauma. He has hypertension well controlled with enalapril. His job does not require carrying heavy loads. He is 180 cm (5 ft 11 in) tall and weighs 95 kg (210 lb); BMI is 29 kg/m\u00b2. His pulse is 82/min and regular, respirations are 16/min, and blood pressure is 130/82 mm Hg. Examination of the left knee shows mild crepitus with flexion and extension; there is no effusion or warmth. X-rays of the knees show narrowing of the joint space in the left knee compared with the right knee. Which of the following is most likely to improve this patient's symptoms?"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "stem": "Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Venous Doppler ultrasonography"
+    },
+    {
+     "letter": "B",
+     "text": "Bone scan"
+    },
+    {
+     "letter": "C",
+     "text": "MRI of the knee"
+    },
+    {
+     "letter": "D",
+     "text": "Arthroscopic exploration of the knee"
+    },
+    {
+     "letter": "E",
+     "text": "Arthrocentesis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A previously healthy 32-year-old man comes to the emergency department because of a 3-day history of pain and swelling of his right knee. Two weeks ago, he injured his right knee during a touch football game and has had swelling and bruising for 5 days. One week ago, he underwent extraction of a molar for severe dental caries. He is sexually active with one male partner and uses condoms consistently. HIV antibody testing was negative 3 months ago. His temperature is 38.6\u00b0C (101.5\u00b0F), pulse is 100/min, and blood pressure is 120/60 mm Hg. Examination of the right knee shows warmth, erythema, and a joint effusion. Flexion and extension of the right knee are severely limited. An x-ray of the knee confirms the joint effusion. Which of the following is the most appropriate next step in diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "stem": "Which of the following is the most likely explanation for these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Compulsive water drinking"
+    },
+    {
+     "letter": "B",
+     "text": "Congestive heart failure"
+    },
+    {
+     "letter": "C",
+     "text": "Hypothyroidism"
+    },
+    {
+     "letter": "D",
+     "text": "Surreptitious use of diuretics"
+    },
+    {
+     "letter": "E",
+     "text": "Syndrome of inappropriate secretion of ADH (vasopressin)"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 57-year-old woman with inoperable small cell carcinoma of the lung has had lethargy, loss of appetite, and nausea for 1 week. She received radiation therapy 2\u00bd years ago. She has stable angina pectoris controlled with nitrates. Her pulse is 68/min, respirations are 16/min, and blood pressure is 118/72 mm Hg. There is no jugular venous distention, and skin turgor is normal. She is oriented to person and place but not to time. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Serum"
+      ],
+      [
+       "Na\u207a",
+       "128 mEq/L",
+       1
+      ],
+      [
+       "Cl\u207b",
+       "100 mEq/L",
+       1
+      ],
+      [
+       "K\u207a",
+       "4.2 mEq/L",
+       1
+      ],
+      [
+       "HCO\u2083\u207b",
+       "24 mEq/L",
+       1
+      ],
+      [
+       "Urea nitrogen",
+       "11 mg/dL",
+       1
+      ],
+      [
+       "Glucose",
+       "92 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "0.8 mg/dL",
+       1
+      ],
+      [
+       "Osmolality",
+       "270 mOsmol/kg H\u2082O",
+       1
+      ],
+      [
+       "Urine"
+      ],
+      [
+       "Na\u207a",
+       "78 mEq/L",
+       1
+      ],
+      [
+       "Osmolality",
+       "310 mOsmol/kg H\u2082O",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "An x-ray of the chest shows a mass in the right upper lobe of the lung that is unchanged from an x-ray taken 3 months ago. Which of the following is the most likely explanation for these findings?"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Congenital hip dysplasia"
+    },
+    {
+     "letter": "B",
+     "text": "Legg-Calv\u00e9-Perthes disease"
+    },
+    {
+     "letter": "C",
+     "text": "Osgood-Schlatter disease"
+    },
+    {
+     "letter": "D",
+     "text": "Osteogenesis imperfecta"
+    },
+    {
+     "letter": "E",
+     "text": "Slipped capital femoral epiphysis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 3799-g (8-lb 6-oz) female newborn is born by cesarean delivery because of a breech presentation. Apgar scores are 7 and 9 at 1 and 5 minutes, respectively. Initial examination shows a palpable clunk when the left hip is abducted, flexed, and lifted forward. Posterior pressure on the flexed hip elicits a similar clunk. The remainder of the examination shows no abnormalities. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "stem": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Ultrasonography of the prostate"
+    },
+    {
+     "letter": "B",
+     "text": "Ultrasonography of the kidneys"
+    },
+    {
+     "letter": "C",
+     "text": "CT scan of the abdomen"
+    },
+    {
+     "letter": "D",
+     "text": "Bladder catheterization"
+    },
+    {
+     "letter": "E",
+     "text": "Intravenous pyelography"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A previously healthy 72-year-old man comes to the physician because of decreased urinary output during the past 2 days; he has had no urinary output for 8 hours. Examination shows suprapubic fullness and an enlarged prostate. His serum urea nitrogen concentration is 88 mg/dL, and serum creatinine concentration is 3.5 mg/dL. Which of the following is the most appropriate next step in management?"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Asthma"
+    },
+    {
+     "letter": "B",
+     "text": "Foreign body aspiration"
+    },
+    {
+     "letter": "C",
+     "text": "Laryngotracheobronchitis (croup)"
+    },
+    {
+     "letter": "D",
+     "text": "Psychogenic cough"
+    },
+    {
+     "letter": "E",
+     "text": "Tension pneumothorax"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 3-year-old boy is brought to the emergency department because of a 2-week history of persistent cough and wheezing. His mother states that his symptoms occur when he laughs or runs. He has not had any other symptoms, and no one else at home is sick. Three weeks ago, he had an episode of choking and coughing while eating dinner. His temperature is 37.6\u00b0C (99.7\u00b0F), pulse is 90/min, respirations are 20/min, and blood pressure is 70/45 mm Hg. Expiratory wheezes are heard on the right with normal airflow. The remainder of the examination shows no abnormalities. His symptoms do not improve after administration of nebulized albuterol. An expiratory chest x-ray shows hyperinflation of the right lung; there is no mediastinal or tracheal shift. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "stem": "Which of the following is the most likely cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Deficiency of factor III"
+    },
+    {
+     "letter": "B",
+     "text": "Deficiency of factor VII"
+    },
+    {
+     "letter": "C",
+     "text": "Deficiency of factor XII"
+    },
+    {
+     "letter": "D",
+     "text": "Deficiency of platelets"
+    },
+    {
+     "letter": "E",
+     "text": "Poor mechanical hemostasis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Two hours after undergoing a right hepatic lobectomy, a 59-year-old woman has a distended abdomen. Her pulse is 120/min, and blood pressure is 100/60 mm Hg. Which of the following is the most likely cause of these findings?"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "stem": "Which of the following is the most likely cause of this patient's current findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Acute intermittent porphyria"
+    },
+    {
+     "letter": "B",
+     "text": "Heparin-induced thrombocytopenia"
+    },
+    {
+     "letter": "C",
+     "text": "Hypersplenism"
+    },
+    {
+     "letter": "D",
+     "text": "Inhibition of cyclooxygenase"
+    },
+    {
+     "letter": "E",
+     "text": "von Willebrand disease"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Three days after undergoing elective laparoscopic cholecystectomy for cholelithiasis, a 42-year-old woman has the onset of hematomas at all surgical sites. She was treated for deep venous thrombosis 3 years ago but was not taking any medications at the time of this admission. Results of preoperative laboratory studies were within the reference range. Prior to the operation, she received heparin and underwent application of compression stockings. Her initial postoperative course was uncomplicated. Her only medication is ibuprofen. She is 163 cm (5 ft 4 in) tall and weighs 87 kg (192 lb); BMI is 33 kg/m\u00b2. Her temperature is 37.3\u00b0C (99.2\u00b0F), pulse is 94/min, respirations are 16/min, and blood pressure is 112/74 mm Hg. Examination shows mild hematomas at all surgical sites. The abdomen is soft and nontender. There is no organomegaly. Bowel sounds are normal. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "10.3 g/dL"
+      ],
+      [
+       "Hematocrit",
+       "30%"
+      ],
+      [
+       "Leukocyte count",
+       "12,00/mm\u00b3"
+      ],
+      [
+       "Platelet count",
+       "45,000/mm\u00b3"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely cause of this patient's current findings?"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "stem": "Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "ECG"
+    },
+    {
+     "letter": "B",
+     "text": "Transthoracic echocardiography"
+    },
+    {
+     "letter": "C",
+     "text": "CT scan of the chest"
+    },
+    {
+     "letter": "D",
+     "text": "Needle aspiration of the left side of the chest"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Two days after undergoing surgical repair of a ruptured abdominal aortic aneurysm, a 67-year-old man requires increasing ventilatory support. He remains intubated and is being mechanically ventilated at an FIO\u2082 of 0.6 and a positive end-expiratory pressure of 7.5 cm H\u2082O. He has chronic obstructive pulmonary disease. He had a myocardial infarction 2 years ago. His only medication is a sedative. He has smoked two packs of cigarettes daily for 40 years. He appears diaphoretic. His temperature is 38.1\u00b0C (100.6\u00b0F), pulse is 120/min, and blood pressure is 90/60 mm Hg; the ventilatory rate is 25/min. Examination shows jugular venous distention. Breath sounds are absent on the left. The trachea is shifted to the right. Pulse oximetry shows an oxygen saturation of 82%. Which of the following is the most appropriate next step in diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "stem": "Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Measurement of serum calcium concentration"
+    },
+    {
+     "letter": "B",
+     "text": "Second x-ray of the chest in 6 weeks"
+    },
+    {
+     "letter": "C",
+     "text": "Ventilation-perfusion lung scans"
+    },
+    {
+     "letter": "D",
+     "text": "Bronchoscopy with transbronchial biopsy"
+    },
+    {
+     "letter": "E",
+     "text": "Median sternotomy"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A previously healthy 62-year-old man comes to the physician because of a 2-month history of cough. He has smoked two packs of cigarettes daily for 40 years. Examination shows no abnormalities. An x-ray of the chest shows a 2.5-cm noncalcified pulmonary nodule in the right upper lobe. A CT scan of the chest confirms the x-ray findings. An x-ray of the chest obtained 1 year ago showed no abnormalities. Which of the following is the most appropriate next step in diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "stem": "Which of the following is the most likely cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Abnormal insulin secretion with insulin resistance"
+    },
+    {
+     "letter": "B",
+     "text": "Autoimmune \u03b2-cell destruction"
+    },
+    {
+     "letter": "C",
+     "text": "Excess glycogen breakdown"
+    },
+    {
+     "letter": "D",
+     "text": "Excess release of glucagon and catecholamines"
+    },
+    {
+     "letter": "E",
+     "text": "Insulin allergy"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 57-year-old woman comes to the physician for a routine follow-up examination. She has a 5-year history of hypertension treated with captopril. She has had a 6.8-kg (15-lb) weight gain since her last visit 1 year ago; she is 165 cm (5 ft 5 in) tall and currently weighs 72 kg (160 lb); BMI is 27 kg/m\u00b2. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 88/min, respirations are 14/min, and blood pressure is 160/86 mm Hg. The lungs are clear to auscultation. Cardiac examination shows no abnormalities. The abdomen is soft and nontender with no palpable masses. Pedal pulses and sensation to pinprick are diminished bilaterally. Fasting serum studies show a total cholesterol concentration of 240 mg/dL and glucose concentration of 182 mg/dL. Which of the following is the most likely cause of these findings?"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "stem": "Which of the following is the most likely cause of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Child abuse"
+    },
+    {
+     "letter": "B",
+     "text": "Defective type I collagen"
+    },
+    {
+     "letter": "C",
+     "text": "Deficient sulfate ion transport"
+    },
+    {
+     "letter": "D",
+     "text": "Hypocalcemia"
+    },
+    {
+     "letter": "E",
+     "text": "Hypophosphatemia"
+    },
+    {
+     "letter": "F",
+     "text": "Vitamin D deficiency"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 3-year-old girl is brought to the emergency department because of left leg pain after falling at preschool 2 hours ago. She has a history of fractures after minor trauma. She has consistently been at the 10th percentile for height and weight since birth. Examination shows blue sclerae. There is an obvious deformity of the left thigh. An x-ray shows a new fracture of the left femur and evidence of previous fracturing. Which of the following is the most likely cause of these findings?"
+    }
+   ]
+  }
+ ]
+}

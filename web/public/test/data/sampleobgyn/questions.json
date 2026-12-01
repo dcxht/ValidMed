@@ -1,0 +1,659 @@
+{
+ "form": "SAMPLE-OBGYN",
+ "title": "Obstetrics & Gynecology Sample Items",
+ "item_count": 20,
+ "items": [
+  {
+   "number": 1,
+   "stem": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Reexamination in 3 months"
+    },
+    {
+     "letter": "B",
+     "text": "Mammography"
+    },
+    {
+     "letter": "C",
+     "text": "CT scan of the chest"
+    },
+    {
+     "letter": "D",
+     "text": "Ductal lavage"
+    },
+    {
+     "letter": "E",
+     "text": "Mastectomy"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 57-year-old woman comes to the physician 1 week after noticing a mass in her left breast during breast self-examination. Menopause occurred 6 months ago. She was receiving estrogen therapy but discontinued it 6 weeks ago; she has had no menopausal symptoms. There is no family history of breast cancer. Examination shows a 2-cm, palpable, nontender, mobile mass in the upper outer quadrant of the left breast; no nipple discharge can be expressed. Examination of the right breast shows no abnormalities. Which of the following is the most appropriate next step in management?"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "stem": "Which of the following is the most likely cause of her condition?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Chronic appendicitis"
+    },
+    {
+     "letter": "B",
+     "text": "Endometriosis"
+    },
+    {
+     "letter": "C",
+     "text": "Pelvic congestion syndrome"
+    },
+    {
+     "letter": "D",
+     "text": "Polycystic ovarian syndrome"
+    },
+    {
+     "letter": "E",
+     "text": "Premenstrual syndrome"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 27-year-old nulligravid woman has had severe pain with menses that has caused her to miss at least 2 days of work during each menstrual cycle for the past year. She has occasional pain during sexual intercourse. She weighs 50 kg (110 lb) and is 160 cm (5 ft 3 in) tall; BMI is 20 kg/m\u00b2. Pelvic examination shows a normal-appearing vulva and vagina. The cervix is pink with minimal endocervical gland eversion. The uterus is normal in size. The left ovary is 2 \u00d7 3 cm; the right is 4 \u00d7 6 cm. Which of the following is the most likely cause of her condition?"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bacterial vaginosis"
+    },
+    {
+     "letter": "B",
+     "text": "Candidiasis"
+    },
+    {
+     "letter": "C",
+     "text": "Chlamydia trachomatis infection"
+    },
+    {
+     "letter": "D",
+     "text": "Lichen sclerosus"
+    },
+    {
+     "letter": "E",
+     "text": "Scabies"
+    },
+    {
+     "letter": "F",
+     "text": "Trichomoniasis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 22-year-old woman comes to the physician because of a 2-day history of pain with urination, intense vaginal itching, and a thick discharge. She has no history of serious illness. She is sexually active and uses an oral contraceptive. Her temperature is 37\u00b0C (98.6\u00b0F). Abdominal examination shows no abnormalities. Genitourinary examination shows erythema of the vulva and vagina with an odorless curd-like discharge. The cervix appears normal. Bimanual examination shows no abnormalities. The pH of the vaginal discharge is 4. Wet mount preparations of the discharge with saline and with KOH are obtained. The saline slide shows mature squamous epithelial cells, and the KOH slide shows multiple budding yeasts with pseudohyphae. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "stem": "Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Reevaluation in 6 months"
+    },
+    {
+     "letter": "B",
+     "text": "Ultrasonography of the abdomen"
+    },
+    {
+     "letter": "C",
+     "text": "Sperm penetration assay"
+    },
+    {
+     "letter": "D",
+     "text": "Hysterosalpingography"
+    },
+    {
+     "letter": "E",
+     "text": "Endometrial biopsy"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 27-year-old nulligravid woman and her husband have been unable to conceive for 12 months. She has never used contraception. Menses occur at 28-day intervals, and her last menstrual period was 2 weeks ago. She had a single episode of pelvic inflammatory disease 4 years ago and was treated with oral antibiotics. Vaginal examination shows no abnormalities. Cervical cultures are normal. Which of the following is the most appropriate next step in diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "stem": "Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Maternal HIV antibody test"
+    },
+    {
+     "letter": "B",
+     "text": "Maternal Rh status with antibody screening"
+    },
+    {
+     "letter": "C",
+     "text": "Cervical and urine cultures for group B streptococcus"
+    },
+    {
+     "letter": "D",
+     "text": "MRI of the fetus"
+    },
+    {
+     "letter": "E",
+     "text": "Amniocentesis for measurement of \u03b1-fetoprotein concentration"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 30-year-old woman, gravida 2, para 1, comes for her first prenatal visit at 26 weeks' gestation. Uterine size is greater than expected for dates. Ultrasonography shows fetal hydrops. Which of the following is the most appropriate next step in diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Overactive bladder with incontinence"
+    },
+    {
+     "letter": "B",
+     "text": "Overflow incontinence"
+    },
+    {
+     "letter": "C",
+     "text": "Stress incontinence"
+    },
+    {
+     "letter": "D",
+     "text": "Urinary tract infection"
+    },
+    {
+     "letter": "E",
+     "text": "Vesicovaginal fistula"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 42-year-old woman, gravida 2, para 2, comes to the physician because of increasingly frequent loss of urine during the past year. She has loss of urine when she coughs, sneezes, exercises, or plays with her children. Her incontinence is never preceded by a sudden urge to void, and she does not have loss of urine at night. Her children were born after uncomplicated vaginal deliveries. She has no history of other hospital admissions or serious illness. She takes no medications. Abdominal examination shows no abnormalities. The external genitalia, vagina, and cervix appear normal. The uterus and adnexa are normal to palpation. There is loss of a small amount of urine with Valsalva maneuver. Her postvoid residual volume is 50 mL. Urinalysis shows no abnormalities. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "stem": "Which of the following is the most appropriate course of action?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Reassure her that ovarian cancer is not hereditary"
+    },
+    {
+     "letter": "B",
+     "text": "Obtain a more detailed family history of cancer"
+    },
+    {
+     "letter": "C",
+     "text": "Recommend a diet high in beta-carotene"
+    },
+    {
+     "letter": "D",
+     "text": "Annual CT scans of the abdomen"
+    },
+    {
+     "letter": "E",
+     "text": "Prophylactic oophorectomy"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "During a routine examination, a 25-year-old woman expresses concern about her risk for ovarian cancer because her mother died of the disease. Which of the following is the most appropriate course of action?"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "stem": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Reassurance that this is normal"
+    },
+    {
+     "letter": "B",
+     "text": "Measurement of serum prolactin concentration"
+    },
+    {
+     "letter": "C",
+     "text": "Quantitative \u03b2-hCG test"
+    },
+    {
+     "letter": "D",
+     "text": "Administration of ampicillin"
+    },
+    {
+     "letter": "E",
+     "text": "Dilatation and curettage"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "At her 6-week postpartum visit, an 18-year-old woman, gravida 1, para 1, tells her physician that she has a pinkish vaginal discharge that has persisted since her delivery, although it is decreasing in amount. On physical examination, the uterus is fully involuted and there are no adnexal masses. Which of the following is the most appropriate next step in management?"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "stem": "Which of the following is the most likely causal organism?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Haemophilus ducreyi"
+    },
+    {
+     "letter": "B",
+     "text": "Neisseria gonorrhoeae"
+    },
+    {
+     "letter": "C",
+     "text": "Pseudomonas aeruginosa"
+    },
+    {
+     "letter": "D",
+     "text": "Treponema pallidum"
+    },
+    {
+     "letter": "E",
+     "text": "Trichomonas vaginalis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 32-year-old nulligravid woman comes to the physician because of a 6-week history of persistent foul-smelling vaginal discharge and vaginal itching. Her symptoms have not improved despite 2 weeks of treatment with over-the-counter antifungal medications and fluconazole. She has been sexually active and monogamous with her boyfriend during the past year, and they use condoms consistently. Examination shows excoriated labia and erythematous vaginal mucosa. There is a frothy, watery-gray discharge in the posterior vaginal vault. A wet mount preparation of the discharge shows numerous multi-flagellated organisms the size of erythrocytes. Which of the following is the most likely causal organism?"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Anomalous pulmonary venous return"
+    },
+    {
+     "letter": "B",
+     "text": "Atrial septal defect"
+    },
+    {
+     "letter": "C",
+     "text": "Flow murmur"
+    },
+    {
+     "letter": "D",
+     "text": "Patent ductus arteriosus"
+    },
+    {
+     "letter": "E",
+     "text": "Pulmonary valve stenosis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "An asymptomatic 24-year-old primigravid woman at 36 weeks' gestation comes for a routine prenatal visit. A grade 2/6, systolic ejection murmur is heard at the upper left sternal border. The S\u2082 varies with inspiration, and the pulmonic component is soft; diastole is clear. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "stem": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Measurement of serum \u03b2-hCG concentration"
+    },
+    {
+     "letter": "B",
+     "text": "Measurement of serum thyroid-stimulating hormone concentration"
+    },
+    {
+     "letter": "C",
+     "text": "CT scan of the pelvis"
+    },
+    {
+     "letter": "D",
+     "text": "Oral contraceptive therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Endometrial biopsy"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 42-year-old woman, gravida 3, para 3, comes to the physician because she has not had a menstrual period for 2 months. She reports that she had an episode of spotting 3 weeks ago. She has had no other symptoms. She has no history of abnormal Pap smears; her last Pap smear was 10 months ago. She is sexually active with her husband and uses condoms. She is 163 cm (5 ft 4 in) tall and weighs 72 kg (160 lb); BMI is 28 kg/m\u00b2. On physical examination, the abdomen is nontender to palpation. Pelvic examination shows a slightly enlarged uterus; there are no palpable adnexal masses. Which of the following is the most appropriate next step in management?"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "stem": "The most appropriate next step in management is supplementation with which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Fish oil"
+    },
+    {
+     "letter": "B",
+     "text": "Magnesium"
+    },
+    {
+     "letter": "C",
+     "text": "Vitamin C"
+    },
+    {
+     "letter": "D",
+     "text": "Vitamin D"
+    },
+    {
+     "letter": "E",
+     "text": "Zinc"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 57-year-old woman comes to the physician for a routine health maintenance examination. She takes a multivitamin supplement and calcium (500 mg/d). She has followed a vegan diet for 30 years. She exercises daily for 30 minutes. She does not smoke cigarettes or drink alcohol. There is a family history of osteoporosis. She is 168 cm (5 ft 6 in) tall and weighs 60 kg (132 lb); BMI is 21 kg/m\u00b2. Examination shows no abnormalities. Bone densitometry shows evidence of low bone density. She prefers not to be treated with medications. The physician recommends that the patient increase her daily dose of the calcium supplement. The most appropriate next step in management is supplementation with which of the following?"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "stem": "Which of the following measures during the mother's pregnancy is most likely to have prevented this child's deformity?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Abstinence from alcohol"
+    },
+    {
+     "letter": "B",
+     "text": "Increase dietary intake of omega-3 fatty acids"
+    },
+    {
+     "letter": "C",
+     "text": "Glucose tolerance test"
+    },
+    {
+     "letter": "D",
+     "text": "Screening for group B streptococcal infection"
+    },
+    {
+     "letter": "E",
+     "text": "TORCH titer screening"
+    },
+    {
+     "letter": "F",
+     "text": "Folic acid supplementation"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 2778-g (6-lb 2-oz) male newborn is born at 37 weeks' gestation to a 27-year-old woman, gravida 3, para 2, after an uncomplicated labor and delivery. The mother has no medical insurance and did not receive prenatal care. She says she did not have any health problems during pregnancy, but she continued to consume two bottles of beer weekly during her pregnancy. She does not take any medications, vitamins, or herbal supplements. Her diet consists mostly of rice and beans. Examination of the newborn shows spina bifida. Which of the following measures during the mother's pregnancy is most likely to have prevented this child's deformity?"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "stem": "Which of the following is the most likely cause of this patient's hemorrhage?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Disseminated intravascular coagulation"
+    },
+    {
+     "letter": "B",
+     "text": "Episiotomy site bleeding"
+    },
+    {
+     "letter": "C",
+     "text": "Uterine atony"
+    },
+    {
+     "letter": "D",
+     "text": "Uterine infection"
+    },
+    {
+     "letter": "E",
+     "text": "Uterine rupture"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Two hours after vaginal delivery at term of a 3062-g (6-lb 12-oz) newborn, a 32-year-old woman, gravida 3, para 3, has the onset of heavy vaginal bleeding. Labor was augmented with oxytocin because of a prolonged first stage and required forceps delivery over a midline second-degree episiotomy. The abdomen is soft and nontender. Examination shows a boggy uterus palpated 4 cm above the umbilicus. The perineum is intact. Which of the following is the most likely cause of this patient's hemorrhage?"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "stem": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Discharge home for observation"
+    },
+    {
+     "letter": "B",
+     "text": "Oral administration of misoprostol"
+    },
+    {
+     "letter": "C",
+     "text": "Intramuscular administration of methotrexate"
+    },
+    {
+     "letter": "D",
+     "text": "Operative laparoscopy"
+    },
+    {
+     "letter": "E",
+     "text": "Dilatation and curettage"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 19-year-old primigravid woman at 8 weeks' gestation is brought to the emergency department because of light vaginal bleeding and mild lower abdominal cramps during the past 8 hours. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 84/min, respirations are 18/min, and blood pressure is 110/70 mm Hg. Abdominal examination shows no tenderness or masses; bowel sounds are normal. On pelvic examination, there is old blood in the vaginal vault and at the closed cervical os. The uterus is consistent in size with a 6- to 8-week gestation. Transvaginal ultrasonography shows an intrauterine pregnancy. A fetal heartbeat is seen. Which of the following is the most appropriate next step in management?"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "stem": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Complete blood count"
+    },
+    {
+     "letter": "B",
+     "text": "Measurement of serum \u03b2-hCG concentration"
+    },
+    {
+     "letter": "C",
+     "text": "Abdominal x-ray"
+    },
+    {
+     "letter": "D",
+     "text": "Ceftriaxone and azithromycin therapy"
+    },
+    {
+     "letter": "E",
+     "text": "Exploratory laparoscopy"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 16-year-old girl is brought to the emergency department 6 hours after the onset of moderate lower abdominal cramps and intermittent nausea. She has not vomited during this time. She says that her last menstrual period was 2 months ago, but she has had intermittent bleeding since then, including spotting for the past 2 days. Menarche was at the age of 15 years. Menses occur at irregular 25- to 45-day intervals. She is sexually active and uses condoms inconsistently. Her temperature is 38.1\u00b0C (100.6\u00b0F), pulse is 94/min, respirations are 22/min, and blood pressure is 120/80 mm Hg. Examination shows a soft abdomen with lower quadrant tenderness, especially on the right. Bowel sounds are normal. Pelvic examination shows scant vaginal bleeding and a palpable, tender right adnexal mass. The cervix appears normal. There is no cervical motion tenderness. Which of the following is the most appropriate next step in management?"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "stem": "Which of the following is the most appropriate pharmacotherapy to alleviate this patient's symptoms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Continuous low-dose estrogen"
+    },
+    {
+     "letter": "B",
+     "text": "Gonadotropin-releasing hormone agonist"
+    },
+    {
+     "letter": "C",
+     "text": "Oral contraceptives"
+    },
+    {
+     "letter": "D",
+     "text": "Tetracycline"
+    },
+    {
+     "letter": "E",
+     "text": "Thyroid hormone"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 13-year-old girl is brought to the physician because of a 1-year history of intermittent irregular vaginal bleeding; the bleeding ranges from spotting to heavier than a normal menstrual period, occurs every 2 to 8 weeks, and lasts 10 to 30 days. Examination shows a pink, well-rugated vagina with no discharge; the cervix appears normal. The uterus is 6 cm in length, regular in contour, and nontender. There are palpable, normal-sized, nontender ovaries. Which of the following is the most appropriate pharmacotherapy to alleviate this patient's symptoms?"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bartholin gland abscess"
+    },
+    {
+     "letter": "B",
+     "text": "Chancroid"
+    },
+    {
+     "letter": "C",
+     "text": "Condylomata acuminata"
+    },
+    {
+     "letter": "D",
+     "text": "Herpes simplex"
+    },
+    {
+     "letter": "E",
+     "text": "Lymphogranuloma venereum"
+    },
+    {
+     "letter": "F",
+     "text": "Primary syphilis"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A previously healthy 25-year-old woman, gravida 2, para 2, comes to the emergency department because of a 3-day history of painful swelling of her vaginal area. Her last menstrual period was 2 months ago. She is sexually active with one male partner and uses depot medroxyprogesterone for contraception. Her temperature is 38.4\u00b0C (101.2\u00b0F), pulse is 96/min, respirations are 16/min, and blood pressure is 125/82 mm Hg. Examination shows a 4-cm, exquisitely tender mass in the inferior aspect of the left labium minus. The swelling and tenderness prevent insertion of either a speculum or fingers into the vagina. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "stem": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Absence seizures"
+    },
+    {
+     "letter": "B",
+     "text": "Cerebral infarction"
+    },
+    {
+     "letter": "C",
+     "text": "Eclampsia"
+    },
+    {
+     "letter": "D",
+     "text": "Migraine"
+    },
+    {
+     "letter": "E",
+     "text": "Pheochromocytoma"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 22-year-old primigravid woman at 34 weeks' gestation is brought to the emergency department by ambulance after being found unconscious by her husband. Paramedics report that she was having tonic-clonic movements that have now stopped. Her last visit to the physician was 2 weeks ago. Pregnancy had been uncomplicated. On arrival, she is awake, lethargic, and mildly confused. She says that she had a headache and did not feel well earlier in the day. She has no history of serious illness. Her only medication is a prenatal vitamin. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 80/min, respirations are 18/min, and blood pressure is 170/110 mm Hg. Examination shows a nontender, soft uterus consistent in size with a 34-week gestation. Cranial nerves are intact. Motor function is normal. Deep tendon reflexes are 3+. Which of the following is the most likely diagnosis?"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "stem": "In addition to counseling the patient about all contraceptive methods, which of the following is the most appropriate next step?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Do not inform the mother that her daughter and her partner use condoms, but encourage the daughter to communicate the information"
+    },
+    {
+     "letter": "B",
+     "text": "Inform the mother that her daughter and her partner use condoms"
+    },
+    {
+     "letter": "C",
+     "text": "Inform the mother that her daughter is protecting herself appropriately against pregnancy, but do not mention what form of contraception"
+    },
+    {
+     "letter": "D",
+     "text": "Inform the mother that you have administered depot medroxyprogesterone to the patient"
+    },
+    {
+     "letter": "E",
+     "text": "Inform the mother that you have given the patient a prescription for an oral contraceptive"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 15-year-old girl is brought to the physician by her mother because she believes that her daughter has become sexually active and wants her to use contraception. During an interview with the patient alone, she reports that she has become sexually active with one male partner over the past 3 months. She and her partner use condoms consistently, and she is not interested in any other form of contraception at this time. Menarche was at the age of 12 years, and menses occur at regular 28-day intervals. She has had no symptoms of sexually transmitted diseases. Examination shows no abnormalities. In addition to counseling the patient about all contraceptive methods, which of the following is the most appropriate next step?"
+    }
+   ]
+  }
+ ]
+}

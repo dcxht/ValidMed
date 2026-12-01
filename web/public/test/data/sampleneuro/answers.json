@@ -1,0 +1,185 @@
+{
+ "form": "SAMPLE-NEURO",
+ "answers": [
+  {
+   "number": 1,
+   "correct": "C",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 2,
+   "correct": "E",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 3,
+   "correct": "B",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 4,
+   "correct": "C",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 5,
+   "correct": "J",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales. Items 5 and 6 form a matching set: the source prints the shared option list once above the set with the instruction \"For each patient with a memory problem, select the most likely diagnosis.\"; the full list is repeated on each item here."
+  },
+  {
+   "number": 6,
+   "correct": "G",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales. Items 5 and 6 form a matching set: the source prints the shared option list once above the set with the instruction \"For each patient with a memory problem, select the most likely diagnosis.\"; the full list is repeated on each item here."
+  },
+  {
+   "number": 7,
+   "correct": "A",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 8,
+   "correct": "E",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 9,
+   "correct": "A",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 10,
+   "correct": "C",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 11,
+   "correct": "C",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 12,
+   "correct": "E",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 13,
+   "correct": "D",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 14,
+   "correct": "A",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 15,
+   "correct": "C",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 16,
+   "correct": "E",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 17,
+   "correct": "D",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 18,
+   "correct": "B",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 19,
+   "correct": "D",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales."
+  },
+  {
+   "number": 20,
+   "correct": "C",
+   "correct_discussion": "",
+   "incorrect_discussion": "",
+   "educational_objective": "",
+   "key_note_title": "Key note - printed key page, no explanations",
+   "key_note": "The key comes from the printed \"Answer Key for Clinical Neurology Sample Questions\" page of the source booklet; the source prints no explanations or rationales. The source prints choices B, C and D (organism names) in italics; italics are not preserved in plain text."
+  }
+ ]
+}
