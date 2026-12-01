@@ -6,10 +6,11 @@ const FORMS = {};              // dir -> { name, items, options, qpages }
 let CFG = null;                // active form config
 let N = 0;
 
-// Pacing grounded in NBME self-assessment rules: standard-paced 1h15m per
-// 50-item block; self-paced is 4x standard (5h).
+// Pacing grounded in NBME self-assessment rules: standard-paced 90 seconds
+// per item (1h15m per 50-item block); self-paced is 4x standard.
 // https://www.nbme.org/common-questions/examinees-self-assessments/
-const MODES = { timed: 75 * 60, paced: 5 * 3600 };
+const PACE_SEC_PER_ITEM = 90;
+function modeSeconds(mode, items) { return PACE_SEC_PER_ITEM * items * (mode === 'paced' ? 4 : 1); }
 
 // Source pages are app screenshots carrying their own frozen chrome (navy title
 // bar with a static clock, fake nav buttons, watermark). Pixel-audited across
@@ -619,12 +620,15 @@ function showOverview() {
   const un = $('ovUnscored');
   if (CFG.unscored_note) { un.textContent = CFG.unscored_note; un.classList.remove('hidden'); }
   else un.classList.add('hidden');
+  // Labels carry this form's actual block lengths (90s/item, self-paced 4x).
+  $('ovStartTimed').textContent = 'Start - standard-paced (' + fmtClock(modeSeconds('timed', N)) + ')';
+  $('ovStartPaced').textContent = 'Start - self-paced (' + fmtClock(modeSeconds('paced', N)) + ')';
 }
 
 // ---------- clock ----------
 let ticking = null, hlMode = false;
 
-function remaining() { return Math.max(0, (MODES[S.mode] || MODES.timed) - S.elapsed); }
+function remaining() { return Math.max(0, modeSeconds(S.mode, N) - S.elapsed); }
 function fmtClock(sec) {
   const h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60;
   return `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
