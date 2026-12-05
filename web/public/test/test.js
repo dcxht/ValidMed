@@ -1263,7 +1263,8 @@ async function doneView() {
   applyTheme();
   // Re-grade finished structured sessions against the current key data, so
   // attempts completed before a key correction show a consistent score.
-  if (S.status === 'finished' && CFG.structured && S.score) await scoreNow();
+  // A finished session with no score (key fetch failed or the tab closed mid-fetch) is retried here.
+  if (S.status === 'finished' && (S.score || CFG.structured)) { const before = S.score; await scoreNow(); if (!S.score && before) S.score = before; }
   const sb = $('scoreBox');
   if (S.score && S.score.total === 0 && S.score.unscored.length === N && N > 0) {
     // Fully unscored form (e.g. proposed third-party letters): say so outright -
@@ -1277,7 +1278,8 @@ async function doneView() {
       <p class="muted">${S.score.pct}% correct (raw)</p>` +
       (S.score.note ? `<p class="muted">${S.score.note}</p>` : '');
   } else {
-    sb.innerHTML = '<p class="muted">Unlocking the answer key and explanations for this block...</p>';
+    sb.innerHTML = '<p class="muted">Score unavailable. The answer key did not load. Check your connection, then <a href="#" id="retryScore">try again</a>.</p>';
+    const rs = $('retryScore'); if (rs) rs.onclick = (e) => { e.preventDefault(); doneView(); };
   }
   $('reviewBtn').disabled = !S.score;
 }
@@ -1288,11 +1290,12 @@ async function showReview(n) {
   revN = n;
   show('review');
   applyTheme();
-  $('revInd').textContent = 'Review ' + n + ' of ' + N;
+  $('revInd').textContent = 'Review ' + n + ' of ' + N + (S.marked.includes(n) ? '  \u2691 Marked' : '');
   const key = await ensureKey();
   const mine = S.answers[n], right = key && key[String(n)];
   const t = S.perItem[n] || 0;
-  const timeTxt = '  (' + Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0') + ' spent)';
+  const markedTxt = S.marked.includes(n) ? ' \u2691 You marked this item.' : '';
+  const timeTxt = '  (' + Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0') + ' spent)' + markedTxt;
   const banner = $('revBanner');
   if (!key) { banner.className = 'rev-banner skip'; banner.textContent = 'No answer key loaded.'; }
   else if (!right) {
