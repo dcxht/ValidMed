@@ -1186,7 +1186,7 @@ async function fetchAnswers() {
 }
 
 async function ensureKey() {
-  if (keyCache) return keyCache;
+  if (keyCache && !(CFG.structured && !AJ)) return keyCache;
   if (CFG.structured) {
     if (!AJ) {
       let aj = await idbGet('sajson:' + S.dir);
