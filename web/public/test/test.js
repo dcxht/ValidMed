@@ -105,7 +105,7 @@ let qDoc = null, aDoc = null, keyCache = null, aPagesCache = null;
 // A catalog form with "structured": "data/<key>" renders questions from
 // extracted JSON instead of hosted PDF pages. The answers JSON carries the
 // key and explanations and is fetched ONLY after the whole test is submitted.
-let QJ = null, AJ = null;
+let QJ = null, AJ = null, AJdir = null;
 function structuredCfg(entry, qj) {
   const options = {};
   for (const it of qj.items) options[String(it.number)] = it.choices.map(c => c.letter).join('');
@@ -297,7 +297,7 @@ async function openDocs() {
   const ab = await idbGet('apdf');
   if (ab) aDoc = await pdfjsLib.getDocument({ data: await ab.arrayBuffer() }).promise;
   else aDoc = null;
-  keyCache = await idbGet('key') || null;
+  keyCache = (CFG && CFG.structured) ? null : (await idbGet('key') || null);
   aPagesCache = await idbGet('amap') || null;
 }
 
@@ -1186,6 +1186,7 @@ async function fetchAnswers() {
 }
 
 async function ensureKey() {
+  if (CFG.structured && AJdir !== S.dir) { AJ = null; keyCache = null; }
   if (keyCache && !(CFG.structured && !AJ)) return keyCache;
   if (CFG.structured) {
     if (!AJ) {
@@ -1205,12 +1206,11 @@ async function ensureKey() {
           if (prog) prog.classList.add('hidden');
         }
       }
-      AJ = aj;
+      AJ = aj; AJdir = S.dir;
     }
     const key = {};
     for (const a of AJ.answers) if (a.correct) key[String(a.number)] = a.correct;
     keyCache = key;
-    await idbSet('key', key);
     return key;
   }
   if (!aDoc) { const d = await fetchAnswers(); if (!d) return null; }
