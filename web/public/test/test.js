@@ -115,12 +115,17 @@ function structuredCfg(entry, qj) {
 }
 async function loadStructured(entry) {
   if (QJ && CFG && CFG.structured === entry.structured) return;
-  let qj = await idbGet('sqjson:' + entry.dir);
+  // Version the question cache independently from saved attempts and answer keys.
+  const revision = entry.questions_revision;
+  const suffix = revision ? ':' + revision : '';
+  const query = revision ? '?v=' + encodeURIComponent(revision) : '';
+  const cacheKey = 'sqjson:' + entry.dir + suffix;
+  let qj = await idbGet(cacheKey);
   if (!qj || !qj.items) {
-    const r = await fetch(entry.structured + '/questions.json');
+    const r = await fetch(entry.structured + '/questions.json' + query);
     if (!r.ok) throw new Error('fetch failed: questions.json');
     qj = await r.json();
-    await idbSet('sqjson:' + entry.dir, qj);
+    await idbSet(cacheKey, qj);
   }
   QJ = qj;
   CFG = structuredCfg(entry, qj);
@@ -449,7 +454,7 @@ function show(name) {
 let CATALOG = { rotations: [] };
 async function loadCatalog() {
   try {
-    const r = await fetch('forms.json');
+    const r = await fetch('forms.json', { cache: 'no-cache' });
     CATALOG = await r.json();
   } catch {
     CATALOG = { rotations: [{ id: 'familymedicine', name: 'Family Medicine',

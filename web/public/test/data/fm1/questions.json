@@ -109,7 +109,7 @@
   },
   {
    "number": 5,
-   "stem": "A 45-year-old man with type 2 diabetes mellitus and hypertension comes to the physician as a new patient. He has no other history of serious illness. He takes metformin and hydrochlorothiazide. He has smoked one pack of cigarettes daily for 20 years. His blood pressure is 142/82 mm Hg. The remainder of the examination shows no abnormalities. Laboratory studies from 1 month ago show:",
+   "stem": "A 45-year-old man with type 2 diabetes mellitus and hypertension comes to the physician as a new patient. He has no other history of serious illness. He takes metformin and hydrochlorothiazide. He has smoked one pack of cigarettes daily for 20 years. His blood pressure is 142/82 mm Hg. The remainder of the examination shows no abnormalities. Laboratory studies from 1 month ago show:\n\nHemoglobin A\u2081c \u2014 7.8%\nSerum\nNa\u207a \u2014 142 mEq/L\nK\u207a \u2014 4.3 mEq/L\nCl\u207b \u2014 109 mEq/L\nUrea nitrogen \u2014 14 mg/dL\nGlucose \u2014 135 mg/dL\nCreatinine \u2014 0.7 mg/dL\nCholesterol, total \u2014 214 mg/dL\nHDL-cholesterol \u2014 50 mg/dL\nLDL-cholesterol \u2014 120 mg/dL\nTriglycerides \u2014 142 mg/dL\n\nWhich of the following modifications would be most beneficial to this patient?",
    "choices": [
     {
      "letter": "A",
@@ -130,6 +130,81 @@
     {
      "letter": "E",
      "text": "Increasing the dosage of metformin"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 45-year-old man with type 2 diabetes mellitus and hypertension comes to the physician as a new patient. He has no other history of serious illness. He takes metformin and hydrochlorothiazide. He has smoked one pack of cigarettes daily for 20 years. His blood pressure is 142/82 mm Hg. The remainder of the examination shows no abnormalities. Laboratory studies from 1 month ago show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin A\u2081c",
+       "7.8%",
+       0
+      ],
+      [
+       "Serum",
+       "",
+       0
+      ],
+      [
+       "Na\u207a",
+       "142 mEq/L",
+       1
+      ],
+      [
+       "K\u207a",
+       "4.3 mEq/L",
+       1
+      ],
+      [
+       "Cl\u207b",
+       "109 mEq/L",
+       1
+      ],
+      [
+       "Urea nitrogen",
+       "14 mg/dL",
+       1
+      ],
+      [
+       "Glucose",
+       "135 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "0.7 mg/dL",
+       1
+      ],
+      [
+       "Cholesterol, total",
+       "214 mg/dL",
+       1
+      ],
+      [
+       "HDL-cholesterol",
+       "50 mg/dL",
+       2
+      ],
+      [
+       "LDL-cholesterol",
+       "120 mg/dL",
+       2
+      ],
+      [
+       "Triglycerides",
+       "142 mg/dL",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following modifications would be most beneficial to this patient?"
     }
    ]
   },
@@ -435,7 +510,7 @@
   },
   {
    "number": 16,
-   "stem": "A 62-year-old woman comes to the physician because of a 6-month history of shortness of breath with exertion and leg swelling. Her last visit to a physician was 15 years ago. She takes no medications. Bilateral basilar crackles are heard on auscultation. Cardiac examination shows a dyskinetic, laterally displaced point of maximal impulse and an S\u2083. There is 2+ pitting edema of the lower extremities. Laboratory studies show:",
+   "stem": "A 62-year-old woman comes to the physician because of a 6-month history of shortness of breath with exertion and leg swelling. Her last visit to a physician was 15 years ago. She takes no medications. Bilateral basilar crackles are heard on auscultation. Cardiac examination shows a dyskinetic, laterally displaced point of maximal impulse and an S\u2083. There is 2+ pitting edema of the lower extremities. Laboratory studies show:\n\nSerum\nNa\u207a \u2014 132 mEq/L\nCl\u207b \u2014 104 mEq/L\nK\u207a \u2014 3.8 mEq/L\nHCO\u2083\u207b \u2014 22 mEq/L\nUrea nitrogen \u2014 14 mg/dL\nGlucose \u2014 98 mg/dL\nCreatinine \u2014 1.2 mg/dL\nUrine\nSpecific gravity \u2014 1.020\nProtein \u2014 negative\n\nWhich of the following is the most likely explanation for this patient's hyponatremia?",
    "choices": [
     {
      "letter": "A",
@@ -456,6 +531,76 @@
     {
      "letter": "E",
      "text": "Renal unresponsiveness to ADH"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 62-year-old woman comes to the physician because of a 6-month history of shortness of breath with exertion and leg swelling. Her last visit to a physician was 15 years ago. She takes no medications. Bilateral basilar crackles are heard on auscultation. Cardiac examination shows a dyskinetic, laterally displaced point of maximal impulse and an S\u2083. There is 2+ pitting edema of the lower extremities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Serum",
+       "",
+       0
+      ],
+      [
+       "Na\u207a",
+       "132 mEq/L",
+       1
+      ],
+      [
+       "Cl\u207b",
+       "104 mEq/L",
+       1
+      ],
+      [
+       "K\u207a",
+       "3.8 mEq/L",
+       1
+      ],
+      [
+       "HCO\u2083\u207b",
+       "22 mEq/L",
+       1
+      ],
+      [
+       "Urea nitrogen",
+       "14 mg/dL",
+       1
+      ],
+      [
+       "Glucose",
+       "98 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "1.2 mg/dL",
+       1
+      ],
+      [
+       "Urine",
+       "",
+       0
+      ],
+      [
+       "Specific gravity",
+       "1.020",
+       1
+      ],
+      [
+       "Protein",
+       "negative",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely explanation for this patient's hyponatremia?"
     }
    ]
   },
@@ -487,7 +632,7 @@
   },
   {
    "number": 18,
-   "stem": "A 77-year-old man with coronary artery disease comes to the physician for a follow-up examination. He underwent coronary artery bypass grafting 4 years ago. He has a 3-year history of intermittent claudication. His blood pressure measurements from his last eight visits show:",
+   "stem": "A 77-year-old man with coronary artery disease comes to the physician for a follow-up examination. He underwent coronary artery bypass grafting 4 years ago. He has a 3-year history of intermittent claudication. His blood pressure measurements from his last eight visits show:\n\nNumber of Months Ago \u2014 Blood Pressure (mm Hg)\n24 \u2014 130/80\n21 \u2014 130/60\n15 \u2014 140/70\n12 \u2014 130/80\n8 \u2014 160/90\n6 \u2014 170/96\n4 \u2014 180/110\n2 \u2014 180/100\n\nCurrent medications include aspirin and atorvastatin. His temperature is 36.5\u00b0C (97.7\u00b0F), pulse is 80/min, and blood pressure is 180/110 mm Hg. Heart sounds are normal. Dorsalis pedis and posterior tibial pulses are not palpable bilaterally. Serum studies show:\n\nK\u207a \u2014 3.1 mEq/L\nHCO\u2083\u207b \u2014 28 mEq/L\nUrea nitrogen \u2014 20 mg/dL\nGlucose \u2014 90 mg/dL\nCreatinine \u2014 1.1 mg/dL\n\nWhich of the following is the most likely cause of this patient's increased blood pressure?",
    "choices": [
     {
      "letter": "A",
@@ -508,6 +653,100 @@
     {
      "letter": "E",
      "text": "White-coat hypertension"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 77-year-old man with coronary artery disease comes to the physician for a follow-up examination. He underwent coronary artery bypass grafting 4 years ago. He has a 3-year history of intermittent claudication. His blood pressure measurements from his last eight visits show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Number of Months Ago",
+       "Blood Pressure (mm Hg)",
+       0
+      ],
+      [
+       "24",
+       "130/80",
+       0
+      ],
+      [
+       "21",
+       "130/60",
+       0
+      ],
+      [
+       "15",
+       "140/70",
+       0
+      ],
+      [
+       "12",
+       "130/80",
+       0
+      ],
+      [
+       "8",
+       "160/90",
+       0
+      ],
+      [
+       "6",
+       "170/96",
+       0
+      ],
+      [
+       "4",
+       "180/110",
+       0
+      ],
+      [
+       "2",
+       "180/100",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Current medications include aspirin and atorvastatin. His temperature is 36.5\u00b0C (97.7\u00b0F), pulse is 80/min, and blood pressure is 180/110 mm Hg. Heart sounds are normal. Dorsalis pedis and posterior tibial pulses are not palpable bilaterally. Serum studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "K\u207a",
+       "3.1 mEq/L",
+       0
+      ],
+      [
+       "HCO\u2083\u207b",
+       "28 mEq/L",
+       0
+      ],
+      [
+       "Urea nitrogen",
+       "20 mg/dL",
+       0
+      ],
+      [
+       "Glucose",
+       "90 mg/dL",
+       0
+      ],
+      [
+       "Creatinine",
+       "1.1 mg/dL",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely cause of this patient's increased blood pressure?"
     }
    ]
   },
@@ -813,7 +1052,7 @@
   },
   {
    "number": 29,
-   "stem": "A 42-year-old man comes to the physician for a routine life insurance examination. He feels well. He has smoked one pack of cigarettes daily for 25 years and drinks two to four alcoholic beverages daily. His work as a journalist sometimes takes him to developing countries, but he has not traveled abroad during the past year. He has not had any immunizations during adulthood except for tetanus toxoid 12 years ago. He has never had a blood transfusion. Examination shows no abnormalities. Laboratory studies show:",
+   "stem": "A 42-year-old man comes to the physician for a routine life insurance examination. He feels well. He has smoked one pack of cigarettes daily for 25 years and drinks two to four alcoholic beverages daily. His work as a journalist sometimes takes him to developing countries, but he has not traveled abroad during the past year. He has not had any immunizations during adulthood except for tetanus toxoid 12 years ago. He has never had a blood transfusion. Examination shows no abnormalities. Laboratory studies show:\n\nHemoglobin \u2014 16.2 g/dL\nSerum\nAlbumin \u2014 3.8 g/dL\nTotal bilirubin \u2014 1.1 mg/dL\nAlkaline phosphatase \u2014 95 U/L\nAST \u2014 68 U/L\nALT \u2014 44 U/L\nFerritin \u2014 50 ng/mL\n\nWhich of the following is most likely to have prevented these laboratory abnormalities?",
    "choices": [
     {
      "letter": "A",
@@ -838,6 +1077,61 @@
     {
      "letter": "F",
      "text": "Weekly phlebotomy"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 42-year-old man comes to the physician for a routine life insurance examination. He feels well. He has smoked one pack of cigarettes daily for 25 years and drinks two to four alcoholic beverages daily. His work as a journalist sometimes takes him to developing countries, but he has not traveled abroad during the past year. He has not had any immunizations during adulthood except for tetanus toxoid 12 years ago. He has never had a blood transfusion. Examination shows no abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "16.2 g/dL",
+       0
+      ],
+      [
+       "Serum",
+       "",
+       0
+      ],
+      [
+       "Albumin",
+       "3.8 g/dL",
+       1
+      ],
+      [
+       "Total bilirubin",
+       "1.1 mg/dL",
+       1
+      ],
+      [
+       "Alkaline phosphatase",
+       "95 U/L",
+       1
+      ],
+      [
+       "AST",
+       "68 U/L",
+       1
+      ],
+      [
+       "ALT",
+       "44 U/L",
+       1
+      ],
+      [
+       "Ferritin",
+       "50 ng/mL",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is most likely to have prevented these laboratory abnormalities?"
     }
    ]
   },
@@ -1029,7 +1323,7 @@
   },
   {
    "number": 37,
-   "stem": "A 62-year-old woman comes to the physician because she is concerned about her risk for type 2 diabetes mellitus. Her mother and two sisters received the diagnosis of type 2 diabetes mellitus in their 50s. The patient is 157 cm (5 ft 2 in) tall and weighs 75 kg (165 lb); BMI is 30 kg/m\u00b2. Her pulse is 80/min, and blood pressure is 130/70 mm Hg. Examination shows no other abnormalities. Laboratory studies show:",
+   "stem": "A 62-year-old woman comes to the physician because she is concerned about her risk for type 2 diabetes mellitus. Her mother and two sisters received the diagnosis of type 2 diabetes mellitus in their 50s. The patient is 157 cm (5 ft 2 in) tall and weighs 75 kg (165 lb); BMI is 30 kg/m\u00b2. Her pulse is 80/min, and blood pressure is 130/70 mm Hg. Examination shows no other abnormalities. Laboratory studies show:\n\nHemoglobin A\u2081c \u2014 8.4%\nSerum\nCl\u207b \u2014 100 mEq/L\nHCO\u2083\u207b \u2014 29 mEq/L\nUrea nitrogen \u2014 30 mg/dL\nGlucose \u2014 200 mg/dL\nCreatinine \u2014 1.8 mg/dL\n\nWhich of the following medications is contraindicated in this patient?",
    "choices": [
     {
      "letter": "A",
@@ -1050,6 +1344,56 @@
     {
      "letter": "E",
      "text": "Metformin"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 62-year-old woman comes to the physician because she is concerned about her risk for type 2 diabetes mellitus. Her mother and two sisters received the diagnosis of type 2 diabetes mellitus in their 50s. The patient is 157 cm (5 ft 2 in) tall and weighs 75 kg (165 lb); BMI is 30 kg/m\u00b2. Her pulse is 80/min, and blood pressure is 130/70 mm Hg. Examination shows no other abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin A\u2081c",
+       "8.4%",
+       0
+      ],
+      [
+       "Serum",
+       "",
+       0
+      ],
+      [
+       "Cl\u207b",
+       "100 mEq/L",
+       1
+      ],
+      [
+       "HCO\u2083\u207b",
+       "29 mEq/L",
+       1
+      ],
+      [
+       "Urea nitrogen",
+       "30 mg/dL",
+       1
+      ],
+      [
+       "Glucose",
+       "200 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "1.8 mg/dL",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following medications is contraindicated in this patient?"
     }
    ]
   },
@@ -1107,7 +1451,7 @@
   },
   {
    "number": 40,
-   "stem": "A previously healthy 82-year-old woman comes to the physician because of generalized weakness and a sore tongue for 1 month. She lives by herself. Her diet has consisted mainly of tea and homemade bread since her husband died 6 months ago. Examination shows pallor, mild jaundice, and a smooth, red tongue. There is no lymphadenopathy or organomegaly. Neurologic examination shows no focal findings. Laboratory studies show:",
+   "stem": "A previously healthy 82-year-old woman comes to the physician because of generalized weakness and a sore tongue for 1 month. She lives by herself. Her diet has consisted mainly of tea and homemade bread since her husband died 6 months ago. Examination shows pallor, mild jaundice, and a smooth, red tongue. There is no lymphadenopathy or organomegaly. Neurologic examination shows no focal findings. Laboratory studies show:\n\nHematocrit \u2014 26%\nMean corpuscular volume \u2014 120 \u03bcm\u00b3\nLeukocyte count \u2014 2500/mm\u00b3\nReticulocyte count \u2014 0.2%\nPlatelet count \u2014 20,000/mm\u00b3\n\nThis patient most likely has which of the following nutritional deficiencies?",
    "choices": [
     {
      "letter": "A",
@@ -1129,11 +1473,51 @@
      "letter": "E",
      "text": "Vitamin B\u2081\u2082 (cobalamin)"
     }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A previously healthy 82-year-old woman comes to the physician because of generalized weakness and a sore tongue for 1 month. She lives by herself. Her diet has consisted mainly of tea and homemade bread since her husband died 6 months ago. Examination shows pallor, mild jaundice, and a smooth, red tongue. There is no lymphadenopathy or organomegaly. Neurologic examination shows no focal findings. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hematocrit",
+       "26%",
+       0
+      ],
+      [
+       "Mean corpuscular volume",
+       "120 \u03bcm\u00b3",
+       0
+      ],
+      [
+       "Leukocyte count",
+       "2500/mm\u00b3",
+       0
+      ],
+      [
+       "Reticulocyte count",
+       "0.2%",
+       0
+      ],
+      [
+       "Platelet count",
+       "20,000/mm\u00b3",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "This patient most likely has which of the following nutritional deficiencies?"
+    }
    ]
   },
   {
    "number": 41,
-   "stem": "Measurement of which of the following is the most appropriate next step in diagnosis?",
+   "stem": "A 55-year-old woman comes to the office because of a 3-month history of fatigue. She typically walks to work daily but has been driving to work during this time because of decreased energy. She has hypertension and gastroesophageal reflux disease well controlled with lisinopril and omeprazole. Her only other medication is naproxen daily during the past 3 months for arthritis of the knees. Five years ago, colonoscopy showed two hyperplastic polyps, which were removed. Menopause occurred 2 years ago; she has periodic hot flashes. Vital signs are within normal limits. Examination shows no abnormalities. Laboratory studies are shown:\n\nHemoglobin \u2014 10.4 g/dL\nHematocrit \u2014 32%\nMean corpuscular volume \u2014 80 \u03bcm\u00b3\nLeukocyte count \u2014 4200/mm\u00b3 with a normal differential\n\nResults of serum lipid studies, liver function tests, and erythrocyte sedimentation rate are within the reference ranges.\n\nMeasurement of which of the following is the most appropriate next step in diagnosis?",
    "choices": [
     {
      "letter": "A",
@@ -1155,11 +1539,50 @@
      "letter": "E",
      "text": "Serum vitamin B\u2081\u2082 (cobalamin) concentration"
     }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 55-year-old woman comes to the office because of a 3-month history of fatigue. She typically walks to work daily but has been driving to work during this time because of decreased energy. She has hypertension and gastroesophageal reflux disease well controlled with lisinopril and omeprazole. Her only other medication is naproxen daily during the past 3 months for arthritis of the knees. Five years ago, colonoscopy showed two hyperplastic polyps, which were removed. Menopause occurred 2 years ago; she has periodic hot flashes. Vital signs are within normal limits. Examination shows no abnormalities. Laboratory studies are shown:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "10.4 g/dL",
+       0
+      ],
+      [
+       "Hematocrit",
+       "32%",
+       0
+      ],
+      [
+       "Mean corpuscular volume",
+       "80 \u03bcm\u00b3",
+       0
+      ],
+      [
+       "Leukocyte count",
+       "4200/mm\u00b3 with a normal differential",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Results of serum lipid studies, liver function tests, and erythrocyte sedimentation rate are within the reference ranges."
+    },
+    {
+     "type": "paragraph",
+     "text": "Measurement of which of the following is the most appropriate next step in diagnosis?"
+    }
    ]
   },
   {
    "number": 42,
-   "stem": "The patient's serum ferritin concentration is 5 ng/mL. She is advised to discontinue naproxen therapy and begin iron supplementation twice daily. One month later, she returns to the office for a follow-up examination. She has adhered to her medication regimen. Laboratory studies today are shown:",
+   "stem": "A 55-year-old woman comes to the office because of a 3-month history of fatigue. She typically walks to work daily but has been driving to work during this time because of decreased energy. She has hypertension and gastroesophageal reflux disease well controlled with lisinopril and omeprazole. Her only other medication is naproxen daily during the past 3 months for arthritis of the knees. Five years ago, colonoscopy showed two hyperplastic polyps, which were removed. Menopause occurred 2 years ago; she has periodic hot flashes. Vital signs are within normal limits. Examination shows no abnormalities. Laboratory studies are shown:\n\nHemoglobin \u2014 10.4 g/dL\nHematocrit \u2014 32%\nMean corpuscular volume \u2014 80 \u03bcm\u00b3\nLeukocyte count \u2014 4200/mm\u00b3 with a normal differential\n\nResults of serum lipid studies, liver function tests, and erythrocyte sedimentation rate are within the reference ranges.\n\nThe patient's serum ferritin concentration is 5 ng/mL. She is advised to discontinue naproxen therapy and begin iron supplementation twice daily. One month later, she returns to the office for a follow-up examination. She has adhered to her medication regimen. Laboratory studies today are shown:\n\nHemoglobin \u2014 10.5 g/dL\nHematocrit \u2014 33%\nMean corpuscular volume \u2014 80 \u03bcm\u00b3\nSerum ferritin \u2014 6 ng/mL\n\nWhich of the following is the most appropriate next step in management?",
    "choices": [
     {
      "letter": "A",
@@ -1180,6 +1603,74 @@
     {
      "letter": "E",
      "text": "Observation and follow-up examination in 1 month"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 55-year-old woman comes to the office because of a 3-month history of fatigue. She typically walks to work daily but has been driving to work during this time because of decreased energy. She has hypertension and gastroesophageal reflux disease well controlled with lisinopril and omeprazole. Her only other medication is naproxen daily during the past 3 months for arthritis of the knees. Five years ago, colonoscopy showed two hyperplastic polyps, which were removed. Menopause occurred 2 years ago; she has periodic hot flashes. Vital signs are within normal limits. Examination shows no abnormalities. Laboratory studies are shown:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "10.4 g/dL",
+       0
+      ],
+      [
+       "Hematocrit",
+       "32%",
+       0
+      ],
+      [
+       "Mean corpuscular volume",
+       "80 \u03bcm\u00b3",
+       0
+      ],
+      [
+       "Leukocyte count",
+       "4200/mm\u00b3 with a normal differential",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Results of serum lipid studies, liver function tests, and erythrocyte sedimentation rate are within the reference ranges."
+    },
+    {
+     "type": "paragraph",
+     "text": "The patient's serum ferritin concentration is 5 ng/mL. She is advised to discontinue naproxen therapy and begin iron supplementation twice daily. One month later, she returns to the office for a follow-up examination. She has adhered to her medication regimen. Laboratory studies today are shown:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "10.5 g/dL",
+       0
+      ],
+      [
+       "Hematocrit",
+       "33%",
+       0
+      ],
+      [
+       "Mean corpuscular volume",
+       "80 \u03bcm\u00b3",
+       0
+      ],
+      [
+       "Serum ferritin",
+       "6 ng/mL",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most appropriate next step in management?"
     }
    ]
   },
