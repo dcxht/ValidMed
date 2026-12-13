@@ -1505,6 +1505,12 @@ window.addEventListener('beforeunload', () => { try { save(); } catch {} });
 
 // ---------- boot ----------
 (async () => {
+  // An older cached homepage can load this script with pre-review markup.
+  // Switch to the same-origin exam page without touching saved attempts.
+  if (location.pathname === '/' && !($('scoreFineprint') && $('revScore') && $('revContent'))) {
+    location.replace('/test/' + location.search + location.hash);
+    return;
+  }
   // form-config.js may define FORMS (keyed by dir) or a single FORM_CONFIG.
   if (window.FORMS) Object.assign(FORMS, window.FORMS);
   if (window.FORM_CONFIG && !FORMS['fm-shelf-3']) FORMS['fm-shelf-3'] = window.FORM_CONFIG;
