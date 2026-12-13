@@ -110,7 +110,7 @@ function structuredCfg(entry, qj) {
   const options = {};
   for (const it of qj.items) options[String(it.number)] = it.choices.map(c => c.letter).join('');
   return { name: entry.name || qj.title, items: qj.items.length, options,
-           structured: entry.structured, unscored_note: entry.unscored_note || null,
+           structured: entry.structured, answers_revision: entry.answers_revision, unscored_note: entry.unscored_note || null,
            blocks: [{ name: 'Block 1', items: qj.items.length }] };
 }
 async function loadStructured(entry) {
@@ -1223,15 +1223,18 @@ async function ensureKey() {
   if (keyCache && !(CFG.structured && !AJ)) return keyCache;
   if (CFG.structured) {
     if (!AJ) {
-      let aj = await idbGet('sajson:' + S.dir);
+      const rev = CFG.answers_revision;
+      const answerCacheKey = 'sajson:' + S.dir + (rev ? ':' + rev : '');
+      const query = rev ? '?v=' + encodeURIComponent(rev) : '';
+      let aj = await idbGet(answerCacheKey);
       if (!aj) {
         const prog = $('ansProg'), msg = $('ansMsg');
         if (prog) prog.classList.remove('hidden');
         try {
-          const r = await fetch(CFG.structured + '/answers.json');
+          const r = await fetch(CFG.structured + '/answers.json' + query);
           if (!r.ok) throw new Error('fetch failed: answers.json');
           aj = await r.json();
-          await idbSet('sajson:' + S.dir, aj);
+          await idbSet(answerCacheKey, aj);
         } catch (e) {
           if (msg) msg.textContent = 'Answers could not be loaded - check your connection, then open Review again.';
           return null;
