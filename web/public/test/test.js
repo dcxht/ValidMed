@@ -1433,7 +1433,7 @@ async function showReview(n) {
   }
   $('revPrev').disabled = n <= 1;
   $('revNext').disabled = n >= N;
-  window.scrollTo(0, 0);
+  $('revContent').scrollTo(0, 0);
 }
 $('reviewBtn').onclick = () => showReview(1);
 $('revPrev').onclick = () => showReview(revN - 1);

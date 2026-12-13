@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="./nbme/pool_styles.css">
 <link rel="stylesheet" href="./nbme/leftnav-css.css">
 <!-- Our adapter layer: JSON render, session, zero-tint, reveal overrides -->
-<link rel="stylesheet" href="./nbme.css?v=20261213-2">
+<link rel="stylesheet" href="./nbme.css?v=20261213-5">
 </head>
 <body>
 <header class="vm-header">
@@ -243,14 +243,16 @@
   <div class="nbme-infopanel">
     <div class="ItemQuestionNumber"><span id="revInd">Review 1 of 50</span></div>
     <span class="spacer" style="flex:1"></span>
-    <span id="revScore" aria-label="Submitted attempt score" style="margin-inline:6px;font-size:12px;white-space:nowrap"></span>
+    <span id="revScore" aria-label="Submitted attempt score"></span>
     <button class="cpButton" id="revDoneBtn"><div class="cpButtonText">Back to score</div></button>
   </div>
-  <div id="revBanner" class="rev-banner"></div>
-  <div id="revQ"></div>
-  <div class="choices" id="revChoices"></div>
-  <h3 style="max-width:1000px;margin:14px auto 4px;padding:0 10px;font-size:14px">Explanation</h3>
-  <div id="revExp"></div>
+  <div id="revContent" tabindex="0" role="region" aria-label="Question and explanation">
+    <div id="revBanner" class="rev-banner"></div>
+    <div id="revQ"></div>
+    <div class="choices" id="revChoices"></div>
+    <h3 style="max-width:1000px;margin:14px auto 4px;padding:0 10px;font-size:14px">Explanation</h3>
+    <div id="revExp"></div>
+  </div>
   <div class="nbme-controlpanel">
     <button class="cpButton Previous" id="revPrev" title="Previous" tabindex="0">
       <div class="cpButtonIcon"><svg class="bi bi-arrow-left-circle-fill" viewBox="0 0 16 16"><path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0m3.5 7.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z"></path></svg></div>
@@ -297,6 +299,6 @@
 
 <script src="./labs.js"></script>
 <script src="./form-config.js"></script>
-<script type="module" src="./test.js?v=20261213-4"></script>
+<script type="module" src="./test.js?v=20261213-5"></script>
 </body>
 </html>

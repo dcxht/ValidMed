@@ -82,6 +82,22 @@
   #cpLeft, #cpRight { display: flex; position: static }
   #cpLeft { order: 0 } .ControlPanelSpacer { flex: 1; order: 1 } .lockDiv { order: 2 } #cpRight { order: 3 }
 
+
+  /* A fixed viewport separates review scrolling from its navigation. */
+  #review { position: fixed; inset: 0; z-index: 35; display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto; background: var(--vm-card); }
+  #review .nbme-infopanel, #review .nbme-controlpanel { position: static; }
+  #review .nbme-infopanel { padding-top: max(4px, env(safe-area-inset-top)); }
+  #review .nbme-controlpanel { padding-bottom: max(4px, env(safe-area-inset-bottom)); }
+  #review .nbme-infopanel, #review .nbme-controlpanel {
+    padding-inline: max(10px, env(safe-area-inset-left)) max(10px, env(safe-area-inset-right)); }
+  #review .nbme-controlpanel > button { order: 0; flex: 0 0 auto; }
+  #review .nbme-controlpanel > #revNext { order: 2; }
+  #revScore { margin-inline: 6px; font-size: 12px; white-space: nowrap; }
+  #revContent { min-width: 0; overflow: auto; overscroll-behavior: contain;
+    scrollbar-gutter: stable; padding-bottom: 10px; }
+  #revContent:focus-visible { outline: 2px solid var(--vm-accent); outline-offset: -2px; }
+
   /* Review screen reuses the same panel styling without the exam ids */
   .nbme-infopanel { position: sticky; top: 0; z-index: 30; display: flex;
     align-items: center; gap: 6px; padding: 4px 10px; min-height: 57px; font-size: 12px }
@@ -374,6 +390,9 @@
 html.structured #exam, html.structured #overview, html.structured #done,
 html.structured #review { font-family: "Open Sans", Verdana, sans-serif; }
 html.structured #exam .choices { display: none; }
+/* Structured review already renders its choice rows inside the question. */
+html.structured #review .choices { display: none; }
+#review .choices { position: static; }
 
 .qitem { max-width: 1000px; margin: 0 auto; padding: 18px 24px 28px;
   font-size: calc(12pt * var(--zf, 1)); line-height: 1.45;
