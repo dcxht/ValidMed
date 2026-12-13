@@ -993,7 +993,7 @@
   },
   {
    "number": 19,
-   "stem": "An unconscious 25-year-old man is brought to the emergency department 15 minutes after his neighbor found him lying in the street. The neighbor reports that the patient was jogging before falling to the ground. The patient is wearing a medic alert bracelet that states that he has type 1 diabetes mellitus. No other history can be obtained. There is no evidence of trauma. He does not respond to verbal stimuli but moans and thrashes in response to painful stimuli. His temperature is 37\u00b0C (98\u00b0F), pulse is 90/min, respirations are 12/min, and blood pressure is 122/70 mm Hg. Examination shows no other abnormalities. Which of the following is the most appropriate next step in management?",
+   "stem": "An unconscious 25-year-old man is brought to the emergency department 15 minutes after his neighbor found him lying in the street. The neighbor reports that the patient was jogging before falling to the ground. The patient is wearing a medic alert bracelet that states that he has type 1 diabetes mellitus. No other history can be obtained. There is no evidence of trauma. He does not respond to verbal stimuli but moans and thrashes in response to painful stimuli. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 90/min, respirations are 12/min, and blood pressure is 122/70 mm Hg. Examination shows no other abnormalities. Which of the following is the most appropriate next step in management?",
    "choices": [
     {
      "letter": "A",

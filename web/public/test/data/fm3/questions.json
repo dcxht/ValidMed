@@ -115,7 +115,52 @@
   {
    "id": "fm3-q04",
    "number": 4,
-   "stem": "A previously healthy 32-year-old woman comes to the physician because of mild headaches and weakness for 3 months. Her pulse is 80/min, and blood pressure is 150/105 mm Hg. Examination shows no other abnormalities. Serum studies show:\nNa+ 143 mEq/L\nCl- 98 mEq/L\nK+ 2.4 mEq/L\nHCO3- 33 mEq/L\nUrea nitrogen 18 mg/dL\nCreatinine 0.8 mg/dL\n\nWhich of the following is the most likely diagnosis?",
+   "stem": "A previously healthy 32-year-old woman comes to the physician because of mild headaches and weakness for 3 months. Her pulse is 80/min, and blood pressure is 150/105 mm Hg. Examination shows no other abnormalities. Serum studies show:\n\nNa⁺ — 143 mEq/L\nCl⁻ — 98 mEq/L\nK⁺ — 2.4 mEq/L\nHCO₃⁻ — 33 mEq/L\nUrea nitrogen — 18 mg/dL\nCreatinine — 0.8 mg/dL\n\nWhich of the following is the most likely diagnosis?",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A previously healthy 32-year-old woman comes to the physician because of mild headaches and weakness for 3 months. Her pulse is 80/min, and blood pressure is 150/105 mm Hg. Examination shows no other abnormalities. Serum studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Na⁺",
+       "143 mEq/L",
+       0
+      ],
+      [
+       "Cl⁻",
+       "98 mEq/L",
+       0
+      ],
+      [
+       "K⁺",
+       "2.4 mEq/L",
+       0
+      ],
+      [
+       "HCO₃⁻",
+       "33 mEq/L",
+       0
+      ],
+      [
+       "Urea nitrogen",
+       "18 mg/dL",
+       0
+      ],
+      [
+       "Creatinine",
+       "0.8 mg/dL",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely diagnosis?"
+    }
+   ],
    "choices": [
     {
      "letter": "A",
@@ -403,7 +448,37 @@
   {
    "id": "fm3-q12",
    "number": 12,
-   "stem": "A 26-year-old man comes to the office for a health maintenance examination. He describes drinking at least six beers nightly during the past 2 years. He has no history of serious illness and takes no medications. Vital signs are within normal limits and physical examination discloses no abnormalities. He is concerned about his health and is thinking about quitting drinking alcohol, but he is not sure if he is ready. Serum laboratory studies show:\nAlkaline phosphatase 65 U/L\nAST 80 U/L\nALT 75 U/L\n\nWhich of the following strategies is most likely to motivate this patient to change his behavior?",
+   "stem": "A 26-year-old man comes to the office for a health maintenance examination. He describes drinking at least six beers nightly during the past 2 years. He has no history of serious illness and takes no medications. Vital signs are within normal limits and physical examination discloses no abnormalities. He is concerned about his health and is thinking about quitting drinking alcohol, but he is not sure if he is ready. Serum laboratory studies show:\n\nAlkaline phosphatase — 65 U/L\nAST — 80 U/L\nALT — 75 U/L\n\nWhich of the following strategies is most likely to motivate this patient to change his behavior?",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 26-year-old man comes to the office for a health maintenance examination. He describes drinking at least six beers nightly during the past 2 years. He has no history of serious illness and takes no medications. Vital signs are within normal limits and physical examination discloses no abnormalities. He is concerned about his health and is thinking about quitting drinking alcohol, but he is not sure if he is ready. Serum laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Alkaline phosphatase",
+       "65 U/L",
+       0
+      ],
+      [
+       "AST",
+       "80 U/L",
+       0
+      ],
+      [
+       "ALT",
+       "75 U/L",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following strategies is most likely to motivate this patient to change his behavior?"
+    }
+   ],
    "choices": [
     {
      "letter": "A",
@@ -473,7 +548,42 @@
   {
    "id": "fm3-q14",
    "number": 14,
-   "stem": "A 56-year-old man with hypertension comes to the office for a routine examination. He says he feels well. His only medication is lisinopril. He follows a low-cholesterol diet and walks 30 minutes daily. His temperature is 37.0°C (98.6°F), pulse is 75/min, respirations are 14/min, and blood pressure is 120/80 mm Hg. He is 183 cm (6 ft) tall and weighs 79 kg (175 lb); BMI is 24 kg/m². Examination shows no abnormalities. Laboratory studies are shown: Cholesterol, total 194 mg/dL HDL-cholesterol 35 mg/dL LDL-cholesterol 135 mg/dL Triglycerides 120 mg/dL His estimated 10-year atherosclerotic cardiovascular disease risk is calculated at 8.3%. Addition of which of the following is the most appropriate next step in pharmacotherapy to prevent cardiovascular mortality in this patient?",
+   "stem": "A 56-year-old man with hypertension comes to the office for a routine examination. He says he feels well. His only medication is lisinopril. He follows a low-cholesterol diet and walks 30 minutes daily. His temperature is 37.0°C (98.6°F), pulse is 75/min, respirations are 14/min, and blood pressure is 120/80 mm Hg. He is 183 cm (6 ft) tall and weighs 79 kg (175 lb); BMI is 24 kg/m². Examination shows no abnormalities. Laboratory studies are shown:\n\nCholesterol, total — 194 mg/dL\nHDL-cholesterol — 35 mg/dL\nLDL-cholesterol — 135 mg/dL\nTriglycerides — 120 mg/dL\n\nHis estimated 10-year atherosclerotic cardiovascular disease risk is calculated at 8.3%. Addition of which of the following is the most appropriate next step in pharmacotherapy to prevent cardiovascular mortality in this patient?",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 56-year-old man with hypertension comes to the office for a routine examination. He says he feels well. His only medication is lisinopril. He follows a low-cholesterol diet and walks 30 minutes daily. His temperature is 37.0°C (98.6°F), pulse is 75/min, respirations are 14/min, and blood pressure is 120/80 mm Hg. He is 183 cm (6 ft) tall and weighs 79 kg (175 lb); BMI is 24 kg/m². Examination shows no abnormalities. Laboratory studies are shown:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Cholesterol, total",
+       "194 mg/dL",
+       0
+      ],
+      [
+       "HDL-cholesterol",
+       "35 mg/dL",
+       1
+      ],
+      [
+       "LDL-cholesterol",
+       "135 mg/dL",
+       1
+      ],
+      [
+       "Triglycerides",
+       "120 mg/dL",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "His estimated 10-year atherosclerotic cardiovascular disease risk is calculated at 8.3%. Addition of which of the following is the most appropriate next step in pharmacotherapy to prevent cardiovascular mortality in this patient?"
+    }
+   ],
    "choices": [
     {
      "letter": "A",
@@ -656,7 +766,42 @@
   {
    "id": "fm3-q19",
    "number": 19,
-   "stem": "A 32-year-old woman comes to the physician because of a 3-month history of diarrhea and rash on her knees. During this time, she also has had a 3.2-kg (7-lb) weight loss despite a normal appetite. She says that 1 to 2 hours after almost every meal, she has severe \"rumbling and gurgling noises in my belly\" and diarrhea containing partially undigested food. After the diarrhea begins, she notices that small, itchy, painless \"red spots\" appear on her knees. She has not had joint pain. She has not traveled recently. She is 165 cm (5 ft 5 in) tall and weighs 52 kg (115 lb); BMI is 19 kg/m². Her temperature is 36.2°C (97.1°F), pulse is 78/min, respirations are 16/min, and blood pressure is 112/62 mm Hg. Examination shows mildly pale conjunctivae. There are four areas of 5-mm, erythematous vesiculopapular lesions over the knees. The remainder of the examination shows no abnormalities. Laboratory studies show: Hemoglobin 10.8 g/dL Mean corpuscular volume 79 µm³ Erythrocyte sedimentation rate 16 mm/h Serum ferritin 10 ng/mL Test of the stool for occult blood is negative. Which of the following is the most likely mechanism of these clinical findings?",
+   "stem": "A 32-year-old woman comes to the physician because of a 3-month history of diarrhea and rash on her knees. During this time, she also has had a 3.2-kg (7-lb) weight loss despite a normal appetite. She says that 1 to 2 hours after almost every meal, she has severe \"rumbling and gurgling noises in my belly\" and diarrhea containing partially undigested food. After the diarrhea begins, she notices that small, itchy, painless \"red spots\" appear on her knees. She has not had joint pain. She has not traveled recently. She is 165 cm (5 ft 5 in) tall and weighs 52 kg (115 lb); BMI is 19 kg/m². Her temperature is 36.2°C (97.1°F), pulse is 78/min, respirations are 16/min, and blood pressure is 112/62 mm Hg. Examination shows mildly pale conjunctivae. There are four areas of 5-mm, erythematous vesiculopapular lesions over the knees. The remainder of the examination shows no abnormalities. Laboratory studies show:\n\nHemoglobin — 10.8 g/dL\nMean corpuscular volume — 79 µm³\nErythrocyte sedimentation rate — 16 mm/h\nSerum ferritin — 10 ng/mL\n\nTest of the stool for occult blood is negative. Which of the following is the most likely mechanism of these clinical findings?",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 32-year-old woman comes to the physician because of a 3-month history of diarrhea and rash on her knees. During this time, she also has had a 3.2-kg (7-lb) weight loss despite a normal appetite. She says that 1 to 2 hours after almost every meal, she has severe \"rumbling and gurgling noises in my belly\" and diarrhea containing partially undigested food. After the diarrhea begins, she notices that small, itchy, painless \"red spots\" appear on her knees. She has not had joint pain. She has not traveled recently. She is 165 cm (5 ft 5 in) tall and weighs 52 kg (115 lb); BMI is 19 kg/m². Her temperature is 36.2°C (97.1°F), pulse is 78/min, respirations are 16/min, and blood pressure is 112/62 mm Hg. Examination shows mildly pale conjunctivae. There are four areas of 5-mm, erythematous vesiculopapular lesions over the knees. The remainder of the examination shows no abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "10.8 g/dL",
+       0
+      ],
+      [
+       "Mean corpuscular volume",
+       "79 µm³",
+       0
+      ],
+      [
+       "Erythrocyte sedimentation rate",
+       "16 mm/h",
+       0
+      ],
+      [
+       "Serum ferritin",
+       "10 ng/mL",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Test of the stool for occult blood is negative. Which of the following is the most likely mechanism of these clinical findings?"
+    }
+   ],
    "choices": [
     {
      "letter": "A",
@@ -1271,7 +1416,42 @@
   {
    "id": "fm3-q36",
    "number": 36,
-   "stem": "A 4-year-old boy is brought to the office by his parents because of a 2-day history of increasingly severe right lower abdominal pain and nausea. He has not had fever, vomiting, or diarrhea. He receives no medications. He recently emigrated with his family from Libya to the USA. He appears to be in mild distress. His temperature is 37.2°C (99.0°F), pulse is 90/min and regular, respirations are 14/min, and blood pressure is 118/74 mm Hg. Abdominal examination shows tenderness to palpation of the right lower quadrant with no rebound, guarding, or masses. The remainder of the examination shows no abnormalities. Laboratory studies are shown: Hemoglobin 8.2 g/dL (N=11.5-14.5) Mean corpuscular hemoglobin 20 pg/cell (N=25-31) Mean corpuscular volume 65 µm³ (N=76-90) Leukocyte count 8600/mm³ (with a normal differential) Urinalysis shows no abnormalities. Which of the following is most likely to confirm the underlying diagnosis?",
+   "stem": "A 4-year-old boy is brought to the office by his parents because of a 2-day history of increasingly severe right lower abdominal pain and nausea. He has not had fever, vomiting, or diarrhea. He receives no medications. He recently emigrated with his family from Libya to the USA. He appears to be in mild distress. His temperature is 37.2°C (99.0°F), pulse is 90/min and regular, respirations are 14/min, and blood pressure is 118/74 mm Hg. Abdominal examination shows tenderness to palpation of the right lower quadrant with no rebound, guarding, or masses. The remainder of the examination shows no abnormalities. Laboratory studies are shown:\n\nHemoglobin — 8.2 g/dL (N=11.5-14.5)\nMean corpuscular hemoglobin — 20 pg/cell (N=25-31)\nMean corpuscular volume — 65 µm³ (N=76-90)\nLeukocyte count — 8600/mm³ (with a normal differential)\n\nUrinalysis shows no abnormalities. Which of the following is most likely to confirm the underlying diagnosis?",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 4-year-old boy is brought to the office by his parents because of a 2-day history of increasingly severe right lower abdominal pain and nausea. He has not had fever, vomiting, or diarrhea. He receives no medications. He recently emigrated with his family from Libya to the USA. He appears to be in mild distress. His temperature is 37.2°C (99.0°F), pulse is 90/min and regular, respirations are 14/min, and blood pressure is 118/74 mm Hg. Abdominal examination shows tenderness to palpation of the right lower quadrant with no rebound, guarding, or masses. The remainder of the examination shows no abnormalities. Laboratory studies are shown:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "8.2 g/dL (N=11.5-14.5)",
+       0
+      ],
+      [
+       "Mean corpuscular hemoglobin",
+       "20 pg/cell (N=25-31)",
+       0
+      ],
+      [
+       "Mean corpuscular volume",
+       "65 µm³ (N=76-90)",
+       0
+      ],
+      [
+       "Leukocyte count",
+       "8600/mm³ (with a normal differential)",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Urinalysis shows no abnormalities. Which of the following is most likely to confirm the underlying diagnosis?"
+    }
+   ],
    "choices": [
     {
      "letter": "A",
@@ -1442,7 +1622,112 @@
   {
    "id": "fm3-q41",
    "number": 41,
-   "stem": "A 75-year-old man comes to the physician with his wife because of a 1-day history of severe lower abdominal pain, nausea, vomiting, and an inability to urinate. Six months ago, the patient's wife began to notice that he was taking longer than usual to urinate and leaving drops of urine on the toilet bowl rim and floor. During the past 5 days, he has made frequent trips to the bathroom and often has needed to return shortly after voiding. He has type 2 diabetes mellitus, hypertension, and stage 2 chronic kidney disease. His medications are glipizide, glargine insulin, and amlodipine. Examination shows suprapubic tenderness. Laboratory studies show:\nSerum\nNa+ 140 mEq/L\nK+ 4.1 mEq/L\nCl- 101 mEq/L\nHCO3- 25 mEq/L\nUrea nitrogen 23 mg/dL\nCreatinine 3.4 mg/dL\nUrine\npH 6.3\nSpecific gravity 1.015\nBlood 1+\nGlucose negative\nBilirubin negative\nProtein 30 mg/dL\nKetones negative\nNitrites 1+\nLeukocyte esterase 1+\nUrobilinogen 0.2 mg/dL (N<2)\n\nWhich of the following is the most likely underlying cause of this patient's current symptoms?",
+   "stem": "A 75-year-old man comes to the physician with his wife because of a 1-day history of severe lower abdominal pain, nausea, vomiting, and an inability to urinate. Six months ago, the patient's wife began to notice that he was taking longer than usual to urinate and leaving drops of urine on the toilet bowl rim and floor. During the past 5 days, he has made frequent trips to the bathroom and often has needed to return shortly after voiding. He has type 2 diabetes mellitus, hypertension, and stage 2 chronic kidney disease. His medications are glipizide, glargine insulin, and amlodipine. Examination shows suprapubic tenderness. Laboratory studies show:\n\nSerum\nNa⁺ — 140 mEq/L\nK⁺ — 4.1 mEq/L\nCl⁻ — 101 mEq/L\nHCO₃⁻ — 25 mEq/L\nUrea nitrogen — 23 mg/dL\nCreatinine — 3.4 mg/dL\nUrine\npH — 6.3\nSpecific gravity — 1.015\nBlood — 1+\nGlucose — negative\nBilirubin — negative\nProtein — 30 mg/dL\nKetones — negative\nNitrites — 1+\nLeukocyte esterase — 1+\nUrobilinogen — 0.2 mg/dL (N<2)\n\nWhich of the following is the most likely underlying cause of this patient's current symptoms?",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 75-year-old man comes to the physician with his wife because of a 1-day history of severe lower abdominal pain, nausea, vomiting, and an inability to urinate. Six months ago, the patient's wife began to notice that he was taking longer than usual to urinate and leaving drops of urine on the toilet bowl rim and floor. During the past 5 days, he has made frequent trips to the bathroom and often has needed to return shortly after voiding. He has type 2 diabetes mellitus, hypertension, and stage 2 chronic kidney disease. His medications are glipizide, glargine insulin, and amlodipine. Examination shows suprapubic tenderness. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Serum",
+       "",
+       0
+      ],
+      [
+       "Na⁺",
+       "140 mEq/L",
+       1
+      ],
+      [
+       "K⁺",
+       "4.1 mEq/L",
+       1
+      ],
+      [
+       "Cl⁻",
+       "101 mEq/L",
+       1
+      ],
+      [
+       "HCO₃⁻",
+       "25 mEq/L",
+       1
+      ],
+      [
+       "Urea nitrogen",
+       "23 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "3.4 mg/dL",
+       1
+      ],
+      [
+       "Urine",
+       "",
+       0
+      ],
+      [
+       "pH",
+       "6.3",
+       1
+      ],
+      [
+       "Specific gravity",
+       "1.015",
+       1
+      ],
+      [
+       "Blood",
+       "1+",
+       1
+      ],
+      [
+       "Glucose",
+       "negative",
+       1
+      ],
+      [
+       "Bilirubin",
+       "negative",
+       1
+      ],
+      [
+       "Protein",
+       "30 mg/dL",
+       1
+      ],
+      [
+       "Ketones",
+       "negative",
+       1
+      ],
+      [
+       "Nitrites",
+       "1+",
+       1
+      ],
+      [
+       "Leukocyte esterase",
+       "1+",
+       1
+      ],
+      [
+       "Urobilinogen",
+       "0.2 mg/dL (N<2)",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely underlying cause of this patient's current symptoms?"
+    }
+   ],
    "choices": [
     {
      "letter": "A",
@@ -1613,7 +1898,47 @@
   {
    "id": "fm3-q46",
    "number": 46,
-   "stem": "A 67-year-old woman comes to the physician because of a 2-month history of fatigue and increased urine output. She has hypertension treated with enalapril. Her blood pressure is 143/88 mm Hg. Examination shows no other abnormalities. Laboratory studies show:\nSerum\nCa2+ 11.9 mg/dL\nPhosphorus 2.1 mg/dL\nAlbumin 4.8 g/dL\nUrine specific gravity 1.005\n\nWhich of the following is the most appropriate next step in diagnosis?",
+   "stem": "A 67-year-old woman comes to the physician because of a 2-month history of fatigue and increased urine output. She has hypertension treated with enalapril. Her blood pressure is 143/88 mm Hg. Examination shows no other abnormalities. Laboratory studies show:\n\nSerum\nCa²⁺ — 11.9 mg/dL\nPhosphorus — 2.1 mg/dL\nAlbumin — 4.8 g/dL\nUrine specific gravity — 1.005\n\nWhich of the following is the most appropriate next step in diagnosis?",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 67-year-old woman comes to the physician because of a 2-month history of fatigue and increased urine output. She has hypertension treated with enalapril. Her blood pressure is 143/88 mm Hg. Examination shows no other abnormalities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Serum",
+       "",
+       0
+      ],
+      [
+       "Ca²⁺",
+       "11.9 mg/dL",
+       1
+      ],
+      [
+       "Phosphorus",
+       "2.1 mg/dL",
+       1
+      ],
+      [
+       "Albumin",
+       "4.8 g/dL",
+       1
+      ],
+      [
+       "Urine specific gravity",
+       "1.005",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most appropriate next step in diagnosis?"
+    }
+   ],
    "choices": [
     {
      "letter": "A",
@@ -1688,7 +2013,37 @@
   {
    "id": "fm3-q48",
    "number": 48,
-   "stem": "A 25-year-old man comes to the physician for evaluation 2 days after his sexual partner was diagnosed with acute hepatitis B. Examination shows no abnormalities. Three days later, laboratory studies show:\nHepatitis B surface antigen negative\nAntibody to hepatitis B surface antigen negative\nAntibody to hepatitis B core antigen negative\n\nIn addition to condom use counseling, which of the following is the most appropriate recommendation to prevent hepatitis B in this patient?",
+   "stem": "A 25-year-old man comes to the physician for evaluation 2 days after his sexual partner was diagnosed with acute hepatitis B. Examination shows no abnormalities. Three days later, laboratory studies show:\n\nHepatitis B surface antigen — negative\nAntibody to hepatitis B surface antigen — negative\nAntibody to hepatitis B core antigen — negative\n\nIn addition to condom use counseling, which of the following is the most appropriate recommendation to prevent hepatitis B in this patient?",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 25-year-old man comes to the physician for evaluation 2 days after his sexual partner was diagnosed with acute hepatitis B. Examination shows no abnormalities. Three days later, laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hepatitis B surface antigen",
+       "negative",
+       0
+      ],
+      [
+       "Antibody to hepatitis B surface antigen",
+       "negative",
+       0
+      ],
+      [
+       "Antibody to hepatitis B core antigen",
+       "negative",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "In addition to condom use counseling, which of the following is the most appropriate recommendation to prevent hepatitis B in this patient?"
+    }
+   ],
    "choices": [
     {
      "letter": "A",

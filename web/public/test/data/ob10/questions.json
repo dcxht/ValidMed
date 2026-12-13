@@ -377,7 +377,47 @@
   },
   {
    "number": 15,
-   "stem": "Twenty-four hours after low-transverse cesarean delivery for breech presentation at 35 weeks' gestation, a 37-year-old woman has a temperature of 38.5\u00b0C (101.3\u00b0F). Rupture of membranes lasted 12 hours. Pulse is 110/min, respirations are 18/min, and blood pressure is 120/72 mm Hg. Breath sounds are decreased at the lung bases bilaterally. Physical examination discloses a soft, distended abdomen with involuntary guarding and no rebound; there is mild tenderness of the uterine fundus. The incision is clean, dry, and intact with no erythema. There is no cyanosis, clubbing, or edema of the extremities. Laboratory studies show: Urine RBC 1+ WBC 1+ Epithelial cells none Leukocyte esterase trace She is receiving intravenous fluids, and a urinary catheter is in place. Which of the following is the most important factor for the development of her condition?",
+   "stem": "Twenty-four hours after low-transverse cesarean delivery for breech presentation at 35 weeks' gestation, a 37-year-old woman has a temperature of 38.5°C (101.3°F). Rupture of membranes lasted 12 hours. Pulse is 110/min, respirations are 18/min, and blood pressure is 120/72 mm Hg. Breath sounds are decreased at the lung bases bilaterally. Physical examination discloses a soft, distended abdomen with involuntary guarding and no rebound; there is mild tenderness of the uterine fundus. The incision is clean, dry, and intact with no erythema. There is no cyanosis, clubbing, or edema of the extremities. Laboratory studies show:\n\nUrine\nRBC — 1+\nWBC — 1+\nEpithelial cells — none\nLeukocyte esterase — trace\n\nShe is receiving intravenous fluids, and a urinary catheter is in place. Which of the following is the most important factor for the development of her condition?",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Twenty-four hours after low-transverse cesarean delivery for breech presentation at 35 weeks' gestation, a 37-year-old woman has a temperature of 38.5°C (101.3°F). Rupture of membranes lasted 12 hours. Pulse is 110/min, respirations are 18/min, and blood pressure is 120/72 mm Hg. Breath sounds are decreased at the lung bases bilaterally. Physical examination discloses a soft, distended abdomen with involuntary guarding and no rebound; there is mild tenderness of the uterine fundus. The incision is clean, dry, and intact with no erythema. There is no cyanosis, clubbing, or edema of the extremities. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Urine",
+       "",
+       0
+      ],
+      [
+       "RBC",
+       "1+",
+       1
+      ],
+      [
+       "WBC",
+       "1+",
+       1
+      ],
+      [
+       "Epithelial cells",
+       "none",
+       1
+      ],
+      [
+       "Leukocyte esterase",
+       "trace",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "She is receiving intravenous fluids, and a urinary catheter is in place. Which of the following is the most important factor for the development of her condition?"
+    }
+   ],
    "choices": [
     {
      "letter": "A",
@@ -839,7 +879,57 @@
   },
   {
    "number": 32,
-   "stem": "An otherwise healthy 27-year-old nulligravid woman comes to the physician because of a 2-year history of increasingly severe pelvic pain with menses. Menses occur at regular 28-day intervals. Her last menstrual period was 1 week ago. She is sexually active and uses an oral contraceptive. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 80/min, respirations are 20/min, and blood pressure is 120/80 mm Hg. Abdominal examination shows right lower quadrant tenderness. Pelvic examination shows a 5-cm, tender, right adnexal mass. Laboratory studies show: Hemoglobin 12 g/dL Leukocyte count 9000/mm\u00b3 Segmented neutrophils 60% Bands 5% Eosinophils 3% Lymphocytes 32% Erythrocyte sedimentation rate15 mm/h A pregnancy test is negative. Ultrasonography shows a 5-cm right adnexal mass containing low-level, homogeneous, internal echoes. Which of the following is the most likely diagnosis?",
+   "stem": "An otherwise healthy 27-year-old nulligravid woman comes to the physician because of a 2-year history of increasingly severe pelvic pain with menses. Menses occur at regular 28-day intervals. Her last menstrual period was 1 week ago. She is sexually active and uses an oral contraceptive. Her temperature is 37°C (98.6°F), pulse is 80/min, respirations are 20/min, and blood pressure is 120/80 mm Hg. Abdominal examination shows right lower quadrant tenderness. Pelvic examination shows a 5-cm, tender, right adnexal mass. Laboratory studies show:\n\nHemoglobin — 12 g/dL\nLeukocyte count — 9000/mm³\nSegmented neutrophils — 60%\nBands — 5%\nEosinophils — 3%\nLymphocytes — 32%\nErythrocyte sedimentation rate — 15 mm/h\n\nA pregnancy test is negative. Ultrasonography shows a 5-cm right adnexal mass containing low-level, homogeneous, internal echoes. Which of the following is the most likely diagnosis?",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "An otherwise healthy 27-year-old nulligravid woman comes to the physician because of a 2-year history of increasingly severe pelvic pain with menses. Menses occur at regular 28-day intervals. Her last menstrual period was 1 week ago. She is sexually active and uses an oral contraceptive. Her temperature is 37°C (98.6°F), pulse is 80/min, respirations are 20/min, and blood pressure is 120/80 mm Hg. Abdominal examination shows right lower quadrant tenderness. Pelvic examination shows a 5-cm, tender, right adnexal mass. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "12 g/dL",
+       0
+      ],
+      [
+       "Leukocyte count",
+       "9000/mm³",
+       0
+      ],
+      [
+       "Segmented neutrophils",
+       "60%",
+       1
+      ],
+      [
+       "Bands",
+       "5%",
+       1
+      ],
+      [
+       "Eosinophils",
+       "3%",
+       1
+      ],
+      [
+       "Lymphocytes",
+       "32%",
+       1
+      ],
+      [
+       "Erythrocyte sedimentation rate",
+       "15 mm/h",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "A pregnancy test is negative. Ultrasonography shows a 5-cm right adnexal mass containing low-level, homogeneous, internal echoes. Which of the following is the most likely diagnosis?"
+    }
+   ],
    "choices": [
     {
      "letter": "A",
@@ -1139,7 +1229,87 @@
   },
   {
    "number": 44,
-   "stem": "A 22-year-old primigravid woman at 24 weeks' gestation comes to the office for a routine prenatal visit. She has no history of serious illness and takes no medications. She works as a classroom aide in a day-care center. She reports exposure to sick children throughout her pregnancy but says she has not been ill. Pulse is 80/min, respirations are 20/min, and blood pressure is 100/70 mm Hg. Examination shows a fundal height of 30 cm. The fetal heart rate is 160/min. Laboratory studies show: Hematocrit 36% Leukocyte count 8900/mm\u00b3 Platelet count 150,000/mm\u00b3 Blood group A, Rh-positive Serum Cytomegalovirus IgM negative IgG 4 mg/dL (N<0.9) Parvovirus IgM positive Parvovirus IgG positive Toxoplasmosis IgM negative Toxoplasmosis IgG negative Rapid plasma reagin negative Rubella antibody immune Ultrasonography shows an increased amniotic fluid index and fetal hydrops. Which of the following is the most likely cause of the fetal condition?",
+   "stem": "A 22-year-old primigravid woman at 24 weeks' gestation comes to the office for a routine prenatal visit. She has no history of serious illness and takes no medications. She works as a classroom aide in a day-care center. She reports exposure to sick children throughout her pregnancy but says she has not been ill. Pulse is 80/min, respirations are 20/min, and blood pressure is 100/70 mm Hg. Examination shows a fundal height of 30 cm. The fetal heart rate is 160/min. Laboratory studies show:\n\nHematocrit — 36%\nLeukocyte count — 8900/mm³\nPlatelet count — 150,000/mm³\nBlood group — A, Rh-positive\nSerum\nCytomegalovirus IgM — negative\nIgG — 4 mg/dL (N<0.9)\nParvovirus IgM — positive\nParvovirus IgG — positive\nToxoplasmosis IgM — negative\nToxoplasmosis IgG — negative\nRapid plasma reagin — negative\nRubella antibody — immune\n\nUltrasonography shows an increased amniotic fluid index and fetal hydrops. Which of the following is the most likely cause of the fetal condition?",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 22-year-old primigravid woman at 24 weeks' gestation comes to the office for a routine prenatal visit. She has no history of serious illness and takes no medications. She works as a classroom aide in a day-care center. She reports exposure to sick children throughout her pregnancy but says she has not been ill. Pulse is 80/min, respirations are 20/min, and blood pressure is 100/70 mm Hg. Examination shows a fundal height of 30 cm. The fetal heart rate is 160/min. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hematocrit",
+       "36%",
+       0
+      ],
+      [
+       "Leukocyte count",
+       "8900/mm³",
+       0
+      ],
+      [
+       "Platelet count",
+       "150,000/mm³",
+       0
+      ],
+      [
+       "Blood group",
+       "A, Rh-positive",
+       0
+      ],
+      [
+       "Serum",
+       "",
+       0
+      ],
+      [
+       "Cytomegalovirus IgM",
+       "negative",
+       1
+      ],
+      [
+       "IgG",
+       "4 mg/dL (N<0.9)",
+       1
+      ],
+      [
+       "Parvovirus IgM",
+       "positive",
+       1
+      ],
+      [
+       "Parvovirus IgG",
+       "positive",
+       1
+      ],
+      [
+       "Toxoplasmosis IgM",
+       "negative",
+       1
+      ],
+      [
+       "Toxoplasmosis IgG",
+       "negative",
+       1
+      ],
+      [
+       "Rapid plasma reagin",
+       "negative",
+       1
+      ],
+      [
+       "Rubella antibody",
+       "immune",
+       1
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Ultrasonography shows an increased amniotic fluid index and fetal hydrops. Which of the following is the most likely cause of the fetal condition?"
+    }
+   ],
    "choices": [
     {
      "letter": "A",

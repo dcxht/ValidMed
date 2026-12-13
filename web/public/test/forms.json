@@ -28,7 +28,8 @@
      "size_mb": 69.7,
      "q_mb": 20.1,
      "a_mb": 49.6,
-     "structured": "data/fm3"
+     "structured": "data/fm3",
+     "questions_revision": "20261213-source-tables"
     },
     {
      "n": 4,
@@ -57,6 +58,7 @@
      "items": 50,
      "loaded": true,
      "structured": "data/im1",
+     "questions_revision": "20261213-im1-q19",
      "unscored_note": "No answer key exists in the source for this form (questions-only document); it is not scored."
     },
     {
@@ -316,7 +318,8 @@
      "dir": "ob-8",
      "items": 50,
      "loaded": true,
-     "structured": "data/ob8"
+     "structured": "data/ob8",
+     "questions_revision": "20261213-source-tables"
     },
     {
      "n": 9,
@@ -330,7 +333,8 @@
      "dir": "ob-10",
      "items": 50,
      "loaded": true,
-     "structured": "data/ob10"
+     "structured": "data/ob10",
+     "questions_revision": "20261213-source-tables"
     }
    ]
   },
@@ -415,7 +419,8 @@
      "dir": "psych-1",
      "items": 50,
      "loaded": true,
-     "structured": "data/psych1"
+     "structured": "data/psych1",
+     "questions_revision": "20261213-psych1-q20"
     },
     {
      "n": 2,
@@ -478,7 +483,8 @@
      "dir": "em-1",
      "items": 50,
      "loaded": true,
-     "structured": "data/em1"
+     "structured": "data/em1",
+     "questions_revision": "20261213-em1-q11"
     },
     {
      "n": 2,

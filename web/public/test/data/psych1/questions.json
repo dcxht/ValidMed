@@ -541,7 +541,7 @@
   },
   {
    "number": 20,
-   "stem": "A 17-year-old girl is brought to the physician by her mother because her daughter has lost 4 kg (9 lb) during the past month and has seemed increasingly irritable and fatigued. Her mother reports that during the past 2 weeks her daughter also has been drinking more water and going to the bathroom more frequently. The patient's last menstrual period was 4 months ago. Menarche was at the age of 14 years, and her menses previously occurred at regular 28-day intervals. She says that she often feels cold and has occasional constipation and abdominal pain. She has no history of serious illness and takes no medications. She appears malnourished. She is 160 cm (5 ft 3 in) tall and weighs 41 kg (90 lb); BMI is 16 kg/m\u00b2. Her temperature is 36.3\u00b0C (97.3\u00b0F), pulse is 56/min, respirations are 8/min, and blood pressure is 90/55 mm Hg. The skin is dry. Abdominal examination shows no guarding or rebound. On mental status examination, she has a depressed mood and an irritable affect. She says it upsets her when her mother suggests that she does not eat enough. She worries about being overweight and reports that she recently has been bingeing on large amounts of food and then purging through self-induced vomiting. Laboratory studies show:",
+   "stem": "A 17-year-old girl is brought to the physician by her mother because her daughter has lost 4 kg (9 lb) during the past month and has seemed increasingly irritable and fatigued. Her mother reports that during the past 2 weeks her daughter also has been drinking more water and going to the bathroom more frequently. The patient's last menstrual period was 4 months ago. Menarche was at the age of 14 years, and her menses previously occurred at regular 28-day intervals. She says that she often feels cold and has occasional constipation and abdominal pain. She has no history of serious illness and takes no medications. She appears malnourished. She is 160 cm (5 ft 3 in) tall and weighs 41 kg (90 lb); BMI is 16 kg/m\u00b2. Her temperature is 35.8\u00b0C (96.5\u00b0F), pulse is 55/min, respirations are 8/min, and blood pressure is 90/55 mm Hg. The skin is dry. Abdominal examination shows no guarding or rebound. On mental status examination, she has a depressed mood and an irritable affect. She says it upsets her when her mother suggests that she does not eat enough. She worries about being overweight and reports that she recently has been bingeing on large amounts of food and then purging through self-induced vomiting. Laboratory studies show:",
    "choices": [
     {
      "letter": "A",
@@ -563,7 +563,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "A 17-year-old girl is brought to the physician by her mother because her daughter has lost 4 kg (9 lb) during the past month and has seemed increasingly irritable and fatigued. Her mother reports that during the past 2 weeks her daughter also has been drinking more water and going to the bathroom more frequently. The patient's last menstrual period was 4 months ago. Menarche was at the age of 14 years, and her menses previously occurred at regular 28-day intervals. She says that she often feels cold and has occasional constipation and abdominal pain. She has no history of serious illness and takes no medications. She appears malnourished. She is 160 cm (5 ft 3 in) tall and weighs 41 kg (90 lb); BMI is 16 kg/m\u00b2. Her temperature is 36.3\u00b0C (97.3\u00b0F), pulse is 56/min, respirations are 8/min, and blood pressure is 90/55 mm Hg. The skin is dry. Abdominal examination shows no guarding or rebound. On mental status examination, she has a depressed mood and an irritable affect. She says it upsets her when her mother suggests that she does not eat enough. She worries about being overweight and reports that she recently has been bingeing on large amounts of food and then purging through self-induced vomiting. Laboratory studies show:"
+     "text": "A 17-year-old girl is brought to the physician by her mother because her daughter has lost 4 kg (9 lb) during the past month and has seemed increasingly irritable and fatigued. Her mother reports that during the past 2 weeks her daughter also has been drinking more water and going to the bathroom more frequently. The patient's last menstrual period was 4 months ago. Menarche was at the age of 14 years, and her menses previously occurred at regular 28-day intervals. She says that she often feels cold and has occasional constipation and abdominal pain. She has no history of serious illness and takes no medications. She appears malnourished. She is 160 cm (5 ft 3 in) tall and weighs 41 kg (90 lb); BMI is 16 kg/m\u00b2. Her temperature is 35.8\u00b0C (96.5\u00b0F), pulse is 55/min, respirations are 8/min, and blood pressure is 90/55 mm Hg. The skin is dry. Abdominal examination shows no guarding or rebound. On mental status examination, she has a depressed mood and an irritable affect. She says it upsets her when her mother suggests that she does not eat enough. She worries about being overweight and reports that she recently has been bingeing on large amounts of food and then purging through self-induced vomiting. Laboratory studies show:"
     },
     {
      "type": "table",
@@ -582,7 +582,7 @@
       ],
       [
        "Leukocyte count",
-       "4900/mm\u00b3"
+       "4000/mm\u00b3"
       ],
       [
        "Serum",
@@ -615,7 +615,7 @@
       ],
       [
        "Cholesterol",
-       "230 mg/dL",
+       "250 mg/dL",
        1
       ],
       [

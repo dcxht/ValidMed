@@ -895,7 +895,57 @@
   },
   {
    "number": 34,
-   "stem": "A 32-year-old woman, gravida 3, para 2, at 34 weeks' gestation comes to the emergency department 2 hours after the sudden onset of vaginal bleeding. Her pregnancy had been uncomplicated. Examination shows a uterus consistent in size with a 34-week gestation with normal tone. The fetal heart rate pattern is normal. Contractions are irregular. Over the next hour, she has increasingly severe pain with contractions. Her pulse is 82/min, respirations are 14/min, and blood pressure is 170/110 mm Hg. The fetal heart rate is 150 to 160/min. Deep tendon reflexes are 4+. Laboratory studies show: Hemoglobin 10.1 g/dL Leukocyte count 14,000/mm3 with a normal differential Platelet count 96,000/mm3 Serum AST 120 U/L Lactate dehydrogenase 840 U/L Urine protein 3+ Which of the following is the most likely cause of her vaginal bleeding?",
+   "stem": "A 32-year-old woman, gravida 3, para 2, at 34 weeks' gestation comes to the emergency department 2 hours after the sudden onset of vaginal bleeding. Her pregnancy had been uncomplicated. Examination shows a uterus consistent in size with a 34-week gestation with normal tone. The fetal heart rate pattern is normal. Contractions are irregular. Over the next hour, she has increasingly severe pain with contractions. Her pulse is 82/min, respirations are 14/min, and blood pressure is 170/110 mm Hg. The fetal heart rate is 150 to 160/min. Deep tendon reflexes are 4+. Laboratory studies show:\n\nHemoglobin — 10.1 g/dL\nLeukocyte count — 14,000/mm³ with a normal differential\nPlatelet count — 96,000/mm³\nSerum\nAST — 120 U/L\nLactate dehydrogenase — 840 U/L\nUrine protein — 3+\n\nWhich of the following is the most likely cause of her vaginal bleeding?",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A 32-year-old woman, gravida 3, para 2, at 34 weeks' gestation comes to the emergency department 2 hours after the sudden onset of vaginal bleeding. Her pregnancy had been uncomplicated. Examination shows a uterus consistent in size with a 34-week gestation with normal tone. The fetal heart rate pattern is normal. Contractions are irregular. Over the next hour, she has increasingly severe pain with contractions. Her pulse is 82/min, respirations are 14/min, and blood pressure is 170/110 mm Hg. The fetal heart rate is 150 to 160/min. Deep tendon reflexes are 4+. Laboratory studies show:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Hemoglobin",
+       "10.1 g/dL",
+       0
+      ],
+      [
+       "Leukocyte count",
+       "14,000/mm³ with a normal differential",
+       0
+      ],
+      [
+       "Platelet count",
+       "96,000/mm³",
+       0
+      ],
+      [
+       "Serum",
+       "",
+       0
+      ],
+      [
+       "AST",
+       "120 U/L",
+       1
+      ],
+      [
+       "Lactate dehydrogenase",
+       "840 U/L",
+       1
+      ],
+      [
+       "Urine protein",
+       "3+",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Which of the following is the most likely cause of her vaginal bleeding?"
+    }
+   ],
    "choices": [
     {
      "letter": "A",
