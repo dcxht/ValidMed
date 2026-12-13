@@ -6,7 +6,7 @@ const allQuestions = JSON.parse(text.split('export default ')[1].replace(/;\s*$/
 const questions = allQuestions.filter(q=>!q.duplicateOf);
 const BANKS={s2med:{questions,allQuestions}};
 const storage=new Map();
-const context=vm.createContext({BANKS,key:x=>x,localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)}});
+const context=vm.createContext({BANKS,HOME_BANKS:BANKS,key:x=>x,localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)}});
 const component=fs.readFileSync(new URL('../src/components/Questions.jsx',import.meta.url),'utf8');
 vm.runInContext(component.slice(component.indexOf('function storageKey('),component.indexOf('export default function Questions()')),context);
 const saved={queue:[{...questions[2],a:'old content'},questions[0]],current:1,score:{correct:1,wrong:1},results:{0:'wrong',1:'correct'},missed:[{...questions[2],a:'old content'}],category:'All'};
