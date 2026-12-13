@@ -210,7 +210,7 @@ function renderStructured(n, container, opts) {
   if (figRight) addFig();
   wrap.appendChild(stem);
   if (figs.length && !figAbove && !figRight) addFig();
-  if (it.choice_columns) {
+  if (it.choice_columns && !it.choices.every(c => (c.text.includes('|') && c.text.split('|').length === it.choice_columns.length) || it.choice_columns.every(col => c.text.includes(col + ':')))) {
     const c = document.createElement('div');
     c.className = 'qcols';
     c.textContent = it.choice_columns.join('  |  ');
@@ -268,13 +268,23 @@ function renderStructured(n, container, opts) {
     };
     label.appendChild(cell('ITSMCOptionLabelTextCell', 'ITSMCOptionLabelText', L));
     label.appendChild(cell('ITSMCOptionLabelSeparatorCell', 'ITSMCOptionLabelSeparator', '.'));
-    label.appendChild(cell('ITSMCOptionTextCell', 'ITSMCOptionText', c.text));
+    const textCell = cell('ITSMCOptionTextCell', 'ITSMCOptionText', c.text);
+    const fields = it.choice_columns && c.text.includes('|') ? c.text.split('|').map(x => x.trim()) : [];
+    if (fields.length && fields.length === it.choice_columns.length) {
+      const values = textCell.firstElementChild;
+      values.textContent = fields.map((value, i) => it.choice_columns[i] + ': ' + value).join('; ');
+    }
+    label.appendChild(textCell);
     labelBox.appendChild(label);
     tr.appendChild(markerCell);
     tr.appendChild(labelBox);
     tbl.appendChild(tr);
     if (opts && opts.interactive) {
-      tbl.onclick = (e) => { if (e.target !== radio) radio.checked = true; selectAnswer(L); };
+      tbl.onclick = (e) => {
+        if (e.target.closest('.hltext') || selectedRangeIn(container)) { e.preventDefault(); return; }
+        if (e.target !== radio) radio.checked = true;
+        selectAnswer(L);
+      };
       radio.onchange = () => selectAnswer(L);
       tbl.oncontextmenu = (e) => { e.preventDefault(); toggleStrike(L); };
       radio.onfocus = () => { lastFocusedOption = L; };
@@ -808,33 +818,32 @@ function strikeFocused() {
 }
 
 
-// ---------- selection-based highlighting on structured question text ----------
-// Select text in the stem to paint persistent NBME yellow; single click on a
-// highlight removes it. Stored per item in S.thl as paragraph char offsets, so
-// highlights survive reload and re-render (renderStructured rebuilds the stem).
-function charOffsetInP(p, node, off) {
-  let acc = 0;
-  for (const child of p.childNodes) {
-    if (child === node) return acc + off;
-    if (child.nodeType === 1 && child.contains(node)) {
-      for (const inner of child.childNodes) {
-        if (inner === node) return acc + off;
-        acc += inner.textContent.length;
-      }
-      return acc;
-    }
-    acc += child.textContent.length;
-  }
-  return acc;
+// ---------- selection-based highlighting on structured exam text ----------
+function highlightRuns(container) {
+  const list = (prefix, selector) => [...container.querySelectorAll(selector)].map((el, i) => [prefix + i, el]);
+  return [...list('p', '.qstem p'), ...list('t', '.qstem td'), ...list('h', '.qset p'),
+          ...list('c', '.ITSMCOptionText'), ...list('m', '.qcols'),
+          ...list('r', '.rev-exp-h, .rev-exp-text p')];
+}
+function selectionOffset(el, node, offset) {
+  const r = document.createRange();
+  r.setStart(el, 0);
+  r.setEnd(node, offset);
+  return r.toString().length;
+}
+function selectedRangeIn(container) {
+  const s = window.getSelection();
+  if (!s || s.isCollapsed || !s.rangeCount) return null;
+  const r = s.getRangeAt(0);
+  return container.contains(r.startContainer) && container.contains(r.endContainer) ? r : null;
 }
 function paintTextHl(container, n) {
   const ranges = (S.thl && S.thl[n]) || [];
-  const stem = container.querySelector('.qstem');
-  if (!stem) return;
-  [...stem.querySelectorAll('p')].forEach((p, pi) => {
-    const marks = ranges.map((r, i) => ({ ...r, i })).filter(r => r.p === pi).sort((a, b) => a.s - b.s);
-    if (!marks.length) return;
-    const full = p.textContent;
+  for (const [id, el] of highlightRuns(container)) {
+    // Old saved stem marks used p:<index>, keep displaying them without migration.
+    const marks = ranges.map((r, i) => ({ ...r, i })).filter(r => (r.k ?? 'p' + r.p) === id).sort((a, b) => a.s - b.s);
+    if (!marks.length) continue;
+    const full = el.textContent;
     const frag = document.createDocumentFragment();
     let pos = 0;
     for (const m of marks) {
@@ -849,27 +858,35 @@ function paintTextHl(container, n) {
       pos = e;
     }
     if (pos < full.length) frag.appendChild(document.createTextNode(full.slice(pos)));
-    p.textContent = ''; p.appendChild(frag);
-  });
+    el.replaceChildren(frag);
+  }
 }
 function addTextHlFromSelection(container, n) {
-  const sel = window.getSelection();
-  if (!sel || sel.isCollapsed || !sel.rangeCount) return false;
-  const range = sel.getRangeAt(0);
-  const stem = container.querySelector('.qstem');
-  if (!stem || !stem.contains(range.commonAncestorContainer)) return false;
+  const r = selectedRangeIn(container);
+  if (!r || !r.toString().trim()) return false;
   const added = [];
-  [...stem.querySelectorAll('p')].forEach((p, pi) => {
-    if (!range.intersectsNode(p)) return;
-    const s = p.contains(range.startContainer) ? charOffsetInP(p, range.startContainer, range.startOffset) : 0;
-    const e = p.contains(range.endContainer) ? charOffsetInP(p, range.endContainer, range.endOffset) : p.textContent.length;
-    if (e > s) added.push({ p: pi, s, e });
-  });
+  for (const [k, el] of highlightRuns(container)) {
+    if (!r.intersectsNode(el)) continue;
+    const s = el.contains(r.startContainer) ? selectionOffset(el, r.startContainer, r.startOffset) : 0;
+    const e = el.contains(r.endContainer) ? selectionOffset(el, r.endContainer, r.endOffset) : el.textContent.length;
+    if (e > s && el.textContent.slice(s, e).trim()) added.push({ k, s, e });
+  }
   if (!added.length) return false;
   S.thl = S.thl || {};
-  S.thl[n] = (S.thl[n] || []).concat(added);
+  const marks = S.thl[n] || [];
+  for (const add of added) {
+    // Merge touching ranges so the painted mark can be removed in a single tap.
+    for (let i = marks.length - 1; i >= 0; i--) {
+      const m = marks[i];
+      if ((m.k ?? 'p' + m.p) !== add.k || m.e < add.s || m.s > add.e) continue;
+      add.s = Math.min(add.s, m.s); add.e = Math.max(add.e, m.e);
+      marks.splice(i, 1);
+    }
+    marks.push(add);
+  }
+  S.thl[n] = marks;
   markDirty();
-  sel.removeAllRanges();
+  window.getSelection().removeAllRanges();
   return true;
 }
 function repaintStructuredItem(container) {
@@ -885,17 +902,28 @@ function hlSelectionEnd() {
   if (!$('exam').classList.contains('hidden')) {
     if (addTextHlFromSelection($('pages'), S.current)) repaintStructuredItem($('pages'));
   } else if (!$('review').classList.contains('hidden')) {
-    if (addTextHlFromSelection($('revQ'), revN)) repaintStructuredItem($('revQ'));
+    if (addTextHlFromSelection($('revQ'), revN) || addTextHlFromSelection($('revExp'), revN)) repaintStructuredItem($('revQ'));
   }
 }
 document.addEventListener('mouseup', () => setTimeout(hlSelectionEnd, 0));
-document.addEventListener('touchend', () => setTimeout(hlSelectionEnd, 350));
+let selectionTimer;
+// Touch selection handles or keyboard selection can change after pointer-up.
+document.addEventListener('selectionchange', () => {
+  clearTimeout(selectionTimer);
+  if (window.getSelection()?.isCollapsed) return;
+  selectionTimer = setTimeout(() => { if (!highlightPointerDown) hlSelectionEnd(); }, 900);
+});
+let highlightPointerDown = false;
+document.addEventListener('pointerdown', () => { highlightPointerDown = true; });
+document.addEventListener('pointerup', () => { highlightPointerDown = false; });
+document.addEventListener('pointercancel', () => { highlightPointerDown = false; });
 document.addEventListener('click', e => {
   const sp = e.target && e.target.closest ? e.target.closest('.hltext') : null;
   if (!sp) return;
-  const container = sp.closest('#pages, #revQ');
-  if (!container || !CFG || !CFG.structured) return;
-  const n = +container.dataset.item, idx = +sp.dataset.hl;
+  const container = sp.closest('#pages, #revQ, #revExp');
+  if (!container || !CFG || !CFG.structured || selectedRangeIn(container)) return;
+  e.preventDefault();
+  const n = container.id === 'revExp' ? revN : +container.dataset.item, idx = +sp.dataset.hl;
   if (S.thl && S.thl[n] && S.thl[n][idx]) {
     S.thl[n].splice(idx, 1);
     markDirty();
@@ -1367,6 +1395,7 @@ async function showReview(n) {
       }
       mk('Educational Objective', ans.educational_objective);
     } else exp.innerHTML = '<p class="muted" style="padding:0 10px">No explanation.</p>';
+    paintTextHl(exp, n);
   } else {
     await renderPages(qDoc, CFG.qpages[String(n)], $('revQ'));
     const letters = (CFG.options[String(n)] || 'ABCDE').split('');

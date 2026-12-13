@@ -222,7 +222,8 @@
      "dir": "peds-5",
      "items": 50,
      "loaded": true,
-     "structured": "data/peds5"
+     "structured": "data/peds5",
+     "questions_revision": "20261213-2"
     },
     {
      "n": 6,
@@ -250,7 +251,8 @@
      "dir": "peds-9",
      "items": 50,
      "loaded": true,
-     "structured": "data/p9"
+     "structured": "data/p9",
+     "questions_revision": "20261213-2"
     }
    ]
   },

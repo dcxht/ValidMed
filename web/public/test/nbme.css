@@ -447,12 +447,15 @@ html.white-on-black #review .ITSMCOptionTable.rev-wrong .ITSMCOptionMarker { acc
   body { overflow: auto !important; height: auto !important; }
   #examColumn #qview { padding-bottom: 72px; }
 
-  /* Selection-based highlighting on structured question text: drag-select
-     paints persistent NBME yellow; single click on a highlight removes it.
-     Stem text must stay selectable (chrome keeps user-select:none). */
-  .qstem, .qstem p { -moz-user-select: text; -webkit-user-select: text; user-select: text; }
-  .hltext { background: rgba(255,235,59,.5); border-radius: 2px; cursor: pointer; }
-  html.white-on-black .hltext { background: rgba(255,235,59,.42); }
+  /* Drag-select question and review text without making the exam controls selectable. */
+  .qitem, .qitem :is(p,td,.qcols,.ITSMCOptionText), #revExp :is(h3,p) {
+    -webkit-user-select: text; user-select: text;
+  }
+  .ITSMCOptionText { cursor: text; }
+  .hltext, html.white-on-black .hltext {
+    background: #ffeb00; color: #171700; border-radius: 2px; cursor: pointer;
+    -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  }
 
   /* ---- structured stems: linked-set header, lab tables, choice matrix ---- */
   .qset { margin: 0 0 .7em; font-style: italic; opacity: .85 }
