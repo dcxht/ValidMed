@@ -26,7 +26,6 @@ export default function App() {
         {resources ? <RotationPdfs /> : <>
           <div className="practice-heading">
             <p><span className="partial-tag">Partial</span></p>
-            <p><a className="resources-nav" href="/t">Take an NBME practice exam &rarr;</a></p>
           </div>
           <Questions />
         </>}

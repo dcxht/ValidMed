@@ -4,7 +4,10 @@ import { recordEvent } from "../historyStore";
 import { key, PERSON } from "../names";
 import { pushNow } from "../sync";
 
-const DEFAULT_BANK = "s2fm";
+const DEFAULT_BANK = "s2fmfast";
+// Homepage shows fast bullet-point banks only (Chet, 2026-12-13); legacy banks stay
+// stored with their progress but are not listed here.
+const HOME_BANKS = Object.fromEntries(Object.entries(BANKS).filter(([, b]) => b.fast));
 const MISSED_BANK = "__missed__";
 const FLAG_BANK = "__flagged__";
 const SWIPE_THRESHOLD = 45; // px of travel that commits a swipe
@@ -54,6 +57,16 @@ function toParagraphs(text) {
 }
 
 function AnswerText({ text }) {
+  const lines = String(text || "").split("\n").map((l) => l.trim()).filter(Boolean);
+  if (lines.length > 1) {
+    return (
+      <ul className="q-answer-bullets">
+        {lines.map((l, i) => (
+          <li key={i}>{l}</li>
+        ))}
+      </ul>
+    );
+  }
   const [lead, body] = splitAnswer(text);
   return (
     <>
@@ -162,7 +175,7 @@ function toggleFlagId(flags, id) {
 
 function getCategoryCounts(bank) {
   const counts = new Map();
-  for (const q of BANKS[bank].questions) counts.set(q.category, (counts.get(q.category) || 0) + 1);
+  for (const q of HOME_BANKS[bank].questions) counts.set(q.category, (counts.get(q.category) || 0) + 1);
   return [...counts.entries()]
     .map(([name, count]) => ({ name, count }))
     .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
@@ -172,7 +185,7 @@ function getCategoryCounts(bank) {
 function collectMissed() {
   const seen = new Set();
   const out = [];
-  for (const key of Object.keys(BANKS)) {
+  for (const key of Object.keys(HOME_BANKS)) {
     const saved = loadState(key);
     for (const q of (saved && saved.missed) || []) {
       if (q && q.id && !seen.has(q.id)) {
@@ -189,8 +202,8 @@ function collectFlagged() {
   const flags = loadFlags();
   if (flags.size === 0) return [];
   const out = [];
-  for (const key of Object.keys(BANKS)) {
-    for (const q of BANKS[key].allQuestions || BANKS[key].questions) {
+  for (const key of Object.keys(HOME_BANKS)) {
+    for (const q of HOME_BANKS[key].allQuestions || HOME_BANKS[key].questions) {
       if (flags.has(q.id)) out.push(q);
     }
   }
@@ -200,12 +213,12 @@ function collectFlagged() {
 function bankLabel(bank) {
   if (bank === MISSED_BANK) return "Missed";
   if (bank === FLAG_BANK) return "Flagged";
-  return BANKS[bank].label;
+  return HOME_BANKS[bank].label;
 }
 
 function bankProgress(bank) {
   const saved = loadState(bank);
-  const total = BANKS[bank].questions.length;
+  const total = HOME_BANKS[bank].questions.length;
   if (!saved || !saved.queue) return { total, seen: 0, correct: 0, category: "All" };
   const score = saved.score || { correct: 0, wrong: 0 };
   return {
@@ -222,9 +235,9 @@ export default function Questions() {
     try {
       // Deep link: /c?bank=immuno (used by /chet hub drill shortcuts)
       const q = new URLSearchParams(window.location.search).get("bank");
-      if (q && (BANKS[q] || q === MISSED_BANK || q === FLAG_BANK)) return q;
+      if (q && (HOME_BANKS[q] || q === MISSED_BANK || q === FLAG_BANK)) return q;
       const last = localStorage.getItem(key("validmed_step2_last_bank"));
-      if (last && (BANKS[last] || last === MISSED_BANK || last === FLAG_BANK)) return last;
+      if (last && (HOME_BANKS[last] || last === MISSED_BANK || last === FLAG_BANK)) return last;
     } catch {}
     return DEFAULT_BANK;
   });
@@ -313,7 +326,7 @@ export default function Questions() {
 
   const startNew = useCallback((cat, b) => {
     const currentBank = b || bank;
-    const allQs = currentBank === MISSED_BANK ? collectMissed() : currentBank === FLAG_BANK ? collectFlagged() : BANKS[currentBank].questions;
+    const allQs = currentBank === MISSED_BANK ? collectMissed() : currentBank === FLAG_BANK ? collectFlagged() : HOME_BANKS[currentBank].questions;
     const pool = cat === "All" ? allQs : allQs.filter((q) => q.category === cat);
     const shuffled = shuffle(pool);
     setQueue(shuffled);
@@ -657,7 +670,7 @@ export default function Questions() {
     // category; picking a different category (or no saved session) starts fresh.
     // Missed/Flagged review banks always rebuild so they reflect current marks.
     let resume = false;
-    if (BANKS[targetBank]) {
+    if (HOME_BANKS[targetBank]) {
       const saved = loadState(targetBank);
       resume = !!(saved && saved.queue && saved.queue.length > 0 && (saved.category || "All") === cat);
     }
@@ -677,7 +690,7 @@ export default function Questions() {
           ) : (
             <span className="q-sheet-title">Question banks</span>
           )}
-          {sheetBank && <span className="q-sheet-title">{BANKS[sheetBank].label}</span>}
+          {sheetBank && <span className="q-sheet-title">{HOME_BANKS[sheetBank].label}</span>}
           <button className="q-sheet-close" onClick={closeSheet} aria-label="Close">Done</button>
         </div>
 
@@ -724,7 +737,7 @@ export default function Questions() {
                 </button>
               );
             })()}
-            {Object.entries(BANKS).map(([key, val]) => {
+            {Object.entries(HOME_BANKS).map(([key, val]) => {
               const p = bankProgress(key);
               return (
                 <button key={key} className={`q-sheet-row ${key === bank ? "q-sheet-row-active" : ""}`} onClick={() => setSheetBank(key)}>
@@ -789,7 +802,7 @@ export default function Questions() {
                 >
                   <span className="q-sheet-row-main">
                     <span className="q-sheet-row-title">All categories</span>
-                    <span className="q-sheet-row-sub">{BANKS[sheetBank].questions.length} questions</span>
+                    <span className="q-sheet-row-sub">{HOME_BANKS[sheetBank].questions.length} cards</span>
                   </span>
                   {sheetBank === bank && category === "All" && <span className="q-sheet-check">✓</span>}
                 </button>
