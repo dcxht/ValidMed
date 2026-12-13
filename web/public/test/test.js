@@ -120,12 +120,12 @@ async function loadStructured(entry) {
   const suffix = revision ? ':' + revision : '';
   const query = revision ? '?v=' + encodeURIComponent(revision) : '';
   const cacheKey = 'sqjson:' + entry.dir + suffix;
-  let qj = await idbGet(cacheKey);
+  let qj = await idbGet(cacheKey).catch(() => null);
   if (!qj || !qj.items) {
     const r = await fetch(entry.structured + '/questions.json' + query);
     if (!r.ok) throw new Error('fetch failed: questions.json');
     qj = await r.json();
-    await idbSet(cacheKey, qj);
+    void idbSet(cacheKey, qj).catch(() => {});
   }
   QJ = qj;
   CFG = structuredCfg(entry, qj);
@@ -522,13 +522,12 @@ function renderForms() {
       };
       const rev = q('review');
       if (rev) rev.onclick = async () => {
-        if (!isCur) {
-          switchSessionTo(f.dir);
-          if (f.structured && (!QJ || !CFG || CFG.structured !== f.structured)) {
-            try { await loadStructured(f); } catch (e) { return; }
-          }
+        if (!isCur) switchSessionTo(f.dir);
+        if (f.structured && (!QJ || !CFG || CFG.structured !== f.structured)) {
+          await loadForm(f, { results: true });
+        } else {
+          await doneView();
         }
-        doneView();
       };
     }
   }
@@ -544,11 +543,12 @@ function renderForms() {
   };
 }
 
-async function loadForm(f) {
-  // A form with an in-progress attempt goes straight back into the exam; an
-  // idle or finished session lands on the overview (mode pick / retake).
+async function loadForm(f, { results = false } = {}) {
+  // Preserve normal retakes from the overview; open results when explicitly
+  // requested or recovering an unscored submission.
   const ovOrExam = () => {
     if (S.status === 'active' || S.status === 'paused') startExam(true);
+    else if (S.status === 'finished' && (results || S.score == null)) doneView();
     else showOverview();
   };
   if (f.structured) {
@@ -559,7 +559,7 @@ async function loadForm(f) {
     try {
       msg.textContent = 'Loading questions...';
       await loadStructured(f);
-      await idbSet('apdf', null); await idbSet('key', null); await idbSet('amap', null);
+      void Promise.all([idbSet('apdf', null), idbSet('key', null), idbSet('amap', null)]).catch(() => {});
       save();
       msg.textContent = '';
       $('fetchProg').classList.add('hidden');
@@ -1167,9 +1167,7 @@ $('confirmYes').onclick = async () => {
   S.status = 'finished';
   S.submittedAt = new Date().toISOString();
   save();
-  doneView();      // show the submitted view first so the answer fetch has a visible progress bar
-  await scoreNow();
-  doneView();      // fill in the score once the key is in
+  await doneView();
 };
 
 // ---------- scoring ----------
@@ -1223,26 +1221,38 @@ async function ensureKey() {
   if (keyCache && !(CFG.structured && !AJ)) return keyCache;
   if (CFG.structured) {
     if (!AJ) {
-      const rev = CFG.answers_revision;
-      const answerCacheKey = 'sajson:' + S.dir + (rev ? ':' + rev : '');
+      const dir = S.dir;
+      const cfg = CFG;
+      const rev = cfg.answers_revision;
+      const answerCacheKey = 'sajson:' + dir + (rev ? ':' + rev : '');
       const query = rev ? '?v=' + encodeURIComponent(rev) : '';
-      let aj = await idbGet(answerCacheKey);
-      if (!aj) {
+      const valid = data => Array.isArray(data?.answers) && data.answers.length === cfg.items &&
+        data.answers.every((a, i) => a?.number === i + 1 &&
+          (a.correct == null || (/^[A-Z]$/.test(a.correct) && cfg.options[String(i + 1)]?.includes(a.correct))));
+      // The cache is optional. A full or unavailable IndexedDB must not turn
+      // a successfully downloaded answer key into a failed submission.
+      let aj = await idbGet(answerCacheKey).catch(() => null);
+      if (!valid(aj)) {
         const prog = $('ansProg'), msg = $('ansMsg');
+        if (msg) msg.textContent = 'Loading the answer key…';
         if (prog) prog.classList.remove('hidden');
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 15000);
         try {
-          const r = await fetch(CFG.structured + '/answers.json' + query);
+          const r = await fetch(cfg.structured + '/answers.json' + query, { cache: 'no-cache', signal: controller.signal });
           if (!r.ok) throw new Error('fetch failed: answers.json');
           aj = await r.json();
-          await idbSet(answerCacheKey, aj);
+          if (!valid(aj)) throw new Error('invalid answers.json');
+          void idbSet(answerCacheKey, aj).catch(() => {});
         } catch (e) {
-          if (msg) msg.textContent = 'Answers could not be loaded - check your connection, then open Review again.';
           return null;
         } finally {
+          clearTimeout(timer);
           if (prog) prog.classList.add('hidden');
         }
       }
-      AJ = aj; AJdir = S.dir;
+      if (S.dir !== dir || CFG !== cfg) return null;
+      AJ = aj; AJdir = dir;
     }
     const key = {};
     for (const a of AJ.answers) if (a.correct) key[String(a.number)] = a.correct;
@@ -1269,8 +1279,9 @@ async function ensureKey() {
 }
 
 async function scoreNow() {
-  const key = await ensureKey();
-  if (!key) { S.score = null; save(); return; }
+  const submitted = S, config = CFG;
+  const key = await ensureKey().catch(() => null);
+  if (S !== submitted || CFG !== config || !key) return;
   // Items with no answer key parsed from the answer PDF are not scorable:
   // excluded from the denominator and never counted wrong. A missing
   // explanation page does NOT exclude an item whose key is known.
@@ -1297,11 +1308,16 @@ async function scoreNow() {
 async function doneView() {
   show('done');
   applyTheme();
-  // Re-grade finished structured sessions against the current key data, so
-  // attempts completed before a key correction show a consistent score.
-  // A finished session with no score (key fetch failed or the tab closed mid-fetch) is retried here.
-  if (S.status === 'finished' && (S.score || CFG.structured)) { const before = S.score; await scoreNow(); if (!S.score && before) S.score = before; }
+  const submitted = S;
   const sb = $('scoreBox');
+  if (!S.score) {
+    sb.textContent = 'Loading your score… Your submitted answers are saved on this device.';
+    $('scoreFineprint').classList.add('hidden');
+  }
+  $('reviewBtn').disabled = !S.score;
+  // Retry a previously submitted attempt using its saved answers, not a retake.
+  if (S.status === 'finished' && CFG && !S.score) await scoreNow();
+  if (S !== submitted || $('done').classList.contains('hidden')) return;
   if (S.score && S.score.total === 0 && S.score.unscored.length === N && N > 0) {
     // Fully unscored form (e.g. proposed third-party letters): say so outright -
     // a 0/0 or 0% would read as a correctness result.
@@ -1314,7 +1330,7 @@ async function doneView() {
       <p class="muted">${S.score.pct}% correct (raw)</p>` +
       (S.score.note ? `<p class="muted">${S.score.note}</p>` : '');
   } else {
-    sb.innerHTML = '<p class="muted">Score unavailable. The answer key did not load. Check your connection, then <a href="#" id="retryScore">try again</a>.</p>';
+    sb.innerHTML = '<p class="muted">Your submitted answers are saved on this device. The answer key did not load. Check your connection, then <a href="#" id="retryScore">try again</a>.</p>';
     const rs = $('retryScore'); if (rs) rs.onclick = (e) => { e.preventDefault(); doneView(); };
   }
   $('reviewBtn').disabled = !S.score;
@@ -1327,7 +1343,8 @@ async function showReview(n) {
   show('review');
   applyTheme();
   $('revInd').textContent = 'Review ' + n + ' of ' + N + (S.marked.includes(n) ? '  \u2691 Marked' : '');
-  const key = await ensureKey();
+  $('revScore').textContent = S.score ? (S.score.total ? S.score.correct + ' / ' + S.score.total + ' (' + S.score.pct + '%)' : 'Not scored') : 'Score unavailable';
+  const key = await ensureKey().catch(() => null);
   const mine = S.answers[n], right = key && key[String(n)];
   const t = S.perItem[n] || 0;
   const markedTxt = S.marked.includes(n) ? ' \u2691 You marked this item.' : '';
@@ -1492,7 +1509,7 @@ window.addEventListener('beforeunload', () => { try { save(); } catch {} });
   if (window.FORMS) Object.assign(FORMS, window.FORMS);
   if (window.FORM_CONFIG && !FORMS['fm-shelf-3']) FORMS['fm-shelf-3'] = window.FORM_CONFIG;
   await loadCatalog();
-  await openDocs();
+  try { await openDocs(); } catch {}
   const dir = S.dir || 'fm-shelf-3';
   const bootEntry = CATALOG.rotations.flatMap(r => r.forms || []).find(f => f.dir === dir);
   if (bootEntry && bootEntry.structured) {
@@ -1501,5 +1518,9 @@ window.addEventListener('beforeunload', () => { try { save(); } catch {} });
   if (!CFG && FORMS[dir]) { CFG = FORMS[dir]; N = CFG.items; S.dir = dir; }
   applyTheme();
   syncStrikeout();
-  homeView();
+  if (S.status === 'finished' && S.score == null && QJ && CFG?.structured === bootEntry?.structured) {
+    await doneView();
+  } else {
+    homeView();
+  }
 })();
