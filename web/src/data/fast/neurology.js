@@ -1,10 +1,10 @@
-// Original HY Neuro bullet points, pp. 57–71; separate cards for distinct study points.
+// Original HY Neuro bullet points, pp. 57-71; verbatim source text, context and question on front, answer and explanation on back.
 export default [
   {
     "id": "s2neurofast-0001",
     "category": "Original HY Neuro bullet points",
     "q": "33F + 1-wk Hx of R-sided weakness + L-sided inability to feel temperature/pain + diminished vibratory sensation over R foot + brisk R-sided reflexes + R-sided Babinski sign; Dx?",
-    "a": "Brown-Sequard syndrome secondary to viral infection.",
+    "a": "answer on NBME is Brown-Sequard syndrome secondary to viral infection.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 57,
@@ -14,8 +14,8 @@ export default [
   {
     "id": "s2neurofast-0002",
     "category": "Original HY Neuro bullet points",
-    "q": "59F + metastatic cancer + crying + wants to die. Contributing factor?",
-    "a": "Inadequate pain control.",
+    "q": "59F + metastatic cancer + in pain + crying + “wants to die”; Q asks most likely reason for wanting to die;",
+    "a": "“inadequate pain control”; “major depression” is wrong answer; must address pain management in cancer patients.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 57,
@@ -26,7 +26,7 @@ export default [
     "id": "s2neurofast-0003",
     "category": "Original HY Neuro bullet points",
     "q": "42F + 3-month Hx of insomnia + discomfort while lying in bed; next best step in management?",
-    "a": "check serum iron and ferritin levels",
+    "a": "check serum iron and ferritin levels; student says wtf? → restless leg syndrome is most often caused by iron deficiency.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 57,
@@ -36,8 +36,8 @@ export default [
   {
     "id": "s2neurofast-0004",
     "category": "Original HY Neuro bullet points",
-    "q": "Restless legs + normal iron studies. Which dopamine agonists?",
-    "a": "Pramipexole or ropinirole.",
+    "q": "42F + 3-month Hx of insomnia + discomfort while lying in bed + serum iron and ferritin are normal; next best step in management?",
+    "a": "D2 agonist – i.e., pramipexole or ropinirole, etc.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 57,
@@ -47,8 +47,8 @@ export default [
   {
     "id": "s2neurofast-0005",
     "category": "Original HY Neuro bullet points",
-    "q": "Restless legs syndrome. Later-life risk?",
-    "a": "Parkinson disease (if D2 agonist can Tx, then lack of dopamine transmission may be etiology in some patients).",
+    "q": "Patient with restless leg syndrome is at increased risk for what disease later in life?",
+    "a": "answer on USMLE = Parkinson disease (if D2 agonist can Tx, then lack of dopamine transmission may be etiology in some patients).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 57,
@@ -58,8 +58,8 @@ export default [
   {
     "id": "s2neurofast-0006",
     "category": "Original HY Neuro bullet points",
-    "q": "58M + loses consciousness while shaving. Reflex cause?",
-    "a": "Carotid sinus hypersensitivity.",
+    "q": "58M + loses consciousness while shaving + tilt-table test shows no abnormalities; Dx?",
+    "a": "NBME wants “carotid sinus hypersensitivity” as answer. If tilt-table test (+), answer = vasovagal syncope.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 57,
@@ -80,8 +80,8 @@ export default [
   {
     "id": "s2neurofast-0008",
     "category": "Original HY Neuro bullet points",
-    "q": "Which non-antipsychotic medication can cause tardive dyskinesia?",
-    "a": "Metoclopramide.",
+    "q": "Medication that can cause tardive dyskinesia that is not an antipsychotic?",
+    "a": "answer = metoclopramide (D2 antagonist); can also prolong QT interval and cause hyperprolactinemia.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 57,
@@ -102,8 +102,8 @@ export default [
   {
     "id": "s2neurofast-0010",
     "category": "Original HY Neuro bullet points",
-    "q": "What executive ability can be impaired after frontal lobe injury?",
-    "a": "Conceptual planning.",
+    "q": "Frontal lobe injury in car accident; NBME asks which deficit is most likely to ensue;",
+    "a": "conceptual planning.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 57,
@@ -113,8 +113,8 @@ export default [
   {
     "id": "s2neurofast-0011",
     "category": "Original HY Neuro bullet points",
-    "q": "Chronic alcohol use. Memory deficit linked to thiamine?",
-    "a": "Anterograde amnesia.",
+    "q": "56M + alcoholism + acutely intoxicated + B1 is administered; the latter decreases what most significantly?",
+    "a": "Neuro shelf wants “anterograde amnesia” as the answer; mnemonic for Wernicke = A COW → Ataxia, Confusion, Ophthalmoplegia, Wernicke.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 58,
@@ -124,8 +124,8 @@ export default [
   {
     "id": "s2neurofast-0012",
     "category": "Original HY Neuro bullet points",
-    "q": "56M + tremor after cutting alcohol. Benzodiazepine?",
-    "a": "Chlordiazepoxide.",
+    "q": "56M + 3-day Hx of cutting from 12 beers a day down to 4; develops tremulousness; Tx?",
+    "a": "chlordiazepoxide (delirium tremens); classic vignette is guy has surgery + two days later has tachycardia, tremulousness, and hallucinations (alcoholic hallucinosis).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 58,
@@ -157,8 +157,8 @@ export default [
   {
     "id": "s2neurofast-0015",
     "category": "Original HY Neuro bullet points",
-    "q": "PMR vs polymyositis. Weakness and CK?",
-    "a": "PMR: no true proximal weakness and a normal CK. Polymyositis: proximal weakness and elevated CK.",
+    "q": "Main difference between PMR and polymyositis?",
+    "a": "PMR has no proximal muscle weakness + a normal creatine kinase; polymyositis has high CK and weakness; pain + stiffness of muscles can be seen in both conditions, but classically PMR. For USMLE vignettes + neuro shelf, focus on whether there’s weakness or elevated CK.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 58,
@@ -168,8 +168,8 @@ export default [
   {
     "id": "s2neurofast-0016",
     "category": "Original HY Neuro bullet points",
-    "q": "48F + high ESR and CK + proximal weakness. Myopathy tests?",
-    "a": "Myositis antibodies (anti-Jo-1 or anti-Mi-2), or electromyography and nerve conduction studies, depending on the vignette.",
+    "q": "48F + high ESR and creatine kinase (CK) + proximal muscle weakness +/- muscle pain; next best step in Dx?",
+    "a": "Neuro shelf wants either “anti-Jo1 / -Mi2 antibodies” or “electromyography and nerve conduction studies” as the answer to Dx polymyositis. After these, do muscle biopsy can be performed for definitive Dx. In contrast, no specific Dx test is used for PMR.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 58,
@@ -179,8 +179,8 @@ export default [
   {
     "id": "s2neurofast-0017",
     "category": "Original HY Neuro bullet points",
-    "q": "59F + temporal headache + proximal stiffness + high ESR. Dx?",
-    "a": "Giant cell (temporal) arteritis.",
+    "q": "59F + temporal headache + muscle pain and stiffness + high ESR; Dx?",
+    "a": "temporal arteritis + polymyalgia rheumatica → next best step? = IV methylprednisolone first, followed by temporal artery biopsy.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 58,
@@ -191,7 +191,7 @@ export default [
     "id": "s2neurofast-0018",
     "category": "Original HY Neuro bullet points",
     "q": "68M + Hx of prostate cancer + now has neurologic findings; next best step in Dx?",
-    "a": "MRI of spine to look for mets",
+    "a": "MRI of spine to look for mets → however if corticosteroids are listed, choose these before MRI → for spinal cord compression on NBME (from cancer or trauma), choose steroids first if listed.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 58,
@@ -202,7 +202,7 @@ export default [
     "id": "s2neurofast-0019",
     "category": "Original HY Neuro bullet points",
     "q": "65F + breast cancer + neurologic findings; next best step?",
-    "a": "“intravenous high-dose dexamethasone.”",
+    "a": "answer on Neuro NBME is “intravenous high-dose dexamethasone.”",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 58,
@@ -213,7 +213,7 @@ export default [
     "id": "s2neurofast-0020",
     "category": "Original HY Neuro bullet points",
     "q": "72M + prostate cancer + neurologic findings; Dx?",
-    "a": "“epidural spinal cord compression” due to spinal mets",
+    "a": "answer = “epidural spinal cord compression” due to spinal mets → do steroids first (if listed), then MRI.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 58,
@@ -235,7 +235,7 @@ export default [
     "id": "s2neurofast-0022",
     "category": "Original HY Neuro bullet points",
     "q": "How to Dx brain cancer?",
-    "a": "contrast head CT (done for cancer and abscess).",
+    "a": "answer = contrast head CT (done for cancer and abscess).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 59,
@@ -246,7 +246,7 @@ export default [
     "id": "s2neurofast-0023",
     "category": "Original HY Neuro bullet points",
     "q": "How to Dx brain bleed?",
-    "a": "non-contrast CT (always done for intracranial bleeds).",
+    "a": "answer = non-contrast CT (always done for intracranial bleeds).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 59,
@@ -256,8 +256,8 @@ export default [
   {
     "id": "s2neurofast-0024",
     "category": "Original HY Neuro bullet points",
-    "q": "Epidural hematoma needing evacuation. Procedure?",
-    "a": "Craniotomy.",
+    "q": "Epidural hematoma; next best step after CT confirms?",
+    "a": "answer = intubation and hyperventilation on Neuro NBME. After this is done, craniotomy is the answer.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 59,
@@ -267,8 +267,8 @@ export default [
   {
     "id": "s2neurofast-0025",
     "category": "Original HY Neuro bullet points",
-    "q": "Subdural hematoma needing evacuation. Procedure?",
-    "a": "Craniotomy.",
+    "q": "Subdural hematoma; next best step after CT?",
+    "a": "Answer = craniotomy on NBME, not observation.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 59,
@@ -289,8 +289,8 @@ export default [
   {
     "id": "s2neurofast-0027",
     "category": "Original HY Neuro bullet points",
-    "q": "Blood pressure of 220/120 + confusion; Dx?",
-    "a": "Hypertensive encephalopathy",
+    "q": "Blood pressure of 220/120 + confusion; Dx + Tx?",
+    "a": "Hypertensive encephalopathy; give IV sodium nitroprusside → this question is asked on Neuro form 1.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 59,
@@ -311,8 +311,8 @@ export default [
   {
     "id": "s2neurofast-0029",
     "category": "Original HY Neuro bullet points",
-    "q": "After aneurysmal SAH. Drug to reduce delayed ischemia?",
-    "a": "Nimodipine.",
+    "q": "Drug that can be given to prevent vasospasm after a subarachnoid hemorrhage (SAH)?",
+    "a": "nimodipine (dihydropyridine CCB).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 59,
@@ -345,7 +345,7 @@ export default [
     "id": "s2neurofast-0032",
     "category": "Original HY Neuro bullet points",
     "q": "87F + Alzheimer + low-grade fever + delirium; next best step?",
-    "a": "do urinalysis to look for UTI as cause of delirium.",
+    "a": "answer = do urinalysis to look for UTI as cause of delirium.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 59,
@@ -355,7 +355,7 @@ export default [
   {
     "id": "s2neurofast-0033",
     "category": "Original HY Neuro bullet points",
-    "q": "Viral infection + tinnitus + vertigo +/- neurosensory hearing loss?",
+    "q": "Viral infection + tinnitus + vertigo +/- neurosensory hearing loss",
     "a": "labyrinthitis.",
     "source": {
       "title": "Mehlman HY Neuro",
@@ -366,7 +366,7 @@ export default [
   {
     "id": "s2neurofast-0034",
     "category": "Original HY Neuro bullet points",
-    "q": "Viral infection + vertigo?",
+    "q": "Viral infection + vertigo",
     "a": "vestibular neuritis.",
     "source": {
       "title": "Mehlman HY Neuro",
@@ -377,8 +377,8 @@ export default [
   {
     "id": "s2neurofast-0035",
     "category": "Original HY Neuro bullet points",
-    "q": "Which acute treatment does this review item list for an MS relapse?",
-    "a": "IV corticosteroids.",
+    "q": "Tx for acute flare of MS",
+    "a": "IV steroids (oral is wrong and can make flares worse).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 59,
@@ -388,8 +388,8 @@ export default [
   {
     "id": "s2neurofast-0036",
     "category": "Original HY Neuro bullet points",
-    "q": "Between MS relapses. Which interferon?",
-    "a": "Interferon beta.",
+    "q": "Tx between flares of MS (the patient must by asymptomatic)",
+    "a": "IFN-beta (interferon beta).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 59,
@@ -399,8 +399,8 @@ export default [
   {
     "id": "s2neurofast-0037",
     "category": "Original HY Neuro bullet points",
-    "q": "Which medication does this review item list for spasticity in MS?",
-    "a": "Baclofen.",
+    "q": "Tx for spasticity in MS",
+    "a": "baclofen (GABA-B receptor agonist).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 59,
@@ -410,8 +410,8 @@ export default [
   {
     "id": "s2neurofast-0038",
     "category": "Original HY Neuro bullet points",
-    "q": "MS bladder overactivity. Incontinence type?",
-    "a": "Urge incontinence.",
+    "q": "Incontinence in MS",
+    "a": "urge (hyperactive detrusor; detrusor instability).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 59,
@@ -432,8 +432,8 @@ export default [
   {
     "id": "s2neurofast-0040",
     "category": "Original HY Neuro bullet points",
-    "q": "What is the main imaging test used to evaluate suspected MS?",
-    "a": "MRI.",
+    "q": "How to Dx MS?",
+    "a": "MRI is gold standard; choose MRI over CSF IgG oligoclonal bands.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 59,
@@ -443,8 +443,8 @@ export default [
   {
     "id": "s2neurofast-0041",
     "category": "Original HY Neuro bullet points",
-    "q": "27F + blurry vision + suspected demyelination. Ocular sign?",
-    "a": "Optic neuritis.",
+    "q": "27F + intermittent headaches + blurry vision; Dx?",
+    "a": "optic neuritis (multiple sclerosis) → student says “why the headaches?” Yeah, I know. Weird. But it’s on the NBME. You need to know optic neuritis is HY in MS and means inflammation of cranial nerve II → presents as blurry vision, or change in color vision, or Marcus Gunn pupil (relative afferent pupillary defect).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 59,
@@ -458,8 +458,8 @@ export default [
   {
     "id": "s2neurofast-0042",
     "category": "Original HY Neuro bullet points",
-    "q": "MS + MLF lesion. Eye movement syndrome?",
-    "a": "Internuclear ophthalmoplegia.",
+    "q": "Most specific eye finding in MS",
+    "a": "medial longitudinal fasciculus (MLF) syndrome → aka internuclear ophthalmoplegia (INO) → when you abduct to one side, you activate CN VI on that side, which requires the contralateral CN III to activate in order to adduct → the side that cannot adduct is the side that’s fucked up; the normal side will have nystagmus.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 60,
@@ -480,8 +480,8 @@ export default [
   {
     "id": "s2neurofast-0044",
     "category": "Original HY Neuro bullet points",
-    "q": "20F + prolonged grip contraction + frontal balding. Dx?",
-    "a": "Myotonic dystrophy.",
+    "q": "20F + stiffness of hands + frontal balding + impaired relaxation of hypothenar muscles; Dx?",
+    "a": "myotonic dystrophy (CTG TNR disorder).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 60,
@@ -492,7 +492,7 @@ export default [
     "id": "s2neurofast-0045",
     "category": "Original HY Neuro bullet points",
     "q": "Cancer patient on cisplatin or vincristine + develops neuropathy; Dx?",
-    "a": "toxic neuropathy (chemotherapy-induced neuropathy); these drugs are neurotoxic.",
+    "a": "answer = toxic neuropathy (chemotherapy-induced neuropathy); these drugs are neurotoxic.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 60,
@@ -502,8 +502,8 @@ export default [
   {
     "id": "s2neurofast-0046",
     "category": "Original HY Neuro bullet points",
-    "q": "Confusion or seizures. Which sodium or calcium disturbances?",
-    "a": "Hyponatremia, hypernatremia, or hypercalcemia.",
+    "q": "Confusion and/or seizure due to electrolyte disturbance; Dx?",
+    "a": "hypo-/hypernatremia and hypercalcemia all cause CNS dysfunction.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 60,
@@ -524,8 +524,8 @@ export default [
   {
     "id": "s2neurofast-0048",
     "category": "Original HY Neuro bullet points",
-    "q": "Werdnig-Hoffmann disease. Cord region affected?",
-    "a": "The anterior horns.",
+    "q": "Floppy baby syndrome; Dx and location of CNS/PNS affected?",
+    "a": "Werdnig-Hoffmann syndrome (spinal muscular atrophy); anterior horns affected.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 60,
@@ -535,8 +535,8 @@ export default [
   {
     "id": "s2neurofast-0049",
     "category": "Original HY Neuro bullet points",
-    "q": "Antipsychotic medication started + muscle rigidity + no fever; Dx?",
-    "a": "acute dystonia, not neuroleptic malignant syndrome (because no fever)",
+    "q": "Antipsychotic medication started + muscle rigidity + no fever; Dx + Tx?",
+    "a": "acute dystonia, not neuroleptic malignant syndrome (because no fever); Tx with benztropine (muscarinic receptor antagonist) or diphenhydramine (1st gen H1 blocker, which has strong anti-muscarinic side-effects).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 60,
@@ -546,8 +546,8 @@ export default [
   {
     "id": "s2neurofast-0050",
     "category": "Original HY Neuro bullet points",
-    "q": "Sustained upward gaze + torticollis after antipsychotic. Reaction?",
-    "a": "Acute dystonia.",
+    "q": "Antipsychotic medication started + abnormal eye movements + stiff neck; Dx?",
+    "a": "acute dystonia (oculogyric crisis + torticollis).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 60,
@@ -557,8 +557,8 @@ export default [
   {
     "id": "s2neurofast-0051",
     "category": "Original HY Neuro bullet points",
-    "q": "Antipsychotic medication started + muscle rigidity + fever; Dx?",
-    "a": "neuroleptic malignant syndrome",
+    "q": "Antipsychotic medication started + muscle rigidity + fever; Dx + Tx?",
+    "a": "neuroleptic malignant syndrome; give dantrolene (inhibits ryanodine channel).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 60,
@@ -568,8 +568,8 @@ export default [
   {
     "id": "s2neurofast-0052",
     "category": "Original HY Neuro bullet points",
-    "q": "Antipsychotic med + restlessness; Dx?",
-    "a": "akathisia",
+    "q": "Antipsychotic med + restlessness; Dx + Tx?",
+    "a": "akathisia; Tx with propranolol.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 60,
@@ -579,8 +579,8 @@ export default [
   {
     "id": "s2neurofast-0053",
     "category": "Original HY Neuro bullet points",
-    "q": "Antipsychotic med + bradykinesia; Dx?",
-    "a": "drug-induced Parkinsonism",
+    "q": "Antipsychotic med + bradykinesia; Dx + Tx?",
+    "a": "drug-induced Parkinsonism; Tx with amantadine or propranolol.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 60,
@@ -590,8 +590,8 @@ export default [
   {
     "id": "s2neurofast-0054",
     "category": "Original HY Neuro bullet points",
-    "q": "Involuntary tongue movements after antipsychotics. Disorder?",
-    "a": "Tardive dyskinesia.",
+    "q": "Antipsychotic med + abnormal tongue movements; Dx + Tx?",
+    "a": "tardive dyskinesia; stop antipsychotic + switch to atypical.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 60,
@@ -601,8 +601,8 @@ export default [
   {
     "id": "s2neurofast-0055",
     "category": "Original HY Neuro bullet points",
-    "q": "Diabetic neuropathic pain. Drug class (amitriptyline)?",
-    "a": "Tricyclic antidepressants.",
+    "q": "Tx for diabetic neuropathic pain?",
+    "a": "answer = TCA (i.e., amitriptyline). Second-line is gabapentin",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 60,
@@ -623,8 +623,8 @@ export default [
   {
     "id": "s2neurofast-0057",
     "category": "Original HY Neuro bullet points",
-    "q": "82M + diabetic neuropathy refractory to carbamazepine + gabapentin. Next step?",
-    "a": "switch the meds to nortriptyline (a TCA)",
+    "q": "82M diabetic + neuropathic pain + already taking carbamazepine + gabapentin to no avail; next best step?",
+    "a": "switch the meds to nortriptyline (a TCA) → student then asks, “Wait, I thought you said TCAs are first-line. Why does this Q have the guy on those two meds then?” → two points: 1) we don’t like giving TCAs to elderly because of their anticholinergic and anti-alpha-1 side-effects, so this vignette happen to try other agents first, but if you’re asked first-line, always choose TCA; and 2) if we do give a TCA to an elderly patient, we choose nortriptyline because it carries fewer adverse effects.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 61,
@@ -634,8 +634,8 @@ export default [
   {
     "id": "s2neurofast-0058",
     "category": "Original HY Neuro bullet points",
-    "q": "Which minor trigger favors trigeminal neuralgia over cluster headache?",
-    "a": "A light stimulus such as brushing the teeth, brushing the hair, or a gust of wind.",
+    "q": "How to differentiate cluster headache from trigeminal neuralgia?",
+    "a": "cluster will be a male 20s-40s with 11/10 lancinating pain behind the eye waking him up at night (he may pace around the room until it goes away); details such as lacrimation and rhinorrhea are too easy and will likely not show up on the shelf. In contrast, trigeminal neuralgia will be 11/10 lancinating pain behind the eye (or along the cheek / jaw if V2 or V3 branches affected; it’s when V1 is affected that this diagnoses are more readily confused) → TN is brought on by a minor stimulus such as brushing one’s hair or teeth, or a gust of wind.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 61,
@@ -645,8 +645,8 @@ export default [
   {
     "id": "s2neurofast-0059",
     "category": "Original HY Neuro bullet points",
-    "q": "Which medication is listed for cluster headache prophylaxis?",
-    "a": "Verapamil.",
+    "q": "Tx and prophylaxis for cluster headache?",
+    "a": "Tx = 100% oxygen; prophylaxis = verapamil.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 61,
@@ -656,8 +656,8 @@ export default [
   {
     "id": "s2neurofast-0060",
     "category": "Original HY Neuro bullet points",
-    "q": "Which medication is listed for prevention of trigeminal neuralgia attacks?",
-    "a": "Carbamazepine.",
+    "q": "Tx and prophylaxis for trigeminal neuralgia?",
+    "a": "Tx = goes away on its own because it lasts only seconds; prophylaxis = carbamazepine.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 61,
@@ -667,8 +667,8 @@ export default [
   {
     "id": "s2neurofast-0061",
     "category": "Original HY Neuro bullet points",
-    "q": "Which medication is listed for migraine prophylaxis?",
-    "a": "Propranolol.",
+    "q": "Tx and prophylaxis for migraine?",
+    "a": "Tx = NSAID, followed by triptan (triptans are NOT prophylaxis; they are for abortive therapy only after NSAIDs); prophylaxis = propranolol.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 61,
@@ -679,7 +679,7 @@ export default [
     "id": "s2neurofast-0062",
     "category": "Original HY Neuro bullet points",
     "q": "32M + diffuse headache relieved by acetaminophen + sleep; Dx?",
-    "a": "tension-type headache",
+    "a": "answer = tension-type headache; Tx = rest + taper caffeine (if taking it).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 61,
@@ -689,8 +689,8 @@ export default [
   {
     "id": "s2neurofast-0063",
     "category": "Original HY Neuro bullet points",
-    "q": "HTN + migraines. Why propranolol?",
-    "a": "It lowers blood pressure and can help prevent migraines.",
+    "q": "Other HY uses for propranolol? o Migraine prophylaxis (FM form gives patient with HTN + migraine; answer = propranolol) o Akathisia (with antipsychotic use) o Thyroid storm (decreases peripheral conversion of T4 to T3) o Essential tremor (bilateral resting tremor in young adult; autosomal dominant; patient will self-medicate with EtOH, which decreases tremor). o Hypertension + idiopathic tremor (i.e., tremor need not be essential if patient has HTN",
+    "a": "answer on FM form is “beta-adrenergic blockade” for the HTN Tx). o Esophageal varices prophylaxis (patients at risk of bleeds) o Hypertrophic obstructive cardiomyopathy (increases preload → decreases murmur) o Social phobia",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 61,
@@ -715,8 +715,8 @@ export default [
   {
     "id": "s2neurofast-0065",
     "category": "Original HY Neuro bullet points",
-    "q": "8M + bitemporal hemianopsia. Tumor?",
-    "a": "Craniopharyngioma.",
+    "q": "8M + bitemporal hemianopsia; most likely tumor?",
+    "a": "craniopharyngioma (most common pituitary tumor in children; some sources argue not true pituitary tumor because it’s derived from Rathke pouch, which is the roof of the primitive pharynx).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 62,
@@ -727,7 +727,7 @@ export default [
     "id": "s2neurofast-0066",
     "category": "Original HY Neuro bullet points",
     "q": "Most common primary brain cancer in children?",
-    "a": "pilocytic astrocytoma",
+    "a": "pilocytic astrocytoma → solid + cystic on MRI; has Rosenthal fibers → not aggressive.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 62,
@@ -749,7 +749,7 @@ export default [
     "id": "s2neurofast-0068",
     "category": "Original HY Neuro bullet points",
     "q": "Most common primary brain cancer in adults?",
-    "a": "glioblastoma multiforme (butterfly glioma)",
+    "a": "glioblastoma multiforme (butterfly glioma) → areas of necrosis + hemorrhage (large, irregular mass on head CT); often presents with seizure.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 62,
@@ -770,8 +770,8 @@ export default [
   {
     "id": "s2neurofast-0070",
     "category": "Original HY Neuro bullet points",
-    "q": "Toxoplasmosis. Antibiotic combination?",
-    "a": "Sulfadiazine plus pyrimethamine.",
+    "q": "Neuro shelf asks Tx for Toxo; answer?",
+    "a": "sulfadiazine + pyrimethamine; prophylaxis is trimethoprim + sulfamethoxazole. For PJP, TMP/SMX is Tx and prophylaxis. Yes, this is asked on Neuro shelf.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 62,
@@ -804,7 +804,7 @@ export default [
     "id": "s2neurofast-0073",
     "category": "Original HY Neuro bullet points",
     "q": "Neonate with bilateral deafness due to maternal infection + no other info given; Dx?",
-    "a": "congenital CMV.",
+    "a": "answer = congenital CMV.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 62,
@@ -814,8 +814,8 @@ export default [
   {
     "id": "s2neurofast-0074",
     "category": "Original HY Neuro bullet points",
-    "q": "What optic pathway tumor is associated with NF1?",
-    "a": "Optic nerve glioma.",
+    "q": "CNS tumors seen in neurofibromatosis?",
+    "a": "oligodendroglioma + ependymoma + optic nerve glioma in NF1; in NF2, meningioma. These may overlap, but be aware that these tumors can merely occur in either NF, period.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 62,
@@ -826,7 +826,7 @@ export default [
     "id": "s2neurofast-0075",
     "category": "Original HY Neuro bullet points",
     "q": "50F + jaw pain + headaches + normal ESR; Dx?",
-    "a": "temporal mandibular joint syndrome",
+    "a": "temporal mandibular joint syndrome; if ESR is high, answer is jaw claudication caused by temporal arteritis.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 62,
@@ -848,7 +848,7 @@ export default [
     "id": "s2neurofast-0077",
     "category": "Original HY Neuro bullet points",
     "q": "65F + metastatic breast cancer + suprapubic mass + decreased sphincter tone + pain over lumbar vertebrae on fist percussion; Dx?",
-    "a": "metastases to cauda equina.",
+    "a": "answer = metastases to cauda equina.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 62,
@@ -859,7 +859,7 @@ export default [
     "id": "s2neurofast-0078",
     "category": "Original HY Neuro bullet points",
     "q": "44M + saddle anesthesia + late urinary incontinence; Dx?",
-    "a": "cauda equina syndrome",
+    "a": "cauda equina syndrome → bundle of spinal nerves and rootlets arising from the conus medullaris).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 63,
@@ -870,7 +870,7 @@ export default [
     "id": "s2neurofast-0079",
     "category": "Original HY Neuro bullet points",
     "q": "44M + perianal anesthesia + early urinary + fecal incontinence; Dx?",
-    "a": "conus medullaris syndrome",
+    "a": "conus medullaris syndrome → bulbous end of the spinal cord = conus medullaris.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 63,
@@ -880,8 +880,8 @@ export default [
   {
     "id": "s2neurofast-0080",
     "category": "Original HY Neuro bullet points",
-    "q": "Which cervical dermatome supplies the thumb?",
-    "a": "C6.",
+    "q": "48M + burns his thumb; pain sensed via which dermatome?",
+    "a": "answer = C6; lateral digits primarily C6; middle finger C7; medial digits primarily C8.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 63,
@@ -892,7 +892,7 @@ export default [
     "id": "s2neurofast-0081",
     "category": "Original HY Neuro bullet points",
     "q": "13F + 2-day Hx of lower limb paresthesias + CSF protein 95 mg/dL + CSF leukocyte count 4/uL; Dx?",
-    "a": "Guillain-Barre syndrome (GBS)",
+    "a": "answer = Guillain-Barre syndrome (GBS). USMLE will often not mention preceding infection, especially at 2CK level.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 63,
@@ -914,7 +914,7 @@ export default [
     "id": "s2neurofast-0083",
     "category": "Original HY Neuro bullet points",
     "q": "24M + weakness proximally and distally in lower limbs + weakness distally in upper limbs; rest of the vignette is vague; Dx?",
-    "a": "GBS",
+    "a": "GBS → this descriptor means paralysis/paresis has ascending in lower limbs but not yet in upper limbs.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 63,
@@ -924,8 +924,8 @@ export default [
   {
     "id": "s2neurofast-0084",
     "category": "Original HY Neuro bullet points",
-    "q": "Guillain-Barré. Electrodiagnostic studies?",
-    "a": "Nerve conduction studies and electromyography.",
+    "q": "Dx of Guillain-Barre syndrome?",
+    "a": "Neuro shelf wants “electromyography and nerve conduction studies” over CSF findings.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 63,
@@ -946,8 +946,8 @@ export default [
   {
     "id": "s2neurofast-0086",
     "category": "Original HY Neuro bullet points",
-    "q": "Guillain-Barré. Two immunotherapies?",
-    "a": "IV immunoglobulin or plasma exchange.",
+    "q": "Tx of GBS?",
+    "a": "IVIG + plasmapheresis; steroids are the wrong answer.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 63,
@@ -957,8 +957,8 @@ export default [
   {
     "id": "s2neurofast-0087",
     "category": "Original HY Neuro bullet points",
-    "q": "32F + thenar paresthesias + spared dorsal sensation. Test?",
-    "a": "Electrodiagnostic testing.",
+    "q": "32F + paresthesias in thenar region of hand +/- hand weakness + sensation intact over dorsum of hand; next best step in Dx?",
+    "a": "Neuro NBME exam wants “Electrophysiological testing.” Call it weird, but it’s what they want. Examination findings such as Tinel sign, Phalen maneuver, Flick test are insufficient for diagnosis.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 63,
@@ -968,8 +968,8 @@ export default [
   {
     "id": "s2neurofast-0088",
     "category": "Original HY Neuro bullet points",
-    "q": "Carpal tunnel, provoking activity continues. First step?",
-    "a": "Wrist splinting.",
+    "q": "First Tx for carpal tunnel syndrome in patient who can’t stop offending activity (e.g., office worker)",
+    "a": "wrist splint first; then triamcinolone (steroid) injection into the carpal tunnel; do not select anything surgical as it’s always wrong on the USMLE; NSAIDs are a wrong answer and not proven to help",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 63,
@@ -979,7 +979,7 @@ export default [
   {
     "id": "s2neurofast-0089",
     "category": "Original HY Neuro bullet points",
-    "q": "Tx for cubital tunnel syndrome?",
+    "q": "Tx for cubital tunnel syndrome",
     "a": "elbow splint.",
     "source": {
       "title": "Mehlman HY Neuro",
@@ -990,8 +990,8 @@ export default [
   {
     "id": "s2neurofast-0090",
     "category": "Original HY Neuro bullet points",
-    "q": "What is cubital tunnel syndrome?",
-    "a": "ulnar nerve entrapment at elbow",
+    "q": "What is cubital tunnel syndrome",
+    "a": "ulnar nerve entrapment at elbow → presents similarly to carpal tunnel syndrome but just in an ulnar distribution and involves the forearm.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 63,
@@ -1001,8 +1001,8 @@ export default [
   {
     "id": "s2neurofast-0091",
     "category": "Original HY Neuro bullet points",
-    "q": "What is Guyon canal syndrome?",
-    "a": "ulnar nerve entrapment at the wrist",
+    "q": "What is Guyon canal syndrome",
+    "a": "ulnar nerve entrapment at the wrist → hook of hamate fracture or chronic handle bar impaction in avid cyclists.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 63,
@@ -1013,7 +1013,7 @@ export default [
     "id": "s2neurofast-0092",
     "category": "Original HY Neuro bullet points",
     "q": "Midshaft fracture of humerus; which nerve is injured?",
-    "a": "radial",
+    "a": "radial → wrist-drop + pronated forearm.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 64,
@@ -1079,7 +1079,7 @@ export default [
     "id": "s2neurofast-0098",
     "category": "Original HY Neuro bullet points",
     "q": "6M + ECG shows miscellaneous arrhythmia + seizure-like episode; Dx?",
-    "a": "Adam-Stokes attack",
+    "a": "Adam-Stokes attack → not true seizure disorder as per EEG; arrythmia leads to hypoxia of brainstem → seizure-like fits ensue.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 64,
@@ -1089,8 +1089,8 @@ export default [
   {
     "id": "s2neurofast-0099",
     "category": "Original HY Neuro bullet points",
-    "q": "75M + prior MI + LoC with pallor and jerks. Dx?",
-    "a": "Convulsive syncope.",
+    "q": "75M + episodes of loss of consciousness (LoC) for 2 years + tonic-clonic-like episodes + becomes pale and sweaty + Hx of MI; Dx?",
+    "a": "answer = “syncope” on the NBME (convulsive syncope).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 64,
@@ -1101,7 +1101,7 @@ export default [
     "id": "s2neurofast-0100",
     "category": "Original HY Neuro bullet points",
     "q": "Mechanism of narcolepsy?",
-    "a": "deficiency of orexin (hypocretin).",
+    "a": "answer = deficiency of orexin (hypocretin).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 64,
@@ -1112,7 +1112,7 @@ export default [
     "id": "s2neurofast-0101",
     "category": "Original HY Neuro bullet points",
     "q": "Diagnosis of narcolepsy?",
-    "a": "polysomnography.",
+    "a": "answer = polysomnography.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 64,
@@ -1123,7 +1123,7 @@ export default [
     "id": "s2neurofast-0102",
     "category": "Original HY Neuro bullet points",
     "q": "What is cataplexy?",
-    "a": "loss of muscle tone usually in response to emotional stimulus (e.g., laughter)",
+    "a": "loss of muscle tone usually in response to emotional stimulus (e.g., laughter) → seen in narcolepsy.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 64,
@@ -1133,8 +1133,8 @@ export default [
   {
     "id": "s2neurofast-0103",
     "category": "Original HY Neuro bullet points",
-    "q": "Which wake-promoting medication is listed for narcolepsy?",
-    "a": "Modafinil.",
+    "q": "Tx of nacrolepsy",
+    "a": "stimulants (i.e., modafinil).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 64,
@@ -1177,7 +1177,7 @@ export default [
   {
     "id": "s2neurofast-0107",
     "category": "Original HY Neuro bullet points",
-    "q": "Empiric Abx therapy for meningitis?",
+    "q": "Empiric Abx therapy for meningitis",
     "a": "ceftriaxone + vancomycin (+/- steroids).",
     "source": {
       "title": "Mehlman HY Neuro",
@@ -1188,8 +1188,8 @@ export default [
   {
     "id": "s2neurofast-0108",
     "category": "Original HY Neuro bullet points",
-    "q": "Suspected bacterial meningitis, LP safe. CSF before antibiotics?",
-    "a": "Yes, if it does not cause a clinically significant delay in starting antibiotics.",
+    "q": "Lumbar puncture or Abx first in suspected meningitis?",
+    "a": "new guidelines say LP first.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 64,
@@ -1199,8 +1199,8 @@ export default [
   {
     "id": "s2neurofast-0109",
     "category": "Original HY Neuro bullet points",
-    "q": "Suspected meningitis. Which findings prompt CT before LP?",
-    "a": "Altered mental status that interferes with examination, seizure, focal neurologic signs, or papilledema.",
+    "q": "When do you do CT head before LP in suspected meningitis?",
+    "a": "o Confusion that interferes with neurologic exam / decreased GCS score. o Seizure. o Focal neurologic signs (motor or sensory). o Papilledema or if the optic fundi cannot be visualized. o Above reasons indicate potential mass lesion, where if you do an LP you can cause tonsillar herniation and death; if CT negative, proceed cautiously to LP.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 64,
@@ -1210,8 +1210,8 @@ export default [
   {
     "id": "s2neurofast-0110",
     "category": "Original HY Neuro bullet points",
-    "q": "What CSF pattern is typical of bacterial meningitis?",
-    "a": "Low glucose, high protein, and predominantly neutrophilic pleocytosis.",
+    "q": "Bacterial meningitis:",
+    "a": "low glucose, high protein, high neutrophils (polymorphonuclear cells; PMNs).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 65,
@@ -1221,8 +1221,8 @@ export default [
   {
     "id": "s2neurofast-0111",
     "category": "Original HY Neuro bullet points",
-    "q": "What CSF pattern is typical of viral meningitis?",
-    "a": "Normal glucose, normal or mildly elevated protein, and predominantly lymphocytic pleocytosis.",
+    "q": "Aseptic (viral) meningitis:",
+    "a": "normal glucose, normal (or slightly elevated) protein, high lymphocytes.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 65,
@@ -1232,8 +1232,8 @@ export default [
   {
     "id": "s2neurofast-0112",
     "category": "Original HY Neuro bullet points",
-    "q": "What CSF pattern is typical of fungal meningitis?",
-    "a": "Low glucose, high protein, and predominantly lymphocytic pleocytosis.",
+    "q": "Fungal meningitis:",
+    "a": "low glucose, high protein, high lymphocytes (similar to bacterial, but high lymphocytes instead of neutrophils).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 65,
@@ -1243,8 +1243,8 @@ export default [
   {
     "id": "s2neurofast-0113",
     "category": "Original HY Neuro bullet points",
-    "q": "Which IV antiviral is used for suspected herpes simplex encephalitis?",
-    "a": "Acyclovir.",
+    "q": "Herpes encephalitis: lots of RBCs in CSF due to temporal lobe hemorrhage",
+    "a": "CT is often negative, but sometimes Q will mention wave slowing or temporal complexes on EEG. Tx = IV acyclovir.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 65,
@@ -1254,8 +1254,8 @@ export default [
   {
     "id": "s2neurofast-0114",
     "category": "Original HY Neuro bullet points",
-    "q": "Suspected CNS infection. Mental-status change favoring encephalitis?",
-    "a": "Confusion (altered mental status).",
+    "q": "Difference between meningitis and encephalitis",
+    "a": "meningitis is nuchal rigidity (neck stiffness) + photophobia + ophthalmoplegia; encephalitis presents with confusion.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 65,
@@ -1265,8 +1265,8 @@ export default [
   {
     "id": "s2neurofast-0115",
     "category": "Original HY Neuro bullet points",
-    "q": "Cryptococcal meningitis. Antigen test preferred over India ink?",
-    "a": "Cryptococcal antigen detection by latex agglutination.",
+    "q": "Dx of Cryptococcal meningitis?",
+    "a": "answer = latex agglutination if it’s listed over India ink; mucicarmine staining (red stain) can also be done.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 65,
@@ -1276,7 +1276,7 @@ export default [
   {
     "id": "s2neurofast-0116",
     "category": "Original HY Neuro bullet points",
-    "q": "Tx for Cryptococcal meningitis?",
+    "q": "Tx for Cryptococcal meningitis",
     "a": "amphotericin B + flucytosine, followed by fluconazole taper.",
     "source": {
       "title": "Mehlman HY Neuro",
@@ -1287,8 +1287,8 @@ export default [
   {
     "id": "s2neurofast-0117",
     "category": "Original HY Neuro bullet points",
-    "q": "Nodular density in upper lobe in immunocompromised pt?",
-    "a": "aspergilloma",
+    "q": "Nodular density in upper lobe in immunocompromised pt",
+    "a": "aspergilloma → next best step = open lung biopsy (sounds radical, but it’s the answer on one of the NBME forms) → Tx with -azole → invasive aspergillosis can be treated with caspofungin or voriconazole.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 65,
@@ -1320,8 +1320,8 @@ export default [
   {
     "id": "s2neurofast-0120",
     "category": "Original HY Neuro bullet points",
-    "q": "MG and Lambert-Eaton. Shared structure?",
-    "a": "The neuromuscular junction.",
+    "q": "Vignette where Dx is either MG or LE but it’s not listed; answer?",
+    "a": "“neuromuscular junction.”",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 65,
@@ -1353,8 +1353,8 @@ export default [
   {
     "id": "s2neurofast-0123",
     "category": "Original HY Neuro bullet points",
-    "q": "Which tumor is associated with myasthenia gravis?",
-    "a": "Thymoma.",
+    "q": "MG can sometimes be paraneoplastic syndromes of which cancer?",
+    "a": "MG from thymoma (do chest imaging to check for thymoma after Dx of MG; if thymoma present + removed, this cures the MG). Up to 80% of patients with thymoma + MG have anti-MUSK Abs (muscle-specific kinase).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 65,
@@ -1375,8 +1375,8 @@ export default [
   {
     "id": "s2neurofast-0125",
     "category": "Original HY Neuro bullet points",
-    "q": "Suspected MG. Test favored over edrophonium?",
-    "a": "Antibody testing.",
+    "q": "How to Dx MG vs LE?",
+    "a": "If both are listed, choose antibodies over Tensilon (edrophonium) test.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 65,
@@ -1386,7 +1386,7 @@ export default [
   {
     "id": "s2neurofast-0126",
     "category": "Original HY Neuro bullet points",
-    "q": "What is edrophonium?",
+    "q": "What is edrophonium",
     "a": "short-acting acetylcholinesterase inhibitor.",
     "source": {
       "title": "Mehlman HY Neuro",
@@ -1419,8 +1419,8 @@ export default [
   {
     "id": "s2neurofast-0129",
     "category": "Original HY Neuro bullet points",
-    "q": "38F + flushing + distended head and neck veins + papilledema. Mechanism?",
-    "a": "Obstruction of venous return to the heart.",
+    "q": "38F + papilledema on fundoscopy + flushing of face / venous distension of head + neck; Dx?",
+    "a": "NBME wants “obstruction of venous return to the heart” → SVC syndrome; classically has (+) Pemberton sign; why this is on Neuro shelf I do not know, but it is. Tangentially, thymic lesions can cause SVC-like syndrome (i.e., T cell ALL in peds)",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 66,
@@ -1431,7 +1431,7 @@ export default [
     "id": "s2neurofast-0130",
     "category": "Original HY Neuro bullet points",
     "q": "6M + dancing eyes + HTN + lesion visualized in posterior mediastinum on CXR; Dx?",
-    "a": "neuroblastoma",
+    "a": "neuroblastoma; students says wtf? → can occur anywhere in the median sympathetic chain, although classically intra-abdominal. Dancing eyes = opsoclonus-myoclonus syndrome.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 66,
@@ -1441,8 +1441,8 @@ export default [
   {
     "id": "s2neurofast-0131",
     "category": "Original HY Neuro bullet points",
-    "q": "Neuroblastoma. Urinary metabolites?",
-    "a": "Homovanillic acid (HVA) and vanillylmandelic acid (VMA).",
+    "q": "Neuroblastoma; how to Dx?",
+    "a": "answer on NBME is “urinary homovanillic acid (HVA) and vanillylmandelic acid (VMA); mIBG scan may also be used; n-myc gene.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 66,
@@ -1474,8 +1474,8 @@ export default [
   {
     "id": "s2neurofast-0134",
     "category": "Original HY Neuro bullet points",
-    "q": "22F + seizure after Central America travel + intracranial cysts. Dx?",
-    "a": "Neurocysticercosis (Taenia solium).",
+    "q": "22F returns from Central America + has tonic-clonic seizure + CT of head shows “swiss cheese” appearance of brain, or cystic structures in ventricles, or white specs somewhat diffusely (I’ve seen all three images on NBME forms); Dx?",
+    "a": "neurocysticercosis (Taenia solium); Tx = albendazole (or praziquantel).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 66,
@@ -1485,8 +1485,8 @@ export default [
   {
     "id": "s2neurofast-0135",
     "category": "Original HY Neuro bullet points",
-    "q": "Advanced HIV + PML findings. Virus?",
-    "a": "JC virus.",
+    "q": "AIDS patient with CD4 count of 47/uL + cognitive degeneration + miscellaneous peripheral neurologic findings; Dx?",
+    "a": "progressive multifocal leukoencephalopathy (PML) caused by JC polyoma virus; USMLE wants “reactivation of latent infection”; “acute infection in immunocompromised patient” is the wrong answer. T2-weighted MRI shows multiple hyperintensities.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 66,
@@ -1496,8 +1496,8 @@ export default [
   {
     "id": "s2neurofast-0136",
     "category": "Original HY Neuro bullet points",
-    "q": "55F + episodic vertigo + rotary nystagmus with head hanging. Dx?",
-    "a": "Benign paroxysmal positional vertigo (BPPV).",
+    "q": "55F + few-month Hx of spinning sensation + no vomiting + when head hangs off examination table she develops coarse, rotary nystagmus beating to one side; Dx?",
+    "a": "answer on NBME is benign paroxysmal positional vertigo (BBPV); need not be associated with vomiting; Dx with Dix-Hallpike maneuver; Tx with Epley maneuver.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 66,
@@ -1530,7 +1530,7 @@ export default [
     "id": "s2neurofast-0139",
     "category": "Original HY Neuro bullet points",
     "q": "Most common cause of carotid plaques?",
-    "a": "HTN",
+    "a": "HTN → the strong systolic impulse from the heart pounds the carotids --> endothelial damage --> atherosclerosis.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 66,
@@ -1541,7 +1541,7 @@ export default [
     "id": "s2neurofast-0140",
     "category": "Original HY Neuro bullet points",
     "q": "55M + BP 150/90 + TIA; next best step in Mx?",
-    "a": "carotid duplex USS",
+    "a": "carotid duplex USS → the first thing you want to think about is, \"does this guy have a carotid plaque that has resulted in a clot embolizing to his brain.\"",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 67,
@@ -1552,7 +1552,7 @@ export default [
     "id": "s2neurofast-0141",
     "category": "Original HY Neuro bullet points",
     "q": "80M + good blood pressure (e.g., 110/70) + stroke or TIA; next best step in Mx?",
-    "a": "ECG",
+    "a": "ECG → you want to think, \"Does he have atrial fibrillation with a LA mural thrombus that's now embolized to the brain.\"",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 67,
@@ -1562,8 +1562,8 @@ export default [
   {
     "id": "s2neurofast-0142",
     "category": "Original HY Neuro bullet points",
-    "q": "80M + TIA + normal ECG. Test for intermittent AF?",
-    "a": "Ambulatory ECG monitoring (Holter monitor).",
+    "q": "80M + good blood pressure (e.g., 110/70) + stroke or TIA + ECG shows sinus rhythm with no abnormalities; next best step in Mx?",
+    "a": "Holter monitor → when you first see this scenario you're probably like, \"Wait, the ECG is normal, so it's not AF?\" → No, it is likely AF, but AF is often paroxysmal, so in order to detect it in this scenario, the next best step is a Holter monitor (24-hour wearable ECG). This means that later in the day when he sits down to have dinner and then pops into AF, the Holter monitor will pick it up.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 67,
@@ -1573,8 +1573,8 @@ export default [
   {
     "id": "s2neurofast-0143",
     "category": "Original HY Neuro bullet points",
-    "q": "AF prevalence over age 80?",
-    "a": "8%.",
+    "q": "What % of people over age 80 have AF?",
+    "a": "8% of people over age 80 have AF, which is why age is a huge risk factor. In other words, if the vignette says the guy is 58, AF is probably less likely just based on shear probability, regardless of hypertensive status.\" And, once again, knowing that AF is often paroxysmal is really important.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 67,
@@ -1585,7 +1585,7 @@ export default [
     "id": "s2neurofast-0144",
     "category": "Original HY Neuro bullet points",
     "q": "Age 50s-60s + high BP + TIA/stroke/retinal artery occlusion; next best step in Dx?",
-    "a": "carotid duplex ultrasound to look for carotid plaques.",
+    "a": "answer = carotid duplex ultrasound to look for carotid plaques.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 67,
@@ -1595,8 +1595,8 @@ export default [
   {
     "id": "s2neurofast-0145",
     "category": "Original HY Neuro bullet points",
-    "q": "Over 75 + retinal artery occlusion. Initial AF test?",
-    "a": "ECG.",
+    "q": "Age >75 + good BP + TIA/stroke/retinal artery occlusion; answer = ECG to look for AF",
+    "a": "if normal, do Holter monitor to pick up paroxysmal AF.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 67,
@@ -1607,7 +1607,7 @@ export default [
     "id": "s2neurofast-0146",
     "category": "Original HY Neuro bullet points",
     "q": "55M + good BP + carotid bruit heard on auscultation; next best step in Mx?",
-    "a": "carotid duplex ultrasound to look for carotid plaques",
+    "a": "answer = carotid duplex ultrasound to look for carotid plaques → in this case, if they are obvious and explicit about the suspected etiology of the stroke, TIA, or retinal artery occlusion, then you can just do the carotid duplex ultrasound.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 67,
@@ -1617,8 +1617,8 @@ export default [
   {
     "id": "s2neurofast-0147",
     "category": "Original HY Neuro bullet points",
-    "q": "Carotid stenosis. What distinction drives management?",
-    "a": "Whether the stenosis is symptomatic; a bruit alone is a sign, not a symptom.",
+    "q": "How to Mx carotid plaques?",
+    "a": "first we have to ask whether the patient is symptomatic or asymptomatic. A bruit does not count as symptoms (that's a sign). Symptomatic means stroke, TIA, or retinal artery occlusion. According to recent guidelines: carotid occlusion >70% if symptomatic, or >80% if asymptomatic → answer = do carotid endarterectomy. Below these thresholds → answer = medical management = statin, PLUS clopidogrel OR dipyridamole + aspirin. The USMLE will actually not be hyper-pedantic about the occlusion %s (that’s Qbank). They'll make it obvious for you which answer they want. They'll say either 90% → answer certainly = carotid endarterectomy, or they'll say 50% → answer = medical management only. There’s one NBME Q where they say a guy has a bruit but is asymptomatic, and has 10 and 30% occlusion in the left vs right carotids, respectively, and he’s already on aspirin + statin, and the answer is \"maintain current regimen” → if he were symptomatic, even with low occlusion, he’d certainly need statin, PLUS clopidogrel OR dipyridamole + aspirin.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 67,
@@ -1632,8 +1632,8 @@ export default [
   {
     "id": "s2neurofast-0148",
     "category": "Original HY Neuro bullet points",
-    "q": "6F + rheumatic fever + has Sydenham chorea; Q asks mechanism?",
-    "a": "autoimmune disorder to the basal ganglia.",
+    "q": "6F + rheumatic fever + has Sydenham chorea; Q asks mechanism",
+    "a": "answer = autoimmune disorder to the basal ganglia.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 68,
@@ -1643,8 +1643,8 @@ export default [
   {
     "id": "s2neurofast-0149",
     "category": "Original HY Neuro bullet points",
-    "q": "22F + severe vision loss + no RAPD. Dx?",
-    "a": "Functional neurologic symptom (conversion) disorder.",
+    "q": "22F + says cannot see out of left eye + examination shows no relative afferent pupillary defect;",
+    "a": "conversion disorder – i.e., if he truly had impaired vision, Marcus-Gunn pupil would be present.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 68,
@@ -1665,7 +1665,7 @@ export default [
   {
     "id": "s2neurofast-0151",
     "category": "Original HY Neuro bullet points",
-    "q": "Back pain worse when standing or walking for long periods of time?",
+    "q": "Back pain worse when standing or walking for long periods of time",
     "a": "lumbar spinal stenosis.",
     "source": {
       "title": "Mehlman HY Neuro",
@@ -1676,7 +1676,7 @@ export default [
   {
     "id": "s2neurofast-0152",
     "category": "Original HY Neuro bullet points",
-    "q": "Radiculopathy down an arm?",
+    "q": "Radiculopathy down an arm",
     "a": "cervical disc herniation.",
     "source": {
       "title": "Mehlman HY Neuro",
@@ -1687,7 +1687,7 @@ export default [
   {
     "id": "s2neurofast-0153",
     "category": "Original HY Neuro bullet points",
-    "q": "Bilateral paresthesias in the arms in rheumatoid arthritis patient?",
+    "q": "Bilateral paresthesias in the arms in rheumatoid arthritis patient",
     "a": "atlantoaxial subluxation.",
     "source": {
       "title": "Mehlman HY Neuro",
@@ -1698,8 +1698,8 @@ export default [
   {
     "id": "s2neurofast-0154",
     "category": "Original HY Neuro bullet points",
-    "q": "RA + suspected atlantoaxial subluxation. Imaging?",
-    "a": "Cervical spine MRI.",
+    "q": "Bilateral paresthesias in the arms in rheumatoid arthritis patient",
+    "a": "MRI of spine to Dx atlantoaxial subluxation.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 68,
@@ -1709,7 +1709,7 @@ export default [
   {
     "id": "s2neurofast-0155",
     "category": "Original HY Neuro bullet points",
-    "q": "Prior to surgery in rheumatoid arthritis patient?",
+    "q": "Prior to surgery in rheumatoid arthritis patient",
     "a": "cervical CT or flexion/extension x-rays of cervical spine to check for atlantoaxial subluxation.",
     "source": {
       "title": "Mehlman HY Neuro",
@@ -1721,7 +1721,7 @@ export default [
     "id": "s2neurofast-0156",
     "category": "Original HY Neuro bullet points",
     "q": "40M + combination of LMN and UMN findings + no sensory abnormalities; Dx?",
-    "a": "amyotrophic lateral sclerosis",
+    "a": "amyotrophic lateral sclerosis; make sure you memorize that there are NO sensory findings, as this is the detail most students forget. Sometimes the answer won’t be “ALS,” but will instead be “motor neuron” (i.e., they’ll ask for structural diagnosis, rather than disease name).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 68,
@@ -1731,8 +1731,8 @@ export default [
   {
     "id": "s2neurofast-0157",
     "category": "Original HY Neuro bullet points",
-    "q": "Infant + hypotonia after honey. Dx?",
-    "a": "Infant botulism.",
+    "q": "1-year-old boy + hypotonia + honey consumption; Dx?",
+    "a": "answer = ingestion of spores (honey); botulism (Clostridium botulinum).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 68,
@@ -1742,8 +1742,8 @@ export default [
   {
     "id": "s2neurofast-0158",
     "category": "Original HY Neuro bullet points",
-    "q": "Adolescent + CN weakness + constipation + hypotonia after canned food. Exposure?",
-    "a": "Ingestion of preformed botulinum toxin.",
+    "q": "13M + camping trip + Bell palsy + constipation + hypotonia; Dx?",
+    "a": "ingestion of preformed toxin from compromised canned goods. Tx = anti-toxin.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 68,
@@ -1754,7 +1754,7 @@ export default [
     "id": "s2neurofast-0159",
     "category": "Original HY Neuro bullet points",
     "q": "32M + waxing and waning tinnitus and hearing loss + difficulty hearing conversations at dinner and in groups + has family Hx of similar Sx; Dx?",
-    "a": "Meniere disease",
+    "a": "Meniere disease → low-frequency hearing loss.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 69,
@@ -1787,7 +1787,7 @@ export default [
     "id": "s2neurofast-0162",
     "category": "Original HY Neuro bullet points",
     "q": "Viral infection + tinnitus + hearing loss +/- vertigo self-resolves over weeks to months; Dx?",
-    "a": "labyrinthitis",
+    "a": "labyrinthitis. One Q on the neuro forms has presentation similar to vestibular neuritis but answer is labyrinthitis; vestibular neuritis isn’t listed as alternative answer.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 69,
@@ -1797,8 +1797,8 @@ export default [
   {
     "id": "s2neurofast-0163",
     "category": "Original HY Neuro bullet points",
-    "q": "3M + fever + pinna displaced up and out. Dx?",
-    "a": "Acute mastoiditis.",
+    "q": "3M + pinna displaced upward and outward + fever; Dx?",
+    "a": "mastoiditis (malignant otitis externa).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 69,
@@ -1808,8 +1808,8 @@ export default [
   {
     "id": "s2neurofast-0164",
     "category": "Original HY Neuro bullet points",
-    "q": "Suspected mastoiditis. Temporal bone imaging?",
-    "a": "CT or MRI of the temporal bone.",
+    "q": "3M + mastoiditis + next best step in Mx?",
+    "a": "CT or MRI of the temporal bone (x-ray is wrong answer) → sounds outrageous to do a CT in a kid, but “CT of temporal bone” is answer on one of the NBMEs; in UWorld, MRI is answer + x-ray is wrong/insufficient → mastoiditis often associated with fluid collection that must be visualized + drained to prevent brain abscess.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 69,
@@ -1819,8 +1819,8 @@ export default [
   {
     "id": "s2neurofast-0165",
     "category": "Original HY Neuro bullet points",
-    "q": "25M + vertigo during endocarditis treatment. Antibiotic class?",
-    "a": "Aminoglycosides (vestibular toxicity).",
+    "q": "25M IV drug user + Tx for endocarditis + now the room is spinning; Dx?",
+    "a": "CN VIII toxicity caused by aminoglycoside (can be hearing loss, tinnitus, or vertigo); empiric endocarditis Tx is usually gentamicin + either vancomycin or ampicillin/sulbactam.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 69,
@@ -1831,7 +1831,7 @@ export default [
     "id": "s2neurofast-0166",
     "category": "Original HY Neuro bullet points",
     "q": "Endocarditis patient + has stroke-like episode + fever; next best step?",
-    "a": "IV antibiotics",
+    "a": "IV antibiotics → septic embolus to the brain; can lead to brain abscess.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 69,
@@ -1841,8 +1841,8 @@ export default [
   {
     "id": "s2neurofast-0167",
     "category": "Original HY Neuro bullet points",
-    "q": "MCA stroke. Typical contralateral deficits?",
-    "a": "The face and upper limb, often more than the leg.",
+    "q": "MCA stroke on dominant hemisphere (usually left-sided); HY findings?",
+    "a": "contralateral limb + face sensory and/or motor deficits; also classically associated with Broca and Wernicke aphasias.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 69,
@@ -1985,7 +1985,7 @@ export default [
     "id": "s2neurofast-0180",
     "category": "Original HY Neuro bullet points",
     "q": "Stroke causing Horner syndrome + dysphagia + loss of pain/temp from contralateral body and ipsilateral face; Dx?",
-    "a": "lateral medullary syndrome (PICA infarct)",
+    "a": "lateral medullary syndrome (PICA infarct) → “Pikachu” = PICA-chew = dysphagia with PICA infarct.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 70,
@@ -1996,7 +1996,7 @@ export default [
     "id": "s2neurofast-0181",
     "category": "Original HY Neuro bullet points",
     "q": "Stroke causing ipsilateral Bell palsy; Dx?",
-    "a": "lateral pontine syndrome (AICA infarct)",
+    "a": "lateral pontine syndrome (AICA infarct) → FACIAL spelled backwards has AICA in it → face is affected.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 70,
@@ -2017,8 +2017,8 @@ export default [
   {
     "id": "s2neurofast-0183",
     "category": "Original HY Neuro bullet points",
-    "q": "What small-vessel process links chronic hypertension to lacunar infarction?",
-    "a": "Lipohyalinosis of small penetrating vessels, such as the lenticulostriate arteries.",
+    "q": "Lacunar infarct HY points?",
+    "a": "caused by HTN leading to lipohyalinosis of lenticulostriate vessels → if affecting posterior limb of internal capsule, deficits are pure motor (contralateral); if thalamic, deficits are pure sensory (contralateral).",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 70,
@@ -2084,7 +2084,7 @@ export default [
     "id": "s2neurofast-0189",
     "category": "Original HY Neuro bullet points",
     "q": "7F + facial grimaces past 5 months + no other motor findings or abnormal sounds + mental status normal; next best step in Mx?",
-    "a": "“schedule a follow-up examination in 3 months”",
+    "a": "answer = “schedule a follow-up examination in 3 months” → Dx = provisional tic disorder → 1/5 children experience some form of tic disorder; most common ages 7- 12; usually lasts less than a year; “watch and wait” approach recommended. Provisional tic disorder used to be called transient tic disorder; the name was changed because a small % go on to develop chronic tics.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 71,
@@ -2095,7 +2095,7 @@ export default [
     "id": "s2neurofast-0190",
     "category": "Original HY Neuro bullet points",
     "q": "10-month old boy + jerking movements of the limbs + EEG shows chaotic high-amplitude spikes with no recognizable pattern; Dx?",
-    "a": "West syndrome (infantile spasms)",
+    "a": "answer = West syndrome (infantile spasms) → triad of spasms + hypsarrhythmia on EEG (no recognizable pattern with high amplitude spikes) + developmental regression; international definition of the diagnosis requires two out of three; starts age 3-12 months; seen in 1-5% of Down syndrome kids; Tx = ACTH, prednisolone, or vigabatrin; ACTH is thought to act by two mechanisms: 1) stimulates steroid (cortisol) release; 2) direct (cortisol-independent) effect on melanocortin receptors.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 71,
@@ -2105,8 +2105,8 @@ export default [
   {
     "id": "s2neurofast-0191",
     "category": "Original HY Neuro bullet points",
-    "q": "13M + generalized tonic-clonic seizure after months of myoclonic jerks around sleep transitions; Dx?",
-    "a": "Juvenile myoclonic epilepsy.",
+    "q": "13M + tonic-clonic seizure + 4-month Hx of hypnagogic/hypnopompic jerking of left arm + uncle has epilepsy; Dx?",
+    "a": "answer = juvenile myoclonic epilepsy; genetic with unclear inheritance pattern; characterized by myoclonic jerks (usually hypnagogic and/or hypnopompic) that progress to tonic-clonic seizures after several months; age of onset is usually 10-16, but can also start in adulthood; Tx is valproic acid.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 71,
@@ -2116,972 +2116,8 @@ export default [
   {
     "id": "s2neurofast-0192",
     "category": "Original HY Neuro bullet points",
-    "q": "4F + frequent seizures + cognitive decline. Syndrome?",
-    "a": "Lennox-Gastaut syndrome.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 71,
-      "url": "/mehlman/hy-neuro.pdf#page=71"
-    }
-  },
-  {
-    "id": "s2neurofast-0008-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which dopamine receptor does metoclopramide block?",
-    "a": "D₂.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 57,
-      "url": "/mehlman/hy-neuro.pdf#page=57"
-    }
-  },
-  {
-    "id": "s2neurofast-0008-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "What endocrine adverse effect can metoclopramide cause?",
-    "a": "Hyperprolactinemia.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 57,
-      "url": "/mehlman/hy-neuro.pdf#page=57"
-    }
-  },
-  {
-    "id": "s2neurofast-0008-point-3",
-    "category": "Original HY Neuro bullet points",
-    "q": "What ECG interval can metoclopramide prolong?",
-    "a": "The QT interval.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 57,
-      "url": "/mehlman/hy-neuro.pdf#page=57"
-    }
-  },
-  {
-    "id": "s2neurofast-0011-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "What is the classic clinical triad of Wernicke encephalopathy?",
-    "a": "Ataxia, confusion, and ophthalmoplegia.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 58,
-      "url": "/mehlman/hy-neuro.pdf#page=58"
-    }
-  },
-  {
-    "id": "s2neurofast-0016-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which tissue test can help confirm an inflammatory myopathy when indicated?",
-    "a": "Muscle biopsy.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 58,
-      "url": "/mehlman/hy-neuro.pdf#page=58"
-    }
-  },
-  {
-    "id": "s2neurofast-0017-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Suspected giant cell arteritis. Steroids before biopsy?",
-    "a": "No. Start glucocorticoids promptly; temporal artery biopsy can follow.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 58,
-      "url": "/mehlman/hy-neuro.pdf#page=58"
-    }
-  },
-  {
-    "id": "s2neurofast-0017-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which biopsy can help confirm giant cell arteritis?",
-    "a": "Temporal artery biopsy.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 58,
-      "url": "/mehlman/hy-neuro.pdf#page=58"
-    }
-  },
-  {
-    "id": "s2neurofast-0029-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "What class of calcium channel blocker is nimodipine?",
-    "a": "Dihydropyridine.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 59,
-      "url": "/mehlman/hy-neuro.pdf#page=59"
-    }
-  },
-  {
-    "id": "s2neurofast-0037-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which receptor does baclofen activate?",
-    "a": "GABA-B.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 59,
-      "url": "/mehlman/hy-neuro.pdf#page=59"
-    }
-  },
-  {
-    "id": "s2neurofast-0038-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "What bladder mechanism can cause urge incontinence in multiple sclerosis?",
-    "a": "Detrusor overactivity.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 59,
-      "url": "/mehlman/hy-neuro.pdf#page=59"
-    }
-  },
-  {
-    "id": "s2neurofast-0040-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "What CSF finding can support an MS diagnosis?",
-    "a": "IgG oligoclonal bands.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 59,
-      "url": "/mehlman/hy-neuro.pdf#page=59"
-    }
-  },
-  {
-    "id": "s2neurofast-0041-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "What pupillary finding can accompany unilateral optic neuritis?",
-    "a": "A relative afferent pupillary defect (Marcus Gunn pupil).",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 59,
-      "url": "/mehlman/hy-neuro.pdf#page=59"
-    },
-    "sourcePages": [
-      59,
-      60
-    ]
-  },
-  {
-    "id": "s2neurofast-0041-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "What change in color perception can occur with optic neuritis?",
-    "a": "Reduced color vision.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 59,
-      "url": "/mehlman/hy-neuro.pdf#page=59"
-    },
-    "sourcePages": [
-      59,
-      60
-    ]
-  },
-  {
-    "id": "s2neurofast-0042-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Internuclear ophthalmoplegia. Which eye has impaired adduction?",
-    "a": "The ipsilateral eye.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 60,
-      "url": "/mehlman/hy-neuro.pdf#page=60"
-    }
-  },
-  {
-    "id": "s2neurofast-0042-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "What does the contralateral eye do as it abducts in unilateral internuclear ophthalmoplegia?",
-    "a": "It shows abducting nystagmus.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 60,
-      "url": "/mehlman/hy-neuro.pdf#page=60"
-    }
-  },
-  {
-    "id": "s2neurofast-0044-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which trinucleotide repeat expands in myotonic dystrophy type 1?",
-    "a": "CTG.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 60,
-      "url": "/mehlman/hy-neuro.pdf#page=60"
-    }
-  },
-  {
-    "id": "s2neurofast-0048-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "What classic eponym denotes severe infantile spinal muscular atrophy?",
-    "a": "Werdnig-Hoffmann disease (spinal muscular atrophy type 1).",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 60,
-      "url": "/mehlman/hy-neuro.pdf#page=60"
-    }
-  },
-  {
-    "id": "s2neurofast-0049-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which drugs are listed for acute dystonia after antipsychotic exposure?",
-    "a": "Benztropine or diphenhydramine.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 60,
-      "url": "/mehlman/hy-neuro.pdf#page=60"
-    }
-  },
-  {
-    "id": "s2neurofast-0050-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "What is sustained involuntary upward deviation of the eyes called in acute dystonia?",
-    "a": "An oculogyric crisis.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 60,
-      "url": "/mehlman/hy-neuro.pdf#page=60"
-    }
-  },
-  {
-    "id": "s2neurofast-0051-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Neuroleptic malignant syndrome. Ryanodine-receptor drug?",
-    "a": "Dantrolene.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 60,
-      "url": "/mehlman/hy-neuro.pdf#page=60"
-    }
-  },
-  {
-    "id": "s2neurofast-0052-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Antipsychotic-induced akathisia. Beta blocker?",
-    "a": "Propranolol.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 60,
-      "url": "/mehlman/hy-neuro.pdf#page=60"
-    }
-  },
-  {
-    "id": "s2neurofast-0053-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Drug-induced parkinsonism. Non-beta-blocker drug?",
-    "a": "Amantadine.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 60,
-      "url": "/mehlman/hy-neuro.pdf#page=60"
-    }
-  },
-  {
-    "id": "s2neurofast-0055-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Diabetic neuropathic pain. Gabapentinoid?",
-    "a": "Gabapentin.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 60,
-      "url": "/mehlman/hy-neuro.pdf#page=60"
-    }
-  },
-  {
-    "id": "s2neurofast-0058-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Severe unilateral orbital pain waking at night. Syndrome?",
-    "a": "Cluster headache.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 61,
-      "url": "/mehlman/hy-neuro.pdf#page=61"
-    }
-  },
-  {
-    "id": "s2neurofast-0059-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "What inhaled treatment can abort a cluster headache attack?",
-    "a": "High-flow 100% oxygen.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 61,
-      "url": "/mehlman/hy-neuro.pdf#page=61"
-    }
-  },
-  {
-    "id": "s2neurofast-0060-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Trigeminal neuralgia. Why no rescue dose per paroxysm?",
-    "a": "The pain typically lasts only seconds.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 61,
-      "url": "/mehlman/hy-neuro.pdf#page=61"
-    }
-  },
-  {
-    "id": "s2neurofast-0061-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "What sequence does this review item list for abortive migraine treatment?",
-    "a": "An NSAID first, then a triptan if needed.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 61,
-      "url": "/mehlman/hy-neuro.pdf#page=61"
-    }
-  },
-  {
-    "id": "s2neurofast-0062-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Tension-type headache. Caffeine change?",
-    "a": "Gradually taper caffeine if the patient uses it.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 61,
-      "url": "/mehlman/hy-neuro.pdf#page=61"
-    }
-  },
-  {
-    "id": "s2neurofast-0063-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Thyroid storm. Beta blocker blocking T4 to T3?",
-    "a": "Propranolol.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 61,
-      "url": "/mehlman/hy-neuro.pdf#page=61"
-    },
-    "sourcePages": [
-      61,
-      62
-    ]
-  },
-  {
-    "id": "s2neurofast-0063-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which beta blocker can suppress essential tremor?",
-    "a": "Propranolol.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 61,
-      "url": "/mehlman/hy-neuro.pdf#page=61"
-    },
-    "sourcePages": [
-      61,
-      62
-    ]
-  },
-  {
-    "id": "s2neurofast-0063-point-3",
-    "category": "Original HY Neuro bullet points",
-    "q": "What effect can alcohol have on essential tremor?",
-    "a": "It can temporarily lessen the tremor.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 61,
-      "url": "/mehlman/hy-neuro.pdf#page=61"
-    },
-    "sourcePages": [
-      61,
-      62
-    ]
-  },
-  {
-    "id": "s2neurofast-0063-point-4",
-    "category": "Original HY Neuro bullet points",
-    "q": "Esophageal varices. Nonselective beta blocker?",
-    "a": "Propranolol.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 61,
-      "url": "/mehlman/hy-neuro.pdf#page=61"
-    },
-    "sourcePages": [
-      61,
-      62
-    ]
-  },
-  {
-    "id": "s2neurofast-0063-point-5",
-    "category": "Original HY Neuro bullet points",
-    "q": "Symptomatic HOCM. Beta blocker?",
-    "a": "Propranolol.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 61,
-      "url": "/mehlman/hy-neuro.pdf#page=61"
-    },
-    "sourcePages": [
-      61,
-      62
-    ]
-  },
-  {
-    "id": "s2neurofast-0063-point-6",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which beta blocker is listed for physical symptoms of performance anxiety?",
-    "a": "Propranolol.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 61,
-      "url": "/mehlman/hy-neuro.pdf#page=61"
-    },
-    "sourcePages": [
-      61,
-      62
-    ]
-  },
-  {
-    "id": "s2neurofast-0065-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "From what embryologic structure does a craniopharyngioma arise?",
-    "a": "Rathke pouch.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 62,
-      "url": "/mehlman/hy-neuro.pdf#page=62"
-    }
-  },
-  {
-    "id": "s2neurofast-0066-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which histologic fibers are associated with pilocytic astrocytoma?",
-    "a": "Rosenthal fibers.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 62,
-      "url": "/mehlman/hy-neuro.pdf#page=62"
-    }
-  },
-  {
-    "id": "s2neurofast-0066-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "What imaging appearance is characteristic of pilocytic astrocytoma?",
-    "a": "A cystic mass with a solid component.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 62,
-      "url": "/mehlman/hy-neuro.pdf#page=62"
-    }
-  },
-  {
-    "id": "s2neurofast-0068-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which two pathologic features are described for glioblastoma on imaging?",
-    "a": "Necrosis and hemorrhage.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 62,
-      "url": "/mehlman/hy-neuro.pdf#page=62"
-    }
-  },
-  {
-    "id": "s2neurofast-0070-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which combination is listed for toxoplasmosis prophylaxis when indicated?",
-    "a": "Trimethoprim-sulfamethoxazole.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 62,
-      "url": "/mehlman/hy-neuro.pdf#page=62"
-    }
-  },
-  {
-    "id": "s2neurofast-0070-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "Pneumocystis pneumonia. Antibiotic combination?",
-    "a": "Trimethoprim-sulfamethoxazole.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 62,
-      "url": "/mehlman/hy-neuro.pdf#page=62"
-    }
-  },
-  {
-    "id": "s2neurofast-0074-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which dural tumor commonly occurs with NF2-related schwannomatosis?",
-    "a": "Meningioma.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 62,
-      "url": "/mehlman/hy-neuro.pdf#page=62"
-    }
-  },
-  {
-    "id": "s2neurofast-0078-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "What anatomic structures make up the cauda equina?",
-    "a": "Spinal nerve roots descending below the conus medullaris.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 63,
-      "url": "/mehlman/hy-neuro.pdf#page=63"
-    }
-  },
-  {
-    "id": "s2neurofast-0079-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "What is the conus medullaris?",
-    "a": "The tapered terminal end of the spinal cord.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 63,
-      "url": "/mehlman/hy-neuro.pdf#page=63"
-    }
-  },
-  {
-    "id": "s2neurofast-0080-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which dermatome supplies the middle finger?",
-    "a": "C7.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 63,
-      "url": "/mehlman/hy-neuro.pdf#page=63"
-    }
-  },
-  {
-    "id": "s2neurofast-0080-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which dermatome supplies the little finger?",
-    "a": "C8.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 63,
-      "url": "/mehlman/hy-neuro.pdf#page=63"
-    }
-  },
-  {
-    "id": "s2neurofast-0086-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Guillain-Barré. Are corticosteroids effective?",
-    "a": "No.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 63,
-      "url": "/mehlman/hy-neuro.pdf#page=63"
-    }
-  },
-  {
-    "id": "s2neurofast-0088-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Persistent carpal tunnel after splinting. Local treatment?",
-    "a": "A corticosteroid injection into the carpal tunnel.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 63,
-      "url": "/mehlman/hy-neuro.pdf#page=63"
-    }
-  },
-  {
-    "id": "s2neurofast-0091-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which carpal fracture can compress the ulnar nerve at Guyon canal?",
-    "a": "A hook of hamate fracture.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 63,
-      "url": "/mehlman/hy-neuro.pdf#page=63"
-    }
-  },
-  {
-    "id": "s2neurofast-0091-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "Guyon canal compression. Cycling exposure?",
-    "a": "Pressure from bicycle handlebars.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 63,
-      "url": "/mehlman/hy-neuro.pdf#page=63"
-    }
-  },
-  {
-    "id": "s2neurofast-0092-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Radial nerve injury after humeral shaft fracture. Hand posture?",
-    "a": "Wrist drop.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 64,
-      "url": "/mehlman/hy-neuro.pdf#page=64"
-    }
-  },
-  {
-    "id": "s2neurofast-0098-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Stokes-Adams. Why seizure-like movements?",
-    "a": "Transient cerebral hypoperfusion.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 64,
-      "url": "/mehlman/hy-neuro.pdf#page=64"
-    }
-  },
-  {
-    "id": "s2neurofast-0102-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "What sleep disorder is associated with cataplexy?",
-    "a": "Narcolepsy.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 64,
-      "url": "/mehlman/hy-neuro.pdf#page=64"
-    }
-  },
-  {
-    "id": "s2neurofast-0109-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Intracranial mass. Why is LP dangerous?",
-    "a": "It can precipitate brain herniation.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 64,
-      "url": "/mehlman/hy-neuro.pdf#page=64"
-    }
-  },
-  {
-    "id": "s2neurofast-0113-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "HSV encephalitis. CSF finding?",
-    "a": "Red blood cells in CSF.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 65,
-      "url": "/mehlman/hy-neuro.pdf#page=65"
-    }
-  },
-  {
-    "id": "s2neurofast-0113-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "HSV encephalitis. EEG region?",
-    "a": "The temporal lobe.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 65,
-      "url": "/mehlman/hy-neuro.pdf#page=65"
-    }
-  },
-  {
-    "id": "s2neurofast-0115-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which tissue stain colors the cryptococcal capsule red?",
-    "a": "Mucicarmine.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 65,
-      "url": "/mehlman/hy-neuro.pdf#page=65"
-    }
-  },
-  {
-    "id": "s2neurofast-0117-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which azole is listed as treatment for invasive aspergillosis?",
-    "a": "Voriconazole.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 65,
-      "url": "/mehlman/hy-neuro.pdf#page=65"
-    }
-  },
-  {
-    "id": "s2neurofast-0123-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "After MG diagnosis. Imaging region for thymoma?",
-    "a": "The chest.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 65,
-      "url": "/mehlman/hy-neuro.pdf#page=65"
-    }
-  },
-  {
-    "id": "s2neurofast-0129-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Upper-body venous distention + Pemberton sign. Syndrome?",
-    "a": "Superior vena cava syndrome.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 66,
-      "url": "/mehlman/hy-neuro.pdf#page=66"
-    }
-  },
-  {
-    "id": "s2neurofast-0130-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Chaotic eye movements with neuroblastoma. Syndrome?",
-    "a": "Opsoclonus-myoclonus syndrome.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 66,
-      "url": "/mehlman/hy-neuro.pdf#page=66"
-    }
-  },
-  {
-    "id": "s2neurofast-0130-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "Neuroblastoma outside the adrenal. Along which structure?",
-    "a": "The sympathetic chain.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 66,
-      "url": "/mehlman/hy-neuro.pdf#page=66"
-    }
-  },
-  {
-    "id": "s2neurofast-0131-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which gene can be amplified in neuroblastoma?",
-    "a": "MYCN (N-myc).",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 66,
-      "url": "/mehlman/hy-neuro.pdf#page=66"
-    }
-  },
-  {
-    "id": "s2neurofast-0134-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Neurocysticercosis. Two antiparasitics?",
-    "a": "Albendazole or praziquantel.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 66,
-      "url": "/mehlman/hy-neuro.pdf#page=66"
-    }
-  },
-  {
-    "id": "s2neurofast-0135-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Does PML usually reflect new JC virus infection or reactivation?",
-    "a": "Reactivation of latent JC virus.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 66,
-      "url": "/mehlman/hy-neuro.pdf#page=66"
-    }
-  },
-  {
-    "id": "s2neurofast-0135-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "PML. MRI signal changes?",
-    "a": "Multiple areas of T2 hyperintensity.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 66,
-      "url": "/mehlman/hy-neuro.pdf#page=66"
-    }
-  },
-  {
-    "id": "s2neurofast-0136-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which provocative maneuver helps diagnose posterior canal BPPV?",
-    "a": "Dix-Hallpike maneuver.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 66,
-      "url": "/mehlman/hy-neuro.pdf#page=66"
-    }
-  },
-  {
-    "id": "s2neurofast-0136-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which repositioning maneuver treats posterior canal BPPV?",
-    "a": "Epley maneuver.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 66,
-      "url": "/mehlman/hy-neuro.pdf#page=66"
-    }
-  },
-  {
-    "id": "s2neurofast-0147-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Asymptomatic mild carotid stenosis on aspirin + statin. Next step?",
-    "a": "Continue the current medical regimen.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 67,
-      "url": "/mehlman/hy-neuro.pdf#page=67"
-    },
-    "sourcePages": [
-      67,
-      68
-    ]
-  },
-  {
-    "id": "s2neurofast-0147-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "Severe symptomatic carotid stenosis. Procedure?",
-    "a": "Carotid endarterectomy.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 67,
-      "url": "/mehlman/hy-neuro.pdf#page=67"
-    },
-    "sourcePages": [
-      67,
-      68
-    ]
-  },
-  {
-    "id": "s2neurofast-0156-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "What cell type is affected in amyotrophic lateral sclerosis?",
-    "a": "Motor neurons.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 68,
-      "url": "/mehlman/hy-neuro.pdf#page=68"
-    }
-  },
-  {
-    "id": "s2neurofast-0157-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Infant botulism from honey. Which form is ingested?",
-    "a": "Spores.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 68,
-      "url": "/mehlman/hy-neuro.pdf#page=68"
-    }
-  },
-  {
-    "id": "s2neurofast-0158-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Foodborne botulism. Treatment neutralizing toxin?",
-    "a": "Botulinum antitoxin.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 68,
-      "url": "/mehlman/hy-neuro.pdf#page=68"
-    }
-  },
-  {
-    "id": "s2neurofast-0159-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which frequencies are typically affected early in Ménière disease?",
-    "a": "Low frequencies.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 69,
-      "url": "/mehlman/hy-neuro.pdf#page=69"
-    }
-  },
-  {
-    "id": "s2neurofast-0164-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which intracranial infection is a potential complication of mastoiditis?",
-    "a": "Brain abscess.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 69,
-      "url": "/mehlman/hy-neuro.pdf#page=69"
-    }
-  },
-  {
-    "id": "s2neurofast-0166-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "How can infective endocarditis produce a focal neurologic deficit?",
-    "a": "A septic embolus can reach the brain.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 69,
-      "url": "/mehlman/hy-neuro.pdf#page=69"
-    }
-  },
-  {
-    "id": "s2neurofast-0167-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Dominant MCA stroke. Language deficit?",
-    "a": "Aphasia.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 69,
-      "url": "/mehlman/hy-neuro.pdf#page=69"
-    }
-  },
-  {
-    "id": "s2neurofast-0183-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which internal capsule location can cause a pure motor lacunar stroke?",
-    "a": "The posterior limb.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 70,
-      "url": "/mehlman/hy-neuro.pdf#page=70"
-    }
-  },
-  {
-    "id": "s2neurofast-0183-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which structure can cause a pure sensory lacunar stroke?",
-    "a": "The thalamus.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 70,
-      "url": "/mehlman/hy-neuro.pdf#page=70"
-    }
-  },
-  {
-    "id": "s2neurofast-0189-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Isolated motor tic under a year in a child. Dx?",
-    "a": "Provisional tic disorder.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 71,
-      "url": "/mehlman/hy-neuro.pdf#page=71"
-    }
-  },
-  {
-    "id": "s2neurofast-0190-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "What EEG pattern is associated with infantile spasms?",
-    "a": "Hypsarrhythmia.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 71,
-      "url": "/mehlman/hy-neuro.pdf#page=71"
-    }
-  },
-  {
-    "id": "s2neurofast-0190-point-2",
-    "category": "Original HY Neuro bullet points",
-    "q": "West syndrome triad. Third component?",
-    "a": "Developmental regression.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 71,
-      "url": "/mehlman/hy-neuro.pdf#page=71"
-    }
-  },
-  {
-    "id": "s2neurofast-0190-point-3",
-    "category": "Original HY Neuro bullet points",
-    "q": "Which treatments are listed for infantile spasms?",
-    "a": "ACTH, prednisolone, or vigabatrin.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 71,
-      "url": "/mehlman/hy-neuro.pdf#page=71"
-    }
-  },
-  {
-    "id": "s2neurofast-0191-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Juvenile myoclonic epilepsy. Antiseizure medication?",
-    "a": "Valproate.",
-    "source": {
-      "title": "Mehlman HY Neuro",
-      "page": 71,
-      "url": "/mehlman/hy-neuro.pdf#page=71"
-    }
-  },
-  {
-    "id": "s2neurofast-0192-point-1",
-    "category": "Original HY Neuro bullet points",
-    "q": "Do seizures in Lennox-Gastaut syndrome commonly resolve before adulthood?",
-    "a": "No, seizures usually persist into adulthood.",
+    "q": "4F + few-month Hx of near-daily seizures + seizures typically occur while she’s sleeping + has started putting objects in her mouth and making less eye contact + seizures not responding to anti-epileptic meds; Dx?",
+    "a": "answer = Lennox-Gastaut syndrome → severe childhood-onset epilepsy characterized by near-daily seizures and cognitive decline (hyperoralism is a sign of cognitive regression [babies put things in their mouths]); poor prognosis, with 5% mortality rate in childhood; 80-90% persistence of seizures into adulthood.",
     "source": {
       "title": "Mehlman HY Neuro",
       "page": 71,
