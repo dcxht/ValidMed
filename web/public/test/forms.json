@@ -428,7 +428,8 @@
      "items": 50,
      "loaded": true,
      "structured": "data/psych2",
-     "unscored_note": "No answer key exists in the source for this form (questions-only document); it is not scored."
+     "answers_revision": "2026-12-13-checked-1",
+     "independent_answer_count": 5
     },
     {
      "n": 3,

@@ -111,6 +111,7 @@ function structuredCfg(entry, qj) {
   for (const it of qj.items) options[String(it.number)] = it.choices.map(c => c.letter).join('');
   return { name: entry.name || qj.title, items: qj.items.length, options,
            structured: entry.structured, answers_revision: entry.answers_revision, unscored_note: entry.unscored_note || null,
+           independent_answer_count: entry.independent_answer_count || 0,
            blocks: [{ name: 'Block 1', items: qj.items.length }] };
 }
 async function loadStructured(entry) {
@@ -502,7 +503,7 @@ function renderForms() {
     const wrap = document.createElement('div');
     wrap.className = 'row';
     wrap.style.marginBottom = '8px';
-    wrap.innerHTML = `<span class="pill">${f.items} items</span>` + (f.unscored_note ? ' <span class="pill">Unscored</span>' : '');
+    wrap.innerHTML = `<span class="pill">${f.items} items</span>` + (f.independent_answer_count ? `<span class="pill">${f.independent_answer_count}/${f.items} scorable (unofficial)</span>` : f.unscored_note ? ' <span class="pill">Unscored</span>' : '');
     wrap.prepend(btn);
     list.appendChild(wrap);
     if (sess) {
@@ -633,7 +634,10 @@ function showOverview() {
     .map((b, i) => `<tr><td>${b.name || 'Block ' + (i + 1)}</td><td>Standard-Paced</td><td>${b.items}</td></tr>`).join('');
   $('ovTable').innerHTML = '<tr><th>Block</th><th>Style</th><th>Number of Items</th></tr>' + rows;
   const un = $('ovUnscored');
-  if (CFG.unscored_note) { un.textContent = CFG.unscored_note; un.classList.remove('hidden'); }
+  if (CFG.independent_answer_count) {
+    un.textContent = `${CFG.independent_answer_count} of ${N} items have independently checked answers (unofficial). The rest do not count toward your score.`;
+    un.classList.remove('hidden');
+  } else if (CFG.unscored_note) { un.textContent = CFG.unscored_note; un.classList.remove('hidden'); }
   else un.classList.add('hidden');
   // Labels carry this form's actual block lengths (90s/item, self-paced 4x).
   $('ovStartTimed').textContent = 'Start - standard-paced (' + fmtClock(modeSeconds('timed', N)) + ')';
@@ -1296,7 +1300,10 @@ async function scoreNow() {
   const uReasons = unscored.map(i => ((AJ && AJ.answers.find(a => String(a.number) === String(i))) || {}).unscored_reason || 'no official answer key in the source');
   const uSame = uReasons.every(r => r === uReasons[0]);
   S.score = { correct, total, pct: total ? Math.round(1000 * correct / total) / 10 : 0,
-             unscored, note: unscored.length === N && N > 0
+             unscored, answers_revision: config.answers_revision || null,
+             note: config.independent_answer_count
+               ? `Unofficial review score: ${total} of ${N} items scored; ${unscored.length} excluded.`
+               : unscored.length === N && N > 0
                ? 'All ' + N + ' items unscored - ' + uReasons[0]
                : unscored.length
                ? unscored.length + ' item' + (unscored.length > 1 ? 's' : '') +
@@ -1316,7 +1323,10 @@ async function doneView() {
   }
   $('reviewBtn').disabled = !S.score;
   // Retry a previously submitted attempt using its saved answers, not a retake.
-  if (S.status === 'finished' && CFG && !S.score) await scoreNow();
+  if (S.status === 'finished' && CFG && (!S.score || (CFG.independent_answer_count && S.score.answers_revision !== CFG.answers_revision))) {
+    if (CFG.independent_answer_count && S.score && S.score.answers_revision !== CFG.answers_revision) S.score = null;
+    await scoreNow();
+  }
   if (S !== submitted || $('done').classList.contains('hidden')) return;
   if (S.score && S.score.total === 0 && S.score.unscored.length === N && N > 0) {
     // Fully unscored form (e.g. proposed third-party letters): say so outright -
@@ -1325,6 +1335,9 @@ async function doneView() {
       + (CFG.unscored_note || S.score.note) + '</p>';
     $('scoreFineprint').classList.add('hidden');
   } else if (S.score) {
+    $('scoreFineprint').textContent = CFG.independent_answer_count
+      ? 'Raw percent on the independently checked subset only, not a full-form result or an official NBME score.'
+      : 'Raw percent correct on this practice form. Not an official NBME score and not a predicted scaled score.';
     $('scoreFineprint').classList.remove('hidden');
     sb.innerHTML = `<div class="score-big">${S.score.correct} / ${S.score.total}</div>
       <p class="muted">${S.score.pct}% correct (raw)</p>` +
@@ -1347,6 +1360,7 @@ async function showReview(n) {
   const key = await ensureKey().catch(() => null);
   const mine = S.answers[n], right = key && key[String(n)];
   const t = S.perItem[n] || 0;
+  const answerEntry = AJ && AJ.answers.find(a => String(a.number) === String(n));
   const markedTxt = S.marked.includes(n) ? ' \u2691 You marked this item.' : '';
   const timeTxt = '  (' + Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0') + ' spent)' + markedTxt;
   const banner = $('revBanner');
@@ -1360,6 +1374,7 @@ async function showReview(n) {
   else if (!mine) { banner.className = 'rev-banner skip'; banner.textContent = 'Not answered. Correct answer: ' + right + '.' + timeTxt; }
   else if (mine === right) { banner.className = 'rev-banner ok'; banner.textContent = 'Correct - you chose ' + mine + '.' + timeTxt; }
   else { banner.className = 'rev-banner no'; banner.textContent = 'You chose ' + mine + '; correct answer: ' + right + '.' + timeTxt; }
+  if (right && CFG.independent_answer_count) banner.append(' Independently checked (unofficial).');
   if (CFG.structured) {
     renderStructured(n, $('revQ'), { interactive: false });
     paintTextHl($('revQ'), n);
@@ -1372,7 +1387,7 @@ async function showReview(n) {
       }
     }
     $('revChoices').innerHTML = '';
-    const ans = AJ && AJ.answers.find(a => String(a.number) === String(n));
+    const ans = answerEntry;
     const exp = $('revExp');
     exp.innerHTML = '';
     if (ans) {
@@ -1400,6 +1415,17 @@ async function showReview(n) {
           exp.appendChild(kd);
         }
       } else mk(ans.discussion_title || 'Explanation', ans.correct_discussion);
+      if (Array.isArray(ans.references) && ans.references.length) {
+        const h = document.createElement('h3'); h.className = 'rev-exp-h'; h.textContent = 'References'; exp.appendChild(h);
+        const div = document.createElement('div'); div.className = 'rev-exp-text';
+        for (const ref of ans.references) {
+          if (!ref || typeof ref.url !== 'string' || !ref.url.startsWith('https://')) continue;
+          const item = document.createElement('p'); const link = document.createElement('a');
+          link.href = ref.url; link.textContent = ref.label; link.target = '_blank'; link.rel = 'noopener noreferrer';
+          item.appendChild(link); div.appendChild(item);
+        }
+        exp.appendChild(div);
+      }
       mk('Incorrect Options', ans.incorrect_discussion);
       // Reference images embedded in the source notes (e.g. teaching tables);
       // rendered only here, post-submission, never in the question view.
