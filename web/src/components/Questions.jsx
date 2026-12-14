@@ -744,7 +744,7 @@ export default function Questions() {
                   <span className="q-sheet-row-main">
                     <span className="q-sheet-row-title">{val.label}</span>
                     <span className="q-sheet-row-sub">
-                      {val.questions.length} questions
+                      {val.questions.length} cards
                       {p.seen > 0 && ` · ${p.seen} done, ${Math.round((p.correct / p.seen) * 100)}% got it`}
                       {key === bank && p.category !== "All" && ` · ${p.category}`}
                     </span>
