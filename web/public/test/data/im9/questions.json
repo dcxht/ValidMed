@@ -904,6 +904,11 @@
   {
    "number": 22,
    "stem": "A 37-year-old man is recovering well after undergoing successful resection of a pituitary adenoma. On postoperative day 3, intravenous fluids are discontinued, and a regular diet is started. In the morning, laboratory studies show a serum sodium concentration of 150 mEq/L. Intravenous administration of 0.45% saline is resumed. Twelve hours later, his serum sodium concentration is 144 mEq/L. Intravenous fluids are stopped, and he does not consume any liquids overnight. The following morning, his serum sodium concentration is 152 mEq/L. Which of the following sets of laboratory values is most likely in this patient?",
+   "choice_columns": [
+    "Serum Osmolality (mOsmol/kg H\u2082O)",
+    "Urine Osmolality (mOsmol/kg H\u2082O)",
+    "Urine Sodium (mEq/L)"
+   ],
    "choices": [
     {
      "letter": "A",
@@ -937,7 +942,7 @@
    "choices": [
     {
      "letter": "A",
-     "text": "Acourt order must be obtained to determine whether maintenance hemodialysis may be terminated"
+     "text": "A court order must be obtained to determine whether maintenance hemodialysis may be terminated"
     },
     {
      "letter": "B",
@@ -985,7 +990,7 @@
   },
   {
    "number": 25,
-   "stem": "A 35-year-old man is brought to the emergency department by his wife because of the acute onset of bizarre behavior 3 hours ago. She says that since that time, he has become progressively agitated and has been talking about receiving messages from God and the president, checking all their windows and doors for intruders, and speaking with \u201caliens.\u201d She says he also has reported moderate chest pain and shortness of breath. He has no history of serious illness and takes no medications. He drinks four 12-oz beers on weekends. He occasionally uses illicit drugs, but his wife does not know which ones. His temperature is 37.5\u00b0C (99.5\u00b0F), pulse is 120/min and regular, respirations are 16/min, and blood pressure is 160/110 mm Hg. Physical examination shows no other abnormalities. On mental status examination, he has an elevated mood and expansive affect. There is moderate psychomotor agitation and mildly pressured speech. He refuses to answer questions about his medical history because \u201cit\u2019s all confidential.\u2019 Serum studies show a urea nitrogen concentration of 40 mg/dL and creatinine concentration of 2.5 mg/dL. An ECG shows sinus tachycardia and mild ST-segment elevation in the anterior leads. Use of which of the following substances is the most likely cause of this patient\u2019s condition? Use of which of the following substances is the most likely cause of this patient's condition?",
+   "stem": "A 35-year-old man is brought to the emergency department by his wife because of the acute onset of bizarre behavior 3 hours ago. She says that since that time, he has become progressively agitated and has been talking about receiving messages from God and the president, checking all their windows and doors for intruders, and speaking with \u201caliens.\u201d She says he also has reported moderate chest pain and shortness of breath. He has no history of serious illness and takes no medications. He drinks four 12-oz beers on weekends. He occasionally uses illicit drugs, but his wife does not know which ones. His temperature is 37.5\u00b0C (99.5\u00b0F), pulse is 120/min and regular, respirations are 16/min, and blood pressure is 160/110 mm Hg. Physical examination shows no other abnormalities. On mental status examination, he has an elevated mood and expansive affect. There is moderate psychomotor agitation and mildly pressured speech. He refuses to answer questions about his medical history because \u201cit\u2019s all confidential.\u201d Serum studies show a urea nitrogen concentration of 40 mg/dL and creatinine concentration of 2.5 mg/dL. An ECG shows sinus tachycardia and mild ST-segment elevation in the anterior leads. Use of which of the following substances is the most likely cause of this patient\u2019s condition?",
    "choices": [
     {
      "letter": "A",
@@ -1538,6 +1543,56 @@
       [
        "HCO\u2083\u207b",
        "17 mEq/L",
+       1
+      ],
+      [
+       "Urea nitrogen",
+       "25 mg/dL",
+       1
+      ],
+      [
+       "Glucose",
+       "176 mg/dL",
+       1
+      ],
+      [
+       "Creatinine",
+       "1.3 mg/dL",
+       1
+      ],
+      [
+       "Total bilirubin",
+       "1 mg/dL",
+       1
+      ],
+      [
+       "Alkaline phosphatase",
+       "102 U/L",
+       1
+      ],
+      [
+       "AST",
+       "55 U/L",
+       1
+      ],
+      [
+       "ALT",
+       "27 U/L",
+       1
+      ],
+      [
+       "Amylase",
+       "210 U/L",
+       1
+      ],
+      [
+       "Lactate dehydrogenase",
+       "403 U/L",
+       1
+      ],
+      [
+       "Lipase",
+       "10 U/L (N=13\u201360)",
        1
       ]
      ]

@@ -827,7 +827,7 @@
     },
     {
      "letter": "E",
-     "text": "Increased catabolism of |apolipoprotein A-I"
+     "text": "Increased catabolism of apolipoprotein A-I"
     }
    ]
   },
@@ -1549,12 +1549,12 @@
        "Arterial blood gas analysis on room air shows:"
       ],
       [
-       "Pco\u2082",
-       "36 mm Hg"
-      ],
-      [
        "pH",
        "7.34"
+      ],
+      [
+       "Pco\u2082",
+       "36 mm Hg"
       ],
       [
        "Po\u2082",

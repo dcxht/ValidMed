@@ -5,11 +5,11 @@
  "items": [
   {
    "number": 1,
-   "stem": "A 32-year-old woman, gravida 3, para 2, comes to the physician for her first prenatal visit. Her last menstrual period was 17 weeks ago. Examination shows a uterine fundus that is palpated midway between the pubic symphysis and umbilicus. Her serum a-fetoprotein concentration is 2.6 multiples of the median. Which of the following is the most appropriate next step in management?",
+   "stem": "A 32-year-old woman, gravida 3, para 2, comes to the physician for her first prenatal visit. Her last menstrual period was 17 weeks ago. Examination shows a uterine fundus that is palpated midway between the pubic symphysis and umbilicus. Her serum \u03b1-fetoprotein concentration is 2.6 multiples of the median. Which of the following is the most appropriate next step in management?",
    "choices": [
     {
      "letter": "A",
-     "text": "Repeat measurement of serum a-fetoprotein concentration"
+     "text": "Repeat measurement of serum \u03b1-fetoprotein concentration"
     },
     {
      "letter": "B",

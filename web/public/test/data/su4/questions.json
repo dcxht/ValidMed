@@ -5,7 +5,7 @@
  "items": [
   {
    "number": 1,
-   "stem": "An otherwise healthy 47-year-old woman comes to the physician because of a 2-year history of increasingly severe heartburn. Current medications are cimetidine for the past 2 years and an over-the-counter antacid as needed; neither medication has relieved the symptoms. She has smoked one pack of cigarettes daily for 20 years and drinks three to four beers daily. She is 157 cm (5 ft 2 in) tall and weighs 59 kg (130 lb); BMI is 24 kg/m\u00b2. Vital signs are within normal limits. Scattered wheezes are heard bilaterally. Cardiac and abdominal examinations show no abnormalities. Findings on ECG are normal. A chest x-ray shows an air- fluid level posterior to the cardiac silhouette. A barium swallow shows the proximal stomach herniating through the esophageal hiatus. Which of the following is the most appropriate next step in diagnosis?",
+   "stem": "An otherwise healthy 47-year-old woman comes to the physician because of a 2-year history of increasingly severe heartburn. Current medications are cimetidine for the past 2 years and an over-the-counter antacid as needed; neither medication has relieved the symptoms. She has smoked one pack of cigarettes daily for 20 years and drinks three to four beers daily. She is 157 cm (5 ft 2 in) tall and weighs 59 kg (130 lb); BMI is 24 kg/m\u00b2. Vital signs are within normal limits. Scattered wheezes are heard bilaterally. Cardiac and abdominal examinations show no abnormalities. Findings on ECG are normal. A chest x-ray shows an air-fluid level posterior to the cardiac silhouette. A barium swallow shows the proximal stomach herniating through the esophageal hiatus. Which of the following is the most appropriate next step in diagnosis?",
    "choices": [
     {
      "letter": "A",
@@ -373,7 +373,7 @@
   },
   {
    "number": 8,
-   "stem": "A 65-year-old woman is brought to the emergency department 1 hour after she fell. She has right wrist pain. Her last visit to a physician was 10 years ago. Examination shows swelling and tenderness of the right wrist. An x-ray of the wrist shows no fracture, but subperiosteal bone resorption is noted in the distal phalanges. Her serum calcium concentration is 12.4 mg/dl, and serum creatinine concentration is 1.2 mg/dl. Which of the following serum concentrations is most likely to be decreased in this patient?",
+   "stem": "A 65-year-old woman is brought to the emergency department 1 hour after she fell. She has right wrist pain. Her last visit to a physician was 10 years ago. Examination shows swelling and tenderness of the right wrist. An x-ray of the wrist shows no fracture, but subperiosteal bone resorption is noted in the distal phalanges. Her serum calcium concentration is 12.4 mg/dL, and serum creatinine concentration is 1.2 mg/dL. Which of the following serum concentrations is most likely to be decreased in this patient?",
    "choices": [
     {
      "letter": "A",
@@ -522,7 +522,7 @@
   },
   {
    "number": 12,
-   "stem": "A 25-year-old woman remains in the intensive care unit 5 days after undergoing pancreaticoduodenectomy for injuries sustained from a gunshot wound to the abdomen. Ajejunostomy tube was placed distal to the anastomosis at the time of surgery. Current medications include morphine and cimetidine. She is 152 cm (5 ft) tall and weighs 100 kg (220 lb); BMI is 43 kg/m\u00b2. Examination shows a well-healing incision. Which of the following is the most appropriate next step in providing nutrition to this patient?",
+   "stem": "A 25-year-old woman remains in the intensive care unit 5 days after undergoing pancreaticoduodenectomy for injuries sustained from a gunshot wound to the abdomen. A jejunostomy tube was placed distal to the anastomosis at the time of surgery. Current medications include morphine and cimetidine. She is 152 cm (5 ft) tall and weighs 100 kg (220 lb); BMI is 43 kg/m\u00b2. Examination shows a well-healing incision. Which of the following is the most appropriate next step in providing nutrition to this patient?",
    "choices": [
     {
      "letter": "A",
@@ -578,7 +578,7 @@
   },
   {
    "number": 14,
-   "stem": "A previously healthy 37-year-old woman comes to the physician because of a 2-month history of intermittent, right upper abdominal pain that usually occurs after meals. She has not had fever, chills, vomiting, nausea, weight loss, or change in bowel movements. She takes no medications. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 68/min, respirations are 16/min, and blood pressure is 110/70 mm Hg. Examination shows no jaundice or scleral icterus. Abdominal examination shows no abnormalities. Her leukocyte count is 5000/mm\u00b3\u2022 Results of liver function tests are within the reference ranges. Abdominal ultrasonography shows a thickened gallbladder wall, cholelithiasis, and a 4.2-cm hepatic mass in the right lobe. An abdominal CT scan shows the mass to be 4.2 x 3.5 cm with a central scar. Which of the following is the most appropriate next step in diagnosis?",
+   "stem": "A previously healthy 37-year-old woman comes to the physician because of a 2-month history of intermittent, right upper abdominal pain that usually occurs after meals. She has not had fever, chills, vomiting, nausea, weight loss, or change in bowel movements. She takes no medications. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 68/min, respirations are 16/min, and blood pressure is 110/70 mm Hg. Examination shows no jaundice or scleral icterus. Abdominal examination shows no abnormalities. Her leukocyte count is 5000/mm\u00b3. Results of liver function tests are within the reference ranges. Abdominal ultrasonography shows a thickened gallbladder wall, cholelithiasis, and a 4.2-cm hepatic mass in the right lobe. An abdominal CT scan shows the mass to be 4.2 \u00d7 3.5 cm with a central scar. Which of the following is the most appropriate next step in diagnosis?",
    "choices": [
     {
      "letter": "A",
@@ -670,7 +670,7 @@
   },
   {
    "number": 16,
-   "stem": "A 72-year-old man is brought to the emergency department immediately after he fainted. He was eating breakfast 5 minutes before he collapsed and had the sudden onset of back pain localized to the L 1 vertebral body. He has no history of back pain or any other symptoms. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 140/min, respirations are 30/min, and blood pressure is 85/40 mm Hg. Breath sounds are normal. Peripheral pulses are palpated. Abdominal examination shows moderate distention and tenderness to deep palpation. Which of the following is the most likely diagnosis?",
+   "stem": "A 72-year-old man is brought to the emergency department immediately after he fainted. He was eating breakfast 5 minutes before he collapsed and had the sudden onset of back pain localized to the L1 vertebral body. He has no history of back pain or any other symptoms. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 140/min, respirations are 30/min, and blood pressure is 85/40 mm Hg. Breath sounds are normal. Peripheral pulses are palpated. Abdominal examination shows moderate distention and tenderness to deep palpation. Which of the following is the most likely diagnosis?",
    "choices": [
     {
      "letter": "A",
@@ -842,7 +842,7 @@
     },
     {
      "letter": "C",
-     "text": "Immediate administration of an H 2-receptor blocking agent"
+     "text": "Immediate administration of an H\u2082-receptor blocking agent"
     },
     {
      "letter": "D",
@@ -1008,7 +1008,7 @@
   },
   {
    "number": 27,
-   "stem": "An obese 72-year-old man is brought to the emergency department 15 minutes after he collapsed at home. His wife reports that he has had upper abdominal pain, nausea, and vomiting for the past 24 hours. He has hypertension and coronary artery disease. He is diaphoretic. His temperature is 36.5\u00b0C (97.?\u00b0F), pulse is 115/min and irregularly irregular, respirations are 22/min, and palpable systolic blood pressure is 80 mm Hg. There is no jugular venous distention. The lungs are clear to auscultation. No murmurs or gallops are heard. The abdomen is tender and rigid. Pulmonary artery catheterization shows: Which of the following is the predominant type of shock in this patient?",
+   "stem": "An obese 72-year-old man is brought to the emergency department 15 minutes after he collapsed at home. His wife reports that he has had upper abdominal pain, nausea, and vomiting for the past 24 hours. He has hypertension and coronary artery disease. He is diaphoretic. His temperature is 36.5\u00b0C (97.7\u00b0F), pulse is 115/min and irregularly irregular, respirations are 22/min, and palpable systolic blood pressure is 80 mm Hg. There is no jugular venous distention. The lungs are clear to auscultation. No murmurs or gallops are heard. The abdomen is tender and rigid. Pulmonary artery catheterization shows: Which of the following is the predominant type of shock in this patient?",
    "choices": [
     {
      "letter": "A",
@@ -1034,7 +1034,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "An obese 72-year-old man is brought to the emergency department 15 minutes after he collapsed at home. His wife reports that he has had upper abdominal pain, nausea, and vomiting for the past 24 hours. He has hypertension and coronary artery disease. He is diaphoretic. His temperature is 36.5\u00b0C (97.?\u00b0F), pulse is 115/min and irregularly irregular, respirations are 22/min, and palpable systolic blood pressure is 80 mm Hg. There is no jugular venous distention. The lungs are clear to auscultation. No murmurs or gallops are heard. The abdomen is tender and rigid. Pulmonary artery catheterization shows:"
+     "text": "An obese 72-year-old man is brought to the emergency department 15 minutes after he collapsed at home. His wife reports that he has had upper abdominal pain, nausea, and vomiting for the past 24 hours. He has hypertension and coronary artery disease. He is diaphoretic. His temperature is 36.5\u00b0C (97.7\u00b0F), pulse is 115/min and irregularly irregular, respirations are 22/min, and palpable systolic blood pressure is 80 mm Hg. There is no jugular venous distention. The lungs are clear to auscultation. No murmurs or gallops are heard. The abdomen is tender and rigid. Pulmonary artery catheterization shows:"
     },
     {
      "type": "table",
@@ -1182,7 +1182,7 @@
   },
   {
    "number": 31,
-   "stem": "A 37-year-old woman comes to the physician because of a 3-month history of neck swelling and tightness in her throat. She has not had weakness, weight change, or heat or cold intolerance. Examination shows a diffusely enlarged and firm thyroid gland; there is no nodularity. Serum thyroid-stimulating hormone, thyroxine (T\u2084), and triiodothyronine (T:J concentrations are within normal limits. Serum studies show circulating antibodies against thyroid peroxidase and thyroglobulin. Which of the following is the most likely diagnosis?",
+   "stem": "A 37-year-old woman comes to the physician because of a 3-month history of neck swelling and tightness in her throat. She has not had weakness, weight change, or heat or cold intolerance. Examination shows a diffusely enlarged and firm thyroid gland; there is no nodularity. Serum thyroid-stimulating hormone, thyroxine (T\u2084), and triiodothyronine (T\u2083) concentrations are within normal limits. Serum studies show circulating antibodies against thyroid peroxidase and thyroglobulin. Which of the following is the most likely diagnosis?",
    "choices": [
     {
      "letter": "A",
@@ -1328,7 +1328,7 @@
   },
   {
    "number": 36,
-   "stem": "A 10-year-old girl has had fatigue and pallor for 3 weeks. Six weeks ago, she underwent aortic valve replacement with a mechanical prosthesis. She is receiving digoxin therapy. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 115/min, respirations are 24/min, and blood pressure is 100/60 mm Hg. A grade 2/6, systolic ejection murmur is heard along the left sternal border, and a grade 2/6, decrescendo diastolic murmur is heard along the left sternal border to the cardiac apex. The liver and spleen are palpable. Her hemoglobin concentration is 4.6 g/dl. A blood smear shows schistocytes. Which of the following is the most appropriate next step in management?",
+   "stem": "A 10-year-old girl has had fatigue and pallor for 3 weeks. Six weeks ago, she underwent aortic valve replacement with a mechanical prosthesis. She is receiving digoxin therapy. Her temperature is 37\u00b0C (98.6\u00b0F), pulse is 115/min, respirations are 24/min, and blood pressure is 100/60 mm Hg. A grade 2/6, systolic ejection murmur is heard along the left sternal border, and a grade 2/6, decrescendo diastolic murmur is heard along the left sternal border to the cardiac apex. The liver and spleen are palpable. Her hemoglobin concentration is 4.6 g/dL. A blood smear shows schistocytes. Which of the following is the most appropriate next step in management?",
    "choices": [
     {
      "letter": "A",
@@ -1380,7 +1380,7 @@
   },
   {
    "number": 38,
-   "stem": "A 60-year-old man with alcoholism has had diarrhea and generalized weakness for 5 days. Abdominal examination shows an enlarged liver and mild diffuse tenderness with shifting dullness. His serum calcium concentration is 6 mg/dl, and serum amylase activity is within normal limits. Which of the following is the most likely cause of the hypocalcemia?",
+   "stem": "A 60-year-old man with alcoholism has had diarrhea and generalized weakness for 5 days. Abdominal examination shows an enlarged liver and mild diffuse tenderness with shifting dullness. His serum calcium concentration is 6 mg/dL, and serum amylase activity is within normal limits. Which of the following is the most likely cause of the hypocalcemia?",
    "choices": [
     {
      "letter": "A",
@@ -1406,7 +1406,7 @@
   },
   {
    "number": 39,
-   "stem": "A 27-year-old man comes to the emergency department 6 hours after being bitten during a fistfight. He has a 3 x 2-cm flap laceration on the dorsum of the right hand that extends into the subcutaneous fat. The surrounding tissues are contused. No tendons are exposed. The avulsed skin is cyanotic and insensate on a 1-cm margin. There is no bleeding. Which of the following is the most appropriate management?",
+   "stem": "A 27-year-old man comes to the emergency department 6 hours after being bitten during a fistfight. He has a 3 \u00d7 2-cm flap laceration on the dorsum of the right hand that extends into the subcutaneous fat. The surrounding tissues are contused. No tendons are exposed. The avulsed skin is cyanotic and insensate on a 1-cm margin. There is no bleeding. Which of the following is the most appropriate management?",
    "choices": [
     {
      "letter": "A",
@@ -1458,7 +1458,7 @@
    "choices": [
     {
      "letter": "A",
-     "text": "Henoch-Schonlein purpura"
+     "text": "Henoch-Sch\u00f6nlein purpura"
     },
     {
      "letter": "B",
@@ -1507,7 +1507,7 @@
   },
   {
    "number": 42,
-   "stem": "A 19-year-old man is brought to the emergency department 15 minutes after his motorcycle collided head-on with a truck. No loss of consciousness at the scene is reported. On arrival, he is agitated but oriented to person, place, and time. He responds to verbal commands. Supplemental oxygen and intravenous fluids are administered. His pulse is 115/min, respirations are 18/min, and blood pressure is 110/70 mm Hg. There are multiple abrasions over the forehead, chest, abdomen, and right lower extremity. The pupils are equal and reactive to light. The trachea is midline, and breath sounds are equal bilaterally. Heart sounds are normal. The abdomen is mildly distended, soft, and diffusely tender. His hemoglobin concentration is 11.8 g/dl, and leukocyte count is 14,000/mm\u00b3\u2022 Urinary catheterization yields clear urine. X-rays of the cervical spine and pelvis show no abnormalities. An x-ray of the chest shows a moderate amount of free intra-abdominal air under the diaphragm. Which of the following is the most appropriate next step in management?",
+   "stem": "A 19-year-old man is brought to the emergency department 15 minutes after his motorcycle collided head-on with a truck. No loss of consciousness at the scene is reported. On arrival, he is agitated but oriented to person, place, and time. He responds to verbal commands. Supplemental oxygen and intravenous fluids are administered. His pulse is 115/min, respirations are 18/min, and blood pressure is 110/70 mm Hg. There are multiple abrasions over the forehead, chest, abdomen, and right lower extremity. The pupils are equal and reactive to light. The trachea is midline, and breath sounds are equal bilaterally. Heart sounds are normal. The abdomen is mildly distended, soft, and diffusely tender. His hemoglobin concentration is 11.8 g/dL, and leukocyte count is 14,000/mm\u00b3. Urinary catheterization yields clear urine. X-rays of the cervical spine and pelvis show no abnormalities. An x-ray of the chest shows a moderate amount of free intra-abdominal air under the diaphragm. Which of the following is the most appropriate next step in management?",
    "choices": [
     {
      "letter": "A",

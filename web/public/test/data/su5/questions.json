@@ -1564,11 +1564,13 @@
       ],
       [
        "Amylase activity",
-       "90 U/L"
+       "90 U/L",
+       1
       ],
       [
        "Lipase activity",
-       "100 U/L"
+       "100 U/L",
+       1
       ]
      ]
     },

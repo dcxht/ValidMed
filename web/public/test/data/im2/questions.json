@@ -712,18 +712,15 @@
       ],
       [
        "Hepatitis B surface antigen",
-       "negative",
-       1
+       "negative"
       ],
       [
        "Anti-hepatitis B core antigen",
-       "positive",
-       1
+       "positive"
       ],
       [
        "Anti-hepatitis B surface antigen",
-       "negative",
-       1
+       "negative"
       ]
      ]
     },
@@ -903,6 +900,16 @@
   {
    "number": 18,
    "stem": "For each patient with chest pain, select the most appropriate next step in management.",
+   "linked_set": {
+    "id": "im2-set-18-19",
+    "items": [
+     18,
+     19
+    ],
+    "header": [
+     "The response options for the next 2 items are the same. Select one answer for each item in the set."
+    ]
+   },
    "choices": [
     {
      "letter": "A",
@@ -1990,6 +1997,10 @@
   {
    "number": 41,
    "stem": "Which of the following is the effect on sensitivity and specificity?",
+   "choice_columns": [
+    "Sensitivity",
+    "Specificity"
+   ],
    "choices": [
     {
      "letter": "A",

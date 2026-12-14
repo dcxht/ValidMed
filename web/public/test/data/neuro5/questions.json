@@ -1120,7 +1120,7 @@
   },
   {
    "number": 32,
-   "stem": "A 47-year-old man is brought to the emergency department by his friend 30 minutes after being found unconscious in his bed. The patient lives alone in a trailer park, and his friend says he was well the night before. The patient has no history of serious illness and takes no medications. He does not smoke cigarettes or use illicit drugs. He appears well nourished. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 100/min, respirations are 20/min, and blood pressure is 110/60 mm Hg. The nail beds and oral mucosa are pink. Neurologic examination shows no meningismus. The pupils are 4 mm and sluggishly reactive. The doll's eye (oculocephalic) reflex is intact. There is no verbalization or eye opening in response to painful stimuli. He withdraws all extremities symmetrically to painful stimuli. Deep tendon reflexes are 3+ throughout. Babinski sign is absent bilaterally. Results of laboratory studies are within the reference ranges. Arterial blood gas analysis on room air shows a Pco, of 30 mm Hg and Po, of 80 mm Hg. In addition to supportive care, which of the following is the most appropriate therapy for this patient's condition?",
+   "stem": "A 47-year-old man is brought to the emergency department by his friend 30 minutes after being found unconscious in his bed. The patient lives alone in a trailer park, and his friend says he was well the night before. The patient has no history of serious illness and takes no medications. He does not smoke cigarettes or use illicit drugs. He appears well nourished. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 100/min, respirations are 20/min, and blood pressure is 110/60 mm Hg. The nail beds and oral mucosa are pink. Neurologic examination shows no meningismus. The pupils are 4 mm and sluggishly reactive. The doll's eye (oculocephalic) reflex is intact. There is no verbalization or eye opening in response to painful stimuli. He withdraws all extremities symmetrically to painful stimuli. Deep tendon reflexes are 3+ throughout. Babinski sign is absent bilaterally. Results of laboratory studies are within the reference ranges. Arterial blood gas analysis on room air shows a PCO\u2082 of 30 mm Hg and PO\u2082 of 80 mm Hg. In addition to supportive care, which of the following is the most appropriate therapy for this patient's condition?",
    "choices": [
     {
      "letter": "A",
@@ -1528,7 +1528,7 @@
   },
   {
    "number": 44,
-   "stem": "A 37-year-old woman comes to the physician because of a 4-month history of headaches and blurred vision. She has no history of serious illness and takes no medications. Menses occur at irregular 2- to 10-week intervals. She has had an 18-kg (40-lb) weight gain during the past 7 months. She is 163 cm (5 ft 4 in) tall and now weighs 86 kg (190 lb); BMI is 33 kg/m\u00b2. Her temperature is 37\u00b0C (98.6\u00b0F). Visual acuity is 20/20 bilaterally. Visual field testing shows no abnormalities. Funduscopic examination shows blurred optic discs; there are no spontaneous venous pulsations. The remainder of the examination shows no abnormalities. A CT scan of the head shows small lateral ventricles. On lumbar puncture, the opening pressure is 290 mm H.0O; cerebrospinal fluid (CSF) analysis shows no leukocytes or erythrocytes. Which of the following is the most likely mechanism of these findings?",
+   "stem": "A 37-year-old woman comes to the physician because of a 4-month history of headaches and blurred vision. She has no history of serious illness and takes no medications. Menses occur at irregular 2- to 10-week intervals. She has had an 18-kg (40-lb) weight gain during the past 7 months. She is 163 cm (5 ft 4 in) tall and now weighs 86 kg (190 lb); BMI is 33 kg/m\u00b2. Her temperature is 37\u00b0C (98.6\u00b0F). Visual acuity is 20/20 bilaterally. Visual field testing shows no abnormalities. Funduscopic examination shows blurred optic discs; there are no spontaneous venous pulsations. The remainder of the examination shows no abnormalities. A CT scan of the head shows small lateral ventricles. On lumbar puncture, the opening pressure is 290 mm H\u2082O; cerebrospinal fluid (CSF) analysis shows no leukocytes or erythrocytes. Which of the following is the most likely mechanism of these findings?",
    "choices": [
     {
      "letter": "A",
@@ -1760,11 +1760,11 @@
    "choices": [
     {
      "letter": "A",
-     "text": "Acourt order must be obtained to determine what life-sustaining measures, if any, may be withdrawn"
+     "text": "A court order must be obtained to determine what life-sustaining measures, if any, may be withdrawn"
     },
     {
      "letter": "B",
-     "text": "Anethics team consultation should be obtained and their decision followed concerning what life support measures, if any, may be withdrawn"
+     "text": "An ethics team consultation should be obtained and their decision followed concerning what life support measures, if any, may be withdrawn"
     },
     {
      "letter": "C",
@@ -1772,7 +1772,7 @@
     },
     {
      "letter": "D",
-     "text": "The patient should be made do-not-resuscitate (DNR) and should be extubated, but all other life-sustaining measures, including artificial hydration,"
+     "text": "The patient should be made do-not-resuscitate (DNR) and should be extubated, but all other life-sustaining measures, including artificial hydration, should be continued"
     },
     {
      "letter": "E",

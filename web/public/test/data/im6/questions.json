@@ -517,17 +517,14 @@
      "type": "table",
      "rows": [
       [
-       "",
        "Hemoglobin",
        "13 g/dL"
       ],
       [
-       "",
        "Mean corpuscular volume",
        "102 \u00b5m\u00b3"
       ],
       [
-       "",
        "Leukocyte count",
        "12,000/mm\u00b3"
       ],
@@ -851,7 +848,6 @@
      "type": "table",
      "rows": [
       [
-       "",
        "Leukocyte count",
        "15,000/mm\u00b3"
       ],
@@ -967,17 +963,14 @@
      "type": "table",
      "rows": [
       [
-       "",
        "Hemoglobin",
        "8 g/dL"
       ],
       [
-       "",
        "Hematocrit",
        "24%"
       ],
       [
-       "",
        "Leukocyte count",
        "12,500/mm\u00b3"
       ],
@@ -1289,7 +1282,6 @@
      "type": "table",
      "rows": [
       [
-       "",
        "Hemoglobin A\u2081c",
        "9.2%"
       ],
@@ -1398,7 +1390,7 @@
    "choices": [
     {
      "letter": "A",
-     "text": "Brachia! plexopathy"
+     "text": "Brachial plexopathy"
     },
     {
      "letter": "B",
@@ -1620,7 +1612,6 @@
      "type": "table",
      "rows": [
       [
-       "",
        "Leukocyte count",
        "16,700/mm\u00b3"
       ],
@@ -1993,17 +1984,14 @@
      "type": "table",
      "rows": [
       [
-       "",
        "Hemoglobin",
        "10 g/dL"
       ],
       [
-       "",
        "Leukocyte count",
        "9000/mm\u00b3"
       ],
       [
-       "",
        "Platelet count",
        "260,000/mm\u00b3"
       ],
