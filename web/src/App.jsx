@@ -24,9 +24,6 @@ export default function App() {
       </header>
       <main className="app-main">
         {resources ? <RotationPdfs /> : <>
-          <div className="practice-heading">
-            <p><span className="partial-tag">Partial</span></p>
-          </div>
           <Questions />
         </>}
       </main>
