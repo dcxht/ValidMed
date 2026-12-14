@@ -14,7 +14,7 @@ export default [
   {
     "id": "s2psyfast-0002",
     "category": "Clinical Q&A",
-    "q": "7F + facial grimaces past 5 months + no other motor findings or abnormal sounds + mental status normal; next best step in Mx?",
+    "q": "7F + facial grimaces 5 months + no other findings. Next best step?",
     "a": "“schedule a follow-up examination in 3 months”",
     "source": {
       "title": "Mehlman HY Psych",
@@ -25,7 +25,7 @@ export default [
   {
     "id": "s2psyfast-0003",
     "category": "Clinical Q&A",
-    "q": "65M + given IV methylprednisolone for temporal arteritis + develops confusion + visual hallucinations; Dx?",
+    "q": "65M + IV methylprednisolone + confusion + visual hallucinations. Dx?",
     "a": "“corticosteroid-induced psychotic disorder”",
     "source": {
       "title": "Mehlman HY Psych",
@@ -36,7 +36,7 @@ export default [
   {
     "id": "s2psyfast-0004",
     "category": "Clinical Q&A",
-    "q": "8M + 1-year Hx of eye-blinking, facial grimacing, and throat-clearing. Which antipsychotic is the answer in this vignette?",
+    "q": "8M + 1-year Hx of eye-blinking, facial grimacing, throat-clearing. Which antipsychotic?",
     "a": "Risperidone.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -47,7 +47,7 @@ export default [
   {
     "id": "s2psyfast-0005",
     "category": "Clinical Q&A",
-    "q": "Older adult develops confusion while taking multiple medications. What medication change does this vignette test?",
+    "q": "Older adult + confusion on multiple medications. Medication change?",
     "a": "Discontinue the offending anticholinergic medication.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -91,7 +91,7 @@ export default [
   {
     "id": "s2psyfast-0009",
     "category": "Clinical Q&A",
-    "q": "8M develops visual hallucinations after taking an over-the-counter cold medication. What toxidrome does this vignette suggest?",
+    "q": "8M + visual hallucinations after OTC cold medication. Toxidrome?",
     "a": "Anticholinergic delirium.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -124,7 +124,7 @@ export default [
   {
     "id": "s2psyfast-0012",
     "category": "Clinical Q&A",
-    "q": "35F develops acute insomnia after a family member’s breast cancer diagnosis. Which benzodiazepine is selected in this vignette?",
+    "q": "35F + acute insomnia after family cancer diagnosis. Which benzodiazepine?",
     "a": "Clonazepam.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -135,7 +135,7 @@ export default [
   {
     "id": "s2psyfast-0013",
     "category": "Clinical Q&A",
-    "q": "35M + recent divorce + stress-related insomnia. Which short-term nonbenzodiazepine hypnotic is the source answer?",
+    "q": "35M + recent divorce + stress insomnia. Nonbenzodiazepine hypnotic?",
     "a": "Zolpidem.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -278,7 +278,7 @@ export default [
   {
     "id": "s2psyfast-0026",
     "category": "Clinical Q&A",
-    "q": "Which class of drugs is listed as the initial pharmacologic treatment for Alzheimer disease?",
+    "q": "Alzheimer disease. Initial drug class?",
     "a": "Acetylcholinesterase inhibitors (donepezil, galantamine, rivastigmine).",
     "source": {
       "title": "Mehlman HY Psych",
@@ -311,7 +311,7 @@ export default [
   {
     "id": "s2psyfast-0029",
     "category": "Clinical Q&A",
-    "q": "In the source vignette, what favors normal aging when a patient reports forgetting why she walked into a room?",
+    "q": "Forgetting why she walked into a room. What favors normal aging?",
     "a": "She notices the lapses herself and can later recall what she intended to do.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -333,7 +333,7 @@ export default [
   {
     "id": "s2psyfast-0031",
     "category": "Clinical Q&A",
-    "q": "53M + BMI 25 + mostly quiet during interview + total cholesterol 300 mg/dL + hepatic AST slightly elevated + HR 60; Dx?",
+    "q": "53M + quiet in interview + cholesterol 300 + mild AST elevation + HR 60. Dx?",
     "a": "Hypothyroidism.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -355,7 +355,7 @@ export default [
   {
     "id": "s2psyfast-0033",
     "category": "Clinical Q&A",
-    "q": "81F + withdrawn and depressed after her spouse died. What immediate safety assessment is next?",
+    "q": "81F + withdrawn and depressed after spouse's death. Next step?",
     "a": "Assess suicide risk.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -377,7 +377,7 @@ export default [
   {
     "id": "s2psyfast-0035",
     "category": "Clinical Q&A",
-    "q": "81F + cooks own meals since husband passed away + seems depressed + various non-acute neurologic findings + MMSE is 25/30 + no suicidal ideation; next best step?",
+    "q": "81F + depressed since husband's death + MMSE 25/30 + no SI. Next step?",
     "a": "check serum B12",
     "source": {
       "title": "Mehlman HY Psych",
@@ -399,7 +399,7 @@ export default [
   {
     "id": "s2psyfast-0037",
     "category": "Clinical Q&A",
-    "q": "68M + started on various medications 8 weeks ago for low ejection fraction heart failure + now has depressed mood; most likely cause?",
+    "q": "68M + new HF medications 8 weeks ago + depressed mood. Cause?",
     "a": "depression caused by beta-blocker.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -421,7 +421,7 @@ export default [
   {
     "id": "s2psyfast-0039",
     "category": "Clinical Q&A",
-    "q": "6M + nocturnal enuresis. What first step does this vignette favor?",
+    "q": "6M + nocturnal enuresis. First step?",
     "a": "Start with a behavioral approach, such as spending more time with the child and reducing overt stressors.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -432,7 +432,7 @@ export default [
   {
     "id": "s2psyfast-0040",
     "category": "Clinical Q&A",
-    "q": "In the review sequence for nocturnal enuresis, which comes first: a star chart or an enuresis alarm?",
+    "q": "Nocturnal enuresis. Star chart or alarm first?",
     "a": "A star chart comes before an enuresis alarm.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -443,7 +443,7 @@ export default [
   {
     "id": "s2psyfast-0041",
     "category": "Clinical Q&A",
-    "q": "A patient has imminent suicide risk and refuses admission. What disposition does this vignette test?",
+    "q": "Imminent suicide risk + refuses admission. Disposition?",
     "a": "Emergency psychiatric hospitalization; involuntary admission can be needed if local criteria are met.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -465,7 +465,7 @@ export default [
   {
     "id": "s2psyfast-0043",
     "category": "Clinical Q&A",
-    "q": "10M + episodic altered behavior with blood in his saliva afterward. What test helps evaluate possible seizures?",
+    "q": "10M + episodic altered behavior + blood in saliva. Test for seizures?",
     "a": "EEG.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -476,7 +476,7 @@ export default [
   {
     "id": "s2psyfast-0044",
     "category": "Clinical Q&A",
-    "q": "33M becomes mute and unresponsive two days after a robbery. Which medication does the catatonia vignette select?",
+    "q": "33M + mute and unresponsive 2 days after robbery. Medication?",
     "a": "Lorazepam.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -487,7 +487,7 @@ export default [
   {
     "id": "s2psyfast-0045",
     "category": "Clinical Q&A",
-    "q": "39F + >6-month Hx of multiple worries (i.e., career, marriage, kids going to college, etc.) + no overt mood or psychotic Sx; Dx?",
+    "q": "39F + >6 months of multiple worries, no mood or psychotic Sx. Dx?",
     "a": "generalized anxiety disorder (GAD)",
     "source": {
       "title": "Mehlman HY Psych",
@@ -498,7 +498,7 @@ export default [
   {
     "id": "s2psyfast-0046",
     "category": "Clinical Q&A",
-    "q": "What first-line treatments are listed for generalized anxiety disorder?",
+    "q": "GAD. First-line treatments?",
     "a": "Cognitive behavioral therapy and/or an SSRI.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -509,7 +509,7 @@ export default [
   {
     "id": "s2psyfast-0047",
     "category": "Clinical Q&A",
-    "q": "22F + not performing well in classes since breaking up with boyfriend 3 months ago; sleeps well; no weight loss; has low mood; Dx?",
+    "q": "22F + low mood 3 months after breakup, sleep and weight normal. Dx?",
     "a": "adjustment disorder",
     "source": {
       "title": "Mehlman HY Psych",
@@ -542,7 +542,7 @@ export default [
   {
     "id": "s2psyfast-0050",
     "category": "Clinical Q&A",
-    "q": "16M + found on floor in school bathroom + brought into hospital + sluggish + pupils and vitals normal; which drug/substance did he do?",
+    "q": "16M + sluggish in school bathroom, pupils and vitals normal. Substance?",
     "a": "butane (inhalant toxicity)",
     "source": {
       "title": "Mehlman HY Psych",
@@ -553,7 +553,7 @@ export default [
   {
     "id": "s2psyfast-0051",
     "category": "Clinical Q&A",
-    "q": "14M + cognitive decline over a few months + ataxia; which drug/substance did he do?",
+    "q": "14M + cognitive decline + ataxia. Substance?",
     "a": "glue, not alcohol",
     "source": {
       "title": "Mehlman HY Psych",
@@ -564,7 +564,7 @@ export default [
   {
     "id": "s2psyfast-0052",
     "category": "Clinical Q&A",
-    "q": "22M develops nystagmus and aggression after taking a drug. Which drug does this vignette suggest?",
+    "q": "22M + nystagmus + aggression after a drug. Drug?",
     "a": "PCP.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -575,7 +575,7 @@ export default [
   {
     "id": "s2psyfast-0053",
     "category": "Clinical Q&A",
-    "q": "22M develops mutism and constricted pupils after taking a drug. Which substance does this vignette identify?",
+    "q": "22M + mutism + constricted pupils. Substance?",
     "a": "PCP.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -586,7 +586,7 @@ export default [
   {
     "id": "s2psyfast-0054",
     "category": "Clinical Q&A",
-    "q": "22M + sluggishness + angiography shows decreased cerebral blood flow. Which stimulant is the answer in this vignette?",
+    "q": "22M + sluggishness + decreased cerebral blood flow. Stimulant?",
     "a": "Cocaine.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -634,7 +634,7 @@ export default [
   {
     "id": "s2psyfast-0058",
     "category": "Clinical Q&A",
-    "q": "In schizoaffective disorder, can a patient have a period of psychosis without an active mood episode?",
+    "q": "Schizoaffective disorder. Psychosis without a mood episode?",
     "a": "Yes. Psychosis without an active mood episode is part of the diagnostic pattern.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -645,7 +645,7 @@ export default [
   {
     "id": "s2psyfast-0059",
     "category": "Clinical Q&A",
-    "q": "What are the important timeframes for schizophrenia vs schizophreniform vs brief psychotic disorder?",
+    "q": "Timeframes: schizophrenia vs schizophreniform vs brief psychotic disorder?",
     "a": "brief psychotic disorder is < 1 month; schizophreniform is 1-6 months; schizophrenia is >6 months of psychosis.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -667,7 +667,7 @@ export default [
   {
     "id": "s2psyfast-0061",
     "category": "Clinical Q&A",
-    "q": "Which type of hallucination is the clue to a primary psychotic disorder in these vignettes?",
+    "q": "Which hallucination type points to a primary psychotic disorder?",
     "a": "Auditory hallucinations.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -689,7 +689,7 @@ export default [
   {
     "id": "s2psyfast-0063",
     "category": "Clinical Q&A",
-    "q": "What kind of elevated-mood episode distinguishes bipolar I from bipolar II?",
+    "q": "Bipolar I vs II. Distinguishing episode?",
     "a": "Bipolar I involves mania; bipolar II involves hypomania rather than mania.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -711,7 +711,7 @@ export default [
   {
     "id": "s2psyfast-0065",
     "category": "Clinical Q&A",
-    "q": "What fetal structural defects are associated with lithium and valproic acid, respectively?",
+    "q": "Lithium and valproic acid. Fetal defects?",
     "a": "Lithium: Ebstein anomaly. Valproic acid: neural tube defects.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -733,7 +733,7 @@ export default [
   {
     "id": "s2psyfast-0067",
     "category": "Clinical Q&A",
-    "q": "What pattern of delusion suggests delusional disorder in this review vignette?",
+    "q": "Which delusion pattern suggests delusional disorder?",
     "a": "A persistent, fixed delusion without other prominent psychotic or mood symptoms.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -744,7 +744,7 @@ export default [
   {
     "id": "s2psyfast-0068",
     "category": "Clinical Q&A",
-    "q": "59F + metastatic cancer + poorly controlled pain + crying + says she wants to die. What factor does the source identify as driving this presentation?",
+    "q": "59F + metastatic cancer + uncontrolled pain + wants to die. Contributing factor?",
     "a": "Inadequate pain control.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -755,7 +755,7 @@ export default [
   {
     "id": "s2psyfast-0069",
     "category": "Clinical Q&A",
-    "q": "35F + chronic arm pain after an MVA says, “I’m realizing I’ll be like this forever.” What response assesses her suicide risk?",
+    "q": "35F + chronic pain after MVA + hopeless statement. Response?",
     "a": "“Have you been feeling like just giving up?”",
     "source": {
       "title": "Mehlman HY Psych",
@@ -766,7 +766,7 @@ export default [
   {
     "id": "s2psyfast-0070",
     "category": "Clinical Q&A",
-    "q": "42F + 3-month Hx of insomnia + discomfort while lying in bed; next best step in management?",
+    "q": "42F + 3-month insomnia + discomfort in bed. Next best step?",
     "a": "check serum iron and ferritin levels",
     "source": {
       "title": "Mehlman HY Psych",
@@ -777,7 +777,7 @@ export default [
   {
     "id": "s2psyfast-0071",
     "category": "Clinical Q&A",
-    "q": "42F + 3-month Hx of insomnia + discomfort while lying in bed + serum iron and ferritin are normal; next best step in management?",
+    "q": "42F + insomnia in bed + normal iron and ferritin. Next best step?",
     "a": "D2 agonist – i.e., pramipexole or ropinirole, etc.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -788,7 +788,7 @@ export default [
   {
     "id": "s2psyfast-0072",
     "category": "Clinical Q&A",
-    "q": "Restless legs syndrome is associated with increased risk of which condition in this review item?",
+    "q": "Restless legs syndrome. Associated condition?",
     "a": "Parkinson disease.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -854,7 +854,7 @@ export default [
   {
     "id": "s2psyfast-0078",
     "category": "Clinical Q&A",
-    "q": "18M + enters emergency department; which blood parameter would indicate recent alcohol intoxication?",
+    "q": "18M in the ED. Blood parameter for recent alcohol intoxication?",
     "a": "elevation of serum GGT.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -865,7 +865,7 @@ export default [
   {
     "id": "s2psyfast-0079",
     "category": "Clinical Q&A",
-    "q": "What executive ability can be impaired after frontal lobe injury in a car accident?",
+    "q": "Frontal lobe injury. Impaired executive ability?",
     "a": "Conceptual planning.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -876,7 +876,7 @@ export default [
   {
     "id": "s2psyfast-0080",
     "category": "Clinical Q&A",
-    "q": "56M + new tremulousness after reducing alcohol intake. Which benzodiazepine does the source vignette select?",
+    "q": "56M + tremulous after cutting alcohol. Benzodiazepine?",
     "a": "Chlordiazepoxide.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -920,7 +920,7 @@ export default [
   {
     "id": "s2psyfast-0084",
     "category": "Clinical Q&A",
-    "q": "27M with asthma needs to give a speech soon and has severe performance anxiety. In this vignette, which drug does the source favor over propranolol?",
+    "q": "27M + asthma + performance anxiety. Drug favored over propranolol?",
     "a": "Lorazepam.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -931,7 +931,7 @@ export default [
   {
     "id": "s2psyfast-0085",
     "category": "Clinical Q&A",
-    "q": "In the source vignette, which long-term memory deficit can thiamine help prevent in a patient with alcohol use disorder?",
+    "q": "Alcohol use disorder. Which memory deficit does thiamine prevent?",
     "a": "Anterograde amnesia.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1019,7 +1019,7 @@ export default [
   {
     "id": "s2psyfast-0093",
     "category": "Clinical Q&A",
-    "q": "8-month-old boy + 3rd-centile for weight + slanted palpebral fissures + epicanthal folds + single palmar crease + thin upper lip with a “fish mouth” appearance + indistinct nasal philtrum; Dx?",
+    "q": "8-month-old + 3rd-centile weight + slanted palpebral fissures + single palmar crease + thin upper lip + indistinct philtrum. Dx?",
     "a": "fetal alcohol syndrome (FAS), not Down syndrome",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1030,7 +1030,7 @@ export default [
   {
     "id": "s2psyfast-0094",
     "category": "Clinical Q&A",
-    "q": "6M + IQ of 60 + small for age + born to a 41-year-old mother. Most likely diagnosis in this vignette?",
+    "q": "6M + IQ 60 + small for age + mother 41. Dx?",
     "a": "Down syndrome.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1041,7 +1041,7 @@ export default [
   {
     "id": "s2psyfast-0095",
     "category": "Clinical Q&A",
-    "q": "8M + prominent jaw + protruding ears + IQ of 65; most likely explanation?",
+    "q": "8M + prominent jaw + protruding ears + IQ 65. Dx?",
     "a": "“Fragile site on the X chromosome”",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1085,7 +1085,7 @@ export default [
   {
     "id": "s2psyfast-0099",
     "category": "Clinical Q&A",
-    "q": "7F frequently asks her parents about dying, with no other symptoms given. How is this behavior classified in the vignette?",
+    "q": "7F + asks about dying, no other symptoms. Classification?",
     "a": "Age-appropriate behavior.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1096,7 +1096,7 @@ export default [
   {
     "id": "s2psyfast-0100",
     "category": "Clinical Q&A",
-    "q": "40F + multiple persistent physical complaints, fatigue, and no reported low mood. Which diagnosis does the source select over major depression?",
+    "q": "40F + multiple physical complaints + fatigue, no low mood. Dx?",
     "a": "Somatization disorder.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1107,7 +1107,7 @@ export default [
   {
     "id": "s2psyfast-0101",
     "category": "Clinical Q&A",
-    "q": "59M physically acts out dreams and remembers them afterward. Most likely sleep disorder?",
+    "q": "59M + acts out dreams, remembers them. Sleep disorder?",
     "a": "REM sleep behavior disorder.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1118,7 +1118,7 @@ export default [
   {
     "id": "s2psyfast-0102",
     "category": "Clinical Q&A",
-    "q": "8M + gets out of bed at night and tries to leave the house; when his mom tries to stop him, he violently tries to pull away from her; once he got out of the house and woke up outside while in the middle of an episode; he has no recollection of the episodes; Dx?",
+    "q": "8M + leaves bed at night + violent resistance + no recollection. Dx?",
     "a": "sleep terror disorder; tends to occur in pre-adolescent boys.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1140,7 +1140,7 @@ export default [
   {
     "id": "s2psyfast-0104",
     "category": "Clinical Q&A",
-    "q": "29M + reported temperature of 107.7°F + no corresponding vital sign or WBC changes. What next step verifies the reading in this vignette?",
+    "q": "29M + reported 107.7°F + no corroborating signs. Next step?",
     "a": "Measure rectal temperature under supervision.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1195,7 +1195,7 @@ export default [
   {
     "id": "s2psyfast-0109",
     "category": "Clinical Q&A",
-    "q": "18F + anorexia + BMI of 14 + reintroduced to foods; what electrolyte must we notably look out for?",
+    "q": "18F + anorexia, BMI 14 + refeeding. Watch which electrolyte?",
     "a": "hypophosphatemia (refeeding syndrome).",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1206,7 +1206,7 @@ export default [
   {
     "id": "s2psyfast-0110",
     "category": "Clinical Q&A",
-    "q": "26M + lost in the woods for three weeks + BMI 27 + reintroduced to foods; what electrolyte must we notably look out for?",
+    "q": "26M + starved 3 weeks, BMI 27 + refeeding. Watch which electrolyte?",
     "a": "hypophosphatemia (refeeding syndrome).",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1239,7 +1239,7 @@ export default [
   {
     "id": "s2psyfast-0113",
     "category": "Clinical Q&A",
-    "q": "45M + has repeated thoughts of harming his son + finds the thoughts absolutely outrageous and disturbing + says he would never do such a thing; Dx?",
+    "q": "45M + intrusive thoughts of harming son, finds them outrageous. Dx?",
     "a": "obsessive-compulsive disorder (OCD)",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1250,7 +1250,7 @@ export default [
   {
     "id": "s2psyfast-0114",
     "category": "Clinical Q&A",
-    "q": "33M + witnessed construction accident at work where many people were injured + found by police in bowling alley parking lot talking to himself + unable to respond to questions about his identity; Dx?",
+    "q": "33M + witnessed accident + found talking to himself, can't give identity. Dx?",
     "a": "dissociative fugue (dissociative disorder); fugue = amnesia for personal identity + travel.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1316,7 +1316,7 @@ export default [
   {
     "id": "s2psyfast-0120",
     "category": "Clinical Q&A",
-    "q": "Patient takes phenelzine, eats pizza, and develops a blood pressure of 220/100. What is the diagnosis?",
+    "q": "Phenelzine + pizza + BP 220/100. Dx?",
     "a": "Tyramine crisis.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1327,7 +1327,7 @@ export default [
   {
     "id": "s2psyfast-0121",
     "category": "Clinical Q&A",
-    "q": "22M + schizophrenia + poor adherence to medications; best med to give to Tx?",
+    "q": "22M + schizophrenia + poor adherence. Best medication?",
     "a": "haloperidol decanoate.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1338,7 +1338,7 @@ export default [
   {
     "id": "s2psyfast-0122",
     "category": "Clinical Q&A",
-    "q": "A peach picker develops pinpoint pupils after pesticide exposure. What protective measure does this vignette ask for?",
+    "q": "Peach picker + pinpoint pupils after pesticide. Protective measure?",
     "a": "Wearing gloves.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1349,7 +1349,7 @@ export default [
   {
     "id": "s2psyfast-0123",
     "category": "Clinical Q&A",
-    "q": "For organophosphate poisoning, which antidote is given before pralidoxime in this review item?",
+    "q": "Organophosphate poisoning. Antidote before pralidoxime?",
     "a": "Atropine.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1371,7 +1371,7 @@ export default [
   {
     "id": "s2psyfast-0125",
     "category": "Clinical Q&A",
-    "q": "57M + recently divorced + now sleeping with new women + cannot ejaculate during sex + achieves erection during sex with no problem; Dx?",
+    "q": "57M + cannot ejaculate with new partners, erections intact. Dx?",
     "a": "performance anxiety.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1470,7 +1470,7 @@ export default [
   {
     "id": "s2psyfast-0134",
     "category": "Clinical Q&A",
-    "q": "8M causes frequent disruption at both school and home. Which diagnosis does this vignette select?",
+    "q": "8M + disruption at school and home. Dx?",
     "a": "Attention-deficit/hyperactivity disorder.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1481,7 +1481,7 @@ export default [
   {
     "id": "s2psyfast-0135",
     "category": "Clinical Q&A",
-    "q": "16M + disruptive in class + numerous suspensions from school + caught stealing at the mall; Dx?",
+    "q": "16M + class disruption + suspensions + stealing. Dx?",
     "a": "conduct disorder",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1492,7 +1492,7 @@ export default [
   {
     "id": "s2psyfast-0136",
     "category": "Clinical Q&A",
-    "q": "27M + history of cheating, stealing, and arrest dating back to high school. Which personality disorder does this vignette select?",
+    "q": "27M + cheating, stealing, arrests since high school. Personality disorder?",
     "a": "Antisocial personality disorder.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1514,7 +1514,7 @@ export default [
   {
     "id": "s2psyfast-0138",
     "category": "Clinical Q&A",
-    "q": "When does the source vignette say a stable patient recovering from MI can resume sexual intercourse?",
+    "q": "Stable after MI. When can intercourse resume?",
     "a": "When he feels ready in this vignette.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1525,7 +1525,7 @@ export default [
   {
     "id": "s2psyfast-0139",
     "category": "Clinical Q&A",
-    "q": "Which two age groups does this study bullet flag for abuse reporting?",
+    "q": "Which two age groups need abuse reporting?",
     "a": "Children and older adults. Actual reporting duties vary by jurisdiction.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1547,7 +1547,7 @@ export default [
   {
     "id": "s2psyfast-0141",
     "category": "Clinical Q&A",
-    "q": "In this older review vignette, how is grief still causing impairment seven months after a spouse’s death characterized?",
+    "q": "Grief impairing 7 months after spouse's death. Classification?",
     "a": "The source calls it pathological grief. This is not the current DSM-5-TR adult diagnostic threshold for prolonged grief disorder.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1624,7 +1624,7 @@ export default [
   {
     "id": "s2psyfast-0148",
     "category": "Clinical Q&A",
-    "q": "82M diabetic + neuropathic pain + already taking carbamazepine + gabapentin to no avail; next best step?",
+    "q": "82M + diabetic neuropathy refractory to carbamazepine + gabapentin. Next step?",
     "a": "switch the meds to nortriptyline (a TCA)",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1635,7 +1635,7 @@ export default [
   {
     "id": "s2psyfast-0149",
     "category": "Clinical Q&A",
-    "q": "What minor trigger in a vignette favors trigeminal neuralgia over cluster headache?",
+    "q": "Which minor trigger favors trigeminal neuralgia over cluster headache?",
     "a": "A light stimulus such as brushing the teeth, brushing the hair, or a gust of wind.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1690,7 +1690,7 @@ export default [
   {
     "id": "s2psyfast-0154",
     "category": "Clinical Q&A",
-    "q": "For which headache disorder does the source list propranolol as prophylaxis?",
+    "q": "Propranolol prophylaxis. For which headache?",
     "a": "Migraine.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1716,7 +1716,7 @@ export default [
   {
     "id": "s2psyfast-0156",
     "category": "Clinical Q&A",
-    "q": "44F + proximal muscle weakness + able to perform upward gaze without a problem for 60 seconds; Dx?",
+    "q": "44F + proximal weakness + sustained upward gaze. Dx?",
     "a": "Lambert-Eaton (LE) syndrome (if cannot perform, answer = MG).",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1837,7 +1837,7 @@ export default [
   {
     "id": "s2psyfast-0167",
     "category": "Clinical Q&A",
-    "q": "75M + episodes of loss of consciousness (LoC) for 2 years + tonic-clonic-like episodes + becomes pale and sweaty + Hx of MI; Dx?",
+    "q": "75M + 2-year LoC episodes + tonic-clonic-like jerks + pallor + Hx of MI. Dx?",
     "a": "“syncope” on the NBME (convulsive syncope).",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1914,7 +1914,7 @@ export default [
   {
     "id": "s2psyfast-0174",
     "category": "Clinical Q&A",
-    "q": "A patient starts tranylcypromine one week after stopping fluoxetine and develops hyperthermia and tachycardia. Most likely diagnosis?",
+    "q": "Tranylcypromine 1 week after fluoxetine + hyperthermia + tachycardia. Dx?",
     "a": "Serotonin syndrome.",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1947,7 +1947,7 @@ export default [
   {
     "id": "s2psyfast-0177",
     "category": "Clinical Q&A",
-    "q": "How is carcinoid syndrome diagnosed in this source bullet?",
+    "q": "Carcinoid syndrome. Diagnosis?",
     "a": "Measure urinary 5-HIAA (5-hydroxyindole acetic acid).",
     "source": {
       "title": "Mehlman HY Psych",
@@ -1958,7 +1958,7 @@ export default [
   {
     "id": "s2psyfast-0178",
     "category": "Clinical Q&A",
-    "q": "Patient witnesses terror attack + has felt emotionally numb for two years since + sometimes disturbed sleep; next best step?",
+    "q": "Terror attack + emotional numbness 2 years + disturbed sleep. Next step?",
     "a": "“provide information about the ranges of reactions to trauma.”",
     "source": {
       "title": "Mehlman HY Psych",
@@ -2013,7 +2013,7 @@ export default [
   {
     "id": "s2psyfast-0183",
     "category": "Clinical Q&A",
-    "q": "16M + BMI 31 + loud snoring + morning headaches. Which sleep-related breathing diagnosis does this vignette select?",
+    "q": "16M + BMI 31 + loud snoring + morning headaches. Dx?",
     "a": "Sleep-related hypoventilation.",
     "source": {
       "title": "Mehlman HY Psych",
