@@ -6,7 +6,7 @@ export default [
   {
     "id": "s2fmfast-0001",
     "category": "FM Fast Bullets",
-    "q": "Shoulder pain starts with repetitive overhead work, such as painting a fence. What bursal disorder can cause this?",
+    "q": "Shoulder pain with overhead work. Dx?",
     "a": "Subacromial bursitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -17,7 +17,7 @@ export default [
   {
     "id": "s2fmfast-0002",
     "category": "FM Fast Bullets",
-    "q": "Shoulder pain when raising the arm overhead. If subacromial bursitis is not an option, which injury fits?",
+    "q": "Shoulder pain raising arm overhead, not bursitis. Dx?",
     "a": "Rotator cuff injury.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -28,7 +28,7 @@ export default [
   {
     "id": "s2fmfast-0003",
     "category": "FM Fast Bullets",
-    "q": "Shoulder pain worsens when the patient lies on the affected side. What injury?",
+    "q": "Shoulder pain worse lying on that side. Dx?",
     "a": "Rotator cuff injury.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -39,7 +39,7 @@ export default [
   {
     "id": "s2fmfast-0004",
     "category": "FM Fast Bullets",
-    "q": "Gerber lift-off test reproduces shoulder pain. Which rotator cuff muscle?",
+    "q": "Positive lift-off test. Which rotator cuff muscle?",
     "a": "Subscapularis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -50,7 +50,7 @@ export default [
   {
     "id": "s2fmfast-0005",
     "category": "FM Fast Bullets",
-    "q": "The empty-can or full-can test reproduces shoulder pain. Which rotator cuff muscle is being tested?",
+    "q": "Painful empty-can test. Which rotator cuff muscle?",
     "a": "Supraspinatus.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -61,7 +61,7 @@ export default [
   {
     "id": "s2fmfast-0006",
     "category": "FM Fast Bullets",
-    "q": "Which rotator cuff muscles are implicated by pain with resisted shoulder external rotation?",
+    "q": "Pain on resisted external rotation. Which rotator cuff muscles?",
     "a": "Infraspinatus or teres minor.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -72,7 +72,7 @@ export default [
   {
     "id": "s2fmfast-0007",
     "category": "FM Fast Bullets",
-    "q": "Pitcher with a posterior rotator cuff injury. Which muscle?",
+    "q": "Pitcher with posterior rotator cuff injury. Which muscle?",
     "a": "Infraspinatus. A positive empty-can or full-can test instead points to supraspinatus.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -83,7 +83,7 @@ export default [
   {
     "id": "s2fmfast-0008",
     "category": "FM Fast Bullets",
-    "q": "Posterior elbow pain after leaning on the elbow for long periods. Which structure is inflamed?",
+    "q": "Posterior elbow pain after leaning on elbow. Dx?",
     "a": "The olecranon bursa.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -94,7 +94,7 @@ export default [
   {
     "id": "s2fmfast-0009",
     "category": "FM Fast Bullets",
-    "q": "Lateral elbow and proximal forearm pain on resisted extension. Which overuse injury does this suggest?",
+    "q": "Lateral elbow pain on resisted extension. Dx?",
     "a": "Lateral epicondylitis (tennis elbow).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -105,7 +105,7 @@ export default [
   {
     "id": "s2fmfast-0010",
     "category": "FM Fast Bullets",
-    "q": "Medial elbow and proximal forearm pain on resisted flexion. Which overuse injury does this suggest?",
+    "q": "Medial elbow pain on resisted flexion. Dx?",
     "a": "Medial epicondylitis (golfer's elbow).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -116,7 +116,7 @@ export default [
   {
     "id": "s2fmfast-0011",
     "category": "FM Fast Bullets",
-    "q": "A breastfeeding patient has pain at the thumb side of the wrist. What tendon disorder does this suggest?",
+    "q": "Breastfeeding + thumb-side wrist pain. Dx?",
     "a": "De Quervain tenosynovitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -127,7 +127,7 @@ export default [
   {
     "id": "s2fmfast-0012",
     "category": "FM Fast Bullets",
-    "q": "A painless, slightly mobile lump beside a tendon on the back of the hand. Diagnosis?",
+    "q": "Painless mobile lump beside tendon on dorsal hand. Dx?",
     "a": "Ganglion cyst.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -138,7 +138,7 @@ export default [
   {
     "id": "s2fmfast-0013",
     "category": "FM Fast Bullets",
-    "q": "A distal radius fracture is displaced dorsally. Name this fracture?",
+    "q": "Distal radius fracture, dorsal displacement. Name?",
     "a": "Colles fracture.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -149,7 +149,7 @@ export default [
   {
     "id": "s2fmfast-0014",
     "category": "FM Fast Bullets",
-    "q": "A distal radius fracture is displaced toward the palm. Name this fracture?",
+    "q": "Distal radius fracture, volar displacement. Name?",
     "a": "Smith fracture.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -160,7 +160,7 @@ export default [
   {
     "id": "s2fmfast-0015",
     "category": "FM Fast Bullets",
-    "q": "A proximal ulna fracture with anterior dislocation of the radial head. What is it called?",
+    "q": "Proximal ulna fracture + radial head dislocation. Name?",
     "a": "Monteggia fracture-dislocation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -171,7 +171,7 @@ export default [
   {
     "id": "s2fmfast-0016",
     "category": "FM Fast Bullets",
-    "q": "A radial shaft fracture with disruption of the distal radioulnar joint. What is it called?",
+    "q": "Radial shaft fracture + DRUJ disruption. Name?",
     "a": "Galeazzi fracture-dislocation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -182,7 +182,7 @@ export default [
   {
     "id": "s2fmfast-0017",
     "category": "FM Fast Bullets",
-    "q": "A child's forearm bone bends and breaks on one side, with the other side still intact. Which fracture is this?",
+    "q": "Child's forearm bone bends, breaks one side. Dx?",
     "a": "Greenstick fracture.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -193,7 +193,7 @@ export default [
   {
     "id": "s2fmfast-0018",
     "category": "FM Fast Bullets",
-    "q": "Which rib fracture location should prompt concern for possible physical abuse in a child?",
+    "q": "Which rib fracture location suggests abuse?",
     "a": "Posterior rib fractures. The pattern prompts evaluation; it does not prove abuse on its own.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -204,7 +204,7 @@ export default [
   {
     "id": "s2fmfast-0019",
     "category": "FM Fast Bullets",
-    "q": "A patient's lateral hip pain worsens while lying on that side. Which bursal syndrome can present this way?",
+    "q": "Lateral hip pain worse lying on that side. Dx?",
     "a": "Trochanteric bursitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -215,7 +215,7 @@ export default [
   {
     "id": "s2fmfast-0020",
     "category": "FM Fast Bullets",
-    "q": "Lateral hip tenderness and pain with resisted abduction or single-leg stance on the affected side. What syndrome does this suggest?",
+    "q": "Lateral hip pain on resisted abduction. Dx?",
     "a": "Greater trochanteric pain syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -226,7 +226,7 @@ export default [
   {
     "id": "s2fmfast-0021",
     "category": "FM Fast Bullets",
-    "q": "A patient's knee intermittently locks or catches. What internal knee injury?",
+    "q": "Knee locks or catches. Dx?",
     "a": "Meniscal tear.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -237,7 +237,7 @@ export default [
   {
     "id": "s2fmfast-0022",
     "category": "FM Fast Bullets",
-    "q": "Which bursa on the medial side of the knee is the pain source?",
+    "q": "Medial knee pain. Which bursa?",
     "a": "The pes anserine bursa.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -248,7 +248,7 @@ export default [
   {
     "id": "s2fmfast-0023",
     "category": "FM Fast Bullets",
-    "q": "What lateral soft-tissue overuse syndrome can cause lateral knee pain?",
+    "q": "Lateral knee pain. Which overuse syndrome?",
     "a": "Iliotibial band syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -259,7 +259,7 @@ export default [
   {
     "id": "s2fmfast-0024",
     "category": "FM Fast Bullets",
-    "q": "Knee pain with stairs or prolonged sitting + crepitus. Diagnosis?",
+    "q": "Knee pain with stairs + crepitus. Dx?",
     "a": "Patellofemoral pain syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -270,7 +270,7 @@ export default [
   {
     "id": "s2fmfast-0025",
     "category": "FM Fast Bullets",
-    "q": "A 25-year-old basketball player has activity-related anterior knee pain just below the patella. What overuse injury is most likely?",
+    "q": "Basketball player + pain below patella. Dx?",
     "a": "Patellar tendinopathy (jumper's knee).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -281,7 +281,7 @@ export default [
   {
     "id": "s2fmfast-0026",
     "category": "FM Fast Bullets",
-    "q": "Growing teen soccer player with tibial tubercle pain. Diagnosis?",
+    "q": "Teen soccer player + tibial tubercle pain. Dx?",
     "a": "Osgood-Schlatter disease.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -292,7 +292,7 @@ export default [
   {
     "id": "s2fmfast-0027",
     "category": "FM Fast Bullets",
-    "q": "Anterior knee pain after prolonged kneeling while painting. Which bursa is likely inflamed?",
+    "q": "Anterior knee pain after kneeling. Which bursa?",
     "a": "The prepatellar bursa.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -303,7 +303,7 @@ export default [
   {
     "id": "s2fmfast-0028",
     "category": "FM Fast Bullets",
-    "q": "Anterior knee pain and a low-grade fever, but no joint effusion. Which infection outside the joint does this suggest?",
+    "q": "Anterior knee pain + fever, no effusion. Dx?",
     "a": "Septic bursitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -314,7 +314,7 @@ export default [
   {
     "id": "s2fmfast-0029",
     "category": "FM Fast Bullets",
-    "q": "A patient's acutely red, warm, tender knee raises concern for septic arthritis. What diagnostic procedure is the next step?",
+    "q": "Red, warm, tender knee. Next step?",
     "a": "Joint aspiration (arthrocentesis).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -325,7 +325,7 @@ export default [
   {
     "id": "s2fmfast-0030",
     "category": "FM Fast Bullets",
-    "q": "A 6-year-old develops hip pain after a viral illness. What self-limited hip disorder?",
+    "q": "Child + hip pain after viral illness. Dx?",
     "a": "Transient synovitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -336,7 +336,7 @@ export default [
   {
     "id": "s2fmfast-0031",
     "category": "FM Fast Bullets",
-    "q": "A 6-year-old with suspected juvenile idiopathic arthritis has an acutely red, hot, painful knee. What procedure helps rule out septic arthritis?",
+    "q": "JIA + acutely hot knee. Next step?",
     "a": "Arthrocentesis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -347,7 +347,7 @@ export default [
   {
     "id": "s2fmfast-0032",
     "category": "FM Fast Bullets",
-    "q": "Child with transient synovitis after a mild illness. Pain treatment?",
+    "q": "Transient synovitis. Pain Tx?",
     "a": "Ibuprofen.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -358,7 +358,7 @@ export default [
   {
     "id": "s2fmfast-0033",
     "category": "FM Fast Bullets",
-    "q": "What underlying feature of a joint increases its risk of septic arthritis?",
+    "q": "What joint feature raises septic arthritis risk?",
     "a": "Abnormal joint architecture.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -369,7 +369,7 @@ export default [
   {
     "id": "s2fmfast-0034",
     "category": "FM Fast Bullets",
-    "q": "Which joint conditions increase septic arthritis risk?",
+    "q": "Which joint conditions raise septic arthritis risk?",
     "a": "A prosthetic joint or a joint affected by inflammatory or degenerative arthritis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -380,7 +380,7 @@ export default [
   {
     "id": "s2fmfast-0035",
     "category": "FM Fast Bullets",
-    "q": "Which joint group is especially prone to infection?",
+    "q": "Which joint group is most prone to infection?",
     "a": "Patients with prosthetic joints.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -391,7 +391,7 @@ export default [
   {
     "id": "s2fmfast-0036",
     "category": "FM Fast Bullets",
-    "q": "RA or OA + new hot, swollen knee. Next diagnostic step?",
+    "q": "RA or OA + new hot knee. Next step?",
     "a": "Arthrocentesis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -402,7 +402,7 @@ export default [
   {
     "id": "s2fmfast-0037",
     "category": "FM Fast Bullets",
-    "q": "A 17-year-old develops a red, warm, tender knee after a kickboxing tournament. What procedure checks for infection in the joint?",
+    "q": "Hot, tender knee after kickboxing. Next step?",
     "a": "Arthrocentesis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -413,7 +413,7 @@ export default [
   {
     "id": "s2fmfast-0038",
     "category": "FM Fast Bullets",
-    "q": "Child: recurrent knee inflammation with fevers. Which pediatric inflammatory arthritis?",
+    "q": "Child + recurrent knee inflammation + fevers. Dx?",
     "a": "Juvenile idiopathic arthritis (JIA).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -424,7 +424,7 @@ export default [
   {
     "id": "s2fmfast-0039",
     "category": "FM Fast Bullets",
-    "q": "Child: recurrent joint pain and signs of inflammation such as an elevated ESR. Which inflammatory arthritis?",
+    "q": "Child + recurrent joint pain + high ESR. Dx?",
     "a": "Juvenile idiopathic arthritis (JIA).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -435,7 +435,7 @@ export default [
   {
     "id": "s2fmfast-0040",
     "category": "FM Fast Bullets",
-    "q": "A child with recurrent joint pain also has anemia of chronic inflammation. Which inflammatory arthritis?",
+    "q": "Child + recurrent joint pain + anemia of chronic disease. Dx?",
     "a": "Juvenile idiopathic arthritis (JIA).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -446,7 +446,7 @@ export default [
   {
     "id": "s2fmfast-0041",
     "category": "FM Fast Bullets",
-    "q": "In suspected JIA, which diagnostic procedure helps evaluate a sore knee when septic arthritis is a concern?",
+    "q": "JIA + sore knee. Which procedure rules out septic arthritis?",
     "a": "Arthrocentesis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -457,7 +457,7 @@ export default [
   {
     "id": "s2fmfast-0042",
     "category": "FM Fast Bullets",
-    "q": "What is the anatomic term for knock-knees, with the knees angled inward?",
+    "q": "Term for knock-knees?",
     "a": "Genu valgum.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -468,7 +468,7 @@ export default [
   {
     "id": "s2fmfast-0043",
     "category": "FM Fast Bullets",
-    "q": "What is the anatomic term for outward bowing at the knees?",
+    "q": "Term for bow-legs?",
     "a": "Genu varum.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -479,7 +479,7 @@ export default [
   {
     "id": "s2fmfast-0044",
     "category": "FM Fast Bullets",
-    "q": "9F with progressive bowing + collapse of medial proximal tibia. Diagnosis?",
+    "q": "9F + progressive bowing + collapsed medial tibia. Dx?",
     "a": "Blount disease (tibia vara).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -490,7 +490,7 @@ export default [
   {
     "id": "s2fmfast-0045",
     "category": "FM Fast Bullets",
-    "q": "What focal neuropathy can cause pain along the outer thigh?",
+    "q": "Outer thigh pain. Which neuropathy?",
     "a": "Meralgia paresthetica, from lateral femoral cutaneous nerve entrapment.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -501,7 +501,7 @@ export default [
   {
     "id": "s2fmfast-0046",
     "category": "FM Fast Bullets",
-    "q": "An 18-year-old distance runner with anorexia develops foot pain. Which overuse fracture?",
+    "q": "Teen runner + anorexia + foot pain. Dx?",
     "a": "Metatarsal stress fracture.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -512,7 +512,7 @@ export default [
   {
     "id": "s2fmfast-0047",
     "category": "FM Fast Bullets",
-    "q": "A patient's heel hurts most on the first steps after waking and improves during the morning. Diagnosis?",
+    "q": "Heel pain worst on first morning steps. Dx?",
     "a": "Plantar fasciitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -523,7 +523,7 @@ export default [
   {
     "id": "s2fmfast-0048",
     "category": "FM Fast Bullets",
-    "q": "Overuse pain localized to the ball of the foot. Term for this pain?",
+    "q": "Pain in ball of foot. Term?",
     "a": "Metatarsalgia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -534,7 +534,7 @@ export default [
   {
     "id": "s2fmfast-0049",
     "category": "FM Fast Bullets",
-    "q": "A patient who often wears high heels has a painful plantar lump between the third and fourth toes. What diagnosis does this suggest?",
+    "q": "High heels + painful lump between 3rd and 4th toes. Dx?",
     "a": "Morton neuroma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -545,7 +545,7 @@ export default [
   {
     "id": "s2fmfast-0050",
     "category": "FM Fast Bullets",
-    "q": "A 42-year-old with diabetes has restricted shoulder motion in all directions. What diagnosis does this pattern suggest?",
+    "q": "DM + shoulder stiff in all directions. Dx?",
     "a": "Adhesive capsulitis (frozen shoulder).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -556,7 +556,7 @@ export default [
   {
     "id": "s2fmfast-0051",
     "category": "FM Fast Bullets",
-    "q": "A 4-month-old has a palpable hip clunk on examination. What developmental hip disorder should be suspected?",
+    "q": "4-month-old + hip clunk. Dx?",
     "a": "Developmental dysplasia of the hip.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -567,7 +567,7 @@ export default [
   {
     "id": "s2fmfast-0052",
     "category": "FM Fast Bullets",
-    "q": "A school-aged boy has a painful limp and a contracted capital femoral epiphysis on X-ray, without a secondary cause. Diagnosis?",
+    "q": "Child + limp + contracted capital femoral epiphysis. Dx?",
     "a": "Legg-Calvé-Perthes disease.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -578,7 +578,7 @@ export default [
   {
     "id": "s2fmfast-0053",
     "category": "FM Fast Bullets",
-    "q": "A school-aged boy with sickle cell disease develops a painful limp. What complication of sickle cell disease?",
+    "q": "Sickle cell + new limp. Dx?",
     "a": "Avascular necrosis of the femoral head.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -589,7 +589,7 @@ export default [
   {
     "id": "s2fmfast-0054",
     "category": "FM Fast Bullets",
-    "q": "Femoral head avascular necrosis in a child. Can early X-rays be normal?",
+    "q": "Pediatric femoral head AVN. Can early X-rays be normal?",
     "a": "They can be normal early in femoral head avascular necrosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -600,7 +600,7 @@ export default [
   {
     "id": "s2fmfast-0055",
     "category": "FM Fast Bullets",
-    "q": "An overweight 11- to 13-year-old boy presents with a painful limp. Which growth-plate injury should be suspected?",
+    "q": "Overweight 11-13M + limp. Dx?",
     "a": "Slipped capital femoral epiphysis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -611,7 +611,7 @@ export default [
   {
     "id": "s2fmfast-0056",
     "category": "FM Fast Bullets",
-    "q": "Thickened tissue in the palm and flexion contractures of the fingers. Diagnosis?",
+    "q": "Palm thickening + finger flexion contractures. Dx?",
     "a": "Dupuytren contracture.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -622,7 +622,7 @@ export default [
   {
     "id": "s2fmfast-0057",
     "category": "FM Fast Bullets",
-    "q": "Toddler falls while holding a hand, then holds arm pronated. Diagnosis?",
+    "q": "Toddler + arm pulled, held pronated. Dx?",
     "a": "Radial head subluxation (nursemaid's elbow).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -633,7 +633,7 @@ export default [
   {
     "id": "s2fmfast-0058",
     "category": "FM Fast Bullets",
-    "q": "Child: nursemaid's elbow. Which maneuvers can reduce the radial head subluxation?",
+    "q": "Nursemaid's elbow. Reduction maneuvers?",
     "a": "Hyperpronation or supination-flexion.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -644,7 +644,7 @@ export default [
   {
     "id": "s2fmfast-0059",
     "category": "FM Fast Bullets",
-    "q": "A child falls onto an outstretched hand and has anatomic snuffbox tenderness. What fracture should be suspected?",
+    "q": "Fall on outstretched hand + snuffbox tenderness. Dx?",
     "a": "Scaphoid fracture.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -655,7 +655,7 @@ export default [
   {
     "id": "s2fmfast-0060",
     "category": "FM Fast Bullets",
-    "q": "Fall on outstretched hand + snuffbox tenderness. First imaging?",
+    "q": "Suspected scaphoid fracture. First imaging?",
     "a": "Wrist radiographs.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -666,7 +666,7 @@ export default [
   {
     "id": "s2fmfast-0061",
     "category": "FM Fast Bullets",
-    "q": "Snuffbox tenderness after a fall + negative X-rays. Immediate immobilization?",
+    "q": "Snuffbox tenderness + negative X-rays. Immobilization?",
     "a": "Thumb-spica immobilization.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -677,7 +677,7 @@ export default [
   {
     "id": "s2fmfast-0062",
     "category": "FM Fast Bullets",
-    "q": "For what fracture is a figure-of-eight brace a traditional immobilization option?",
+    "q": "Figure-of-eight brace. For which fracture?",
     "a": "Clavicle fracture. A sling is often preferred in practice.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -688,7 +688,7 @@ export default [
   {
     "id": "s2fmfast-0063",
     "category": "FM Fast Bullets",
-    "q": "Which part of the clavicle fractures most often?",
+    "q": "Most common clavicle fracture site?",
     "a": "The middle third.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -699,7 +699,7 @@ export default [
   {
     "id": "s2fmfast-0064",
     "category": "FM Fast Bullets",
-    "q": "Persistent provoking activity in carpal tunnel syndrome. First conservative treatment?",
+    "q": "Carpal tunnel, provoking activity continues. First conservative Tx?",
     "a": "Wrist splinting.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -710,7 +710,7 @@ export default [
   {
     "id": "s2fmfast-0065",
     "category": "FM Fast Bullets",
-    "q": "Thenar-side paresthesias, dorsal sensation spared. Test for median neuropathy?",
+    "q": "Thenar paresthesias, dorsal sensation spared. Test?",
     "a": "Electrodiagnostic testing.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -721,7 +721,7 @@ export default [
   {
     "id": "s2fmfast-0066",
     "category": "FM Fast Bullets",
-    "q": "Which splint treats mild cubital tunnel syndrome?",
+    "q": "Mild cubital tunnel syndrome. Splint?",
     "a": "An elbow splint to limit flexion.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -732,7 +732,7 @@ export default [
   {
     "id": "s2fmfast-0067",
     "category": "FM Fast Bullets",
-    "q": "Where is the ulnar nerve compressed in cubital tunnel syndrome?",
+    "q": "Cubital tunnel syndrome. Compression site?",
     "a": "At the elbow.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -743,7 +743,7 @@ export default [
   {
     "id": "s2fmfast-0068",
     "category": "FM Fast Bullets",
-    "q": "Where is the ulnar nerve compressed in Guyon canal syndrome?",
+    "q": "Guyon canal syndrome. Compression site?",
     "a": "At the wrist.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -754,7 +754,7 @@ export default [
   {
     "id": "s2fmfast-0069",
     "category": "FM Fast Bullets",
-    "q": "A vegan diet contains no dairy or equivalent fortified alternatives. Which mineral intake deserves attention?",
+    "q": "Vegan, no dairy. Which mineral?",
     "a": "Calcium.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -765,7 +765,7 @@ export default [
   {
     "id": "s2fmfast-0070",
     "category": "FM Fast Bullets",
-    "q": "Older adult: eaten mostly tea and toast for six months and now has macrocytosis. Which vitamin deficiency?",
+    "q": "Tea-and-toast diet + macrocytosis. Deficiency?",
     "a": "Folate (vitamin B9) deficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -776,7 +776,7 @@ export default [
   {
     "id": "s2fmfast-0071",
     "category": "FM Fast Bullets",
-    "q": "A 16-year-old has acute testicular pain with fever and a preserved cremasteric reflex. What diagnosis?",
+    "q": "16M + testicular pain + fever, cremasteric intact. Dx?",
     "a": "Epididymitis. A preserved reflex alone does not exclude torsion.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -787,7 +787,7 @@ export default [
   {
     "id": "s2fmfast-0072",
     "category": "FM Fast Bullets",
-    "q": "What STI organism does this review highlight as a cause of epididymitis in a sexually active younger patient?",
+    "q": "Epididymitis in a young sexually active patient. Which STIs?",
     "a": "Chlamydia trachomatis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -798,7 +798,7 @@ export default [
   {
     "id": "s2fmfast-0073",
     "category": "FM Fast Bullets",
-    "q": "A 16-year-old develops sudden testicular pain and has an absent cremasteric reflex. Which diagnosis must be considered urgently?",
+    "q": "16M + sudden testicular pain, cremasteric absent. Dx?",
     "a": "Testicular torsion.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -809,7 +809,7 @@ export default [
   {
     "id": "s2fmfast-0074",
     "category": "FM Fast Bullets",
-    "q": "A boy has scrotal pain and dark discoloration with a rigid abdomen and reduced bowel sounds. What surgical emergency?",
+    "q": "Scrotal pain + dark discoloration + rigid abdomen. Dx?",
     "a": "Strangulated hernia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -820,7 +820,7 @@ export default [
   {
     "id": "s2fmfast-0075",
     "category": "FM Fast Bullets",
-    "q": "A boy with scrotal pain has a blue dot near the upper testicular pole and a preserved cremasteric reflex. Diagnosis?",
+    "q": "Scrotal pain + blue dot at upper pole. Dx?",
     "a": "Torsion of the appendix testis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -831,7 +831,7 @@ export default [
   {
     "id": "s2fmfast-0076",
     "category": "FM Fast Bullets",
-    "q": "Infant with transilluminating scrotal swelling. What stays patent in a communicating hydrocele?",
+    "q": "Communicating hydrocele. What stays patent?",
     "a": "A patent processus vaginalis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -842,7 +842,7 @@ export default [
   {
     "id": "s2fmfast-0077",
     "category": "FM Fast Bullets",
-    "q": "What is the initial approach to an uncomplicated infant hydrocele?",
+    "q": "Uncomplicated infant hydrocele. Initial approach?",
     "a": "Observation during the first year, since many resolve spontaneously.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -853,7 +853,7 @@ export default [
   {
     "id": "s2fmfast-0078",
     "category": "FM Fast Bullets",
-    "q": "A 3-year-old has a hard testicular nodule. Which germ-cell tumor associated with elevated AFP?",
+    "q": "3M + hard testicular nodule + high AFP. Dx?",
     "a": "Yolk sac tumor.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -864,7 +864,7 @@ export default [
   {
     "id": "s2fmfast-0079",
     "category": "FM Fast Bullets",
-    "q": "Child with a testicular mass, high AFP and high β-hCG. Tumor type?",
+    "q": "Testicular mass + high AFP + high β-hCG. Tumor type?",
     "a": "A mixed germ-cell tumor.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -875,7 +875,7 @@ export default [
   {
     "id": "s2fmfast-0080",
     "category": "FM Fast Bullets",
-    "q": "A 22-year-old has scrotal heaviness and a palpable bag-of-worms mass. Diagnosis?",
+    "q": "Scrotal heaviness + bag-of-worms mass. Dx?",
     "a": "Varicocele.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -886,7 +886,7 @@ export default [
   {
     "id": "s2fmfast-0081",
     "category": "FM Fast Bullets",
-    "q": "Persistent undescended testis. Refer by what corrected age?",
+    "q": "Persistent undescended testis. Refer by what age?",
     "a": "Six months. The source’s 8-month-old is already beyond the observation window.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -897,7 +897,7 @@ export default [
   {
     "id": "s2fmfast-0082",
     "category": "FM Fast Bullets",
-    "q": "Which topical drug is used to treat uncomplicated scabies?",
+    "q": "Scabies. Topical Tx?",
     "a": "Permethrin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -908,7 +908,7 @@ export default [
   {
     "id": "s2fmfast-0083",
     "category": "FM Fast Bullets",
-    "q": "Which topical insecticide is listed for head lice?",
+    "q": "Head lice. Topical insecticide?",
     "a": "Permethrin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -919,7 +919,7 @@ export default [
   {
     "id": "s2fmfast-0084",
     "category": "FM Fast Bullets",
-    "q": "Which topical retinoid does this review list for acne?",
+    "q": "Acne. Topical retinoid?",
     "a": "Tretinoin. Avoid topical retinoids during pregnancy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -930,7 +930,7 @@ export default [
   {
     "id": "s2fmfast-0085",
     "category": "FM Fast Bullets",
-    "q": "A 22-year-old has pain radiating down one arm. What cervical disc disorder?",
+    "q": "Pain radiating down one arm. Dx?",
     "a": "Cervical disc herniation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -941,7 +941,7 @@ export default [
   {
     "id": "s2fmfast-0086",
     "category": "FM Fast Bullets",
-    "q": "A 68-year-old with neck pain has degenerative changes on cervical MRI. Diagnosis?",
+    "q": "68F + neck pain + degenerative cervical MRI. Dx?",
     "a": "Cervical spondylosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -952,7 +952,7 @@ export default [
   {
     "id": "s2fmfast-0087",
     "category": "FM Fast Bullets",
-    "q": "A 58-year-old with long-standing RA develops bilateral arm paresthesias. Which cervical joint complication should be suspected?",
+    "q": "Long-standing RA + bilateral arm paresthesias. Cervical complication?",
     "a": "Atlantoaxial subluxation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -963,7 +963,7 @@ export default [
   {
     "id": "s2fmfast-0088",
     "category": "FM Fast Bullets",
-    "q": "Age 20–39. What LDL level indicates a statin without calculating 10-year risk?",
+    "q": "Age 20-39. What LDL level mandates a statin?",
     "a": "An LDL cholesterol of at least 190 mg/dL.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -974,7 +974,7 @@ export default [
   {
     "id": "s2fmfast-0089",
     "category": "FM Fast Bullets",
-    "q": "Which oral drug does this review list as a common initial option for uncomplicated type 2 diabetes?",
+    "q": "Uncomplicated T2DM. Initial oral drug?",
     "a": "Metformin, when appropriate for the patient.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -985,7 +985,7 @@ export default [
   {
     "id": "s2fmfast-0090",
     "category": "FM Fast Bullets",
-    "q": "What rare acid-base complication can occur with metformin, especially when it accumulates?",
+    "q": "Metformin. Rare acid-base complication?",
     "a": "Lactic acidosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -996,7 +996,7 @@ export default [
   {
     "id": "s2fmfast-0091",
     "category": "FM Fast Bullets",
-    "q": "T2DM on glyburide, A1c 9.6%. Which biguanide can be added?",
+    "q": "T2DM on glyburide, A1c 9.6%. Add which drug?",
     "a": "Metformin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1007,7 +1007,7 @@ export default [
   {
     "id": "s2fmfast-0092",
     "category": "FM Fast Bullets",
-    "q": "In this type 2 diabetes vignette, A1c remains 9.6% despite glyburide and metformin. What treatment escalation?",
+    "q": "T2DM, A1c 9.6% despite glyburide + metformin. Next step?",
     "a": "Insulin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1018,7 +1018,7 @@ export default [
   {
     "id": "s2fmfast-0093",
     "category": "FM Fast Bullets",
-    "q": "A 40-year-old with type 2 diabetes needs medication for elevated blood pressure. Which ACE inhibitor?",
+    "q": "T2DM + hypertension. Which ACE inhibitor?",
     "a": "Enalapril.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1029,7 +1029,7 @@ export default [
   {
     "id": "s2fmfast-0094",
     "category": "FM Fast Bullets",
-    "q": "40-year-old with T2DM and LDL 112 mg/dL. Lipid-lowering drug class?",
+    "q": "T2DM + LDL 112. Lipid-lowering class?",
     "a": "A statin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1040,7 +1040,7 @@ export default [
   {
     "id": "s2fmfast-0095",
     "category": "FM Fast Bullets",
-    "q": "Which test is preferred for TB infection in a person who previously received BCG vaccination?",
+    "q": "Prior BCG vaccination. Preferred TB test?",
     "a": "An interferon-gamma release assay (IGRA).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1051,7 +1051,7 @@ export default [
   {
     "id": "s2fmfast-0096",
     "category": "FM Fast Bullets",
-    "q": "A positive tuberculin skin test. What imaging helps evaluate for active pulmonary tuberculosis?",
+    "q": "Positive PPD. Imaging for active TB?",
     "a": "Chest radiography.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1062,7 +1062,7 @@ export default [
   {
     "id": "s2fmfast-0097",
     "category": "FM Fast Bullets",
-    "q": "Which vitamin is added to isoniazid when indicated to reduce the risk of peripheral neuropathy?",
+    "q": "Peripheral neuropathy on isoniazid. Prevent with which vitamin?",
     "a": "Pyridoxine (vitamin B6).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1073,7 +1073,7 @@ export default [
   {
     "id": "s2fmfast-0098",
     "category": "FM Fast Bullets",
-    "q": "Which toxin-producing E. coli pathotype is classically associated with watery traveler's diarrhea?",
+    "q": "Watery traveler's diarrhea. Which E. coli pathotype?",
     "a": "Enterotoxigenic E. coli (ETEC).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1084,7 +1084,7 @@ export default [
   {
     "id": "s2fmfast-0099",
     "category": "FM Fast Bullets",
-    "q": "Which two common bacterial causes of bloody diarrhea are associated with contaminated poultry?",
+    "q": "Bloody diarrhea from poultry. Which two bacteria?",
     "a": "Campylobacter jejuni and Salmonella.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1095,7 +1095,7 @@ export default [
   {
     "id": "s2fmfast-0100",
     "category": "FM Fast Bullets",
-    "q": "What organism should be suspected in new diarrhea after clindamycin or a broad-spectrum beta-lactam?",
+    "q": "Diarrhea after clindamycin. Organism?",
     "a": "Clostridioides difficile.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1106,7 +1106,7 @@ export default [
   {
     "id": "s2fmfast-0101",
     "category": "FM Fast Bullets",
-    "q": "New unexplained diarrhea after antibiotics. What specimen is tested for toxigenic C. difficile?",
+    "q": "Suspected C. difficile. Which specimen?",
     "a": "Unformed stool, using a toxin-based or other validated testing algorithm.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1117,7 +1117,7 @@ export default [
   {
     "id": "s2fmfast-0102",
     "category": "FM Fast Bullets",
-    "q": "C. diff colitis + high fever + marked abdominal distention. Complication?",
+    "q": "C. diff + fever + marked distention. Complication?",
     "a": "Toxic megacolon.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1128,7 +1128,7 @@ export default [
   {
     "id": "s2fmfast-0103",
     "category": "FM Fast Bullets",
-    "q": "Which oral antibiotic is an accepted alternative to fidaxomicin for initial nonfulminant C. difficile infection?",
+    "q": "Nonfulminant C. difficile. Oral alternative to fidaxomicin?",
     "a": "Vancomycin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1139,7 +1139,7 @@ export default [
   {
     "id": "s2fmfast-0104",
     "category": "FM Fast Bullets",
-    "q": "Which protozoan can cause dysentery in a traveler?",
+    "q": "Dysentery in a traveler. Which protozoan?",
     "a": "Entamoeba histolytica.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1150,7 +1150,7 @@ export default [
   {
     "id": "s2fmfast-0105",
     "category": "FM Fast Bullets",
-    "q": "How do you treat invasive Entamoeba histolytica infection?",
+    "q": "Invasive Entamoeba histolytica. Tx?",
     "a": "Metronidazole followed by a luminal agent, such as paromomycin or iodoquinol.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1161,7 +1161,7 @@ export default [
   {
     "id": "s2fmfast-0106",
     "category": "FM Fast Bullets",
-    "q": "Which virus causes abrupt outbreaks of watery diarrhea in cruise ships and other close quarters?",
+    "q": "Watery diarrhea outbreak on a cruise ship. Virus?",
     "a": "Norovirus.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1172,7 +1172,7 @@ export default [
   {
     "id": "s2fmfast-0107",
     "category": "FM Fast Bullets",
-    "q": "Which virus is a classic cause of watery gastroenteritis in children younger than five?",
+    "q": "Watery gastroenteritis in a child under 5. Virus?",
     "a": "Rotavirus.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1183,7 +1183,7 @@ export default [
   {
     "id": "s2fmfast-0108",
     "category": "FM Fast Bullets",
-    "q": "Which invasive enteric bacterium does this review list as a cause of bloody diarrhea?",
+    "q": "Bloody diarrhea. Which invasive enteric bacterium?",
     "a": "Shigella.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1194,7 +1194,7 @@ export default [
   {
     "id": "s2fmfast-0109",
     "category": "FM Fast Bullets",
-    "q": "Child: bloody diarrhea with right-lower-quadrant pain that mimics appendicitis. Which organism is linked to this pattern?",
+    "q": "Bloody diarrhea + RLQ pain mimicking appendicitis. Organism?",
     "a": "Yersinia enterocolitica.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1205,7 +1205,7 @@ export default [
   {
     "id": "s2fmfast-0110",
     "category": "FM Fast Bullets",
-    "q": "Reactive arthritis follows an acute bloody diarrheal illness. Which bacterial triggers are listed?",
+    "q": "Reactive arthritis after bloody diarrhea. Which triggers?",
     "a": "Yersinia, Campylobacter, Shigella, or Salmonella.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1216,7 +1216,7 @@ export default [
   {
     "id": "s2fmfast-0111",
     "category": "FM Fast Bullets",
-    "q": "Which common bacterial cause of gastroenteritis can precede Guillain-Barré syndrome?",
+    "q": "Gastroenteritis preceding Guillain-Barré. Organism?",
     "a": "Campylobacter jejuni.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1227,7 +1227,7 @@ export default [
   {
     "id": "s2fmfast-0112",
     "category": "FM Fast Bullets",
-    "q": "What CSF pattern supports Guillain-Barré syndrome?",
+    "q": "Guillain-Barré. CSF pattern?",
     "a": "High protein with a normal cell count (albuminocytologic dissociation).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1238,7 +1238,7 @@ export default [
   {
     "id": "s2fmfast-0113",
     "category": "FM Fast Bullets",
-    "q": "Which electrodiagnostic tests can support a diagnosis of Guillain-Barré syndrome?",
+    "q": "Guillain-Barré. Which electrodiagnostic tests?",
     "a": "Nerve conduction studies and electromyography.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1249,7 +1249,7 @@ export default [
   {
     "id": "s2fmfast-0114",
     "category": "FM Fast Bullets",
-    "q": "When an exercise stress test is indicated and the baseline ECG is interpretable, what simple test can assess for inducible ischemia?",
+    "q": "Inducible ischemia, interpretable ECG. Which stress test?",
     "a": "Exercise ECG stress testing.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1260,7 +1260,7 @@ export default [
   {
     "id": "s2fmfast-0115",
     "category": "FM Fast Bullets",
-    "q": "Suspected ischemia + uninterpretable baseline ECG. Which imaging stress test?",
+    "q": "Suspected ischemia + uninterpretable ECG. Stress test?",
     "a": "Stress echocardiography.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1271,7 +1271,7 @@ export default [
   {
     "id": "s2fmfast-0116",
     "category": "FM Fast Bullets",
-    "q": "If a patient cannot exercise, which drug treats pharmacologic stress echocardiography?",
+    "q": "Cannot exercise. Drug for stress echo?",
     "a": "Dobutamine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1282,7 +1282,7 @@ export default [
   {
     "id": "s2fmfast-0117",
     "category": "FM Fast Bullets",
-    "q": "Which inflammatory cardiac condition causes diffuse rather than territorial ST-segment elevations?",
+    "q": "Diffuse ST elevations. Dx?",
     "a": "Acute pericarditis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1293,7 +1293,7 @@ export default [
   {
     "id": "s2fmfast-0118",
     "category": "FM Fast Bullets",
-    "q": "Which anti-inflammatory drug class is a usual first-line component of acute pericarditis treatment?",
+    "q": "Acute pericarditis. First-line drug class?",
     "a": "An NSAID, typically with colchicine when appropriate.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1304,7 +1304,7 @@ export default [
   {
     "id": "s2fmfast-0119",
     "category": "FM Fast Bullets",
-    "q": "Central chest pain worsens when supine and improves when the patient leans forward. Diagnosis?",
+    "q": "Chest pain worse supine, better leaning forward. Dx?",
     "a": "Acute pericarditis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1315,7 +1315,7 @@ export default [
   {
     "id": "s2fmfast-0120",
     "category": "FM Fast Bullets",
-    "q": "Lateral chest wall pain after a viral infection with an elevated CK. What intercostal myalgia syndrome?",
+    "q": "Chest wall pain after viral illness + high CK. Dx?",
     "a": "Pleurodynia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1326,7 +1326,7 @@ export default [
   {
     "id": "s2fmfast-0121",
     "category": "FM Fast Bullets",
-    "q": "Which infarct location should be considered when anterior ECG leads show reciprocal ST depression?",
+    "q": "Anterior leads show reciprocal ST depression. Infarct location?",
     "a": "Posterior myocardial infarction.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1337,7 +1337,7 @@ export default [
   {
     "id": "s2fmfast-0122",
     "category": "FM Fast Bullets",
-    "q": "What underlying finding produces classic electrical alternans on ECG?",
+    "q": "Electrical alternans. Underlying finding?",
     "a": "A large pericardial effusion.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1348,7 +1348,7 @@ export default [
   {
     "id": "s2fmfast-0123",
     "category": "FM Fast Bullets",
-    "q": "Obstructive shock + marked inspiratory fall in systolic BP. Pericardial cause?",
+    "q": "Obstructive shock + pulsus paradoxus. Pericardial cause?",
     "a": "Cardiac tamponade.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1359,7 +1359,7 @@ export default [
   {
     "id": "s2fmfast-0124",
     "category": "FM Fast Bullets",
-    "q": "Which three findings make up Beck's triad in cardiac tamponade?",
+    "q": "Beck triad. Which three findings?",
     "a": "Hypotension, muffled heart sounds, and jugular venous distension.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1370,7 +1370,7 @@ export default [
   {
     "id": "s2fmfast-0125",
     "category": "FM Fast Bullets",
-    "q": "Hemodynamically significant cardiac tamponade. What urgent procedure can relieve the pressure?",
+    "q": "Tamponade. Urgent procedure?",
     "a": "Pericardiocentesis. Surgical drainage may be needed in selected cases.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1381,7 +1381,7 @@ export default [
   {
     "id": "s2fmfast-0126",
     "category": "FM Fast Bullets",
-    "q": "When it will not delay emergency drainage, what bedside imaging test confirms suspected cardiac tamponade?",
+    "q": "Tamponade. Bedside imaging if no delay?",
     "a": "Echocardiography.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1392,7 +1392,7 @@ export default [
   {
     "id": "s2fmfast-0127",
     "category": "FM Fast Bullets",
-    "q": "In this review's atypical community-acquired pneumonia example with bilateral infiltrates, which organism is favored?",
+    "q": "Atypical CAP + bilateral infiltrates. Organism?",
     "a": "Mycoplasma pneumoniae. The radiograph alone does not identify the pathogen.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1403,7 +1403,7 @@ export default [
   {
     "id": "s2fmfast-0128",
     "category": "FM Fast Bullets",
-    "q": "Which classic bacterial pathogen causes community-acquired pneumonia with lobar consolidation?",
+    "q": "CAP with lobar consolidation. Classic pathogen?",
     "a": "Streptococcus pneumoniae.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1414,7 +1414,7 @@ export default [
   {
     "id": "s2fmfast-0129",
     "category": "FM Fast Bullets",
-    "q": "In the source vignette, an interstitial pattern is emphasized over lobar findings. Which atypical pneumonia pathogen is favored?",
+    "q": "Interstitial pattern on CXR. Which atypical pathogen?",
     "a": "Mycoplasma pneumoniae.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1425,7 +1425,7 @@ export default [
   {
     "id": "s2fmfast-0130",
     "category": "FM Fast Bullets",
-    "q": "Outpatient CAP, low-risk adult, low local macrolide resistance. Which macrolide?",
+    "q": "Outpatient CAP, low macrolide resistance. Which macrolide?",
     "a": "Azithromycin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1436,7 +1436,7 @@ export default [
   {
     "id": "s2fmfast-0131",
     "category": "FM Fast Bullets",
-    "q": "CAP after recent antibiotics; avoid repeating a macrolide. Which alternative class in this case?",
+    "q": "CAP after recent macrolide. Alternative class?",
     "a": "Respiratory fluoroquinolone, if appropriate.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1447,7 +1447,7 @@ export default [
   {
     "id": "s2fmfast-0132",
     "category": "FM Fast Bullets",
-    "q": "Which organism does this review highlight as a frequent respiratory pathogen in younger children with cystic fibrosis?",
+    "q": "Young child with CF. Frequent respiratory pathogen?",
     "a": "Staphylococcus aureus.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1458,7 +1458,7 @@ export default [
   {
     "id": "s2fmfast-0133",
     "category": "FM Fast Bullets",
-    "q": "Which gram-negative organism becomes increasingly common in CF respiratory cultures with age?",
+    "q": "Older CF patient. Respiratory pathogen?",
     "a": "Pseudomonas aeruginosa.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1469,7 +1469,7 @@ export default [
   {
     "id": "s2fmfast-0134",
     "category": "FM Fast Bullets",
-    "q": "Which bacterial superinfection is classically associated with pneumonia after influenza?",
+    "q": "Pneumonia after influenza. Which superinfection?",
     "a": "Staphylococcus aureus.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1480,7 +1480,7 @@ export default [
   {
     "id": "s2fmfast-0135",
     "category": "FM Fast Bullets",
-    "q": "Pneumonia after rabbit exposure. Which zoonotic bacterium should be considered?",
+    "q": "Pneumonia after rabbit exposure. Organism?",
     "a": "Francisella tularensis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1491,7 +1491,7 @@ export default [
   {
     "id": "s2fmfast-0136",
     "category": "FM Fast Bullets",
-    "q": "Atypical pneumonia after cattle exposure. Which organism causes this form of Q fever?",
+    "q": "Pneumonia after cattle exposure. Organism?",
     "a": "Coxiella burnetii.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1502,7 +1502,7 @@ export default [
   {
     "id": "s2fmfast-0137",
     "category": "FM Fast Bullets",
-    "q": "Atypical pneumonia after bird exposure. Which organism causes psittacosis?",
+    "q": "Pneumonia after bird exposure. Organism?",
     "a": "Chlamydia psittaci.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1513,7 +1513,7 @@ export default [
   {
     "id": "s2fmfast-0138",
     "category": "FM Fast Bullets",
-    "q": "Which medication alkalinizes the urine to enhance salicylate elimination in clinically significant aspirin toxicity?",
+    "q": "Aspirin toxicity. Which drug alkalinizes urine?",
     "a": "Sodium bicarbonate.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1524,7 +1524,7 @@ export default [
   {
     "id": "s2fmfast-0139",
     "category": "FM Fast Bullets",
-    "q": "Which drug class, represented by amitriptyline, treats painful diabetic neuropathy?",
+    "q": "Painful diabetic neuropathy. Which drug class?",
     "a": "Tricyclic antidepressants.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1535,7 +1535,7 @@ export default [
   {
     "id": "s2fmfast-0140",
     "category": "FM Fast Bullets",
-    "q": "Which anticonvulsant used for neuropathic pain does this review list for persistent pain after shingles?",
+    "q": "Postherpetic neuralgia. Which anticonvulsant?",
     "a": "Gabapentin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1546,7 +1546,7 @@ export default [
   {
     "id": "s2fmfast-0141",
     "category": "FM Fast Bullets",
-    "q": "In the review vignette, an older adult has painful diabetic neuropathy despite carbamazepine and gabapentin. Which TCA is selected?",
+    "q": "Diabetic neuropathy refractory to carbamazepine + gabapentin. Which TCA?",
     "a": "Nortriptyline. In older adults, weigh the risks of anticholinergic effects and orthostasis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1557,7 +1557,7 @@ export default [
   {
     "id": "s2fmfast-0142",
     "category": "FM Fast Bullets",
-    "q": "Brief unilateral facial pain triggered by brushing teeth. Diagnosis?",
+    "q": "Facial pain triggered by brushing teeth. Dx?",
     "a": "Trigeminal neuralgia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1568,7 +1568,7 @@ export default [
   {
     "id": "s2fmfast-0143",
     "category": "FM Fast Bullets",
-    "q": "What inhaled therapy can abort an acute cluster headache attack?",
+    "q": "Acute cluster headache. Abortive inhaled therapy?",
     "a": "High-flow 100% oxygen.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1579,7 +1579,7 @@ export default [
   {
     "id": "s2fmfast-0144",
     "category": "FM Fast Bullets",
-    "q": "Which medication helps prevent recurrent trigeminal neuralgia attacks?",
+    "q": "Trigeminal neuralgia. Prevention?",
     "a": "Carbamazepine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1590,7 +1590,7 @@ export default [
   {
     "id": "s2fmfast-0145",
     "category": "FM Fast Bullets",
-    "q": "In the migraine review sequence, which drug class is used to abort an attack if an NSAID is inadequate?",
+    "q": "Migraine, NSAID inadequate. Abortive class?",
     "a": "A triptan, when appropriate.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1601,7 +1601,7 @@ export default [
   {
     "id": "s2fmfast-0146",
     "category": "FM Fast Bullets",
-    "q": "A 32-year-old has a diffuse headache relieved by acetaminophen and sleep. What primary headache syndrome?",
+    "q": "Diffuse headache relieved by acetaminophen + sleep. Dx?",
     "a": "Tension-type headache.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1612,7 +1612,7 @@ export default [
   {
     "id": "s2fmfast-0147",
     "category": "FM Fast Bullets",
-    "q": "Which beta blocker can treat hypertension and help prevent migraine attacks in the same patient?",
+    "q": "HTN + migraines. Which beta blocker?",
     "a": "Propranolol.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1623,7 +1623,7 @@ export default [
   {
     "id": "s2fmfast-0148",
     "category": "FM Fast Bullets",
-    "q": "What class of drug treats active, moderate-to-severe Graves orbitopathy?",
+    "q": "Active Graves orbitopathy. Drug class?",
     "a": "Glucocorticoids.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1634,7 +1634,7 @@ export default [
   {
     "id": "s2fmfast-0149",
     "category": "FM Fast Bullets",
-    "q": "What substance accumulates in orbital tissue in Graves orbitopathy?",
+    "q": "Graves orbitopathy. What accumulates in orbital tissue?",
     "a": "Glycosaminoglycans.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1645,7 +1645,7 @@ export default [
   {
     "id": "s2fmfast-0150",
     "category": "FM Fast Bullets",
-    "q": "A thyrotoxic patient develops high fever and acute systemic decompensation. What endocrine emergency does this suggest?",
+    "q": "Thyrotoxic + high fever + decompensation. Dx?",
     "a": "Thyroid storm.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1656,7 +1656,7 @@ export default [
   {
     "id": "s2fmfast-0151",
     "category": "FM Fast Bullets",
-    "q": "What acute effect does a high iodide load have on thyroid hormone synthesis?",
+    "q": "High iodide load. Acute effect on thyroid synthesis?",
     "a": "Transient inhibition of synthesis (Wolff-Chaikoff effect).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1667,7 +1667,7 @@ export default [
   {
     "id": "s2fmfast-0152",
     "category": "FM Fast Bullets",
-    "q": "What TSH and free T4 pattern is typical of overt primary hypothyroidism from Hashimoto thyroiditis?",
+    "q": "Hashimoto, overt hypothyroid. TSH and free T4?",
     "a": "High TSH and low free T4.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1678,7 +1678,7 @@ export default [
   {
     "id": "s2fmfast-0153",
     "category": "FM Fast Bullets",
-    "q": "Which thyroid autoantibodies are associated with Hashimoto thyroiditis?",
+    "q": "Hashimoto. Which autoantibodies?",
     "a": "Anti-thyroid peroxidase and anti-thyroglobulin antibodies.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1689,7 +1689,7 @@ export default [
   {
     "id": "s2fmfast-0154",
     "category": "FM Fast Bullets",
-    "q": "What cellular infiltrate is characteristic of Hashimoto thyroiditis on histology?",
+    "q": "Hashimoto. Histology infiltrate?",
     "a": "Lymphocytic infiltration.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1700,7 +1700,7 @@ export default [
   {
     "id": "s2fmfast-0155",
     "category": "FM Fast Bullets",
-    "q": "What hormone replacement treats overt hypothyroidism due to Hashimoto thyroiditis?",
+    "q": "Hashimoto hypothyroidism. Replacement?",
     "a": "Levothyroxine (synthetic T4).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1711,7 +1711,7 @@ export default [
   {
     "id": "s2fmfast-0156",
     "category": "FM Fast Bullets",
-    "q": "Which autoimmune thyroid disorder can cause hypothyroidism and low mood in an adult?",
+    "q": "Hypothyroidism + low mood. Which thyroid disorder?",
     "a": "Hashimoto thyroiditis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1722,7 +1722,7 @@ export default [
   {
     "id": "s2fmfast-0157",
     "category": "FM Fast Bullets",
-    "q": "A patient with hypothyroidism has proximal weakness and an elevated CK. What muscle complication does this suggest?",
+    "q": "Hypothyroidism + proximal weakness + high CK. Complication?",
     "a": "Hypothyroid myopathy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1733,7 +1733,7 @@ export default [
   {
     "id": "s2fmfast-0158",
     "category": "FM Fast Bullets",
-    "q": "An adult with difficulty rising from a chair has a relatively slow pulse. Which thyroid dysfunction can produce both findings?",
+    "q": "Difficulty rising from chair + slow pulse. Dx?",
     "a": "Hypothyroidism.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1744,7 +1744,7 @@ export default [
   {
     "id": "s2fmfast-0159",
     "category": "FM Fast Bullets",
-    "q": "Bradycardia, high cholesterol, elevated AST. Check for which endocrine disorder?",
+    "q": "Bradycardia + high cholesterol + high AST. Check for?",
     "a": "Hypothyroidism.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1755,7 +1755,7 @@ export default [
   {
     "id": "s2fmfast-0160",
     "category": "FM Fast Bullets",
-    "q": "Which thyroid malignancy is associated with long-standing Hashimoto thyroiditis?",
+    "q": "Long-standing Hashimoto. Associated thyroid malignancy?",
     "a": "Primary thyroid lymphoma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1766,7 +1766,7 @@ export default [
   {
     "id": "s2fmfast-0161",
     "category": "FM Fast Bullets",
-    "q": "An adult develops a very tender thyroid after a viral illness. Diagnosis?",
+    "q": "Tender thyroid after viral illness. Dx?",
     "a": "Subacute granulomatous (de Quervain) thyroiditis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1777,7 +1777,7 @@ export default [
   {
     "id": "s2fmfast-0162",
     "category": "FM Fast Bullets",
-    "q": "What happens to radioactive iodine uptake during the thyrotoxic phase of subacute thyroiditis?",
+    "q": "Subacute thyroiditis, thyrotoxic phase. Radioiodine uptake?",
     "a": "Uptake is low.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1788,7 +1788,7 @@ export default [
   {
     "id": "s2fmfast-0163",
     "category": "FM Fast Bullets",
-    "q": "Painful subacute thyroiditis during thyrotoxic phase. TSH and thyroid hormone levels?",
+    "q": "Subacute thyroiditis, thyrotoxic phase. TSH and T4?",
     "a": "Low TSH with elevated thyroid hormone levels.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1799,7 +1799,7 @@ export default [
   {
     "id": "s2fmfast-0164",
     "category": "FM Fast Bullets",
-    "q": "What class of drug is usually tried first for pain in mild subacute thyroiditis?",
+    "q": "Mild subacute thyroiditis pain. First drug class?",
     "a": "An NSAID, such as aspirin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1810,7 +1810,7 @@ export default [
   {
     "id": "s2fmfast-0165",
     "category": "FM Fast Bullets",
-    "q": "Which two medications can disrupt thyroid function and are associated with thyroiditis?",
+    "q": "Which two drugs cause thyroiditis?",
     "a": "Amiodarone and lithium.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1821,7 +1821,7 @@ export default [
   {
     "id": "s2fmfast-0166",
     "category": "FM Fast Bullets",
-    "q": "When excess external thyroid hormone causes thyrotoxicosis, is thyroid radioactive iodine uptake increased or decreased?",
+    "q": "Exogenous thyroid hormone. Radioiodine uptake?",
     "a": "Decreased.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1832,7 +1832,7 @@ export default [
   {
     "id": "s2fmfast-0167",
     "category": "FM Fast Bullets",
-    "q": "After exogenous T3, does serum T4 rise through conversion of T3 back to T4?",
+    "q": "Excess exogenous T3. Does T4 rise?",
     "a": "No. Peripheral conversion runs from T4 to T3, not the reverse.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1843,7 +1843,7 @@ export default [
   {
     "id": "s2fmfast-0168",
     "category": "FM Fast Bullets",
-    "q": "What happens to pituitary TSH after excess exogenous thyroxine (T4)?",
+    "q": "Excess exogenous T4. Effect on TSH?",
     "a": "TSH falls through negative feedback.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1854,7 +1854,7 @@ export default [
   {
     "id": "s2fmfast-0169",
     "category": "FM Fast Bullets",
-    "q": "Is reverse T3 biologically active as a thyroid hormone?",
+    "q": "Is reverse T3 active?",
     "a": "No. Reverse T3 is an inactive T4 metabolite.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1865,7 +1865,7 @@ export default [
   {
     "id": "s2fmfast-0170",
     "category": "FM Fast Bullets",
-    "q": "What typically happens to reverse T3 in nonthyroidal illness syndrome?",
+    "q": "Nonthyroidal illness. Reverse T3?",
     "a": "It can rise.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1876,7 +1876,7 @@ export default [
   {
     "id": "s2fmfast-0171",
     "category": "FM Fast Bullets",
-    "q": "What TSH and free T4 pattern defines subclinical primary hypothyroidism?",
+    "q": "Subclinical hypothyroidism. TSH and free T4?",
     "a": "Elevated TSH with a normal free T4.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1887,7 +1887,7 @@ export default [
   {
     "id": "s2fmfast-0172",
     "category": "FM Fast Bullets",
-    "q": "What persistent TSH level in a nonpregnant adult with normal free T4 generally favors treatment for subclinical hypothyroidism?",
+    "q": "Subclinical hypothyroidism. What TSH favors treatment?",
     "a": "A TSH above 10 mIU/L.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1898,7 +1898,7 @@ export default [
   {
     "id": "s2fmfast-0173",
     "category": "FM Fast Bullets",
-    "q": "Which first blood test for suspected primary thyroid dysfunction?",
+    "q": "Suspected thyroid dysfunction. First test?",
     "a": "TSH.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1909,7 +1909,7 @@ export default [
   {
     "id": "s2fmfast-0174",
     "category": "FM Fast Bullets",
-    "q": "If screening TSH is elevated, which thyroid hormone measurement distinguishes overt from subclinical hypothyroidism?",
+    "q": "High TSH. Which test distinguishes overt from subclinical?",
     "a": "Free T4.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1920,7 +1920,7 @@ export default [
   {
     "id": "s2fmfast-0175",
     "category": "FM Fast Bullets",
-    "q": "What does free T4 measure that total T4 does not isolate?",
+    "q": "What does free T4 isolate that total T4 does not?",
     "a": "The unbound fraction of thyroxine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1931,7 +1931,7 @@ export default [
   {
     "id": "s2fmfast-0176",
     "category": "FM Fast Bullets",
-    "q": "What does the rise in estrogen during pregnancy do to thyroid-binding globulin?",
+    "q": "Pregnancy. Effect of estrogen on TBG?",
     "a": "It increases hepatic production of thyroid-binding globulin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1942,7 +1942,7 @@ export default [
   {
     "id": "s2fmfast-0177",
     "category": "FM Fast Bullets",
-    "q": "Which hormone can stimulate the TSH receptor and cause transient thyrotoxicosis early in pregnancy?",
+    "q": "Early pregnancy thyrotoxicosis. Which hormone stimulates TSH receptor?",
     "a": "hCG.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1953,7 +1953,7 @@ export default [
   {
     "id": "s2fmfast-0178",
     "category": "FM Fast Bullets",
-    "q": "What change in levothyroxine requirements should be anticipated when someone with treated hypothyroidism becomes pregnant?",
+    "q": "Treated hypothyroidism becomes pregnant. Levothyroxine need?",
     "a": "The dose often needs to increase, guided by TSH monitoring.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1964,7 +1964,7 @@ export default [
   {
     "id": "s2fmfast-0179",
     "category": "FM Fast Bullets",
-    "q": "When a pregnant patient needs an antithyroid drug for Graves disease, which is preferred in the first trimester?",
+    "q": "Graves disease, first trimester. Preferred antithyroid drug?",
     "a": "Propylthiouracil (PTU).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1975,7 +1975,7 @@ export default [
   {
     "id": "s2fmfast-0180",
     "category": "FM Fast Bullets",
-    "q": "A patient taking an antithyroid drug develops mouth ulcers. Which serious blood count abnormality should be suspected?",
+    "q": "Antithyroid drug + mouth ulcers. Which blood abnormality?",
     "a": "Agranulocytosis (severe neutropenia).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1986,7 +1986,7 @@ export default [
   {
     "id": "s2fmfast-0181",
     "category": "FM Fast Bullets",
-    "q": "Child: normal free T4 but low total T4. What carrier-protein deficiency can explain the discrepancy?",
+    "q": "Normal free T4, low total T4. Deficiency?",
     "a": "Thyroid-binding globulin deficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -1997,7 +1997,7 @@ export default [
   {
     "id": "s2fmfast-0182",
     "category": "FM Fast Bullets",
-    "q": "Infant: hypotonia, a protruding tongue, and abdominal distention. What endocrine disorder can cause this pattern?",
+    "q": "Infant + hypotonia + protruding tongue + distention. Dx?",
     "a": "Congenital hypothyroidism.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2008,7 +2008,7 @@ export default [
   {
     "id": "s2fmfast-0183",
     "category": "FM Fast Bullets",
-    "q": "Which nutritional deficiency can cause congenital hypothyroidism in iodine-deficient populations?",
+    "q": "Congenital hypothyroidism, iodine-deficient region. Deficiency?",
     "a": "Iodine deficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2019,7 +2019,7 @@ export default [
   {
     "id": "s2fmfast-0184",
     "category": "FM Fast Bullets",
-    "q": "Which nodular thyroid disorder is a common cause of hyperthyroidism in older adults?",
+    "q": "Older adult hyperthyroidism. Which nodular disorder?",
     "a": "Toxic multinodular goiter.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2030,7 +2030,7 @@ export default [
   {
     "id": "s2fmfast-0185",
     "category": "FM Fast Bullets",
-    "q": "Suspected thyroid nodule. Which part of the neck exam checks for it?",
+    "q": "Thyroid nodule. Which part of the neck exam?",
     "a": "Palpation of the thyroid gland.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2041,7 +2041,7 @@ export default [
   {
     "id": "s2fmfast-0186",
     "category": "FM Fast Bullets",
-    "q": "A thyroid nodule and a nonsuppressed TSH. What imaging study characterizes the nodule before deciding whether to biopsy?",
+    "q": "Thyroid nodule + nonsuppressed TSH. Imaging before biopsy?",
     "a": "Thyroid ultrasound.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2052,7 +2052,7 @@ export default [
   {
     "id": "s2fmfast-0187",
     "category": "FM Fast Bullets",
-    "q": "Which oral antiviral is listed for uncomplicated herpes zoster in an immunocompetent patient?",
+    "q": "Uncomplicated herpes zoster. Oral antiviral?",
     "a": "Acyclovir.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2063,7 +2063,7 @@ export default [
   {
     "id": "s2fmfast-0188",
     "category": "FM Fast Bullets",
-    "q": "Suspected giant cell arteritis. What treatment should not wait for biopsy?",
+    "q": "Suspected giant cell arteritis. Treatment before biopsy?",
     "a": "Glucocorticoids.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2074,7 +2074,7 @@ export default [
   {
     "id": "s2fmfast-0189",
     "category": "FM Fast Bullets",
-    "q": "Why can giant cell arteritis cause jaw pain with chewing?",
+    "q": "Giant cell arteritis. Why jaw pain with chewing?",
     "a": "Ischemia of the muscles of mastication causes jaw claudication.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2085,7 +2085,7 @@ export default [
   {
     "id": "s2fmfast-0190",
     "category": "FM Fast Bullets",
-    "q": "A patient with giant cell arteritis has proximal aching and stiffness. What associated rheumatologic syndrome should be considered?",
+    "q": "Giant cell arteritis + proximal aching. Associated syndrome?",
     "a": "Polymyalgia rheumatica.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2096,7 +2096,7 @@ export default [
   {
     "id": "s2fmfast-0191",
     "category": "FM Fast Bullets",
-    "q": "Which anti-inflammatory drug class is standard initial treatment for polymyalgia rheumatica?",
+    "q": "Polymyalgia rheumatica. Initial drug class?",
     "a": "Oral glucocorticoids.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2107,7 +2107,7 @@ export default [
   {
     "id": "s2fmfast-0192",
     "category": "FM Fast Bullets",
-    "q": "How do muscle strength findings distinguish PMR from polymyositis?",
+    "q": "PMR vs polymyositis. Strength findings?",
     "a": "Strength is preserved in PMR; polymyositis causes true proximal weakness.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2118,7 +2118,7 @@ export default [
   {
     "id": "s2fmfast-0193",
     "category": "FM Fast Bullets",
-    "q": "Which physical finding distinguishes dermatomyositis from polymyositis?",
+    "q": "Dermatomyositis vs polymyositis. Distinguishing finding?",
     "a": "A characteristic rash, such as heliotrope discoloration or Gottron papules.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2129,7 +2129,7 @@ export default [
   {
     "id": "s2fmfast-0194",
     "category": "FM Fast Bullets",
-    "q": "Which two antibodies are listed for evaluation of suspected inflammatory myopathy?",
+    "q": "Suspected inflammatory myopathy. Which two antibodies?",
     "a": "Anti-Jo-1 and anti-Mi-2.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2140,7 +2140,7 @@ export default [
   {
     "id": "s2fmfast-0195",
     "category": "FM Fast Bullets",
-    "q": "Why can heart failure lead to dilutional hyponatremia despite total fluid overload?",
+    "q": "Why does heart failure cause dilutional hyponatremia?",
     "a": "Low effective arterial volume triggers baroreceptor-mediated ADH release and water retention.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2151,7 +2151,7 @@ export default [
   {
     "id": "s2fmfast-0196",
     "category": "FM Fast Bullets",
-    "q": "After what age does persistent nighttime bedwetting meet the age threshold for enuresis?",
+    "q": "Enuresis. Above what age?",
     "a": "Age five or older.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2162,7 +2162,7 @@ export default [
   {
     "id": "s2fmfast-0197",
     "category": "FM Fast Bullets",
-    "q": "A 6-year-old has uncomplicated nocturnal enuresis. What broad approach does the review recommend trying first?",
+    "q": "Uncomplicated nocturnal enuresis. First approach?",
     "a": "Behavioral measures and positive reinforcement.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2173,7 +2173,7 @@ export default [
   {
     "id": "s2fmfast-0198",
     "category": "FM Fast Bullets",
-    "q": "Progressive hypertension + known systemic atherosclerosis. Renovascular cause?",
+    "q": "Progressive HTN + atherosclerosis. Renovascular cause?",
     "a": "Atherosclerotic renal artery stenosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2184,7 +2184,7 @@ export default [
   {
     "id": "s2fmfast-0199",
     "category": "FM Fast Bullets",
-    "q": "A young woman has hypertension with high renin and aldosterone. What nonatherosclerotic cause of renal artery stenosis?",
+    "q": "HTN + high renin + high aldosterone. Nonatherosclerotic cause?",
     "a": "Fibromuscular dysplasia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2195,7 +2195,7 @@ export default [
   {
     "id": "s2fmfast-0200",
     "category": "FM Fast Bullets",
-    "q": "Which antihypertensive drug classes can cause a substantial creatinine rise in bilateral renal artery stenosis?",
+    "q": "Bilateral renal artery stenosis. Which drug classes raise creatinine?",
     "a": "ACE inhibitors and angiotensin receptor blockers.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2206,7 +2206,7 @@ export default [
   {
     "id": "s2fmfast-0201",
     "category": "FM Fast Bullets",
-    "q": "Which catheter-based intervention can treat selected cases of renovascular hypertension from renal fibromuscular dysplasia?",
+    "q": "Fibromuscular dysplasia. Which catheter intervention?",
     "a": "Percutaneous renal artery angioplasty.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2217,7 +2217,7 @@ export default [
   {
     "id": "s2fmfast-0202",
     "category": "FM Fast Bullets",
-    "q": "What clinical score estimates the likelihood of group A streptococcal pharyngitis?",
+    "q": "Suspected strep pharyngitis. Which clinical score?",
     "a": "The Centor score.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2228,7 +2228,7 @@ export default [
   {
     "id": "s2fmfast-0203",
     "category": "FM Fast Bullets",
-    "q": "Which IV drug treats sodium channel blockade and QRS widening in tricyclic antidepressant toxicity?",
+    "q": "TCA toxicity with wide QRS. IV drug?",
     "a": "Sodium bicarbonate.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2239,7 +2239,7 @@ export default [
   {
     "id": "s2fmfast-0204",
     "category": "FM Fast Bullets",
-    "q": "Ataxia, confusion, and ophthalmoplegia. What acute thiamine-deficiency syndrome does this suggest?",
+    "q": "Ataxia + confusion + ophthalmoplegia. Dx?",
     "a": "Wernicke encephalopathy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2250,7 +2250,7 @@ export default [
   {
     "id": "s2fmfast-0205",
     "category": "FM Fast Bullets",
-    "q": "A patient with chronic alcohol use has severe amnesia and confabulation. Diagnosis?",
+    "q": "Chronic alcohol use + amnesia + confabulation. Dx?",
     "a": "Korsakoff syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2261,7 +2261,7 @@ export default [
   {
     "id": "s2fmfast-0206",
     "category": "FM Fast Bullets",
-    "q": "Which paired diencephalic structures are classically damaged in Wernicke-Korsakoff syndrome?",
+    "q": "Wernicke-Korsakoff. Which structures are damaged?",
     "a": "The mammillary bodies.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2272,7 +2272,7 @@ export default [
   {
     "id": "s2fmfast-0207",
     "category": "FM Fast Bullets",
-    "q": "Multiparity + descent of the urethrovesical junction. Type of incontinence?",
+    "q": "Multiparity + urethrovesical descent. Incontinence type?",
     "a": "Stress urinary incontinence.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2283,7 +2283,7 @@ export default [
   {
     "id": "s2fmfast-0208",
     "category": "FM Fast Bullets",
-    "q": "What is a first-line conservative treatment for stress urinary incontinence?",
+    "q": "Stress incontinence. First-line conservative Tx?",
     "a": "Pelvic floor muscle training (Kegel exercises).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2294,7 +2294,7 @@ export default [
   {
     "id": "s2fmfast-0209",
     "category": "FM Fast Bullets",
-    "q": "Which type of urinary incontinence is caused by involuntary detrusor contractions?",
+    "q": "Involuntary detrusor contractions. Incontinence type?",
     "a": "Urge incontinence.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2305,7 +2305,7 @@ export default [
   {
     "id": "s2fmfast-0210",
     "category": "FM Fast Bullets",
-    "q": "Sudden urinary urgency and leakage while unlocking the front door. Which incontinence does this scenario suggest?",
+    "q": "Leakage with sudden urgency at the front door. Incontinence type?",
     "a": "Urge incontinence.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2316,7 +2316,7 @@ export default [
   {
     "id": "s2fmfast-0211",
     "category": "FM Fast Bullets",
-    "q": "Which type of incontinence can occur when multiple sclerosis causes detrusor overactivity?",
+    "q": "MS + detrusor overactivity. Incontinence type?",
     "a": "Urge incontinence.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2327,7 +2327,7 @@ export default [
   {
     "id": "s2fmfast-0212",
     "category": "FM Fast Bullets",
-    "q": "Which beta-3 agonist is used to treat overactive bladder and urge incontinence?",
+    "q": "Overactive bladder. Which beta-3 agonist?",
     "a": "Mirabegron.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2338,7 +2338,7 @@ export default [
   {
     "id": "s2fmfast-0213",
     "category": "FM Fast Bullets",
-    "q": "Which urinary incontinence is suggested by leakage with a large postvoid residual?",
+    "q": "Leakage + large postvoid residual. Incontinence type?",
     "a": "Overflow incontinence.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2349,7 +2349,7 @@ export default [
   {
     "id": "s2fmfast-0214",
     "category": "FM Fast Bullets",
-    "q": "Diabetic autonomic neuropathy causes an underactive bladder with retention and leakage. Which incontinence results?",
+    "q": "Diabetic underactive bladder with retention. Incontinence type?",
     "a": "Overflow incontinence.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2360,7 +2360,7 @@ export default [
   {
     "id": "s2fmfast-0215",
     "category": "FM Fast Bullets",
-    "q": "Which muscarinic agonist does this review associate with diabetic bladder underactivity?",
+    "q": "Diabetic bladder underactivity. Which muscarinic agonist?",
     "a": "Bethanechol. This is a pharmacology association, not a first-line management recommendation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2371,7 +2371,7 @@ export default [
   {
     "id": "s2fmfast-0216",
     "category": "FM Fast Bullets",
-    "q": "A patient with benign prostatic hyperplasia has retention and dribbling. Which incontinence does bladder outlet obstruction cause?",
+    "q": "BPH + retention + dribbling. Incontinence type?",
     "a": "Overflow incontinence.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2382,7 +2382,7 @@ export default [
   {
     "id": "s2fmfast-0217",
     "category": "FM Fast Bullets",
-    "q": "A patient with BPH has urinary retention with overflow leakage. What immediate intervention decompresses the bladder?",
+    "q": "BPH + retention with overflow. Immediate intervention?",
     "a": "Urinary catheterization.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2393,7 +2393,7 @@ export default [
   {
     "id": "s2fmfast-0218",
     "category": "FM Fast Bullets",
-    "q": "What prostate infection is suggested by marked tenderness on digital rectal examination?",
+    "q": "Markedly tender prostate on DRE. Dx?",
     "a": "Acute prostatitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2404,7 +2404,7 @@ export default [
   {
     "id": "s2fmfast-0219",
     "category": "FM Fast Bullets",
-    "q": "Which fluoroquinolone is listed as an option for bacterial prostatitis when the organism is susceptible?",
+    "q": "Bacterial prostatitis, susceptible. Which fluoroquinolone?",
     "a": "Ciprofloxacin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2415,7 +2415,7 @@ export default [
   {
     "id": "s2fmfast-0220",
     "category": "FM Fast Bullets",
-    "q": "Fever and costovertebral-angle tenderness suggest which upper urinary tract infection?",
+    "q": "Fever + CVA tenderness. Dx?",
     "a": "Acute pyelonephritis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2426,7 +2426,7 @@ export default [
   {
     "id": "s2fmfast-0221",
     "category": "FM Fast Bullets",
-    "q": "CVA tenderness with granular casts. Which upper UTI remains possible?",
+    "q": "CVA tenderness + granular casts. Which upper UTI?",
     "a": "Pyelonephritis. Granular casts alone do not establish the diagnosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2437,7 +2437,7 @@ export default [
   {
     "id": "s2fmfast-0222",
     "category": "FM Fast Bullets",
-    "q": "Which oral fluoroquinolone is an option for uncomplicated pyelonephritis when susceptibility and local resistance support it?",
+    "q": "Uncomplicated pyelonephritis. Oral fluoroquinolone option?",
     "a": "Ciprofloxacin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2448,7 +2448,7 @@ export default [
   {
     "id": "s2fmfast-0223",
     "category": "FM Fast Bullets",
-    "q": "Saddle anesthesia and urinary retention. Which neurologic emergency should be suspected?",
+    "q": "Saddle anesthesia + urinary retention. Dx?",
     "a": "Cauda equina syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2459,7 +2459,7 @@ export default [
   {
     "id": "s2fmfast-0224",
     "category": "FM Fast Bullets",
-    "q": "In a spinal localization vignette, perianal anesthesia and early bladder dysfunction point to which syndrome?",
+    "q": "Perianal anesthesia + early bladder dysfunction. Syndrome?",
     "a": "Conus medullaris syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2470,7 +2470,7 @@ export default [
   {
     "id": "s2fmfast-0225",
     "category": "FM Fast Bullets",
-    "q": "Older adult: gradually progressive dementia without focal motor or sensory deficits. Which cause?",
+    "q": "Progressive dementia, no focal deficits. Cause?",
     "a": "Alzheimer disease.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2481,7 +2481,7 @@ export default [
   {
     "id": "s2fmfast-0226",
     "category": "FM Fast Bullets",
-    "q": "Objective cognitive impairment despite good effort. Which dementia fits this vignette?",
+    "q": "Cognitive impairment despite good effort. Dx?",
     "a": "Alzheimer disease. Effort alone isn’t diagnostic.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2492,7 +2492,7 @@ export default [
   {
     "id": "s2fmfast-0227",
     "category": "FM Fast Bullets",
-    "q": "Apathy, low mood, and slow cognitive testing. Cause of cognitive symptoms?",
+    "q": "Apathy + slow cognitive testing. Cause?",
     "a": "Depression-related cognitive impairment.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2503,7 +2503,7 @@ export default [
   {
     "id": "s2fmfast-0228",
     "category": "FM Fast Bullets",
-    "q": "Occasional forgetfulness without objective or functional decline. Benign explanation?",
+    "q": "Occasional forgetfulness, no decline. Benign explanation?",
     "a": "Normal aging. The patient's report alone does not rule out cognitive disease.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2514,7 +2514,7 @@ export default [
   {
     "id": "s2fmfast-0229",
     "category": "FM Fast Bullets",
-    "q": "Which acetylcholinesterase inhibitor is a common symptomatic treatment for Alzheimer disease?",
+    "q": "Alzheimer disease. Which acetylcholinesterase inhibitor?",
     "a": "Donepezil.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2525,7 +2525,7 @@ export default [
   {
     "id": "s2fmfast-0230",
     "category": "FM Fast Bullets",
-    "q": "Which NMDA receptor antagonist is used in Alzheimer disease?",
+    "q": "Alzheimer disease. Which NMDA antagonist?",
     "a": "Memantine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2536,7 +2536,7 @@ export default [
   {
     "id": "s2fmfast-0231",
     "category": "FM Fast Bullets",
-    "q": "What cause of dementia is suggested by a stepwise decline with focal neurologic deficits?",
+    "q": "Stepwise decline + focal deficits. Dementia cause?",
     "a": "Vascular dementia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2547,7 +2547,7 @@ export default [
   {
     "id": "s2fmfast-0232",
     "category": "FM Fast Bullets",
-    "q": "A patient with a history of hypertension has cognitive decline and focal motor or sensory changes. Which cause of dementia?",
+    "q": "HTN + cognitive decline + focal changes. Dementia cause?",
     "a": "Vascular dementia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2558,7 +2558,7 @@ export default [
   {
     "id": "s2fmfast-0233",
     "category": "FM Fast Bullets",
-    "q": "Which dementia syndrome causes visual hallucinations and parkinsonism along with cognitive decline?",
+    "q": "Visual hallucinations + parkinsonism. Dementia?",
     "a": "Dementia with Lewy bodies.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2569,7 +2569,7 @@ export default [
   {
     "id": "s2fmfast-0234",
     "category": "FM Fast Bullets",
-    "q": "Which dementia presents early with disinhibition, apathy, and personality changes?",
+    "q": "Early disinhibition + personality change. Dementia?",
     "a": "Behavioral-variant frontotemporal dementia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2580,7 +2580,7 @@ export default [
   {
     "id": "s2fmfast-0235",
     "category": "FM Fast Bullets",
-    "q": "An older adult develops gait impairment, urinary incontinence, and cognitive decline. Which hydrocephalus syndrome fits?",
+    "q": "Gait impairment + incontinence + cognitive decline. Dx?",
     "a": "Normal-pressure hydrocephalus.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2591,7 +2591,7 @@ export default [
   {
     "id": "s2fmfast-0236",
     "category": "FM Fast Bullets",
-    "q": "Gait decline, incontinence, cognitive decline + parkinsonism. Diagnosis?",
+    "q": "Gait decline + incontinence + parkinsonism. Dx?",
     "a": "Normal-pressure hydrocephalus.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2602,7 +2602,7 @@ export default [
   {
     "id": "s2fmfast-0237",
     "category": "FM Fast Bullets",
-    "q": "Which inherited copper disorder should be considered in a young patient with otherwise unexplained parkinsonism?",
+    "q": "Young patient with unexplained parkinsonism. Which inherited disorder?",
     "a": "Wilson disease.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2613,7 +2613,7 @@ export default [
   {
     "id": "s2fmfast-0238",
     "category": "FM Fast Bullets",
-    "q": "What classic neurodegenerative disorder should be considered in an older adult with parkinsonism?",
+    "q": "Older adult with parkinsonism. Classic disorder?",
     "a": "Parkinson disease.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2624,7 +2624,7 @@ export default [
   {
     "id": "s2fmfast-0239",
     "category": "FM Fast Bullets",
-    "q": "Which atypical parkinsonian syndrome can cause prominent axial rigidity or dystonia?",
+    "q": "Prominent axial rigidity. Which atypical parkinsonian syndrome?",
     "a": "Progressive supranuclear palsy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2635,7 +2635,7 @@ export default [
   {
     "id": "s2fmfast-0240",
     "category": "FM Fast Bullets",
-    "q": "Which two oral antibiotics are common options for uncomplicated lower UTI, depending on susceptibility and contraindications?",
+    "q": "Uncomplicated lower UTI. Which two oral antibiotics?",
     "a": "Nitrofurantoin or trimethoprim-sulfamethoxazole.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2646,7 +2646,7 @@ export default [
   {
     "id": "s2fmfast-0241",
     "category": "FM Fast Bullets",
-    "q": "Which oral antibiotic treats uncomplicated cystitis but is not used to treat pyelonephritis?",
+    "q": "Treats cystitis but not pyelonephritis. Which drug?",
     "a": "Nitrofurantoin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2657,7 +2657,7 @@ export default [
   {
     "id": "s2fmfast-0242",
     "category": "FM Fast Bullets",
-    "q": "Child: a waiter-tip arm posture after a brachial plexus injury. Which roots are involved?",
+    "q": "Waiter-tip posture. Which roots?",
     "a": "C5–C6 (Erb palsy).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2668,7 +2668,7 @@ export default [
   {
     "id": "s2fmfast-0243",
     "category": "FM Fast Bullets",
-    "q": "If a brachial plexus injury produces a claw hand, which roots are affected in a Klumpke palsy?",
+    "q": "Claw hand (Klumpke). Which roots?",
     "a": "C8–T1.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2679,7 +2679,7 @@ export default [
   {
     "id": "s2fmfast-0244",
     "category": "FM Fast Bullets",
-    "q": "A patient cannot extend the wrist and holds the forearm pronated after an arm injury. Which nerve is injured?",
+    "q": "Wrist drop + pronated forearm. Which nerve?",
     "a": "Radial nerve.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2690,7 +2690,7 @@ export default [
   {
     "id": "s2fmfast-0245",
     "category": "FM Fast Bullets",
-    "q": "Which nerve is vulnerable in a midshaft humerus fracture?",
+    "q": "Midshaft humerus fracture. Which nerve?",
     "a": "Radial nerve.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2701,7 +2701,7 @@ export default [
   {
     "id": "s2fmfast-0246",
     "category": "FM Fast Bullets",
-    "q": "Which nerve is vulnerable in an extension-type supracondylar humerus fracture?",
+    "q": "Supracondylar humerus fracture. Which nerve?",
     "a": "Median nerve, particularly its anterior interosseous branch.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2712,7 +2712,7 @@ export default [
   {
     "id": "s2fmfast-0247",
     "category": "FM Fast Bullets",
-    "q": "Which nerve is vulnerable in a fracture of the surgical neck of the humerus?",
+    "q": "Surgical neck humerus fracture. Which nerve?",
     "a": "Axillary nerve.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2723,7 +2723,7 @@ export default [
   {
     "id": "s2fmfast-0248",
     "category": "FM Fast Bullets",
-    "q": "Which nerve can be injured in a medial epicondylar fracture of the humerus?",
+    "q": "Medial epicondyle fracture. Which nerve?",
     "a": "Ulnar nerve.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2734,7 +2734,7 @@ export default [
   {
     "id": "s2fmfast-0249",
     "category": "FM Fast Bullets",
-    "q": "Weak elbow flexion and reduced sensation over the lateral forearm. Which nerve is injured?",
+    "q": "Weak elbow flexion + lateral forearm sensory loss. Which nerve?",
     "a": "Musculocutaneous nerve.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2745,7 +2745,7 @@ export default [
   {
     "id": "s2fmfast-0250",
     "category": "FM Fast Bullets",
-    "q": "Severe limb pain and paresthesias after burn or casting. Emergency diagnosis?",
+    "q": "Severe limb pain after burn or casting. Dx?",
     "a": "Acute compartment syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2756,7 +2756,7 @@ export default [
   {
     "id": "s2fmfast-0251",
     "category": "FM Fast Bullets",
-    "q": "When the exam is unreliable or equivocal, what measurement can help establish acute compartment syndrome?",
+    "q": "Equivocal exam for compartment syndrome. Which measurement?",
     "a": "Intracompartmental pressure.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2767,7 +2767,7 @@ export default [
   {
     "id": "s2fmfast-0252",
     "category": "FM Fast Bullets",
-    "q": "After any constricting cast is released, what definitive procedure treats acute compartment syndrome?",
+    "q": "Compartment syndrome after cast release. Definitive procedure?",
     "a": "Urgent fasciotomy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2778,7 +2778,7 @@ export default [
   {
     "id": "s2fmfast-0253",
     "category": "FM Fast Bullets",
-    "q": "A patient lifts a heavy box and develops localized low back pain and muscle spasm without radicular symptoms. Diagnosis?",
+    "q": "Low back pain + spasm after lifting, no radiculopathy. Dx?",
     "a": "Lumbosacral strain.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2789,7 +2789,7 @@ export default [
   {
     "id": "s2fmfast-0254",
     "category": "FM Fast Bullets",
-    "q": "Does uncomplicated acute lumbosacral strain without red flags require imaging at presentation?",
+    "q": "Uncomplicated lumbar strain. Imaging at presentation?",
     "a": "No.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2800,7 +2800,7 @@ export default [
   {
     "id": "s2fmfast-0255",
     "category": "FM Fast Bullets",
-    "q": "What activity advice is appropriate for uncomplicated acute lumbosacral strain?",
+    "q": "Uncomplicated lumbar strain. Activity advice?",
     "a": "Stay active as tolerated rather than prescribing bed rest.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2811,7 +2811,7 @@ export default [
   {
     "id": "s2fmfast-0256",
     "category": "FM Fast Bullets",
-    "q": "A patient lifts a heavy box and develops severe low back pain that radiates down a leg. What spinal lesion?",
+    "q": "Back pain radiating down leg after lifting. Lesion?",
     "a": "A herniated lumbar disc.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2822,7 +2822,7 @@ export default [
   {
     "id": "s2fmfast-0257",
     "category": "FM Fast Bullets",
-    "q": "Older woman with focal vertebral tenderness. Which osteoporotic fracture?",
+    "q": "Older woman + focal vertebral tenderness. Fracture?",
     "a": "An osteoporotic vertebral compression fracture.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2833,7 +2833,7 @@ export default [
   {
     "id": "s2fmfast-0258",
     "category": "FM Fast Bullets",
-    "q": "A younger adult taking long-term glucocorticoids develops focal vertebral tenderness. What fracture should be considered?",
+    "q": "Long-term steroids + focal vertebral tenderness. Fracture?",
     "a": "A vertebral compression fracture from glucocorticoid-related bone loss.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2844,7 +2844,7 @@ export default [
   {
     "id": "s2fmfast-0259",
     "category": "FM Fast Bullets",
-    "q": "Long-term steroids + focal vertebral tenderness. Which bone complication predisposes to fracture?",
+    "q": "Long-term steroids + vertebral tenderness. Predisposing complication?",
     "a": "Glucocorticoid-induced osteoporosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2855,7 +2855,7 @@ export default [
   {
     "id": "s2fmfast-0260",
     "category": "FM Fast Bullets",
-    "q": "A person who injects drugs develops back pain with focal vertebral tenderness. Which spinal infection should not be missed?",
+    "q": "IVDU + back pain + vertebral tenderness. Infection?",
     "a": "Spinal epidural abscess.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2866,7 +2866,7 @@ export default [
   {
     "id": "s2fmfast-0261",
     "category": "FM Fast Bullets",
-    "q": "What term describes a palpable step-off caused by one vertebra slipping relative to another?",
+    "q": "Term for vertebral step-off?",
     "a": "Spondylolisthesis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2877,7 +2877,7 @@ export default [
   {
     "id": "s2fmfast-0262",
     "category": "FM Fast Bullets",
-    "q": "A young adult has morning back stiffness that improves with activity. Which inflammatory spinal disorder does this suggest?",
+    "q": "Morning back stiffness improving with activity. Dx?",
     "a": "Axial spondyloarthritis, including ankylosing spondylitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2888,7 +2888,7 @@ export default [
   {
     "id": "s2fmfast-0263",
     "category": "FM Fast Bullets",
-    "q": "Which inflammatory spinal disease can produce a bamboo-spine appearance on X-ray?",
+    "q": "Bamboo spine on X-ray. Dx?",
     "a": "Ankylosing spondylitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2899,7 +2899,7 @@ export default [
   {
     "id": "s2fmfast-0264",
     "category": "FM Fast Bullets",
-    "q": "Which joints are imaged on the plain radiographs listed for suspected ankylosing spondylitis?",
+    "q": "Suspected ankylosing spondylitis. Which joints on plain films?",
     "a": "The sacroiliac joints.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2910,7 +2910,7 @@ export default [
   {
     "id": "s2fmfast-0265",
     "category": "FM Fast Bullets",
-    "q": "Older adult back symptoms worsen with prolonged standing or walking. Which narrowing of the lumbar spine?",
+    "q": "Back pain worse with standing or walking. Dx?",
     "a": "Lumbar spinal stenosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2921,7 +2921,7 @@ export default [
   {
     "id": "s2fmfast-0266",
     "category": "FM Fast Bullets",
-    "q": "Arm pain follows a cervical nerve root distribution. What cervical disc problem can cause it?",
+    "q": "Arm pain in a cervical root distribution. Lesion?",
     "a": "Cervical disc herniation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2932,7 +2932,7 @@ export default [
   {
     "id": "s2fmfast-0267",
     "category": "FM Fast Bullets",
-    "q": "A patient with rheumatoid arthritis develops bilateral arm paresthesias. Which upper cervical complication may be responsible?",
+    "q": "RA + bilateral arm paresthesias. Cervical complication?",
     "a": "Atlantoaxial subluxation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2943,7 +2943,7 @@ export default [
   {
     "id": "s2fmfast-0268",
     "category": "FM Fast Bullets",
-    "q": "RA + bilateral arm paresthesias, possible cord compression. Imaging?",
+    "q": "RA + possible cord compression. Imaging?",
     "a": "Cervical spine MRI.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2954,7 +2954,7 @@ export default [
   {
     "id": "s2fmfast-0269",
     "category": "FM Fast Bullets",
-    "q": "Before anesthesia in RA, what cervical complication is the imaging intended to assess?",
+    "q": "RA before anesthesia. Which cervical complication?",
     "a": "Atlantoaxial instability or subluxation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2965,7 +2965,7 @@ export default [
   {
     "id": "s2fmfast-0270",
     "category": "FM Fast Bullets",
-    "q": "In an older patient with back pain and hypercalcemia, which plasma-cell malignancy should be considered?",
+    "q": "Back pain + hypercalcemia. Malignancy?",
     "a": "Multiple myeloma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2976,7 +2976,7 @@ export default [
   {
     "id": "s2fmfast-0271",
     "category": "FM Fast Bullets",
-    "q": "A patient with a history of cancer develops new, otherwise unexplained back pain. Diagnosis?",
+    "q": "Hx of cancer + new back pain. Dx?",
     "a": "Spinal metastases.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2987,7 +2987,7 @@ export default [
   {
     "id": "s2fmfast-0272",
     "category": "FM Fast Bullets",
-    "q": "Preferred imaging for suspected spinal metastases with possible neural compression?",
+    "q": "Suspected spinal metastases with compression. Imaging?",
     "a": "Spine MRI.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -2998,7 +2998,7 @@ export default [
   {
     "id": "s2fmfast-0273",
     "category": "FM Fast Bullets",
-    "q": "What bone-forming pattern do prostate cancer metastases classically show on imaging?",
+    "q": "Prostate metastases. Bone pattern?",
     "a": "Osteoblastic.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3009,7 +3009,7 @@ export default [
   {
     "id": "s2fmfast-0274",
     "category": "FM Fast Bullets",
-    "q": "Elevated hemoglobin, splenomegaly, and itching after a shower. What myeloproliferative neoplasm does this suggest?",
+    "q": "High hemoglobin + splenomegaly + itching after shower. Dx?",
     "a": "Polycythemia vera.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3020,7 +3020,7 @@ export default [
   {
     "id": "s2fmfast-0275",
     "category": "FM Fast Bullets",
-    "q": "What primary cause of erythrocytosis is suggested by an elevated hemoglobin with low erythropoietin?",
+    "q": "High hemoglobin + low erythropoietin. Cause?",
     "a": "Polycythemia vera.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3031,7 +3031,7 @@ export default [
   {
     "id": "s2fmfast-0276",
     "category": "FM Fast Bullets",
-    "q": "Which granulocyte elevation does the review associate with aquagenic pruritus in polycythemia vera?",
+    "q": "Polycythemia vera + aquagenic pruritus. Which granulocyte?",
     "a": "Basophilia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3042,7 +3042,7 @@ export default [
   {
     "id": "s2fmfast-0277",
     "category": "FM Fast Bullets",
-    "q": "A patient with chronic lung disease and hypoxemia has elevated hemoglobin. Which erythrocytosis is this?",
+    "q": "Chronic lung disease + high hemoglobin. Which erythrocytosis?",
     "a": "Secondary erythrocytosis, driven by increased erythropoietin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3053,7 +3053,7 @@ export default [
   {
     "id": "s2fmfast-0278",
     "category": "FM Fast Bullets",
-    "q": "A smoker has hematuria, erythrocytosis, and hypercalcemia. Which cancer can account for the paraneoplastic findings?",
+    "q": "Smoker + hematuria + erythrocytosis + hypercalcemia. Cancer?",
     "a": "Renal cell carcinoma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3064,7 +3064,7 @@ export default [
   {
     "id": "s2fmfast-0279",
     "category": "FM Fast Bullets",
-    "q": "In a patient with marked erythrocytosis, what syndrome can produce headache, blurred vision, and painful digits?",
+    "q": "Marked erythrocytosis + headache + painful digits. Syndrome?",
     "a": "Hyperviscosity syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3075,7 +3075,7 @@ export default [
   {
     "id": "s2fmfast-0280",
     "category": "FM Fast Bullets",
-    "q": "Which erythrocyte membrane skeleton proteins are classically defective in hereditary spherocytosis?",
+    "q": "Hereditary spherocytosis. Which membrane proteins?",
     "a": "Ankyrin or spectrin; other membrane proteins can also be involved.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3086,7 +3086,7 @@ export default [
   {
     "id": "s2fmfast-0281",
     "category": "FM Fast Bullets",
-    "q": "Which drug class is the initial medical treatment in the ITP sequence reviewed here?",
+    "q": "ITP. First-line drug class?",
     "a": "Corticosteroids, when treatment is indicated.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3097,7 +3097,7 @@ export default [
   {
     "id": "s2fmfast-0282",
     "category": "FM Fast Bullets",
-    "q": "What treatment removes excess iron in hereditary hemochromatosis when anemia is not a limitation?",
+    "q": "Hereditary hemochromatosis. Iron removal?",
     "a": "Serial therapeutic phlebotomy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3108,7 +3108,7 @@ export default [
   {
     "id": "s2fmfast-0283",
     "category": "FM Fast Bullets",
-    "q": "Which iron chelator is listed for iron overload from repeated transfusions?",
+    "q": "Transfusion iron overload. Which chelator?",
     "a": "Deferoxamine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3119,7 +3119,7 @@ export default [
   {
     "id": "s2fmfast-0284",
     "category": "FM Fast Bullets",
-    "q": "Vertigo after a viral illness is accompanied by tinnitus and sensorineural hearing loss. Diagnosis?",
+    "q": "Vertigo + tinnitus + hearing loss after viral illness. Dx?",
     "a": "Labyrinthitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3130,7 +3130,7 @@ export default [
   {
     "id": "s2fmfast-0285",
     "category": "FM Fast Bullets",
-    "q": "After a viral illness, acute sustained vertigo occurs without hearing loss. Diagnosis?",
+    "q": "Vertigo without hearing loss after viral illness. Dx?",
     "a": "Vestibular neuritis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3141,7 +3141,7 @@ export default [
   {
     "id": "s2fmfast-0286",
     "category": "FM Fast Bullets",
-    "q": "Which IV corticosteroid is commonly used for a disabling acute MS relapse?",
+    "q": "Disabling acute MS relapse. IV steroid?",
     "a": "Methylprednisolone.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3152,7 +3152,7 @@ export default [
   {
     "id": "s2fmfast-0287",
     "category": "FM Fast Bullets",
-    "q": "Which interferon is a disease-modifying treatment for relapsing multiple sclerosis?",
+    "q": "Relapsing MS. Which interferon?",
     "a": "Interferon beta.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3163,7 +3163,7 @@ export default [
   {
     "id": "s2fmfast-0288",
     "category": "FM Fast Bullets",
-    "q": "Which GABA-B agonist treats spasticity in multiple sclerosis?",
+    "q": "MS spasticity. Which GABA-B agonist?",
     "a": "Baclofen.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3174,7 +3174,7 @@ export default [
   {
     "id": "s2fmfast-0289",
     "category": "FM Fast Bullets",
-    "q": "Which type of incontinence results when multiple sclerosis causes detrusor overactivity?",
+    "q": "MS detrusor overactivity. Incontinence type?",
     "a": "Urge incontinence.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3185,7 +3185,7 @@ export default [
   {
     "id": "s2fmfast-0290",
     "category": "FM Fast Bullets",
-    "q": "A febrile patient develops a new cardiac murmur. What infection should be suspected?",
+    "q": "Fever + new murmur. Infection?",
     "a": "Infective endocarditis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3196,7 +3196,7 @@ export default [
   {
     "id": "s2fmfast-0291",
     "category": "FM Fast Bullets",
-    "q": "Which glycopeptide listed can provide empiric MRSA coverage in suspected infective endocarditis?",
+    "q": "Suspected endocarditis needing MRSA coverage. Which glycopeptide?",
     "a": "Vancomycin. The complete regimen depends on the valve, timing, and clinical setting.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3207,7 +3207,7 @@ export default [
   {
     "id": "s2fmfast-0292",
     "category": "FM Fast Bullets",
-    "q": "A rash and acute kidney injury after a beta-lactam antibiotic. Which renal adverse reaction is suggested?",
+    "q": "Rash + AKI after a beta-lactam. Renal reaction?",
     "a": "Acute interstitial nephritis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3218,7 +3218,7 @@ export default [
   {
     "id": "s2fmfast-0293",
     "category": "FM Fast Bullets",
-    "q": "Which urine sediment finding can support acute interstitial nephritis without a concurrent infection?",
+    "q": "Acute interstitial nephritis. Urine sediment finding?",
     "a": "Sterile pyuria.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3229,7 +3229,7 @@ export default [
   {
     "id": "s2fmfast-0294",
     "category": "FM Fast Bullets",
-    "q": "Which congenital heart defect causes fixed splitting of S2?",
+    "q": "Fixed split S2. Which defect?",
     "a": "Atrial septal defect.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3240,7 +3240,7 @@ export default [
   {
     "id": "s2fmfast-0295",
     "category": "FM Fast Bullets",
-    "q": "Child: a holosystolic murmur at the left sternal border and a palpable thrill. What structural defect is suggested?",
+    "q": "Holosystolic murmur + thrill at left sternal border. Defect?",
     "a": "Ventricular septal defect.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3251,7 +3251,7 @@ export default [
   {
     "id": "s2fmfast-0296",
     "category": "FM Fast Bullets",
-    "q": "Child: a holosystolic murmur at the left sternal border plus a diastolic flow rumble. Which shunt lesion?",
+    "q": "Holosystolic murmur + diastolic flow rumble. Shunt lesion?",
     "a": "Ventricular septal defect.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3262,7 +3262,7 @@ export default [
   {
     "id": "s2fmfast-0297",
     "category": "FM Fast Bullets",
-    "q": "Which persistent congenital connection can cause a murmur spanning systole and diastole?",
+    "q": "Murmur spanning systole and diastole. Which connection?",
     "a": "Patent ductus arteriosus.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3273,7 +3273,7 @@ export default [
   {
     "id": "s2fmfast-0298",
     "category": "FM Fast Bullets",
-    "q": "Which congenital shunt creates a continuous pressure gradient between the aorta and pulmonary artery?",
+    "q": "Continuous gradient between aorta and pulmonary artery. Shunt?",
     "a": "Patent ductus arteriosus.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3284,7 +3284,7 @@ export default [
   {
     "id": "s2fmfast-0299",
     "category": "FM Fast Bullets",
-    "q": "What congenital heart lesion produces a continuous machinery-like murmur?",
+    "q": "Continuous machinery murmur. Lesion?",
     "a": "Patent ductus arteriosus.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3295,7 +3295,7 @@ export default [
   {
     "id": "s2fmfast-0300",
     "category": "FM Fast Bullets",
-    "q": "Which congenital cardiac shunt is classically associated with congenital rubella?",
+    "q": "Congenital rubella. Which shunt?",
     "a": "Patent ductus arteriosus.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3306,7 +3306,7 @@ export default [
   {
     "id": "s2fmfast-0301",
     "category": "FM Fast Bullets",
-    "q": "What conduction abnormality can occur in a neonate exposed to maternal lupus-associated antibodies?",
+    "q": "Maternal lupus antibodies. Neonatal conduction abnormality?",
     "a": "Congenital complete (third-degree) heart block.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3317,7 +3317,7 @@ export default [
   {
     "id": "s2fmfast-0302",
     "category": "FM Fast Bullets",
-    "q": "Which obstructive cardiac lesion is associated with Williams syndrome?",
+    "q": "Williams syndrome. Which obstructive lesion?",
     "a": "Supravalvular aortic stenosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3328,7 +3328,7 @@ export default [
   {
     "id": "s2fmfast-0303",
     "category": "FM Fast Bullets",
-    "q": "Which stenotic valve lesion can develop prematurely in a patient with a bicuspid aortic valve?",
+    "q": "Bicuspid aortic valve. Which premature lesion?",
     "a": "Aortic stenosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3339,7 +3339,7 @@ export default [
   {
     "id": "s2fmfast-0304",
     "category": "FM Fast Bullets",
-    "q": "A crescendo-decrescendo systolic murmur becomes louder during Valsalva. Which dynamic obstruction causes it?",
+    "q": "Systolic murmur louder with Valsalva. Dx?",
     "a": "Hypertrophic obstructive cardiomyopathy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3350,7 +3350,7 @@ export default [
   {
     "id": "s2fmfast-0305",
     "category": "FM Fast Bullets",
-    "q": "Which fixed outflow lesion is favored when a systolic ejection murmur softens, rather than intensifies, during Valsalva?",
+    "q": "Systolic murmur softer with Valsalva. Fixed lesion?",
     "a": "Aortic stenosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3361,7 +3361,7 @@ export default [
   {
     "id": "s2fmfast-0306",
     "category": "FM Fast Bullets",
-    "q": "Myxomatous degeneration of the mitral leaflets predisposes to what valve disorder?",
+    "q": "Myxomatous mitral degeneration. Predisposes to?",
     "a": "Mitral valve prolapse.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3372,7 +3372,7 @@ export default [
   {
     "id": "s2fmfast-0307",
     "category": "FM Fast Bullets",
-    "q": "Which mitral valve disorder can occur in Marfan syndrome or another heritable connective-tissue disorder?",
+    "q": "Marfan syndrome. Which mitral disorder?",
     "a": "Mitral valve prolapse.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3383,7 +3383,7 @@ export default [
   {
     "id": "s2fmfast-0308",
     "category": "FM Fast Bullets",
-    "q": "What mitral valve lesion commonly occurs during acute rheumatic carditis?",
+    "q": "Acute rheumatic carditis. Which mitral lesion?",
     "a": "Mitral regurgitation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3394,7 +3394,7 @@ export default [
   {
     "id": "s2fmfast-0309",
     "category": "FM Fast Bullets",
-    "q": "What chronic mitral valve lesion can develop years after acute rheumatic fever?",
+    "q": "Years after rheumatic fever. Which mitral lesion?",
     "a": "Mitral stenosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3405,7 +3405,7 @@ export default [
   {
     "id": "s2fmfast-0310",
     "category": "FM Fast Bullets",
-    "q": "What valve disorder classically produces a midsystolic click?",
+    "q": "Midsystolic click. Valve disorder?",
     "a": "Mitral valve prolapse.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3416,7 +3416,7 @@ export default [
   {
     "id": "s2fmfast-0311",
     "category": "FM Fast Bullets",
-    "q": "A late-peaking systolic ejection murmur, sometimes with an ejection click. Which stenotic valve lesion is suggested?",
+    "q": "Late-peaking systolic murmur. Valve lesion?",
     "a": "Aortic stenosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3427,7 +3427,7 @@ export default [
   {
     "id": "s2fmfast-0312",
     "category": "FM Fast Bullets",
-    "q": "Which valve lesion is associated with bounding pulses and a very wide pulse pressure?",
+    "q": "Bounding pulses + wide pulse pressure. Valve lesion?",
     "a": "Aortic regurgitation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3438,7 +3438,7 @@ export default [
   {
     "id": "s2fmfast-0313",
     "category": "FM Fast Bullets",
-    "q": "A pulse has a brisk upstroke followed by rapid collapse. Which valve lesion causes this sign?",
+    "q": "Brisk upstroke + rapid collapse. Valve lesion?",
     "a": "Aortic regurgitation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3449,7 +3449,7 @@ export default [
   {
     "id": "s2fmfast-0314",
     "category": "FM Fast Bullets",
-    "q": "An older patient develops exertional angina, syncope, and dyspnea. What valve lesion classically produces this triad?",
+    "q": "Angina + syncope + dyspnea. Valve lesion?",
     "a": "Severe aortic stenosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3460,7 +3460,7 @@ export default [
   {
     "id": "s2fmfast-0315",
     "category": "FM Fast Bullets",
-    "q": "Which preexisting valve lesion may first become symptomatic as blood volume increases in mid-pregnancy?",
+    "q": "Valve lesion worsening in mid-pregnancy. Which one?",
     "a": "Mitral stenosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3471,7 +3471,7 @@ export default [
   {
     "id": "s2fmfast-0316",
     "category": "FM Fast Bullets",
-    "q": "New heart failure near the end of pregnancy. Which cardiomyopathy specific to this period should be considered?",
+    "q": "New heart failure near end of pregnancy. Dx?",
     "a": "Peripartum cardiomyopathy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3482,7 +3482,7 @@ export default [
   {
     "id": "s2fmfast-0317",
     "category": "FM Fast Bullets",
-    "q": "Average-risk colorectal screening. Repeat colonoscopy when after a normal result?",
+    "q": "Average-risk colonoscopy, normal result. Repeat when?",
     "a": "Usually every 10 years.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3493,7 +3493,7 @@ export default [
   {
     "id": "s2fmfast-0318",
     "category": "FM Fast Bullets",
-    "q": "When a first-degree family history warrants early colonoscopy, what starting age rule is used?",
+    "q": "First-degree family history. Colonoscopy starting age rule?",
     "a": "Age 40 or 10 years before the youngest affected relative's diagnosis, whichever is earlier.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3504,7 +3504,7 @@ export default [
   {
     "id": "s2fmfast-0319",
     "category": "FM Fast Bullets",
-    "q": "What imaging is generally first for a palpable breast mass in a patient younger than 30?",
+    "q": "Breast mass under 30. First imaging?",
     "a": "Targeted breast ultrasound.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3515,7 +3515,7 @@ export default [
   {
     "id": "s2fmfast-0320",
     "category": "FM Fast Bullets",
-    "q": "Dysphagia affects solids and liquids from onset. Which esophageal motility disorder?",
+    "q": "Dysphagia to solids and liquids from onset. Dx?",
     "a": "Achalasia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3526,7 +3526,7 @@ export default [
   {
     "id": "s2fmfast-0321",
     "category": "FM Fast Bullets",
-    "q": "Dysphagia starts with solids and progresses to liquids. Which obstructing diagnosis must be excluded?",
+    "q": "Dysphagia progressing from solids to liquids. Exclude?",
     "a": "Esophageal cancer.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3537,7 +3537,7 @@ export default [
   {
     "id": "s2fmfast-0322",
     "category": "FM Fast Bullets",
-    "q": "Foul breath, a gurgling sound when swallowing, and regurgitation of undigested food. Diagnosis?",
+    "q": "Foul breath + gurgling + regurgitation. Dx?",
     "a": "Zenker diverticulum.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3548,7 +3548,7 @@ export default [
   {
     "id": "s2fmfast-0323",
     "category": "FM Fast Bullets",
-    "q": "What contrast study can show a suspected Zenker diverticulum?",
+    "q": "Suspected Zenker diverticulum. Contrast study?",
     "a": "A barium swallow.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3559,7 +3559,7 @@ export default [
   {
     "id": "s2fmfast-0324",
     "category": "FM Fast Bullets",
-    "q": "A barium swallow shows distal bird-beak narrowing. Which test confirms achalasia?",
+    "q": "Bird-beak on barium swallow. Confirmatory test?",
     "a": "Esophageal manometry.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3570,7 +3570,7 @@ export default [
   {
     "id": "s2fmfast-0325",
     "category": "FM Fast Bullets",
-    "q": "A patient with chronic reflux develops new dysphagia. What test evaluates for a stricture or malignancy?",
+    "q": "Chronic reflux + new dysphagia. Test?",
     "a": "Upper endoscopy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3581,7 +3581,7 @@ export default [
   {
     "id": "s2fmfast-0326",
     "category": "FM Fast Bullets",
-    "q": "What gastric motility disorder can account for new reflux-like symptoms in a patient with diabetes?",
+    "q": "Diabetes + reflux-like symptoms. Motility disorder?",
     "a": "Diabetic gastroparesis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3592,7 +3592,7 @@ export default [
   {
     "id": "s2fmfast-0327",
     "category": "FM Fast Bullets",
-    "q": "Which prokinetic treats symptomatic diabetic gastroparesis after mechanical obstruction is excluded?",
+    "q": "Diabetic gastroparesis. Prokinetic?",
     "a": "Metoclopramide.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3603,7 +3603,7 @@ export default [
   {
     "id": "s2fmfast-0328",
     "category": "FM Fast Bullets",
-    "q": "What endoscopic test can help exclude a mechanical obstruction in suspected diabetic gastroparesis?",
+    "q": "Suspected gastroparesis. Test to exclude obstruction?",
     "a": "Upper endoscopy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3614,7 +3614,7 @@ export default [
   {
     "id": "s2fmfast-0329",
     "category": "FM Fast Bullets",
-    "q": "After mechanical obstruction is excluded, what test measures gastric emptying in suspected gastroparesis?",
+    "q": "Gastroparesis, obstruction excluded. Emptying test?",
     "a": "Gastric emptying scintigraphy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3625,7 +3625,7 @@ export default [
   {
     "id": "s2fmfast-0330",
     "category": "FM Fast Bullets",
-    "q": "Which antidepressant is contraindicated in patients with anorexia nervosa or bulimia nervosa because of seizure risk?",
+    "q": "Eating disorder. Which antidepressant is contraindicated?",
     "a": "Bupropion.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3636,7 +3636,7 @@ export default [
   {
     "id": "s2fmfast-0331",
     "category": "FM Fast Bullets",
-    "q": "Which electrolyte can be dangerously low in an eating disorder complicated by purging?",
+    "q": "Purging. Which electrolyte can drop dangerously?",
     "a": "Potassium.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3647,7 +3647,7 @@ export default [
   {
     "id": "s2fmfast-0332",
     "category": "FM Fast Bullets",
-    "q": "Which fatal cardiac complication can result from severe hypokalemia in an eating disorder?",
+    "q": "Severe hypokalemia. Fatal cardiac complication?",
     "a": "A ventricular arrhythmia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3658,7 +3658,7 @@ export default [
   {
     "id": "s2fmfast-0333",
     "category": "FM Fast Bullets",
-    "q": "Which electrolyte abnormality is a hallmark of refeeding syndrome?",
+    "q": "Refeeding syndrome. Hallmark electrolyte?",
     "a": "Hypophosphatemia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3669,7 +3669,7 @@ export default [
   {
     "id": "s2fmfast-0334",
     "category": "FM Fast Bullets",
-    "q": "Which antidepressant may be selected for comorbid depression when appetite stimulation is also desirable?",
+    "q": "Depression + need appetite stimulation. Which antidepressant?",
     "a": "Mirtazapine. It does not replace nutritional and eating-disorder care.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3680,7 +3680,7 @@ export default [
   {
     "id": "s2fmfast-0335",
     "category": "FM Fast Bullets",
-    "q": "What gonadotropin and estrogen pattern is expected in hypothalamic amenorrhea due to severe undernutrition?",
+    "q": "Hypothalamic amenorrhea. Gonadotropin and estrogen pattern?",
     "a": "Low or inappropriately normal FSH with low estrogen.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3691,7 +3691,7 @@ export default [
   {
     "id": "s2fmfast-0336",
     "category": "FM Fast Bullets",
-    "q": "What FSH and estrogen pattern is typical of primary ovarian insufficiency?",
+    "q": "Primary ovarian insufficiency. FSH and estrogen?",
     "a": "High FSH with low estrogen.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3702,7 +3702,7 @@ export default [
   {
     "id": "s2fmfast-0337",
     "category": "FM Fast Bullets",
-    "q": "A patient who swallows pulled hair develops upper gastrointestinal symptoms. Which gastric mass can form?",
+    "q": "Hair swallowing + upper GI symptoms. Gastric mass?",
     "a": "A trichobezoar.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3713,7 +3713,7 @@ export default [
   {
     "id": "s2fmfast-0338",
     "category": "FM Fast Bullets",
-    "q": "Which antidepressant class does this review list for comorbid symptoms in trichotillomania?",
+    "q": "Trichotillomania. Which antidepressant class?",
     "a": "SSRIs. Behavioral therapy is preferred for the hair-pulling itself.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3724,7 +3724,7 @@ export default [
   {
     "id": "s2fmfast-0339",
     "category": "FM Fast Bullets",
-    "q": "A child with a prolonged paroxysmal cough has marked lymphocytosis. Which bacterial infection can cause this count pattern?",
+    "q": "Prolonged paroxysmal cough + lymphocytosis. Infection?",
     "a": "Pertussis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3735,7 +3735,7 @@ export default [
   {
     "id": "s2fmfast-0340",
     "category": "FM Fast Bullets",
-    "q": "Recurrent dry cough, especially in winter, without obvious wheezing. Which asthma phenotype can present this way?",
+    "q": "Dry winter cough without wheeze. Asthma phenotype?",
     "a": "Cough-variant asthma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3746,7 +3746,7 @@ export default [
   {
     "id": "s2fmfast-0341",
     "category": "FM Fast Bullets",
-    "q": "Young adult with recurrent dry cough and normal CXR. Which airway disorder?",
+    "q": "Young adult + dry cough + normal CXR. Dx?",
     "a": "Asthma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3757,7 +3757,7 @@ export default [
   {
     "id": "s2fmfast-0342",
     "category": "FM Fast Bullets",
-    "q": "A young adult with dry cough has pulmonary nodularity on chest imaging. Which granulomatous condition?",
+    "q": "Dry cough + pulmonary nodularity. Granulomatous condition?",
     "a": "Sarcoidosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3768,7 +3768,7 @@ export default [
   {
     "id": "s2fmfast-0343",
     "category": "FM Fast Bullets",
-    "q": "What calcium and parathyroid hormone pattern can occur in sarcoidosis?",
+    "q": "Sarcoidosis. Calcium and PTH pattern?",
     "a": "Hypercalcemia with suppressed PTH.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3779,7 +3779,7 @@ export default [
   {
     "id": "s2fmfast-0344",
     "category": "FM Fast Bullets",
-    "q": "How do granulomas in sarcoidosis increase active vitamin D production?",
+    "q": "Sarcoidosis. How do granulomas raise active vitamin D?",
     "a": "Activated macrophages express extra-renal 1-alpha hydroxylase, increasing calcitriol.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3790,7 +3790,7 @@ export default [
   {
     "id": "s2fmfast-0345",
     "category": "FM Fast Bullets",
-    "q": "How does elevated calcitriol in sarcoidosis affect intestinal calcium absorption?",
+    "q": "Sarcoidosis. Effect of calcitriol on calcium absorption?",
     "a": "It increases absorption.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3801,7 +3801,7 @@ export default [
   {
     "id": "s2fmfast-0346",
     "category": "FM Fast Bullets",
-    "q": "What drug class is commonly used when sarcoidosis is symptomatic enough to require systemic anti-inflammatory treatment?",
+    "q": "Symptomatic sarcoidosis. Systemic drug class?",
     "a": "Glucocorticoids.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3812,7 +3812,7 @@ export default [
   {
     "id": "s2fmfast-0347",
     "category": "FM Fast Bullets",
-    "q": "What controller drug class is the foundation of outpatient asthma treatment?",
+    "q": "Asthma. Foundational controller class?",
     "a": "Inhaled corticosteroids.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3823,7 +3823,7 @@ export default [
   {
     "id": "s2fmfast-0348",
     "category": "FM Fast Bullets",
-    "q": "Child with persistent asthma on rescue inhaler alone. Add which controller class?",
+    "q": "Persistent asthma on rescue inhaler alone. Add which class?",
     "a": "An inhaled corticosteroid, such as fluticasone.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3834,7 +3834,7 @@ export default [
   {
     "id": "s2fmfast-0349",
     "category": "FM Fast Bullets",
-    "q": "Which drug class can be given as a short course for a significant asthma exacerbation in a child?",
+    "q": "Significant asthma exacerbation in a child. Short-course class?",
     "a": "Systemic corticosteroids. They are not routine long-term prevention.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3845,7 +3845,7 @@ export default [
   {
     "id": "s2fmfast-0350",
     "category": "FM Fast Bullets",
-    "q": "An adult has hematuria and hemoptysis. Which autoimmune pulmonary-renal syndrome?",
+    "q": "Hematuria + hemoptysis. Pulmonary-renal syndrome?",
     "a": "Anti-glomerular basement membrane disease (Goodpasture syndrome).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3856,7 +3856,7 @@ export default [
   {
     "id": "s2fmfast-0351",
     "category": "FM Fast Bullets",
-    "q": "What antibody targets type IV collagen in anti-GBM disease?",
+    "q": "Anti-GBM disease. Antibody target?",
     "a": "Anti-glomerular basement membrane antibody.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3867,7 +3867,7 @@ export default [
   {
     "id": "s2fmfast-0352",
     "category": "FM Fast Bullets",
-    "q": "What immunofluorescence pattern is expected on renal biopsy in anti-GBM disease?",
+    "q": "Anti-GBM disease. Immunofluorescence pattern?",
     "a": "Linear IgG staining along the glomerular basement membrane.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3878,7 +3878,7 @@ export default [
   {
     "id": "s2fmfast-0353",
     "category": "FM Fast Bullets",
-    "q": "Hematuria, hemoptysis, and chronic upper airway disease such as sinusitis or a septal perforation. What vasculitis fits?",
+    "q": "Hematuria + hemoptysis + chronic sinusitis. Vasculitis?",
     "a": "Granulomatosis with polyangiitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3889,7 +3889,7 @@ export default [
   {
     "id": "s2fmfast-0354",
     "category": "FM Fast Bullets",
-    "q": "What is the current name for Wegener granulomatosis?",
+    "q": "Current name for Wegener granulomatosis?",
     "a": "Granulomatosis with polyangiitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3900,7 +3900,7 @@ export default [
   {
     "id": "s2fmfast-0355",
     "category": "FM Fast Bullets",
-    "q": "Which ANCA specificity is classically associated with granulomatosis with polyangiitis?",
+    "q": "Granulomatosis with polyangiitis. ANCA specificity?",
     "a": "PR3-ANCA, usually with a cytoplasmic pattern.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3911,7 +3911,7 @@ export default [
   {
     "id": "s2fmfast-0356",
     "category": "FM Fast Bullets",
-    "q": "Asthma, eosinophilia, and findings suggesting systemic small-vessel vasculitis. Diagnosis?",
+    "q": "Asthma + eosinophilia + vasculitis. Dx?",
     "a": "Eosinophilic granulomatosis with polyangiitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3922,7 +3922,7 @@ export default [
   {
     "id": "s2fmfast-0357",
     "category": "FM Fast Bullets",
-    "q": "What is the current name for Churg-Strauss syndrome?",
+    "q": "Current name for Churg-Strauss syndrome?",
     "a": "Eosinophilic granulomatosis with polyangiitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3933,7 +3933,7 @@ export default [
   {
     "id": "s2fmfast-0358",
     "category": "FM Fast Bullets",
-    "q": "When ANCA is present in eosinophilic granulomatosis with polyangiitis, what specificity is most typical?",
+    "q": "EGPA with positive ANCA. Typical specificity?",
     "a": "MPO-ANCA, usually with a perinuclear pattern.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3944,7 +3944,7 @@ export default [
   {
     "id": "s2fmfast-0359",
     "category": "FM Fast Bullets",
-    "q": "Glomerular hematuria and MPO-ANCA without granulomatous upper airway disease. Which small-vessel vasculitis?",
+    "q": "Glomerular hematuria + MPO-ANCA, no granulomas. Vasculitis?",
     "a": "Microscopic polyangiitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3955,7 +3955,7 @@ export default [
   {
     "id": "s2fmfast-0360",
     "category": "FM Fast Bullets",
-    "q": "Teen with recurrent skin Candida since childhood. Which syndrome?",
+    "q": "Teen + recurrent skin Candida since childhood. Syndrome?",
     "a": "Chronic mucocutaneous candidiasis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3966,7 +3966,7 @@ export default [
   {
     "id": "s2fmfast-0361",
     "category": "FM Fast Bullets",
-    "q": "Which arm of immunity is impaired in chronic mucocutaneous candidiasis?",
+    "q": "Chronic mucocutaneous candidiasis. Which arm of immunity?",
     "a": "T-cell-mediated immunity, especially pathways important for mucosal antifungal defense.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3977,7 +3977,7 @@ export default [
   {
     "id": "s2fmfast-0362",
     "category": "FM Fast Bullets",
-    "q": "Infant with severe bacterial, viral, fungal, and protozoal infections. Immunodeficiency?",
+    "q": "Infant + severe bacterial, viral, fungal, protozoal infections. Dx?",
     "a": "Severe combined immunodeficiency (SCID).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3988,7 +3988,7 @@ export default [
   {
     "id": "s2fmfast-0363",
     "category": "FM Fast Bullets",
-    "q": "Boy with recurrent bacterial infections after maternal IgG wanes. Diagnosis?",
+    "q": "Boy + bacterial infections after maternal IgG wanes. Dx?",
     "a": "X-linked agammaglobulinemia (Bruton disease).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -3999,7 +3999,7 @@ export default [
   {
     "id": "s2fmfast-0364",
     "category": "FM Fast Bullets",
-    "q": "Boy with early recurrent bacterial infections without viral or fungal infections. Which antibody deficiency?",
+    "q": "Boy + early bacterial infections only. Antibody deficiency?",
     "a": "X-linked agammaglobulinemia (Bruton disease). Symptoms usually start after maternal IgG wanes.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4010,7 +4010,7 @@ export default [
   {
     "id": "s2fmfast-0365",
     "category": "FM Fast Bullets",
-    "q": "Which shared cytokine receptor subunit is affected in X-linked SCID?",
+    "q": "X-linked SCID. Which receptor subunit?",
     "a": "The common gamma chain, encoded by IL2RG.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4021,7 +4021,7 @@ export default [
   {
     "id": "s2fmfast-0366",
     "category": "FM Fast Bullets",
-    "q": "Which enzyme deficiency can cause autosomal-recessive SCID?",
+    "q": "Autosomal-recessive SCID. Enzyme deficiency?",
     "a": "Adenosine deaminase deficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4032,7 +4032,7 @@ export default [
   {
     "id": "s2fmfast-0367",
     "category": "FM Fast Bullets",
-    "q": "Which tyrosine kinase is mutated in X-linked agammaglobulinemia?",
+    "q": "X-linked agammaglobulinemia. Which tyrosine kinase?",
     "a": "Bruton tyrosine kinase (BTK).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4043,7 +4043,7 @@ export default [
   {
     "id": "s2fmfast-0368",
     "category": "FM Fast Bullets",
-    "q": "Which T-cell ligand is deficient in classical X-linked hyper-IgM syndrome, impairing B-cell class switching?",
+    "q": "X-linked hyper-IgM. Deficient ligand?",
     "a": "CD40 ligand (CD154).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4054,7 +4054,7 @@ export default [
   {
     "id": "s2fmfast-0369",
     "category": "FM Fast Bullets",
-    "q": "An adult has an itchy scalp with greasy scale. What common inflammatory skin disorder does this suggest?",
+    "q": "Itchy scalp + greasy scale. Dx?",
     "a": "Seborrheic dermatitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4065,7 +4065,7 @@ export default [
   {
     "id": "s2fmfast-0370",
     "category": "FM Fast Bullets",
-    "q": "Which azole shampoo can treat scalp seborrheic dermatitis?",
+    "q": "Scalp seborrheic dermatitis. Which azole shampoo?",
     "a": "Ketoconazole shampoo.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4076,7 +4076,7 @@ export default [
   {
     "id": "s2fmfast-0371",
     "category": "FM Fast Bullets",
-    "q": "What oral antifungal does this review list for tinea capitis?",
+    "q": "Tinea capitis. Oral antifungal?",
     "a": "Griseofulvin. Topical therapy alone does not adequately treat infected hair shafts.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4087,7 +4087,7 @@ export default [
   {
     "id": "s2fmfast-0372",
     "category": "FM Fast Bullets",
-    "q": "What simple behavior can reduce transmission of tinea capitis among children?",
+    "q": "Tinea capitis. How to reduce transmission?",
     "a": "Avoid sharing hats.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4098,7 +4098,7 @@ export default [
   {
     "id": "s2fmfast-0373",
     "category": "FM Fast Bullets",
-    "q": "Which oral antifungal is commonly used for confirmed dermatophyte onychomycosis?",
+    "q": "Onychomycosis. Oral antifungal?",
     "a": "Terbinafine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4109,7 +4109,7 @@ export default [
   {
     "id": "s2fmfast-0374",
     "category": "FM Fast Bullets",
-    "q": "Which topical allylamine treats localized tinea pedis?",
+    "q": "Localized tinea pedis. Topical allylamine?",
     "a": "Terbinafine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4120,7 +4120,7 @@ export default [
   {
     "id": "s2fmfast-0375",
     "category": "FM Fast Bullets",
-    "q": "Which topical azole is an option for localized tinea corporis?",
+    "q": "Localized tinea corporis. Topical azole?",
     "a": "Clotrimazole or miconazole.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4131,7 +4131,7 @@ export default [
   {
     "id": "s2fmfast-0376",
     "category": "FM Fast Bullets",
-    "q": "For extensive cutaneous candidiasis that needs systemic therapy, which antifungal class?",
+    "q": "Extensive cutaneous candidiasis. Systemic class?",
     "a": "An oral azole. Limited cutaneous disease is usually treated topically.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4142,7 +4142,7 @@ export default [
   {
     "id": "s2fmfast-0377",
     "category": "FM Fast Bullets",
-    "q": "Which topical oral suspension can treat mild oropharyngeal candidiasis?",
+    "q": "Mild oral thrush. Topical suspension?",
     "a": "Nystatin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4153,7 +4153,7 @@ export default [
   {
     "id": "s2fmfast-0378",
     "category": "FM Fast Bullets",
-    "q": "Which systemic azole is used for esophageal candidiasis rather than nystatin mouthwash?",
+    "q": "Esophageal candidiasis. Systemic azole?",
     "a": "Fluconazole.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4164,7 +4164,7 @@ export default [
   {
     "id": "s2fmfast-0379",
     "category": "FM Fast Bullets",
-    "q": "For vulvovaginal candidiasis, which local polyene antifungal does the source list as an alternative to oral azole therapy?",
+    "q": "Vulvovaginal candidiasis. Local polyene alternative?",
     "a": "Intravaginal nystatin; topical azoles are commonly preferred for uncomplicated disease.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4175,7 +4175,7 @@ export default [
   {
     "id": "s2fmfast-0380",
     "category": "FM Fast Bullets",
-    "q": "An immunocompromised patient has painful swallowing. Which fungal cause should be considered?",
+    "q": "Immunocompromised + painful swallowing. Fungal cause?",
     "a": "Esophageal candidiasis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4186,7 +4186,7 @@ export default [
   {
     "id": "s2fmfast-0381",
     "category": "FM Fast Bullets",
-    "q": "Which IV polyene is used for selected severe invasive fungal infections?",
+    "q": "Severe invasive fungal infection. IV polyene?",
     "a": "Amphotericin B. Actual treatment depends on the organism and site.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4197,7 +4197,7 @@ export default [
   {
     "id": "s2fmfast-0382",
     "category": "FM Fast Bullets",
-    "q": "Which two drugs are used for induction treatment of cryptococcal meningitis?",
+    "q": "Cryptococcal meningitis. Induction drugs?",
     "a": "Amphotericin B plus flucytosine, followed by fluconazole in subsequent phases.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4208,7 +4208,7 @@ export default [
   {
     "id": "s2fmfast-0383",
     "category": "FM Fast Bullets",
-    "q": "Which oral azole does the review name for selected susceptible fungal pneumonias?",
+    "q": "Susceptible fungal pneumonia. Oral azole?",
     "a": "Fluconazole. The fungal cause must be established; it is not a universal treatment.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4219,7 +4219,7 @@ export default [
   {
     "id": "s2fmfast-0384",
     "category": "FM Fast Bullets",
-    "q": "Which oral antifungal treats cutaneous sporotrichosis after rose-thorn inoculation?",
+    "q": "Sporotrichosis after rose thorn. Oral antifungal?",
     "a": "Itraconazole.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4230,7 +4230,7 @@ export default [
   {
     "id": "s2fmfast-0385",
     "category": "FM Fast Bullets",
-    "q": "What superficial fungal condition can cause multiple hypopigmented patches on the upper back and trunk?",
+    "q": "Hypopigmented patches on trunk. Fungal condition?",
     "a": "Tinea versicolor (pityriasis versicolor).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4241,7 +4241,7 @@ export default [
   {
     "id": "s2fmfast-0386",
     "category": "FM Fast Bullets",
-    "q": "Which selenium-containing topical treatment treats tinea versicolor?",
+    "q": "Tinea versicolor. Selenium topical?",
     "a": "Selenium sulfide.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4252,7 +4252,7 @@ export default [
   {
     "id": "s2fmfast-0387",
     "category": "FM Fast Bullets",
-    "q": "Which staphylococcal species is a common cause of impetigo?",
+    "q": "Impetigo. Common staphylococcal species?",
     "a": "Staphylococcus aureus.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4263,7 +4263,7 @@ export default [
   {
     "id": "s2fmfast-0388",
     "category": "FM Fast Bullets",
-    "q": "Which topical antibiotic can treat limited impetigo?",
+    "q": "Limited impetigo. Topical antibiotic?",
     "a": "Mupirocin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4274,7 +4274,7 @@ export default [
   {
     "id": "s2fmfast-0389",
     "category": "FM Fast Bullets",
-    "q": "A bright red, tender skin plaque with sharply demarcated raised borders. What infection fits?",
+    "q": "Red tender plaque, sharply raised borders. Dx?",
     "a": "Erysipelas.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4285,7 +4285,7 @@ export default [
   {
     "id": "s2fmfast-0390",
     "category": "FM Fast Bullets",
-    "q": "Which group A streptococcal species is classically associated with erysipelas?",
+    "q": "Erysipelas. Which group A strep species?",
     "a": "Streptococcus pyogenes.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4296,7 +4296,7 @@ export default [
   {
     "id": "s2fmfast-0391",
     "category": "FM Fast Bullets",
-    "q": "Diffuse poorly demarcated skin erythema with tenderness and fever. Which skin infection fits?",
+    "q": "Diffuse tender erythema + fever. Skin infection?",
     "a": "Cellulitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4307,7 +4307,7 @@ export default [
   {
     "id": "s2fmfast-0392",
     "category": "FM Fast Bullets",
-    "q": "Which staphylococcal species becomes especially relevant when a skin infection has purulence?",
+    "q": "Purulent skin infection. Which staphylococcal species?",
     "a": "Staphylococcus aureus.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4318,7 +4318,7 @@ export default [
   {
     "id": "s2fmfast-0393",
     "category": "FM Fast Bullets",
-    "q": "Which oral first-generation cephalosporin is an option for uncomplicated nonpurulent cellulitis?",
+    "q": "Nonpurulent cellulitis. Oral first-gen cephalosporin?",
     "a": "Cephalexin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4329,7 +4329,7 @@ export default [
   {
     "id": "s2fmfast-0394",
     "category": "FM Fast Bullets",
-    "q": "At what age can routine annual inactivated influenza vaccination begin?",
+    "q": "Routine annual flu shot. Starting age?",
     "a": "Six months.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4340,7 +4340,7 @@ export default [
   {
     "id": "s2fmfast-0395",
     "category": "FM Fast Bullets",
-    "q": "Can inactivated influenza vaccine be given during any trimester of pregnancy?",
+    "q": "Inactivated flu vaccine. Safe in pregnancy?",
     "a": "Yes.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4351,7 +4351,7 @@ export default [
   {
     "id": "s2fmfast-0396",
     "category": "FM Fast Bullets",
-    "q": "What U.S. age range is eligible for live-attenuated intranasal influenza vaccine when there are no contraindications?",
+    "q": "LAIV intranasal flu vaccine. Eligible age range?",
     "a": "Ages 2 through 49. Do not use it during pregnancy or in immunocompromised people.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4362,7 +4362,7 @@ export default [
   {
     "id": "s2fmfast-0397",
     "category": "FM Fast Bullets",
-    "q": "Which vaccine given orally is part of the routine infant series beginning at two months?",
+    "q": "Oral vaccine in the routine infant series. Which one?",
     "a": "Rotavirus vaccine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4373,7 +4373,7 @@ export default [
   {
     "id": "s2fmfast-0398",
     "category": "FM Fast Bullets",
-    "q": "At what age can routine HPV vaccination begin, even though it is usually recommended at age 11 or 12?",
+    "q": "Routine HPV vaccination. Earliest age?",
     "a": "Age nine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4384,7 +4384,7 @@ export default [
   {
     "id": "s2fmfast-0399",
     "category": "FM Fast Bullets",
-    "q": "A newborn's maternal hepatitis B surface antigen status is unknown. Which vaccine should the infant receive promptly after birth?",
+    "q": "Newborn, maternal HBsAg unknown. Which vaccine?",
     "a": "Hepatitis B vaccine. Whether HBIG is also immediate depends on birth weight and maternal status.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4395,7 +4395,7 @@ export default [
   {
     "id": "s2fmfast-0400",
     "category": "FM Fast Bullets",
-    "q": "When is the first routine MMR dose given to children in the U.S.?",
+    "q": "First routine MMR dose. When?",
     "a": "Age 12–15 months.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4406,7 +4406,7 @@ export default [
   {
     "id": "s2fmfast-0401",
     "category": "FM Fast Bullets",
-    "q": "When is the first routine varicella vaccine dose given to children in the U.S.?",
+    "q": "First routine varicella dose. When?",
     "a": "Age 12–15 months. This is the first of two routine doses.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4417,7 +4417,7 @@ export default [
   {
     "id": "s2fmfast-0402",
     "category": "FM Fast Bullets",
-    "q": "Age 65, no prior pneumococcal conjugate vaccine. Which single-dose options?",
+    "q": "Age 65, no prior PCV. Single-dose options?",
     "a": "PCV20 or PCV21.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4428,7 +4428,7 @@ export default [
   {
     "id": "s2fmfast-0403",
     "category": "FM Fast Bullets",
-    "q": "Which encapsulated bacteria are targeted by the additional vaccines highlighted for anatomic or functional asplenia?",
+    "q": "Asplenia. Which encapsulated bacteria need vaccines?",
     "a": "Pneumococcus, meningococcus, and Haemophilus influenzae type b.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4439,7 +4439,7 @@ export default [
   {
     "id": "s2fmfast-0404",
     "category": "FM Fast Bullets",
-    "q": "A young nonsmoker develops emphysema and has a family history of cirrhosis. What inherited deficiency should be suspected?",
+    "q": "Young nonsmoker + emphysema + family cirrhosis. Deficiency?",
     "a": "Alpha-1 antitrypsin deficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4450,7 +4450,7 @@ export default [
   {
     "id": "s2fmfast-0405",
     "category": "FM Fast Bullets",
-    "q": "What restrictive pulmonary complication can occur in systemic sclerosis?",
+    "q": "Systemic sclerosis. Restrictive pulmonary complication?",
     "a": "Interstitial lung disease with pulmonary fibrosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4461,7 +4461,7 @@ export default [
   {
     "id": "s2fmfast-0406",
     "category": "FM Fast Bullets",
-    "q": "What happens to the FEV1/FVC ratio in a typical restrictive ventilatory defect?",
+    "q": "Restrictive defect. FEV1/FVC?",
     "a": "Preserved or increased.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4472,7 +4472,7 @@ export default [
   {
     "id": "s2fmfast-0407",
     "category": "FM Fast Bullets",
-    "q": "What happens to the FEV1/FVC ratio with obstructive ventilatory impairment?",
+    "q": "Obstructive defect. FEV1/FVC?",
     "a": "It decreases.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4483,7 +4483,7 @@ export default [
   {
     "id": "s2fmfast-0408",
     "category": "FM Fast Bullets",
-    "q": "Why may FEV1/FVC remain normal or increase when pulmonary fibrosis reduces lung volumes?",
+    "q": "Pulmonary fibrosis. Why can FEV1/FVC stay normal?",
     "a": "FEV1 and FVC fall together; increased elastic recoil helps keep airways open during expiration.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4494,7 +4494,7 @@ export default [
   {
     "id": "s2fmfast-0409",
     "category": "FM Fast Bullets",
-    "q": "In an upright person, how do ventilation and perfusion change from the lung apex to the base?",
+    "q": "Upright lung, apex to base. Ventilation and perfusion?",
     "a": "Both increase toward the base.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4505,7 +4505,7 @@ export default [
   {
     "id": "s2fmfast-0410",
     "category": "FM Fast Bullets",
-    "q": "Which pneumococcal species is a common bacterial cause of acute otitis media?",
+    "q": "Acute otitis media. Common pneumococcal species?",
     "a": "Streptococcus pneumoniae.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4516,7 +4516,7 @@ export default [
   {
     "id": "s2fmfast-0411",
     "category": "FM Fast Bullets",
-    "q": "Uncomplicated acute otitis media needing antibiotics. First-line oral penicillin?",
+    "q": "Acute otitis media needing antibiotics. First-line drug?",
     "a": "Amoxicillin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4527,7 +4527,7 @@ export default [
   {
     "id": "s2fmfast-0412",
     "category": "FM Fast Bullets",
-    "q": "A child needs antibiotics for acute otitis media and recently received amoxicillin. What broader oral agent is commonly selected?",
+    "q": "Otitis media after recent amoxicillin. Broader agent?",
     "a": "Amoxicillin-clavulanate.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4538,7 +4538,7 @@ export default [
   {
     "id": "s2fmfast-0413",
     "category": "FM Fast Bullets",
-    "q": "What episode frequency defines recurrent acute otitis media and can prompt evaluation for tympanostomy tubes?",
+    "q": "Recurrent otitis media. Episode frequency?",
     "a": "≥3 in 6 months or ≥4 in 12 months. Check for effusion.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4549,7 +4549,7 @@ export default [
   {
     "id": "s2fmfast-0414",
     "category": "FM Fast Bullets",
-    "q": "Which gram-negative organism is a common cause of acute otitis externa?",
+    "q": "Acute otitis externa. Common gram-negative?",
     "a": "Pseudomonas aeruginosa.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4560,7 +4560,7 @@ export default [
   {
     "id": "s2fmfast-0415",
     "category": "FM Fast Bullets",
-    "q": "What topical antibiotic-steroid combination does this review list for uncomplicated otitis externa?",
+    "q": "Otitis externa. Topical antibiotic-steroid?",
     "a": "Ciprofloxacin + hydrocortisone if the TM is intact.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4571,7 +4571,7 @@ export default [
   {
     "id": "s2fmfast-0416",
     "category": "FM Fast Bullets",
-    "q": "Which drying and acidifying drops can help prevent swimmer's ear when the eardrum is intact and there are no tubes?",
+    "q": "Swimmer's ear prevention. Which drops?",
     "a": "Alcohol and acetic acid drops.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4582,7 +4582,7 @@ export default [
   {
     "id": "s2fmfast-0417",
     "category": "FM Fast Bullets",
-    "q": "Which cerumen-softening ear drops are listed for uncomplicated earwax buildup?",
+    "q": "Earwax buildup. Softening drops?",
     "a": "Carbamide peroxide.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4593,7 +4593,7 @@ export default [
   {
     "id": "s2fmfast-0418",
     "category": "FM Fast Bullets",
-    "q": "Microcytic anemia is accompanied by low transferrin and low total iron-binding capacity. Which cause does that pattern favor?",
+    "q": "Microcytic anemia + low transferrin + low TIBC. Cause?",
     "a": "Anemia of inflammation (anemia of chronic disease).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4604,7 +4604,7 @@ export default [
   {
     "id": "s2fmfast-0419",
     "category": "FM Fast Bullets",
-    "q": "Microcytic anemia is accompanied by high total iron-binding capacity and very low transferrin saturation. Cause?",
+    "q": "Microcytic anemia + high TIBC + very low saturation. Cause?",
     "a": "Iron deficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4615,7 +4615,7 @@ export default [
   {
     "id": "s2fmfast-0420",
     "category": "FM Fast Bullets",
-    "q": "Which common cause of microcytic anemia tends to increase red cell distribution width?",
+    "q": "Microcytic anemia with high RDW. Common cause?",
     "a": "Iron deficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4626,7 +4626,7 @@ export default [
   {
     "id": "s2fmfast-0421",
     "category": "FM Fast Bullets",
-    "q": "Microcytosis is marked but red cell sizes are relatively uniform. What inherited anemia does this pattern favor?",
+    "q": "Marked microcytosis, uniform red cell size. Inherited anemia?",
     "a": "Thalassemia trait, which often has a normal RDW.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4637,7 +4637,7 @@ export default [
   {
     "id": "s2fmfast-0422",
     "category": "FM Fast Bullets",
-    "q": "Microcytic anemia is accompanied by low serum iron and low ferritin. Diagnosis?",
+    "q": "Microcytic anemia + low iron + low ferritin. Dx?",
     "a": "Iron deficiency anemia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4648,7 +4648,7 @@ export default [
   {
     "id": "s2fmfast-0423",
     "category": "FM Fast Bullets",
-    "q": "Microcytosis and low serum iron but normal or high ferritin. Which anemia fits with chronic inflammation?",
+    "q": "Microcytosis + low iron + normal ferritin. Anemia?",
     "a": "Anemia of inflammation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4659,7 +4659,7 @@ export default [
   {
     "id": "s2fmfast-0424",
     "category": "FM Fast Bullets",
-    "q": "Pregnancy + microcytosis despite iron, ferritin preserved. Inherited cause?",
+    "q": "Pregnancy + microcytosis despite iron. Inherited cause?",
     "a": "Thalassemia trait.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4670,7 +4670,7 @@ export default [
   {
     "id": "s2fmfast-0425",
     "category": "FM Fast Bullets",
-    "q": "Microcytosis persists after iron deficiency has been corrected or excluded. Which hemoglobin disorder?",
+    "q": "Microcytosis after iron correction. Hemoglobin disorder?",
     "a": "Thalassemia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4681,7 +4681,7 @@ export default [
   {
     "id": "s2fmfast-0426",
     "category": "FM Fast Bullets",
-    "q": "What test can help identify beta-thalassemia trait by measuring hemoglobin fractions?",
+    "q": "Beta-thalassemia trait. Which test?",
     "a": "Hemoglobin electrophoresis or equivalent hemoglobin fractionation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4692,7 +4692,7 @@ export default [
   {
     "id": "s2fmfast-0427",
     "category": "FM Fast Bullets",
-    "q": "A patient with chronic inflammation has normocytic anemia, low serum iron, and preserved ferritin. Which anemia fits?",
+    "q": "Chronic inflammation + normocytic anemia + low iron. Anemia?",
     "a": "Anemia of inflammation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4703,7 +4703,7 @@ export default [
   {
     "id": "s2fmfast-0428",
     "category": "FM Fast Bullets",
-    "q": "Which drug class can be considered for selected patients with anemia of chronic kidney disease after iron status is addressed?",
+    "q": "Anemia of CKD after iron addressed. Which drug class?",
     "a": "An erythropoiesis-stimulating agent, such as epoetin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4714,7 +4714,7 @@ export default [
   {
     "id": "s2fmfast-0429",
     "category": "FM Fast Bullets",
-    "q": "What is the main treatment target for anemia of inflammation due to an active inflammatory disorder?",
+    "q": "Anemia of inflammation. Main treatment target?",
     "a": "The underlying inflammatory disease.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4725,7 +4725,7 @@ export default [
   {
     "id": "s2fmfast-0430",
     "category": "FM Fast Bullets",
-    "q": "Hypertension after TIA. Which ACE inhibitor can reduce recurrence risk?",
+    "q": "HTN after TIA. Which ACE inhibitor?",
     "a": "Lisinopril. Smoking cessation is also important.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4736,7 +4736,7 @@ export default [
   {
     "id": "s2fmfast-0431",
     "category": "FM Fast Bullets",
-    "q": "Older adult with TIA or retinal artery occlusion. Which intermittent arrhythmia?",
+    "q": "Older adult + TIA or retinal artery occlusion. Arrhythmia?",
     "a": "Atrial fibrillation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4747,7 +4747,7 @@ export default [
   {
     "id": "s2fmfast-0432",
     "category": "FM Fast Bullets",
-    "q": "Which ultrasound study evaluates suspected carotid stenosis after an ischemic stroke or TIA?",
+    "q": "Suspected carotid stenosis after TIA. Ultrasound?",
     "a": "Carotid duplex ultrasonography.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4758,7 +4758,7 @@ export default [
   {
     "id": "s2fmfast-0433",
     "category": "FM Fast Bullets",
-    "q": "A patient's ECG is normal after a suspected embolic TIA. Which test can detect intermittent atrial fibrillation?",
+    "q": "Normal ECG after embolic TIA. Test for intermittent AF?",
     "a": "Ambulatory ECG monitoring.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4769,7 +4769,7 @@ export default [
   {
     "id": "s2fmfast-0434",
     "category": "FM Fast Bullets",
-    "q": "A patient with obesity has irregular cycles. Which ovulatory disturbance can cause this pattern?",
+    "q": "Obesity + irregular cycles. Ovulatory disturbance?",
     "a": "Anovulation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4780,7 +4780,7 @@ export default [
   {
     "id": "s2fmfast-0435",
     "category": "FM Fast Bullets",
-    "q": "Chronic anovulation and hirsutism. What syndrome is suggested after other causes are excluded?",
+    "q": "Chronic anovulation + hirsutism. Syndrome?",
     "a": "Polycystic ovary syndrome (PCOS).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4791,7 +4791,7 @@ export default [
   {
     "id": "s2fmfast-0436",
     "category": "FM Fast Bullets",
-    "q": "Which metabolic abnormality commonly contributes to androgen excess and anovulation in PCOS?",
+    "q": "PCOS. Which metabolic abnormality drives androgen excess?",
     "a": "Insulin resistance.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4802,7 +4802,7 @@ export default [
   {
     "id": "s2fmfast-0437",
     "category": "FM Fast Bullets",
-    "q": "In PCOS, relative LH excess stimulates increased androgen production by which ovarian cells?",
+    "q": "PCOS. LH stimulates androgens from which cells?",
     "a": "Theca cells.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4813,7 +4813,7 @@ export default [
   {
     "id": "s2fmfast-0438",
     "category": "FM Fast Bullets",
-    "q": "What happens to follicular maturation in chronic anovulation associated with PCOS?",
+    "q": "PCOS chronic anovulation. Follicular maturation?",
     "a": "Follicular development arrests before normal ovulation, leaving multiple small follicles.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4824,7 +4824,7 @@ export default [
   {
     "id": "s2fmfast-0439",
     "category": "FM Fast Bullets",
-    "q": "Which ovarian cell type is stimulated by LH to make androgens?",
+    "q": "Which ovarian cells respond to LH with androgens?",
     "a": "Theca interna cells.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4835,7 +4835,7 @@ export default [
   {
     "id": "s2fmfast-0440",
     "category": "FM Fast Bullets",
-    "q": "Which ovarian cell type uses aromatase in response to FSH?",
+    "q": "Which ovarian cells use aromatase under FSH?",
     "a": "Granulosa cells.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4846,7 +4846,7 @@ export default [
   {
     "id": "s2fmfast-0441",
     "category": "FM Fast Bullets",
-    "q": "What lifestyle goal can improve ovulatory function in a patient with PCOS and excess weight?",
+    "q": "PCOS + excess weight. Lifestyle goal?",
     "a": "Achieving sustainable weight loss when appropriate.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4857,7 +4857,7 @@ export default [
   {
     "id": "s2fmfast-0442",
     "category": "FM Fast Bullets",
-    "q": "Which hormonal drug class can help regulate cycles in PCOS when pregnancy is not desired?",
+    "q": "PCOS, pregnancy not desired. Which hormone class?",
     "a": "Combined oral contraceptives, when appropriate.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4868,7 +4868,7 @@ export default [
   {
     "id": "s2fmfast-0443",
     "category": "FM Fast Bullets",
-    "q": "Chronic anovulation in PCOS increases the risk of which malignancy through unopposed estrogen?",
+    "q": "PCOS chronic anovulation. Malignancy risk?",
     "a": "Endometrial cancer.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4879,7 +4879,7 @@ export default [
   {
     "id": "s2fmfast-0444",
     "category": "FM Fast Bullets",
-    "q": "Which androgen receptor blocker is paired with leuprolide to reduce the initial testosterone flare?",
+    "q": "Paired with leuprolide to block flare. Which drug?",
     "a": "Flutamide.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4890,7 +4890,7 @@ export default [
   {
     "id": "s2fmfast-0445",
     "category": "FM Fast Bullets",
-    "q": "Which NSAID does the review list for an acute gout flare when NSAIDs are safe?",
+    "q": "Acute gout flare, NSAIDs safe. Which NSAID?",
     "a": "Indomethacin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4901,7 +4901,7 @@ export default [
   {
     "id": "s2fmfast-0446",
     "category": "FM Fast Bullets",
-    "q": "Which microtubule-inhibiting drug is an option for treating an acute gout flare?",
+    "q": "Acute gout flare. Microtubule inhibitor?",
     "a": "Colchicine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4912,7 +4912,7 @@ export default [
   {
     "id": "s2fmfast-0447",
     "category": "FM Fast Bullets",
-    "q": "Which anti-inflammatory drug class can treat an acute gout flare when significant kidney disease limits NSAID use?",
+    "q": "Acute gout flare + kidney disease. Anti-inflammatory class?",
     "a": "Glucocorticoids.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4923,7 +4923,7 @@ export default [
   {
     "id": "s2fmfast-0448",
     "category": "FM Fast Bullets",
-    "q": "Which enzyme do allopurinol and febuxostat inhibit to lower urate in chronic gout?",
+    "q": "Allopurinol and febuxostat. Which enzyme?",
     "a": "Xanthine oxidase.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4934,7 +4934,7 @@ export default [
   {
     "id": "s2fmfast-0449",
     "category": "FM Fast Bullets",
-    "q": "Which uricosuric drug is generally avoided in someone with a history of uric acid stones?",
+    "q": "History of uric acid stones. Avoid which uricosuric?",
     "a": "Probenecid.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4945,7 +4945,7 @@ export default [
   {
     "id": "s2fmfast-0450",
     "category": "FM Fast Bullets",
-    "q": "What enzyme activity allows rasburicase and pegloticase to degrade uric acid directly?",
+    "q": "Rasburicase and pegloticase. Enzyme activity?",
     "a": "Urate oxidase activity.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4956,7 +4956,7 @@ export default [
   {
     "id": "s2fmfast-0451",
     "category": "FM Fast Bullets",
-    "q": "A young child has self-injurious behavior and orange urate crystals in the diaper. Which purine salvage disorder does this suggest?",
+    "q": "Child + self-injury + orange crystals in diaper. Dx?",
     "a": "Lesch-Nyhan syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4967,7 +4967,7 @@ export default [
   {
     "id": "s2fmfast-0452",
     "category": "FM Fast Bullets",
-    "q": "Which purine salvage enzyme is deficient in Lesch-Nyhan syndrome?",
+    "q": "Lesch-Nyhan syndrome. Deficient enzyme?",
     "a": "Hypoxanthine-guanine phosphoribosyltransferase (HGPRT).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4978,7 +4978,7 @@ export default [
   {
     "id": "s2fmfast-0453",
     "category": "FM Fast Bullets",
-    "q": "What crystals are deposited in calcium pyrophosphate deposition disease (pseudogout)?",
+    "q": "Pseudogout. Which crystals?",
     "a": "Calcium pyrophosphate crystals.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -4989,7 +4989,7 @@ export default [
   {
     "id": "s2fmfast-0454",
     "category": "FM Fast Bullets",
-    "q": "Which two metabolic disorders increase the risk of CPP crystal deposition?",
+    "q": "CPP deposition. Which two metabolic disorders?",
     "a": "Hyperparathyroidism and hemochromatosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5000,7 +5000,7 @@ export default [
   {
     "id": "s2fmfast-0455",
     "category": "FM Fast Bullets",
-    "q": "CPP crystal disease can mimic chronic osteoarthritis. What acute presentation can it also cause?",
+    "q": "CPP disease mimicking OA. Acute presentation?",
     "a": "Acute monoarthritis of a large joint, commonly the knee.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5011,7 +5011,7 @@ export default [
   {
     "id": "s2fmfast-0456",
     "category": "FM Fast Bullets",
-    "q": "A 32-year-old has bronze skin pigmentation and elevated fasting glucose. Which iron overload disorder fits?",
+    "q": "Bronze skin + high fasting glucose. Dx?",
     "a": "Hereditary hemochromatosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5022,7 +5022,7 @@ export default [
   {
     "id": "s2fmfast-0457",
     "category": "FM Fast Bullets",
-    "q": "A patient with suspected iron overload develops painful joints. Which associated crystal arthropathy?",
+    "q": "Iron overload + painful joints. Crystal arthropathy?",
     "a": "Calcium pyrophosphate crystal arthritis (pseudogout).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5033,7 +5033,7 @@ export default [
   {
     "id": "s2fmfast-0458",
     "category": "FM Fast Bullets",
-    "q": "What is the immediate treatment goal during an acute CPP crystal arthritis flare?",
+    "q": "Acute CPP flare. Immediate goal?",
     "a": "Control joint inflammation, for example with an NSAID when appropriate.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5044,7 +5044,7 @@ export default [
   {
     "id": "s2fmfast-0459",
     "category": "FM Fast Bullets",
-    "q": "Which modifiable risk factor is especially important in weight-bearing joint osteoarthritis?",
+    "q": "Weight-bearing joint OA. Modifiable risk factor?",
     "a": "Obesity.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5055,7 +5055,7 @@ export default [
   {
     "id": "s2fmfast-0460",
     "category": "FM Fast Bullets",
-    "q": "Which lifestyle intervention can reduce symptoms in a patient with knee osteoarthritis and excess weight?",
+    "q": "Knee OA + excess weight. Intervention?",
     "a": "Weight loss.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5066,7 +5066,7 @@ export default [
   {
     "id": "s2fmfast-0461",
     "category": "FM Fast Bullets",
-    "q": "Peripheral edema after starting naproxen. What renal handling change explains the edema?",
+    "q": "Edema after naproxen. Renal mechanism?",
     "a": "Increased sodium and water retention.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5077,7 +5077,7 @@ export default [
   {
     "id": "s2fmfast-0462",
     "category": "FM Fast Bullets",
-    "q": "How does NSAID inhibition of renal prostaglandins contribute to edema?",
+    "q": "NSAID prostaglandin inhibition. How does edema result?",
     "a": "Reduced renal vasodilation can reduce perfusion and promote sodium retention.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5088,7 +5088,7 @@ export default [
   {
     "id": "s2fmfast-0463",
     "category": "FM Fast Bullets",
-    "q": "What drug category is needed in rheumatoid arthritis to slow progression rather than only relieve pain?",
+    "q": "Rheumatoid arthritis. Which category slows progression?",
     "a": "Disease-modifying antirheumatic drugs (DMARDs).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5099,7 +5099,7 @@ export default [
   {
     "id": "s2fmfast-0464",
     "category": "FM Fast Bullets",
-    "q": "RA joint pain. Which drug class relieves symptoms without slowing progression?",
+    "q": "RA pain relief without slowing progression. Drug class?",
     "a": "NSAIDs.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5110,7 +5110,7 @@ export default [
   {
     "id": "s2fmfast-0465",
     "category": "FM Fast Bullets",
-    "q": "Which conventional DMARD is commonly the initial choice for moderate-to-high activity rheumatoid arthritis when appropriate?",
+    "q": "Moderate-to-high RA. Initial conventional DMARD?",
     "a": "Methotrexate.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5121,7 +5121,7 @@ export default [
   {
     "id": "s2fmfast-0466",
     "category": "FM Fast Bullets",
-    "q": "Which folate-pathway enzyme does methotrexate inhibit?",
+    "q": "Methotrexate. Which folate-pathway enzyme?",
     "a": "Dihydrofolate reductase.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5132,7 +5132,7 @@ export default [
   {
     "id": "s2fmfast-0467",
     "category": "FM Fast Bullets",
-    "q": "A patient taking methotrexate develops new cough and dyspnea. What lung toxicity should be considered?",
+    "q": "Methotrexate + new cough + dyspnea. Toxicity?",
     "a": "Methotrexate-associated pneumonitis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5143,7 +5143,7 @@ export default [
   {
     "id": "s2fmfast-0468",
     "category": "FM Fast Bullets",
-    "q": "Gut bacteria split sulfasalazine into which two active components?",
+    "q": "Sulfasalazine. Two active components?",
     "a": "Sulfapyridine and mesalamine (5-ASA).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5154,7 +5154,7 @@ export default [
   {
     "id": "s2fmfast-0469",
     "category": "FM Fast Bullets",
-    "q": "Which 5-ASA-containing drug, rather than mesalamine alone, is used as a DMARD in rheumatoid arthritis?",
+    "q": "Which 5-ASA drug is used as a DMARD in RA?",
     "a": "Sulfasalazine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5165,7 +5165,7 @@ export default [
   {
     "id": "s2fmfast-0470",
     "category": "FM Fast Bullets",
-    "q": "Which enzyme does leflunomide inhibit to interfere with pyrimidine synthesis?",
+    "q": "Leflunomide. Which enzyme?",
     "a": "Dihydroorotate dehydrogenase.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5176,7 +5176,7 @@ export default [
   {
     "id": "s2fmfast-0471",
     "category": "FM Fast Bullets",
-    "q": "Which autoantibody test is more specific for rheumatoid arthritis than rheumatoid factor?",
+    "q": "More specific than rheumatoid factor. Which antibody?",
     "a": "Anti-CCP (anti-cyclic citrullinated peptide antibody).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5187,7 +5187,7 @@ export default [
   {
     "id": "s2fmfast-0472",
     "category": "FM Fast Bullets",
-    "q": "Which hand joints are commonly involved in osteoarthritis but usually spared in rheumatoid arthritis?",
+    "q": "Involved in OA, spared in RA. Which hand joints?",
     "a": "Distal interphalangeal (DIP) joints.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5198,7 +5198,7 @@ export default [
   {
     "id": "s2fmfast-0473",
     "category": "FM Fast Bullets",
-    "q": "Is the typical small-joint inflammatory arthritis of rheumatoid arthritis symmetric or asymmetric?",
+    "q": "RA small-joint arthritis. Symmetric or asymmetric?",
     "a": "Symmetric.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5209,7 +5209,7 @@ export default [
   {
     "id": "s2fmfast-0474",
     "category": "FM Fast Bullets",
-    "q": "What common musculoskeletal manifestation often brings a patient with SLE to care?",
+    "q": "SLE. Common first musculoskeletal symptom?",
     "a": "Inflammatory arthritis or joint pain.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5220,7 +5220,7 @@ export default [
   {
     "id": "s2fmfast-0475",
     "category": "FM Fast Bullets",
-    "q": "A woman in her 30s has inflammatory arthritis and thrombocytopenia. Which systemic autoimmune disease can cause both?",
+    "q": "Woman 30s + arthritis + thrombocytopenia. Dx?",
     "a": "Systemic lupus erythematosus (SLE).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5231,7 +5231,7 @@ export default [
   {
     "id": "s2fmfast-0476",
     "category": "FM Fast Bullets",
-    "q": "A woman in her 30s has arthritis, an oral ulcer, and round skin lesions. Which systemic autoimmune disease?",
+    "q": "Woman 30s + arthritis + oral ulcer + round lesions. Dx?",
     "a": "Systemic lupus erythematosus (SLE).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5242,7 +5242,7 @@ export default [
   {
     "id": "s2fmfast-0477",
     "category": "FM Fast Bullets",
-    "q": "SLE + cytopenias. What immune mechanism can lower blood counts?",
+    "q": "SLE + cytopenias. Immune mechanism?",
     "a": "Antibody-mediated peripheral destruction of blood cells.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5253,7 +5253,7 @@ export default [
   {
     "id": "s2fmfast-0478",
     "category": "FM Fast Bullets",
-    "q": "Which drug class can rapidly suppress inflammation in a significant SLE flare?",
+    "q": "Significant SLE flare. Drug class?",
     "a": "Glucocorticoids.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5264,7 +5264,7 @@ export default [
   {
     "id": "s2fmfast-0479",
     "category": "FM Fast Bullets",
-    "q": "Which mycophenolate formulation is used as an immunosuppressive option for lupus nephritis?",
+    "q": "Lupus nephritis. Mycophenolate formulation?",
     "a": "Mycophenolate mofetil.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5275,7 +5275,7 @@ export default [
   {
     "id": "s2fmfast-0480",
     "category": "FM Fast Bullets",
-    "q": "Which systemic antimalarial can help control discoid cutaneous lupus?",
+    "q": "Discoid lupus. Systemic antimalarial?",
     "a": "Hydroxychloroquine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5286,7 +5286,7 @@ export default [
   {
     "id": "s2fmfast-0481",
     "category": "FM Fast Bullets",
-    "q": "Which antibody is highly specific for SLE and targets the Smith antigen?",
+    "q": "Anti-Smith antibody. Specific for?",
     "a": "Anti-Sm (anti-Smith).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5297,7 +5297,7 @@ export default [
   {
     "id": "s2fmfast-0482",
     "category": "FM Fast Bullets",
-    "q": "Which autoantibody titer can rise during active SLE, especially with renal involvement?",
+    "q": "SLE flare with renal involvement. Which titer rises?",
     "a": "Anti-double-stranded DNA (anti-dsDNA).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5319,7 +5319,7 @@ export default [
   {
     "id": "s2fmfast-0484",
     "category": "FM Fast Bullets",
-    "q": "Which antihypertensive vasodilator is a classic cause of drug-induced lupus?",
+    "q": "Classic antihypertensive causing drug-induced lupus?",
     "a": "Hydralazine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5330,7 +5330,7 @@ export default [
   {
     "id": "s2fmfast-0485",
     "category": "FM Fast Bullets",
-    "q": "After a viral illness, a patient has reduced red cells, white cells, and platelets due to marrow failure. What diagnosis?",
+    "q": "Pancytopenia after viral illness. Dx?",
     "a": "Viral-associated aplastic anemia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5341,7 +5341,7 @@ export default [
   {
     "id": "s2fmfast-0486",
     "category": "FM Fast Bullets",
-    "q": "Persistent pancytopenia with suspected aplastic anemia. What diagnostic procedure evaluates marrow cellularity?",
+    "q": "Suspected aplastic anemia. Procedure?",
     "a": "Bone marrow examination, including a core biopsy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5352,7 +5352,7 @@ export default [
   {
     "id": "s2fmfast-0487",
     "category": "FM Fast Bullets",
-    "q": "What causes low blood-cell counts after viral-associated aplastic anemia?",
+    "q": "Post-viral aplastic anemia. Cause of low counts?",
     "a": "Decreased bone marrow production.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5363,7 +5363,7 @@ export default [
   {
     "id": "s2fmfast-0488",
     "category": "FM Fast Bullets",
-    "q": "Isolated thrombocytopenia after a viral infection. Which immune-mediated cause?",
+    "q": "Isolated thrombocytopenia after viral infection. Cause?",
     "a": "Immune thrombocytopenia (ITP).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5374,7 +5374,7 @@ export default [
   {
     "id": "s2fmfast-0489",
     "category": "FM Fast Bullets",
-    "q": "Woman in her 30s–40s with unexplained bruising. Which platelet disorder is possible after considering injury or abuse?",
+    "q": "Woman 30s-40s + unexplained bruising. Platelet disorder?",
     "a": "Immune thrombocytopenia (ITP).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5385,7 +5385,7 @@ export default [
   {
     "id": "s2fmfast-0490",
     "category": "FM Fast Bullets",
-    "q": "What platelet surface target is classically associated with autoantibodies in ITP?",
+    "q": "ITP. Platelet surface target of autoantibodies?",
     "a": "Glycoprotein IIb/IIIa.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5396,7 +5396,7 @@ export default [
   {
     "id": "s2fmfast-0491",
     "category": "FM Fast Bullets",
-    "q": "Which routine lab finding supports suspected ITP?",
+    "q": "Suspected ITP. Routine lab finding?",
     "a": "An isolated low platelet count.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5407,7 +5407,7 @@ export default [
   {
     "id": "s2fmfast-0492",
     "category": "FM Fast Bullets",
-    "q": "Which treatment in the ITP review sequence can rapidly raise the platelet count when a prompt response is needed?",
+    "q": "ITP, rapid platelet rise needed. Which treatment?",
     "a": "Intravenous immune globulin (IVIG).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5418,7 +5418,7 @@ export default [
   {
     "id": "s2fmfast-0493",
     "category": "FM Fast Bullets",
-    "q": "Adult with ITP needing treatment, no major bleeding. First-line medication?",
+    "q": "ITP, next best step in management?",
     "a": "Short course of corticosteroids.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5440,7 +5440,7 @@ export default [
   {
     "id": "s2fmfast-0495",
     "category": "FM Fast Bullets",
-    "q": "Several family members have an inherited hemolytic anemia sometimes treated with splenectomy. Which red-cell membrane disorder fits?",
+    "q": "Inherited hemolytic anemia treated with splenectomy. Red-cell disorder?",
     "a": "Hereditary spherocytosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5451,7 +5451,7 @@ export default [
   {
     "id": "s2fmfast-0496",
     "category": "FM Fast Bullets",
-    "q": "A prolonged bleeding time was historically used to screen dysfunction of which part of hemostasis?",
+    "q": "Bleeding time historically screened which part of hemostasis?",
     "a": "Primary hemostasis (platelet function).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5462,7 +5462,7 @@ export default [
   {
     "id": "s2fmfast-0497",
     "category": "FM Fast Bullets",
-    "q": "PT and aPTT primarily assess which part of hemostasis?",
+    "q": "PT and aPTT assess which part of hemostasis?",
     "a": "Secondary hemostasis (coagulation factor pathways).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5473,7 +5473,7 @@ export default [
   {
     "id": "s2fmfast-0498",
     "category": "FM Fast Bullets",
-    "q": "In isolated ITP, are PT and aPTT usually normal or prolonged?",
+    "q": "Isolated ITP. PT and aPTT?",
     "a": "Both are usually normal.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5484,7 +5484,7 @@ export default [
   {
     "id": "s2fmfast-0499",
     "category": "FM Fast Bullets",
-    "q": "What PT and aPTT pattern is typical of hemophilia A or B?",
+    "q": "Hemophilia A or B. PT and aPTT pattern?",
     "a": "Normal PT and a prolonged aPTT.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5495,7 +5495,7 @@ export default [
   {
     "id": "s2fmfast-0500",
     "category": "FM Fast Bullets",
-    "q": "Which coagulation factors are deficient in hemophilia A and hemophilia B, respectively?",
+    "q": "Hemophilia A and B. Deficient factors?",
     "a": "Factor VIII in A; factor IX in B.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5506,7 +5506,7 @@ export default [
   {
     "id": "s2fmfast-0501",
     "category": "FM Fast Bullets",
-    "q": "Which drug can raise endogenous factor VIII in a patient with responsive mild hemophilia A?",
+    "q": "Mild hemophilia A. Which drug raises factor VIII?",
     "a": "Desmopressin (DDAVP).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5517,7 +5517,7 @@ export default [
   {
     "id": "s2fmfast-0502",
     "category": "FM Fast Bullets",
-    "q": "Which clotting factor can be replaced to treat bleeding in hemophilia B?",
+    "q": "Hemophilia B bleeding. Replace which factor?",
     "a": "Factor IX.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5528,7 +5528,7 @@ export default [
   {
     "id": "s2fmfast-0503",
     "category": "FM Fast Bullets",
-    "q": "A school-age boy with hemophilia has an acutely swollen, painful joint from bleeding into it. What is the finding called?",
+    "q": "Hemophilia + swollen painful joint from bleeding. Term?",
     "a": "Hemarthrosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5539,7 +5539,7 @@ export default [
   {
     "id": "s2fmfast-0504",
     "category": "FM Fast Bullets",
-    "q": "Which inheritance pattern of type 1 von Willebrand disease?",
+    "q": "Type 1 von Willebrand disease. Inheritance?",
     "a": "Autosomal dominant.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5550,7 +5550,7 @@ export default [
   {
     "id": "s2fmfast-0505",
     "category": "FM Fast Bullets",
-    "q": "Why can aPTT sometimes be prolonged in von Willebrand disease?",
+    "q": "Why can aPTT be prolonged in vWD?",
     "a": "Factor VIII levels may fall because von Willebrand factor normally stabilizes factor VIII.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5561,7 +5561,7 @@ export default [
   {
     "id": "s2fmfast-0506",
     "category": "FM Fast Bullets",
-    "q": "How does von Willebrand factor mediate platelet adhesion at an injured vessel?",
+    "q": "How does vWF mediate platelet adhesion?",
     "a": "It bridges platelet glycoprotein Ib to exposed subendothelial collagen.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5572,7 +5572,7 @@ export default [
   {
     "id": "s2fmfast-0507",
     "category": "FM Fast Bullets",
-    "q": "Which coagulation factor does von Willebrand factor stabilize in circulation?",
+    "q": "Which factor does vWF stabilize?",
     "a": "Factor VIII.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5583,7 +5583,7 @@ export default [
   {
     "id": "s2fmfast-0508",
     "category": "FM Fast Bullets",
-    "q": "What general bleeding pattern is typical of von Willebrand disease?",
+    "q": "von Willebrand disease. Bleeding pattern?",
     "a": "Mucocutaneous bleeding, often including nosebleeds, easy bruising, or heavy menses.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5594,7 +5594,7 @@ export default [
   {
     "id": "s2fmfast-0509",
     "category": "FM Fast Bullets",
-    "q": "Which bleeding pattern suggests impaired platelet-mediated primary hemostasis?",
+    "q": "Which bleeding pattern suggests impaired primary hemostasis?",
     "a": "Mucocutaneous bleeding, such as petechiae or epistaxis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5605,7 +5605,7 @@ export default [
   {
     "id": "s2fmfast-0510",
     "category": "FM Fast Bullets",
-    "q": "Which deep bleeding finding favors a coagulation factor disorder over a platelet disorder?",
+    "q": "Deep bleeding. Favors factor or platelet disorder?",
     "a": "Hemarthrosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5616,7 +5616,7 @@ export default [
   {
     "id": "s2fmfast-0511",
     "category": "FM Fast Bullets",
-    "q": "Which drug mobilizes endogenous von Willebrand factor in patients with a responsive subtype of von Willebrand disease?",
+    "q": "vWD, responsive subtype. Which drug mobilizes vWF?",
     "a": "Desmopressin (DDAVP).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5627,7 +5627,7 @@ export default [
   {
     "id": "s2fmfast-0512",
     "category": "FM Fast Bullets",
-    "q": "Which routine coagulation test usually prolongs first in vitamin K deficiency?",
+    "q": "Vitamin K deficiency. Which test prolongs first?",
     "a": "PT, reflecting the short half-life of factor VII.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5638,7 +5638,7 @@ export default [
   {
     "id": "s2fmfast-0513",
     "category": "FM Fast Bullets",
-    "q": "How can prolonged broad-spectrum antibiotic use contribute to vitamin K deficiency?",
+    "q": "Prolonged broad-spectrum antibiotics. How does vitamin K fall?",
     "a": "It can reduce vitamin K production by gut bacteria.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5649,7 +5649,7 @@ export default [
   {
     "id": "s2fmfast-0514",
     "category": "FM Fast Bullets",
-    "q": "Which amino acid substitution in beta-globin causes sickle cell disease?",
+    "q": "Sickle cell disease. Which amino acid substitution?",
     "a": "Glutamate is replaced by valine at position six.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5660,7 +5660,7 @@ export default [
   {
     "id": "s2fmfast-0515",
     "category": "FM Fast Bullets",
-    "q": "Which antipsychotic carries a risk of severe neutropenia and requires attention to neutrophil counts?",
+    "q": "Which antipsychotic risks severe neutropenia?",
     "a": "Clozapine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5671,7 +5671,7 @@ export default [
   {
     "id": "s2fmfast-0516",
     "category": "FM Fast Bullets",
-    "q": "What concerning oral finding can accompany fever in severe drug-induced neutropenia?",
+    "q": "Severe neutropenia + fever. Concerning oral finding?",
     "a": "Mouth ulcers.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5682,7 +5682,7 @@ export default [
   {
     "id": "s2fmfast-0517",
     "category": "FM Fast Bullets",
-    "q": "What immediate treatment does a high-risk patient with febrile neutropenia require?",
+    "q": "High-risk febrile neutropenia. Immediate treatment?",
     "a": "Prompt empiric broad-spectrum IV antibiotics with antipseudomonal activity.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5693,7 +5693,7 @@ export default [
   {
     "id": "s2fmfast-0518",
     "category": "FM Fast Bullets",
-    "q": "Which antipseudomonal cephalosporin is an empiric IV option for high-risk febrile neutropenia?",
+    "q": "Febrile neutropenia. Empiric antipseudomonal cephalosporin?",
     "a": "Cefepime. Add vancomycin only when there is a specific indication.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5704,7 +5704,7 @@ export default [
   {
     "id": "s2fmfast-0519",
     "category": "FM Fast Bullets",
-    "q": "Which herpesvirus is ganciclovir principally used to treat?",
+    "q": "Ganciclovir. Treats which herpesvirus?",
     "a": "Cytomegalovirus (CMV).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5715,7 +5715,7 @@ export default [
   {
     "id": "s2fmfast-0520",
     "category": "FM Fast Bullets",
-    "q": "Which cause of hyperthyroidism is treated with the thionamides methimazole and propylthiouracil?",
+    "q": "Graves hyperthyroidism. Which drug class?",
     "a": "Graves disease.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5726,7 +5726,7 @@ export default [
   {
     "id": "s2fmfast-0521",
     "category": "FM Fast Bullets",
-    "q": "Which thyroid malignancy is associated with familial MEN2 and elevated calcitonin?",
+    "q": "MEN2 + high calcitonin. Which thyroid cancer?",
     "a": "Medullary thyroid carcinoma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5737,7 +5737,7 @@ export default [
   {
     "id": "s2fmfast-0522",
     "category": "FM Fast Bullets",
-    "q": "What direct effect does calcitonin have on osteoclasts?",
+    "q": "Calcitonin. Direct effect on osteoclasts?",
     "a": "It inhibits osteoclast activity and reduces bone resorption.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5748,7 +5748,7 @@ export default [
   {
     "id": "s2fmfast-0523",
     "category": "FM Fast Bullets",
-    "q": "What is the most common histologic type of thyroid cancer?",
+    "q": "Most common thyroid cancer type?",
     "a": "Papillary thyroid carcinoma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5759,7 +5759,7 @@ export default [
   {
     "id": "s2fmfast-0524",
     "category": "FM Fast Bullets",
-    "q": "By what route does follicular thyroid carcinoma classically metastasize?",
+    "q": "Follicular thyroid carcinoma. Metastasis route?",
     "a": "Hematogenous spread, rather than primarily lymphatic spread.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5770,7 +5770,7 @@ export default [
   {
     "id": "s2fmfast-0525",
     "category": "FM Fast Bullets",
-    "q": "Which primary thyroid malignancy is associated with long-standing Hashimoto thyroiditis?",
+    "q": "Long-standing Hashimoto. Associated thyroid malignancy?",
     "a": "Primary thyroid lymphoma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5781,7 +5781,7 @@ export default [
   {
     "id": "s2fmfast-0526",
     "category": "FM Fast Bullets",
-    "q": "Which three endocrine sites are classically affected in MEN1?",
+    "q": "MEN1. Three endocrine sites?",
     "a": "The parathyroids, pituitary, and pancreatic islet cells.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5792,7 +5792,7 @@ export default [
   {
     "id": "s2fmfast-0527",
     "category": "FM Fast Bullets",
-    "q": "In MEN2A, what endocrine disorder accompanies medullary thyroid carcinoma and pheochromocytoma?",
+    "q": "MEN2A. Which disorder accompanies MTC + pheochromocytoma?",
     "a": "Primary hyperparathyroidism.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5803,7 +5803,7 @@ export default [
   {
     "id": "s2fmfast-0528",
     "category": "FM Fast Bullets",
-    "q": "In MEN2B, which characteristic mucosal finding accompanies medullary thyroid carcinoma and pheochromocytoma?",
+    "q": "MEN2B. Which mucosal finding?",
     "a": "Mucosal neuromas.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5814,7 +5814,7 @@ export default [
   {
     "id": "s2fmfast-0529",
     "category": "FM Fast Bullets",
-    "q": "What pathologic process causes the hard thyroid mass in Riedel thyroiditis?",
+    "q": "Riedel thyroiditis. Hard thyroid mass mechanism?",
     "a": "Dense fibrosis that may extend into adjacent tissues.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5825,7 +5825,7 @@ export default [
   {
     "id": "s2fmfast-0530",
     "category": "FM Fast Bullets",
-    "q": "A teenager has painless cervical lymphadenopathy and a mediastinal mass. Which lymphoma is linked to this presentation?",
+    "q": "Painless cervical lymphadenopathy + mediastinal mass. Lymphoma?",
     "a": "Hodgkin lymphoma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5836,7 +5836,7 @@ export default [
   {
     "id": "s2fmfast-0531",
     "category": "FM Fast Bullets",
-    "q": "A 42-year-old has painless cervical lymphadenopathy and hepatomegaly. Which lymphoma?",
+    "q": "42M + painless cervical lymphadenopathy + hepatomegaly. Lymphoma?",
     "a": "Hodgkin lymphoma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5847,7 +5847,7 @@ export default [
   {
     "id": "s2fmfast-0532",
     "category": "FM Fast Bullets",
-    "q": "Which potassium abnormality can result from renal potassium wasting in severe hypercortisolism?",
+    "q": "Severe hypercortisolism. Potassium abnormality?",
     "a": "Hypokalemia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5858,7 +5858,7 @@ export default [
   {
     "id": "s2fmfast-0533",
     "category": "FM Fast Bullets",
-    "q": "Tachycardia, diaphoresis, and diarrhea after serotonergic drug exposure. Which toxicity should be considered?",
+    "q": "Tachycardia + diaphoresis + diarrhea on serotonergic drug. Dx?",
     "a": "Serotonin syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5869,7 +5869,7 @@ export default [
   {
     "id": "s2fmfast-0534",
     "category": "FM Fast Bullets",
-    "q": "Flushing, diarrhea, and a right-sided valvular lesion. What hormone-mediated syndrome fits?",
+    "q": "Flushing + diarrhea + right-sided valve lesion. Syndrome?",
     "a": "Carcinoid syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5880,7 +5880,7 @@ export default [
   {
     "id": "s2fmfast-0535",
     "category": "FM Fast Bullets",
-    "q": "Why do intestinal neuroendocrine tumors commonly cause carcinoid syndrome only after spreading to the liver?",
+    "q": "Why does carcinoid syndrome appear after liver spread?",
     "a": "Liver metastases bypass hepatic first-pass clearance.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5891,7 +5891,7 @@ export default [
   {
     "id": "s2fmfast-0536",
     "category": "FM Fast Bullets",
-    "q": "Which urinary serotonin metabolite helps evaluate suspected carcinoid syndrome?",
+    "q": "Suspected carcinoid syndrome. Urinary metabolite?",
     "a": "5-hydroxyindoleacetic acid (5-HIAA). It is not a diagnostic test for serotonin syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5902,7 +5902,7 @@ export default [
   {
     "id": "s2fmfast-0537",
     "category": "FM Fast Bullets",
-    "q": "Persistent serotonin toxicity after stopping the drug and starting supportive care. Which antagonist?",
+    "q": "Persistent serotonin toxicity. Which antagonist?",
     "a": "Cyproheptadine.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5913,7 +5913,7 @@ export default [
   {
     "id": "s2fmfast-0538",
     "category": "FM Fast Bullets",
-    "q": "What underlying disease should be treated to address the source of excess mediators in carcinoid syndrome?",
+    "q": "Carcinoid syndrome. Treat which underlying disease?",
     "a": "The neuroendocrine tumor.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5924,7 +5924,7 @@ export default [
   {
     "id": "s2fmfast-0539",
     "category": "FM Fast Bullets",
-    "q": "Which short-acting beta-2 agonist does the review list for rapid relief of bronchospasm?",
+    "q": "Rapid relief of bronchospasm. Short-acting beta-2 agonist?",
     "a": "Albuterol. Reliever use does not replace an anti-inflammatory controller.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5935,7 +5935,7 @@ export default [
   {
     "id": "s2fmfast-0540",
     "category": "FM Fast Bullets",
-    "q": "Adolescent with recurrent wheeze on albuterol alone. Add which controller class?",
+    "q": "Adolescent wheeze on albuterol alone. Add which class?",
     "a": "An inhaled corticosteroid.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5946,7 +5946,7 @@ export default [
   {
     "id": "s2fmfast-0541",
     "category": "FM Fast Bullets",
-    "q": "Significant acute asthma flare despite rescue inhaler. Which short-course drug class?",
+    "q": "Acute asthma flare. Short-course drug class?",
     "a": "Systemic corticosteroids. They are not routine maintenance therapy to prevent attacks.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5957,7 +5957,7 @@ export default [
   {
     "id": "s2fmfast-0542",
     "category": "FM Fast Bullets",
-    "q": "How do cromolyn and nedocromil prevent mediator release in asthma?",
+    "q": "Cromolyn and nedocromil. Mechanism?",
     "a": "They stabilize mast cells.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5968,7 +5968,7 @@ export default [
   {
     "id": "s2fmfast-0543",
     "category": "FM Fast Bullets",
-    "q": "Which enzyme in leukotriene synthesis does zileuton inhibit?",
+    "q": "Zileuton. Which enzyme?",
     "a": "5-lipoxygenase.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5979,7 +5979,7 @@ export default [
   {
     "id": "s2fmfast-0544",
     "category": "FM Fast Bullets",
-    "q": "What receptor does montelukast block to reduce cysteinyl leukotriene signaling?",
+    "q": "Montelukast. Which receptor?",
     "a": "The cysteinyl leukotriene receptor CysLT1.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -5990,7 +5990,7 @@ export default [
   {
     "id": "s2fmfast-0545",
     "category": "FM Fast Bullets",
-    "q": "An adolescent develops wheezing after taking aspirin. What asthma-associated syndrome?",
+    "q": "Wheezing after aspirin. Syndrome?",
     "a": "Aspirin-exacerbated respiratory disease (AERD).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6001,7 +6001,7 @@ export default [
   {
     "id": "s2fmfast-0546",
     "category": "FM Fast Bullets",
-    "q": "Asthma that worsens after aspirin. What associated nasal finding is characteristic of AERD?",
+    "q": "AERD. Associated nasal finding?",
     "a": "Nasal polyps.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6012,7 +6012,7 @@ export default [
   {
     "id": "s2fmfast-0547",
     "category": "FM Fast Bullets",
-    "q": "What inflammatory mediators drive bronchoconstriction after COX-1 inhibition in aspirin-exacerbated respiratory disease?",
+    "q": "AERD. Which mediators drive bronchoconstriction?",
     "a": "Cysteinyl leukotrienes.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6023,7 +6023,7 @@ export default [
   {
     "id": "s2fmfast-0548",
     "category": "FM Fast Bullets",
-    "q": "What drug class targets the mediator pathway implicated in aspirin-exacerbated respiratory disease?",
+    "q": "AERD. Drug class targeting the pathway?",
     "a": "Leukotriene modifiers, such as montelukast or zileuton.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6034,7 +6034,7 @@ export default [
   {
     "id": "s2fmfast-0549",
     "category": "FM Fast Bullets",
-    "q": "Severe asthma flare in aspirin-exacerbated respiratory disease. Short-course anti-inflammatory class?",
+    "q": "Severe flare in AERD. Short-course class?",
     "a": "Systemic corticosteroids. Chronic oral therapy is generally avoided when possible.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6045,7 +6045,7 @@ export default [
   {
     "id": "s2fmfast-0550",
     "category": "FM Fast Bullets",
-    "q": "Which monoclonal antibody targets IgE in selected patients with severe allergic asthma?",
+    "q": "Severe allergic asthma. Anti-IgE antibody?",
     "a": "Omalizumab.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6056,7 +6056,7 @@ export default [
   {
     "id": "s2fmfast-0551",
     "category": "FM Fast Bullets",
-    "q": "Which short-acting inhaled bronchodilator is used promptly in a significant acute asthma exacerbation?",
+    "q": "Acute asthma exacerbation. Immediate bronchodilator?",
     "a": "Albuterol.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6067,7 +6067,7 @@ export default [
   {
     "id": "s2fmfast-0552",
     "category": "FM Fast Bullets",
-    "q": "What primary acid-base disturbance is typical early in an acute asthma attack when the patient is hyperventilating?",
+    "q": "Early acute asthma attack. Primary acid-base disturbance?",
     "a": "Respiratory alkalosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6078,7 +6078,7 @@ export default [
   {
     "id": "s2fmfast-0553",
     "category": "FM Fast Bullets",
-    "q": "Why is arterial CO₂ often low early in an acute asthma attack?",
+    "q": "Early asthma attack. Why is CO₂ low?",
     "a": "Increased ventilation removes more CO₂.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6089,7 +6089,7 @@ export default [
   {
     "id": "s2fmfast-0554",
     "category": "FM Fast Bullets",
-    "q": "COPD with chronically high CO₂, now higher CO₂ and lower pH. Acid-base disorder?",
+    "q": "COPD, CO₂ now higher + pH lower. Acid-base disorder?",
     "a": "Acute-on-chronic respiratory acidosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6100,7 +6100,7 @@ export default [
   {
     "id": "s2fmfast-0555",
     "category": "FM Fast Bullets",
-    "q": "Why is the bicarbonate change small early in respiratory alkalosis from an acute asthma attack?",
+    "q": "Early respiratory alkalosis. Why is bicarbonate change small?",
     "a": "The kidneys have not had time to produce substantial metabolic compensation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6111,7 +6111,7 @@ export default [
   {
     "id": "s2fmfast-0556",
     "category": "FM Fast Bullets",
-    "q": "Severe asthma, still hypoxemic; CO₂ rises from low to normal. What does this signal?",
+    "q": "Severe asthma, CO₂ normalizing while hypoxemic. Signal?",
     "a": "Respiratory fatigue and impending ventilatory failure.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6122,7 +6122,7 @@ export default [
   {
     "id": "s2fmfast-0557",
     "category": "FM Fast Bullets",
-    "q": "A boy develops visible hematuria within one to three days of an upper respiratory infection. What glomerular disease is most likely?",
+    "q": "Hematuria 1-3 days after URI. Glomerular disease?",
     "a": "IgA nephropathy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6133,7 +6133,7 @@ export default [
   {
     "id": "s2fmfast-0558",
     "category": "FM Fast Bullets",
-    "q": "A boy develops hematuria one to two weeks after a streptococcal throat infection. Which glomerulonephritis fits the delayed timing?",
+    "q": "Hematuria 1-2 weeks after strep throat. Glomerulonephritis?",
     "a": "Poststreptococcal glomerulonephritis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6144,7 +6144,7 @@ export default [
   {
     "id": "s2fmfast-0559",
     "category": "FM Fast Bullets",
-    "q": "Child: hematuria, abdominal pain, arthralgias, and palpable purpura on the buttocks and thighs. Diagnosis?",
+    "q": "Child + hematuria + abdominal pain + palpable purpura. Dx?",
     "a": "IgA vasculitis (Henoch-Schönlein purpura).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6155,7 +6155,7 @@ export default [
   {
     "id": "s2fmfast-0560",
     "category": "FM Fast Bullets",
-    "q": "Adolescent with primary amenorrhea, suprapubic mass, nausea. Test first?",
+    "q": "Primary amenorrhea + suprapubic mass + nausea. First test?",
     "a": "A beta-hCG pregnancy test.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6166,7 +6166,7 @@ export default [
   {
     "id": "s2fmfast-0561",
     "category": "FM Fast Bullets",
-    "q": "Benign pubertal breast asymmetry after evaluation. Follow-up interval?",
+    "q": "Benign pubertal breast asymmetry. Follow-up interval?",
     "a": "Six months.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6177,7 +6177,7 @@ export default [
   {
     "id": "s2fmfast-0562",
     "category": "FM Fast Bullets",
-    "q": "Typical pubertal gynecomastia without red flags. Management?",
+    "q": "Typical pubertal gynecomastia. Management?",
     "a": "Reassurance and observation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6188,7 +6188,7 @@ export default [
   {
     "id": "s2fmfast-0563",
     "category": "FM Fast Bullets",
-    "q": "During which phase of puberty does menarche generally follow breast development?",
+    "q": "Menarche follows which pubertal phase?",
     "a": "Usually Tanner breast stage 3–4; timing varies.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6199,7 +6199,7 @@ export default [
   {
     "id": "s2fmfast-0564",
     "category": "FM Fast Bullets",
-    "q": "A 17-year-old has painful periods with a normal pelvic exam. Which first-line drug class reduces prostaglandin-mediated pain?",
+    "q": "Dysmenorrhea, normal exam. First-line drug class?",
     "a": "NSAIDs.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6210,7 +6210,7 @@ export default [
   {
     "id": "s2fmfast-0565",
     "category": "FM Fast Bullets",
-    "q": "Which two antihypertensive classes can also reduce albuminuria in a patient with diabetes and hypertension?",
+    "q": "DM + HTN. Which two classes also reduce albuminuria?",
     "a": "ACE inhibitors or angiotensin receptor blockers.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6221,7 +6221,7 @@ export default [
   {
     "id": "s2fmfast-0566",
     "category": "FM Fast Bullets",
-    "q": "Peripheral edema after starting nifedipine. What antihypertensive class causes this?",
+    "q": "Edema after starting nifedipine. Which drug class?",
     "a": "Dihydropyridine calcium channel blockers.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6232,7 +6232,7 @@ export default [
   {
     "id": "s2fmfast-0567",
     "category": "FM Fast Bullets",
-    "q": "Which urate abnormality can occur with thiazide diuretics?",
+    "q": "Thiazides. Which urate abnormality?",
     "a": "Hyperuricemia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6243,7 +6243,7 @@ export default [
   {
     "id": "s2fmfast-0568",
     "category": "FM Fast Bullets",
-    "q": "Why might a history of recurrent gout favor an alternative to a thiazide diuretic?",
+    "q": "Recurrent gout. Why avoid a thiazide?",
     "a": "Thiazides can raise uric acid and contribute to gout flares.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6254,7 +6254,7 @@ export default [
   {
     "id": "s2fmfast-0569",
     "category": "FM Fast Bullets",
-    "q": "If a patient with hypertension and diabetes has albuminuria, which antihypertensive class offers renal protection?",
+    "q": "HTN + DM + albuminuria. Renal-protective class?",
     "a": "An ACE inhibitor or ARB, when tolerated. Diabetes alone does not make thiazides contraindicated.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6265,7 +6265,7 @@ export default [
   {
     "id": "s2fmfast-0570",
     "category": "FM Fast Bullets",
-    "q": "How can a thiazide help selected patients with recurrent calcium stones and hypercalciuria?",
+    "q": "Recurrent calcium stones. How can a thiazide help?",
     "a": "It reduces urinary calcium excretion.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6276,7 +6276,7 @@ export default [
   {
     "id": "s2fmfast-0571",
     "category": "FM Fast Bullets",
-    "q": "Persistent papule in an old scar. Which skin cancer causes a Marjolin ulcer?",
+    "q": "Persistent papule in an old scar. Which skin cancer?",
     "a": "Cutaneous squamous cell carcinoma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6287,7 +6287,7 @@ export default [
   {
     "id": "s2fmfast-0572",
     "category": "Risk Factor Bullets",
-    "q": "A 45-year-old with obesity, hypertension, and a 10 pack-year smoking history wants to improve his overall health. Which behavior change?",
+    "q": "Obesity + HTN + smoking. First behavior change?",
     "a": "Smoking cessation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6298,7 +6298,7 @@ export default [
   {
     "id": "s2fmfast-0573",
     "category": "Risk Factor Bullets",
-    "q": "67F: diabetes, hypertension, and a history of smoking. Which does this vignette identify as the biggest risk factor for MI?",
+    "q": "67F + DM + HTN + smoking. Biggest MI risk factor?",
     "a": "Diabetes.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6309,7 +6309,7 @@ export default [
   {
     "id": "s2fmfast-0574",
     "category": "Risk Factor Bullets",
-    "q": "A 67-year-old woman smokes and has hypertension and a high BMI. Which listed risk factor does this vignette prioritize for MI?",
+    "q": "67F smoker + HTN + high BMI. Prioritized MI risk factor?",
     "a": "Smoking.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6320,7 +6320,7 @@ export default [
   {
     "id": "s2fmfast-0575",
     "category": "Risk Factor Bullets",
-    "q": "Smoker with diabetes and HTN before hip surgery. Which habit should change to reduce perioperative risk?",
+    "q": "Smoker before hip surgery. Which habit change?",
     "a": "Smoking cessation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6331,7 +6331,7 @@ export default [
   {
     "id": "s2fmfast-0576",
     "category": "Risk Factor Bullets",
-    "q": "80 pack-years, cor pulmonale, and recent type 2 diabetes. Which behavior change lowers MI risk?",
+    "q": "80 pack-years + cor pulmonale + new T2DM. Behavior change?",
     "a": "Stop smoking.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6342,7 +6342,7 @@ export default [
   {
     "id": "s2fmfast-0577",
     "category": "Risk Factor Bullets",
-    "q": "Diabetes, HTN, and smoking. Which past cardiac event most predicts another MI?",
+    "q": "DM + HTN + smoking. Strongest predictor of another MI?",
     "a": "A previous myocardial infarction.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6353,7 +6353,7 @@ export default [
   {
     "id": "s2fmfast-0578",
     "category": "Risk Factor Bullets",
-    "q": "Treated H. pylori duodenal ulcer. Which behavior change supports healing?",
+    "q": "Treated H. pylori ulcer. Behavior change?",
     "a": "Smoking cessation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6364,7 +6364,7 @@ export default [
   {
     "id": "s2fmfast-0579",
     "category": "Risk Factor Bullets",
-    "q": "What change in tobacco use does this review recommend for a smoker with an autoimmune disease such as RA or SLE?",
+    "q": "Smoker with RA or SLE. Recommended tobacco change?",
     "a": "Stop smoking.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6375,7 +6375,7 @@ export default [
   {
     "id": "s2fmfast-0580",
     "category": "Risk Factor Bullets",
-    "q": "A 4-year-old has recurrent otitis media. Her parents smoke, but only outdoors. What household change addresses the risk factor?",
+    "q": "Child with recurrent otitis; parents smoke outdoors. Household change?",
     "a": "Parental smoking cessation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6386,7 +6386,7 @@ export default [
   {
     "id": "s2fmfast-0581",
     "category": "Risk Factor Bullets",
-    "q": "An 11-year-old has new rhinoconjunctivitis over the past month. What new household allergen exposure should the clinician ask about?",
+    "q": "Child + new rhinoconjunctivitis for a month. Ask about what exposure?",
     "a": "A new pet in the home.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6397,7 +6397,7 @@ export default [
   {
     "id": "s2fmfast-0582",
     "category": "Risk Factor Bullets",
-    "q": "Buerger disease with digital gangrene. Key lifestyle change?",
+    "q": "Buerger disease. Key lifestyle change?",
     "a": "Complete tobacco cessation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6408,7 +6408,7 @@ export default [
   {
     "id": "s2fmfast-0583",
     "category": "Risk Factor Bullets",
-    "q": "Smoker with hypertension after stroke. Which risk factor is prioritized here?",
+    "q": "Smoker + HTN after stroke. Prioritized risk factor?",
     "a": "Hypertension. The vignette lists lisinopril; smoking cessation remains important, too.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6419,7 +6419,7 @@ export default [
   {
     "id": "s2fmfast-0584",
     "category": "Risk Factor Bullets",
-    "q": "Retinal artery occlusion + 90% ipsilateral carotid stenosis. Stroke prevention procedure in a suitable candidate?",
+    "q": "Retinal artery occlusion + 90% carotid stenosis. Procedure?",
     "a": "Carotid endarterectomy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6430,7 +6430,7 @@ export default [
   {
     "id": "s2fmfast-0585",
     "category": "Risk Factor Bullets",
-    "q": "BP 160/95, S4, displaced apical impulse. Which risk factor should have been treated?",
+    "q": "BP 160/95 + S4 + displaced impulse. Which risk factor?",
     "a": "Elevated blood pressure.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6441,7 +6441,7 @@ export default [
   {
     "id": "s2fmfast-0586",
     "category": "Risk Factor Bullets",
-    "q": "A 79-year-old with hypertension has an irregularly irregular rhythm. Which rhythm disorder is the major additional embolic stroke risk?",
+    "q": "79M + HTN + irregularly irregular rhythm. Added stroke risk?",
     "a": "Atrial fibrillation.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6452,7 +6452,7 @@ export default [
   {
     "id": "s2fmfast-0587",
     "category": "Risk Factor Bullets",
-    "q": "79M with AF and HTN. Which medication class prevents embolic stroke better than aspirin alone?",
+    "q": "79M + AF + HTN. Which class beats aspirin for stroke?",
     "a": "Oral anticoagulation. The choice of agent depends in part on valve status.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6463,7 +6463,7 @@ export default [
   {
     "id": "s2fmfast-0588",
     "category": "Risk Factor Bullets",
-    "q": "A smoker with hypertension and a BMI of 30 asks which lifestyle change directly helps lower blood pressure. Which?",
+    "q": "Smoker + HTN + BMI 30. Which change lowers BP?",
     "a": "Weight loss. Smoking cessation is still important for overall cardiovascular risk.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6474,7 +6474,7 @@ export default [
   {
     "id": "s2fmfast-0589",
     "category": "Risk Factor Bullets",
-    "q": "Which type of prosthetic heart valve generally requires long-term anticoagulation with warfarin?",
+    "q": "Which prosthetic valve needs long-term warfarin?",
     "a": "A mechanical prosthetic valve.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6485,7 +6485,7 @@ export default [
   {
     "id": "s2fmfast-0590",
     "category": "Risk Factor Bullets",
-    "q": "Cirrhosis + lung cancer + purple, necrotic bowel. Which mesenteric vascular occlusion?",
+    "q": "Cirrhosis + lung cancer + necrotic bowel. Occlusion type?",
     "a": "Mesenteric venous thrombosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6496,7 +6496,7 @@ export default [
   {
     "id": "s2fmfast-0591",
     "category": "Risk Factor Bullets",
-    "q": "Painless bright red rectal bleeding. Which common anorectal cause?",
+    "q": "Painless bright red rectal bleeding. Common cause?",
     "a": "Internal hemorrhoids. In cirrhosis, rectal varices are a separate possible cause.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6507,7 +6507,7 @@ export default [
   {
     "id": "s2fmfast-0592",
     "category": "Risk Factor Bullets",
-    "q": "A 53-year-old with cirrhosis vomits a large volume of blood. What portal hypertension complication is the likely cause?",
+    "q": "Cirrhosis + large-volume hematemesis. Cause?",
     "a": "Bleeding esophageal varices.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6518,7 +6518,7 @@ export default [
   {
     "id": "s2fmfast-0593",
     "category": "Risk Factor Bullets",
-    "q": "Native mitral valve prolapse, no high-risk cardiac condition. Endocarditis prophylaxis for dental work?",
+    "q": "MVP, no high-risk condition. Dental prophylaxis?",
     "a": "No. Prophylaxis is reserved for selected high-risk cardiac conditions and procedures.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6529,7 +6529,7 @@ export default [
   {
     "id": "s2fmfast-0594",
     "category": "Risk Factor Bullets",
-    "q": "A woman with hypertension and dyslipidemia has a BMI of 23. Which lifestyle change does the vignette favor over weight loss?",
+    "q": "HTN + dyslipidemia + BMI 23. Favored lifestyle change?",
     "a": "Regular exercise.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6540,7 +6540,7 @@ export default [
   {
     "id": "s2fmfast-0595",
     "category": "Risk Factor Bullets",
-    "q": "Hypertension + LVEF 35%. Which ACE inhibitor improves outcomes in HFrEF?",
+    "q": "HFrEF, LVEF 35%. Which ACE inhibitor?",
     "a": "Lisinopril.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6551,7 +6551,7 @@ export default [
   {
     "id": "s2fmfast-0596",
     "category": "Risk Factor Bullets",
-    "q": "Repeated BP 150/90 without diabetes. Which thiazide is an option?",
+    "q": "BP 150/90 without DM. Which thiazide?",
     "a": "Hydrochlorothiazide.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6562,7 +6562,7 @@ export default [
   {
     "id": "s2fmfast-0597",
     "category": "Risk Factor Bullets",
-    "q": "A patient with type 2 diabetes and elevated blood pressure is being considered for antihypertensive therapy. Which ACE inhibitor?",
+    "q": "T2DM + elevated BP. Which ACE inhibitor?",
     "a": "Lisinopril. It is not the only option when albuminuria is absent.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6573,7 +6573,7 @@ export default [
   {
     "id": "s2fmfast-0598",
     "category": "Risk Factor Bullets",
-    "q": "A patient with diabetes has albuminuria. Which ACE inhibitor can reduce urinary albumin loss?",
+    "q": "DM + albuminuria. Which ACE inhibitor?",
     "a": "Lisinopril, when clinically appropriate and tolerated.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6584,7 +6584,7 @@ export default [
   {
     "id": "s2fmfast-0599",
     "category": "Risk Factor Bullets",
-    "q": "A patient with diabetes has an LDL of 110 mg/dL. Which class of medication does this prevention vignette select to lower LDL?",
+    "q": "DM + LDL 110. Which class?",
     "a": "A statin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6595,7 +6595,7 @@ export default [
   {
     "id": "s2fmfast-0600",
     "category": "Risk Factor Bullets",
-    "q": "An adult with newly recognized type 2 diabetes needs an oral medication. Which biguanide?",
+    "q": "New T2DM. Which biguanide?",
     "a": "Metformin. Severe symptomatic hyperglycemia may require insulin instead or as well.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6606,7 +6606,7 @@ export default [
   {
     "id": "s2fmfast-0601",
     "category": "Risk Factor Bullets",
-    "q": "Diabetes. Which treatment goal reduces long-term microvascular complications?",
+    "q": "DM. Which goal reduces microvascular complications?",
     "a": "Good glycemic control using an individualized target.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6617,7 +6617,7 @@ export default [
   {
     "id": "s2fmfast-0602",
     "category": "Risk Factor Bullets",
-    "q": "A patient with diabetes has an A1c of 12% despite metformin and glyburide. What medication escalation?",
+    "q": "A1c 12% on metformin + glyburide. Escalation?",
     "a": "Insulin. Evaluate promptly for metabolic decompensation if symptomatic or acidotic.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6628,7 +6628,7 @@ export default [
   {
     "id": "s2fmfast-0603",
     "category": "Risk Factor Bullets",
-    "q": "High risk for contrast-associated kidney injury. Preventive measure when appropriate?",
+    "q": "High contrast kidney-injury risk. Prevention?",
     "a": "IV isotonic fluid hydration.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6639,7 +6639,7 @@ export default [
   {
     "id": "s2fmfast-0604",
     "category": "Risk Factor Bullets",
-    "q": "A patient with obesity wants to reduce his risk of type 2 diabetes. Which modifiable target?",
+    "q": "Obesity. Which target lowers T2DM risk?",
     "a": "Weight reduction through sustainable lifestyle changes.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6650,7 +6650,7 @@ export default [
   {
     "id": "s2fmfast-0605",
     "category": "Risk Factor Bullets",
-    "q": "Older man with a pulsatile epigastric mass. Modifiable AAA risk factor?",
+    "q": "Pulsatile epigastric mass. Modifiable AAA risk factor?",
     "a": "Tobacco use.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6661,7 +6661,7 @@ export default [
   {
     "id": "s2fmfast-0606",
     "category": "Risk Factor Bullets",
-    "q": "Which modifiable vascular risk factor does this vignette highlight for aneurysmal subarachnoid hemorrhage?",
+    "q": "Aneurysmal SAH. Modifiable vascular risk factor?",
     "a": "Hypertension.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6672,7 +6672,7 @@ export default [
   {
     "id": "s2fmfast-0607",
     "category": "Risk Factor Bullets",
-    "q": "Older adult with a crescent-shaped intracranial bleed. Which age-related change predisposes?",
+    "q": "Older adult + crescent-shaped intracranial bleed. Predisposing change?",
     "a": "Cerebral atrophy, which puts tension on bridging veins.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6683,7 +6683,7 @@ export default [
   {
     "id": "s2fmfast-0608",
     "category": "Risk Factor Bullets",
-    "q": "A 14-year-old hits the side of his head and has a biconvex hematoma on CT. What vessel is classically injured?",
+    "q": "Teen + head trauma + biconvex hematoma. Injured vessel?",
     "a": "Middle meningeal artery.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6694,7 +6694,7 @@ export default [
   {
     "id": "s2fmfast-0609",
     "category": "Risk Factor Bullets",
-    "q": "An 81-year-old with Alzheimer disease has recurrent lobar intracerebral hemorrhages. What vascular process may explain them?",
+    "q": "Alzheimer + recurrent lobar hemorrhages. Vascular process?",
     "a": "Cerebral amyloid angiopathy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6705,7 +6705,7 @@ export default [
   {
     "id": "s2fmfast-0610",
     "category": "Risk Factor Bullets",
-    "q": "Diabetes with foot ulcer risk from pressure. Footwear recommendation?",
+    "q": "DM with foot ulcer risk. Footwear?",
     "a": "Wear properly fitting protective shoes. Daily inspection is still useful.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6716,7 +6716,7 @@ export default [
   {
     "id": "s2fmfast-0611",
     "category": "Risk Factor Bullets",
-    "q": "Stable PAD with claudication. Which exercise intervention helps walking?",
+    "q": "Stable PAD with claudication. Exercise intervention?",
     "a": "A structured walking program. A nonhealing ischemic foot wound needs prompt vascular assessment.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6727,7 +6727,7 @@ export default [
   {
     "id": "s2fmfast-0612",
     "category": "Risk Factor Bullets",
-    "q": "Venous ulcer with adequate arterial perfusion. Treatment?",
+    "q": "Venous ulcer with adequate perfusion. Tx?",
     "a": "Compression therapy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6738,7 +6738,7 @@ export default [
   {
     "id": "s2fmfast-0613",
     "category": "Risk Factor Bullets",
-    "q": "Hodgkin treatment + cardiomegaly and crackles. Which drug can cause cardiomyopathy?",
+    "q": "Hodgkin therapy + cardiomegaly. Which drug?",
     "a": "Doxorubicin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6749,7 +6749,7 @@ export default [
   {
     "id": "s2fmfast-0614",
     "category": "Risk Factor Bullets",
-    "q": "Hodgkin treatment + dry cough and reticulonodular opacities. Which drug causes lung toxicity?",
+    "q": "Hodgkin therapy + dry cough + opacities. Which drug?",
     "a": "Bleomycin.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6760,7 +6760,7 @@ export default [
   {
     "id": "s2fmfast-0615",
     "category": "Risk Factor Bullets",
-    "q": "A patient receiving therapy for breast cancer develops left ventricular dysfunction. Which HER2-targeted drug can cause this?",
+    "q": "Breast cancer therapy + LV dysfunction. Which drug?",
     "a": "Trastuzumab.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6771,7 +6771,7 @@ export default [
   {
     "id": "s2fmfast-0616",
     "category": "Risk Factor Bullets",
-    "q": "A former shipyard worker develops dyspnea and pleural plaques decades after exposure. What occupational exposure is most likely?",
+    "q": "Shipyard worker + dyspnea + pleural plaques. Exposure?",
     "a": "Asbestos exposure.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6782,7 +6782,7 @@ export default [
   {
     "id": "s2fmfast-0617",
     "category": "Risk Factor Bullets",
-    "q": "A long-time aerospace worker has progressive lung disease with noncaseating granulomas. What occupational diagnosis fits?",
+    "q": "Aerospace worker + noncaseating granulomas. Dx?",
     "a": "Chronic beryllium disease (berylliosis).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6793,7 +6793,7 @@ export default [
   {
     "id": "s2fmfast-0618",
     "category": "Risk Factor Bullets",
-    "q": "Young adult with bullous emphysema + family history of cirrhosis. Which inherited deficiency?",
+    "q": "Young adult + bullous emphysema + family cirrhosis. Deficiency?",
     "a": "Alpha-1 antitrypsin deficiency, which permits excess neutrophil elastase activity.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6804,7 +6804,7 @@ export default [
   {
     "id": "s2fmfast-0619",
     "category": "Risk Factor Bullets",
-    "q": "Chronic prednisone + severe intraoperative hypotension. Endocrine mechanism?",
+    "q": "Chronic prednisone + intraoperative hypotension. Mechanism?",
     "a": "Suppression of the hypothalamic-pituitary-adrenal axis by chronic glucocorticoids.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6815,7 +6815,7 @@ export default [
   {
     "id": "s2fmfast-0620",
     "category": "Risk Factor Bullets",
-    "q": "RA treatment + new dry cough and interstitial changes. Which DMARD can cause lung toxicity?",
+    "q": "RA therapy + dry cough + interstitial changes. Which DMARD?",
     "a": "Methotrexate. Rheumatoid arthritis itself can also cause interstitial lung disease.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6826,7 +6826,7 @@ export default [
   {
     "id": "s2fmfast-0621",
     "category": "Risk Factor Bullets",
-    "q": "Neutropenia + splenomegaly in Felty syndrome. Which underlying disease?",
+    "q": "Neutropenia + splenomegaly in Felty syndrome. Underlying disease?",
     "a": "Rheumatoid arthritis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6837,7 +6837,7 @@ export default [
   {
     "id": "s2fmfast-0622",
     "category": "Risk Factor Bullets",
-    "q": "Severe obesity. Which change lowers weight-bearing OA risk?",
+    "q": "Severe obesity. Which change lowers OA risk?",
     "a": "Weight loss.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6848,7 +6848,7 @@ export default [
   {
     "id": "s2fmfast-0623",
     "category": "Risk Factor Bullets",
-    "q": "Edema after high-dose naproxen. What medication change reduces risk?",
+    "q": "Edema on high-dose naproxen. Medication change?",
     "a": "Avoid the offending NSAID when possible.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6859,7 +6859,7 @@ export default [
   {
     "id": "s2fmfast-0624",
     "category": "Risk Factor Bullets",
-    "q": "A patient with cognitive decline and microcytic anemia drinks home-distilled liquor. Which exposure can cause lead toxicity?",
+    "q": "Home-distilled liquor + cognitive decline + microcytosis. Exposure?",
     "a": "Liquor made in equipment that leaches lead.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6870,7 +6870,7 @@ export default [
   {
     "id": "s2fmfast-0625",
     "category": "Risk Factor Bullets",
-    "q": "A man develops acute inflammation of the first metatarsophalangeal joint. Which exposure can trigger a gout flare?",
+    "q": "First MTP inflammation. Triggering exposure?",
     "a": "Alcohol use.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6881,7 +6881,7 @@ export default [
   {
     "id": "s2fmfast-0626",
     "category": "Risk Factor Bullets",
-    "q": "Urinary retention and rising creatinine after amitriptyline. Which drug effect caused it?",
+    "q": "Retention + rising creatinine after amitriptyline. Drug effect?",
     "a": "Anticholinergic activity.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6892,7 +6892,7 @@ export default [
   {
     "id": "s2fmfast-0627",
     "category": "Risk Factor Bullets",
-    "q": "Organophosphate handling. What PPE protects the hands from skin exposure?",
+    "q": "Organophosphate handling. Hand protection?",
     "a": "Chemical-resistant gloves matched to the pesticide.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6903,7 +6903,7 @@ export default [
   {
     "id": "s2fmfast-0628",
     "category": "Risk Factor Bullets",
-    "q": "Overdose + tinnitus + respiratory alkalosis and high anion gap. Which drug?",
+    "q": "Overdose + tinnitus + respiratory alkalosis + anion gap. Drug?",
     "a": "Aspirin (salicylate).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6914,7 +6914,7 @@ export default [
   {
     "id": "s2fmfast-0629",
     "category": "Risk Factor Bullets",
-    "q": "A young adult develops parkinsonism after using a contaminated illicit synthetic opioid. Which contaminant is classically implicated?",
+    "q": "Parkinsonism after contaminated synthetic opioid. Contaminant?",
     "a": "MPTP.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6925,7 +6925,7 @@ export default [
   {
     "id": "s2fmfast-0630",
     "category": "Risk Factor Bullets",
-    "q": "Overdose + marked aminotransferase elevation. Which common analgesic?",
+    "q": "Overdose + high aminotransferases. Which analgesic?",
     "a": "Acetaminophen.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6936,7 +6936,7 @@ export default [
   {
     "id": "s2fmfast-0631",
     "category": "Risk Factor Bullets",
-    "q": "Obesity + dyslipidemia + mildly elevated aminotransferases without alcohol. Lifestyle goal for fatty liver?",
+    "q": "Obesity + dyslipidemia + mild transaminase elevation. Lifestyle goal?",
     "a": "Sustained weight loss.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6947,7 +6947,7 @@ export default [
   {
     "id": "s2fmfast-0632",
     "category": "Risk Factor Bullets",
-    "q": "Regular drinking + mild AST-predominant elevation. Which exposure should be reduced?",
+    "q": "Regular drinking + mild AST elevation. Reduce what?",
     "a": "Alcohol use.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6958,7 +6958,7 @@ export default [
   {
     "id": "s2fmfast-0633",
     "category": "Risk Factor Bullets",
-    "q": "Halitosis, gurgling on swallowing, and regurgitation of undigested food. Which pharyngoesophageal lesion explains this?",
+    "q": "Halitosis + gurgling + regurgitation. Lesion?",
     "a": "Zenker diverticulum.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6969,7 +6969,7 @@ export default [
   {
     "id": "s2fmfast-0634",
     "category": "Risk Factor Bullets",
-    "q": "A woman has dysphagia, spoon-shaped nails, and angular cheilitis. What nutritional deficiency underlies Plummer-Vinson syndrome?",
+    "q": "Dysphagia + spoon nails + angular cheilitis. Deficiency?",
     "a": "Iron deficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6980,7 +6980,7 @@ export default [
   {
     "id": "s2fmfast-0635",
     "category": "Risk Factor Bullets",
-    "q": "A patient craves ice and eats clay or starch. What nutritional deficiency is associated with this pica?",
+    "q": "Craves ice + eats clay or starch. Deficiency?",
     "a": "Iron deficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -6991,7 +6991,7 @@ export default [
   {
     "id": "s2fmfast-0636",
     "category": "Risk Factor Bullets",
-    "q": "Dysphagia to solids and liquids + bird-beak esophagus. Which parasite can cause secondary achalasia?",
+    "q": "Bird-beak esophagus. Which parasite causes secondary achalasia?",
     "a": "Trypanosoma cruzi infection (Chagas disease).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7002,7 +7002,7 @@ export default [
   {
     "id": "s2fmfast-0637",
     "category": "Risk Factor Bullets",
-    "q": "Alcohol and tobacco + progressive dysphagia. Which esophageal cancer subtype?",
+    "q": "Alcohol + tobacco + progressive dysphagia. Cancer subtype?",
     "a": "Squamous cell carcinoma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7013,7 +7013,7 @@ export default [
   {
     "id": "s2fmfast-0638",
     "category": "Risk Factor Bullets",
-    "q": "Long-standing GERD + progressive dysphagia. Which esophageal cancer subtype?",
+    "q": "Long-standing GERD + progressive dysphagia. Cancer subtype?",
     "a": "Adenocarcinoma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7024,7 +7024,7 @@ export default [
   {
     "id": "s2fmfast-0639",
     "category": "Risk Factor Bullets",
-    "q": "Postprandial abdominal pain + diffuse atherosclerosis. Cause of chronic mesenteric ischemia?",
+    "q": "Postprandial pain + atherosclerosis. Cause of mesenteric ischemia?",
     "a": "Atherosclerotic narrowing of the mesenteric arteries.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7035,7 +7035,7 @@ export default [
   {
     "id": "s2fmfast-0640",
     "category": "Risk Factor Bullets",
-    "q": "A patient with long-standing diabetes has unexplained chronic diarrhea. What diabetic complication can disrupt intestinal motility?",
+    "q": "Long-standing DM + chronic diarrhea. Complication?",
     "a": "Diabetic autonomic neuropathy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7046,7 +7046,7 @@ export default [
   {
     "id": "s2fmfast-0641",
     "category": "Risk Factor Bullets",
-    "q": "Long-standing diabetes + constipation from impaired motility. Neurologic complication?",
+    "q": "Long-standing DM + constipation from impaired motility. Complication?",
     "a": "Diabetic autonomic neuropathy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7057,7 +7057,7 @@ export default [
   {
     "id": "s2fmfast-0642",
     "category": "Risk Factor Bullets",
-    "q": "Diabetes + delayed gastric emptying, no obstruction. Diagnosis?",
+    "q": "DM + delayed gastric emptying, no obstruction. Dx?",
     "a": "Diabetic gastroparesis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7068,7 +7068,7 @@ export default [
   {
     "id": "s2fmfast-0643",
     "category": "Risk Factor Bullets",
-    "q": "A patient with exophthalmos and tachycardia has frequent loose stools. How can Graves-related hyperthyroidism account for this?",
+    "q": "Graves + frequent loose stools. Mechanism?",
     "a": "Increased gastrointestinal motility.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7079,7 +7079,7 @@ export default [
   {
     "id": "s2fmfast-0644",
     "category": "Risk Factor Bullets",
-    "q": "Heavy alcohol use + hypocalcemia refractory to calcium. Which other deficiency?",
+    "q": "Alcohol use + refractory hypocalcemia. Other deficiency?",
     "a": "Hypomagnesemia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7090,7 +7090,7 @@ export default [
   {
     "id": "s2fmfast-0645",
     "category": "Risk Factor Bullets",
-    "q": "A person starved for weeks develops an arrhythmia after refeeding. Which electrolyte shift is most characteristic?",
+    "q": "Arrhythmia after refeeding. Which electrolyte shift?",
     "a": "Hypophosphatemia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7101,7 +7101,7 @@ export default [
   {
     "id": "s2fmfast-0646",
     "category": "Risk Factor Bullets",
-    "q": "A painful thyroid and low radioactive iodine uptake. Which thyroiditis can follow a viral illness?",
+    "q": "Painful thyroid + low uptake after viral illness. Thyroiditis?",
     "a": "Subacute granulomatous (de Quervain) thyroiditis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7112,7 +7112,7 @@ export default [
   {
     "id": "s2fmfast-0647",
     "category": "Risk Factor Bullets",
-    "q": "Painless thyroid dysfunction after giving birth. What diagnosis explains the postpartum timing?",
+    "q": "Painless thyroid dysfunction after delivery. Dx?",
     "a": "Postpartum thyroiditis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7123,7 +7123,7 @@ export default [
   {
     "id": "s2fmfast-0648",
     "category": "Risk Factor Bullets",
-    "q": "Which mood stabilizer can cause hypothyroidism after a new medication regimen is started?",
+    "q": "New mood stabilizer + hypothyroidism. Which drug?",
     "a": "Lithium.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7134,7 +7134,7 @@ export default [
   {
     "id": "s2fmfast-0649",
     "category": "Risk Factor Bullets",
-    "q": "New drug + mouth ulcers. Which severe blood-count abnormality?",
+    "q": "New drug + mouth ulcers. Blood-count abnormality?",
     "a": "Agranulocytosis (severe neutropenia).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7145,7 +7145,7 @@ export default [
   {
     "id": "s2fmfast-0650",
     "category": "Risk Factor Bullets",
-    "q": "Ataxia, confusion, ophthalmoplegia, and confabulation. Which exposure causes the thiamine deficiency?",
+    "q": "Ataxia + confusion + ophthalmoplegia + confabulation. Exposure?",
     "a": "Chronic heavy alcohol use.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7156,7 +7156,7 @@ export default [
   {
     "id": "s2fmfast-0651",
     "category": "Risk Factor Bullets",
-    "q": "Neuropathy after gastrectomy. Loss of intrinsic factor can lead to deficiency of which vitamin?",
+    "q": "Gastrectomy + neuropathy. Loss of intrinsic factor causes which deficiency?",
     "a": "Vitamin B12.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7167,7 +7167,7 @@ export default [
   {
     "id": "s2fmfast-0652",
     "category": "Risk Factor Bullets",
-    "q": "Gastrectomy + neuropathy and acute confusion. Which vitamin deficiency is urgent?",
+    "q": "Gastrectomy + acute confusion. Urgent deficiency?",
     "a": "Thiamine (vitamin B1) deficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7178,7 +7178,7 @@ export default [
   {
     "id": "s2fmfast-0653",
     "category": "Risk Factor Bullets",
-    "q": "Unsupplemented vegan diet + macrocytosis and hypersegmented neutrophils. Deficiency?",
+    "q": "Vegan, unsupplemented + macrocytosis. Deficiency?",
     "a": "Vitamin B12 deficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7189,7 +7189,7 @@ export default [
   {
     "id": "s2fmfast-0654",
     "category": "Risk Factor Bullets",
-    "q": "Restless legs. Which correctable deficiency should be checked?",
+    "q": "Restless legs. Check which deficiency?",
     "a": "Iron deficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7200,7 +7200,7 @@ export default [
   {
     "id": "s2fmfast-0655",
     "category": "Risk Factor Bullets",
-    "q": "Ascites + fever and diffuse abdominal pain. Which underlying liver condition raises SBP risk?",
+    "q": "Ascites + fever + diffuse pain. Underlying condition?",
     "a": "Cirrhosis with portal hypertensive ascites.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7211,7 +7211,7 @@ export default [
   {
     "id": "s2fmfast-0656",
     "category": "Risk Factor Bullets",
-    "q": "Smoker with sudden dyspnea and tachycardia. Which recent contraceptive exposure raises PE risk?",
+    "q": "Smoker + sudden dyspnea. Which contraceptive exposure?",
     "a": "The estrogen-containing contraceptive.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7222,7 +7222,7 @@ export default [
   {
     "id": "s2fmfast-0657",
     "category": "Risk Factor Bullets",
-    "q": "A 55-year-old has severe hot flashes around menopause. Which symptom pattern makes menopausal hormone therapy a consideration?",
+    "q": "Severe hot flashes at menopause. When is MHT considered?",
     "a": "Bothersome vasomotor symptoms, if there are no contraindications.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7233,7 +7233,7 @@ export default [
   {
     "id": "s2fmfast-0658",
     "category": "Risk Factor Bullets",
-    "q": "A patient with an intact uterus continues systemic estrogen but stops the progestogen. What endometrial change may result?",
+    "q": "Intact uterus, estrogen without progestogen. Endometrial change?",
     "a": "Endometrial hyperplasia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7244,7 +7244,7 @@ export default [
   {
     "id": "s2fmfast-0659",
     "category": "Risk Factor Bullets",
-    "q": "New breast lesion after hormone therapy. What determines whether to biopsy?",
+    "q": "New breast lesion on hormone therapy. What determines biopsy?",
     "a": "Suspicious exam or imaging. Simple cysts usually don’t need biopsy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7255,7 +7255,7 @@ export default [
   {
     "id": "s2fmfast-0660",
     "category": "Risk Factor Bullets",
-    "q": "Obesity, years of irregular cycles, new heavy bleeding. Which ovulatory pattern raises endometrial cancer risk?",
+    "q": "Obesity + irregular cycles + heavy bleeding. Ovulatory pattern?",
     "a": "Chronic anovulation with prolonged unopposed estrogen exposure.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7266,7 +7266,7 @@ export default [
   {
     "id": "s2fmfast-0661",
     "category": "Risk Factor Bullets",
-    "q": "Which prior surgery removes the risk of tamoxifen-related endometrial cancer by removing the organ at risk?",
+    "q": "Which prior surgery removes tamoxifen endometrial risk?",
     "a": "Hysterectomy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7277,7 +7277,7 @@ export default [
   {
     "id": "s2fmfast-0662",
     "category": "Risk Factor Bullets",
-    "q": "How does use of combined oral contraceptives affect lifetime ovarian cancer risk?",
+    "q": "Combined oral contraceptives. Ovarian cancer risk?",
     "a": "Lower risk. Family history alone doesn’t require starting contraception.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7288,7 +7288,7 @@ export default [
   {
     "id": "s2fmfast-0663",
     "category": "Risk Factor Bullets",
-    "q": "A patient at 35 weeks has painful vaginal bleeding and uterine contractions after cocaine use. Which placental complication fits?",
+    "q": "35 weeks + painful bleeding + contractions after cocaine. Dx?",
     "a": "Placental abruption.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7299,7 +7299,7 @@ export default [
   {
     "id": "s2fmfast-0664",
     "category": "Risk Factor Bullets",
-    "q": "A patient at 35 weeks develops painless vaginal bleeding. Which placental location disorder should be suspected?",
+    "q": "35 weeks + painless vaginal bleeding. Dx?",
     "a": "Placenta previa.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7310,7 +7310,7 @@ export default [
   {
     "id": "s2fmfast-0665",
     "category": "Risk Factor Bullets",
-    "q": "Postpartum bleeding, placenta abnormally adherent to myometrium. Diagnosis?",
+    "q": "Postpartum bleeding, placenta adherent to myometrium. Dx?",
     "a": "Placenta accreta spectrum.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7321,7 +7321,7 @@ export default [
   {
     "id": "s2fmfast-0666",
     "category": "Risk Factor Bullets",
-    "q": "Fetal shoulder stuck behind the pubic symphysis. Which fetal size finding raises risk?",
+    "q": "Shoulder dystocia. Which fetal size finding raises risk?",
     "a": "Fetal macrosomia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7332,7 +7332,7 @@ export default [
   {
     "id": "s2fmfast-0667",
     "category": "Risk Factor Bullets",
-    "q": "After a difficult delivery complicated by shoulder dystocia, the mother has persistent vaginal bleeding. Which traumatic cause?",
+    "q": "Bleeding after delivery with shoulder dystocia. Traumatic cause?",
     "a": "Vaginal laceration.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7343,7 +7343,7 @@ export default [
   {
     "id": "s2fmfast-0668",
     "category": "Risk Factor Bullets",
-    "q": "Persistent amenorrhea after dilation and curettage for a miscarriage. What scarring complication does this suggest?",
+    "q": "Amenorrhea after D&C for miscarriage. Complication?",
     "a": "Intrauterine adhesions (Asherman syndrome).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7354,7 +7354,7 @@ export default [
   {
     "id": "s2fmfast-0669",
     "category": "Risk Factor Bullets",
-    "q": "Pyelonephritis in late pregnancy. What urinary tract change predisposes?",
+    "q": "Pyelonephritis in late pregnancy. Predisposing change?",
     "a": "Ureteral dilation and urinary stasis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7365,7 +7365,7 @@ export default [
   {
     "id": "s2fmfast-0670",
     "category": "Risk Factor Bullets",
-    "q": "Symptomatic gallstones during pregnancy. How does progesterone contribute to biliary stasis?",
+    "q": "Gallstones in pregnancy. Progesterone mechanism?",
     "a": "It reduces gallbladder contractility.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7376,7 +7376,7 @@ export default [
   {
     "id": "s2fmfast-0671",
     "category": "Risk Factor Bullets",
-    "q": "Infant with blood in stool after switching to formula. Which dietary antigen?",
+    "q": "Blood in stool after formula switch. Antigen?",
     "a": "Cow's milk protein.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7387,7 +7387,7 @@ export default [
   {
     "id": "s2fmfast-0672",
     "category": "Risk Factor Bullets",
-    "q": "A toddler with iron deficiency anemia drinks large amounts of cow's milk. Which diet habit is a risk factor for iron deficiency?",
+    "q": "Toddler + iron deficiency + heavy cow's milk. Risk habit?",
     "a": "Excess cow's milk intake, which can displace iron-rich foods.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7398,7 +7398,7 @@ export default [
   {
     "id": "s2fmfast-0673",
     "category": "Risk Factor Bullets",
-    "q": "Toddler with episodic crying, vomiting, bloody stools. Diagnosis?",
+    "q": "Toddler + episodic crying + vomiting + bloody stools. Dx?",
     "a": "Intussusception.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7409,7 +7409,7 @@ export default [
   {
     "id": "s2fmfast-0674",
     "category": "Risk Factor Bullets",
-    "q": "Aortic stenosis + painless GI bleeding. Which bowel vascular lesion?",
+    "q": "Aortic stenosis + painless GI bleeding. Vascular lesion?",
     "a": "Angiodysplasia, as in Heyde syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7420,7 +7420,7 @@ export default [
   {
     "id": "s2fmfast-0675",
     "category": "Risk Factor Bullets",
-    "q": "Recurrent miscarriages and a false-positive VDRL. Which acquired thrombophilia can unify these findings?",
+    "q": "Recurrent miscarriages + false-positive VDRL. Thrombophilia?",
     "a": "Antiphospholipid syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7431,7 +7431,7 @@ export default [
   {
     "id": "s2fmfast-0676",
     "category": "Risk Factor Bullets",
-    "q": "A fetus has growth restriction. What placental mechanism can explain this in a pregnancy affected by chronic hypertension or smoking?",
+    "q": "Fetal growth restriction + chronic HTN or smoking. Placental mechanism?",
     "a": "Uteroplacental insufficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7442,7 +7442,7 @@ export default [
   {
     "id": "s2fmfast-0677",
     "category": "Risk Factor Bullets",
-    "q": "A patient using topical tretinoin develops facial irritation after sun exposure. What behavior helps reduce this adverse effect?",
+    "q": "Facial irritation on tretinoin after sun. Preventive behavior?",
     "a": "Limit sun exposure and use sun protection.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7453,7 +7453,7 @@ export default [
   {
     "id": "s2fmfast-0678",
     "category": "Risk Factor Bullets",
-    "q": "Which medication exposure during pregnancy is associated with Ebstein anomaly in the newborn?",
+    "q": "Which pregnancy exposure is linked to Ebstein anomaly?",
     "a": "Lithium.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7464,7 +7464,7 @@ export default [
   {
     "id": "s2fmfast-0679",
     "category": "Risk Factor Bullets",
-    "q": "Which antiseizure medication taken during pregnancy is particularly associated with neural tube defects such as spina bifida?",
+    "q": "Which antiseizure drug in pregnancy is linked to spina bifida?",
     "a": "Valproate.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7475,7 +7475,7 @@ export default [
   {
     "id": "s2fmfast-0680",
     "category": "Risk Factor Bullets",
-    "q": "An initial maternal serum AFP screen is abnormal. What common, correctable interpretation error should be checked first?",
+    "q": "Abnormal maternal serum AFP. Check what first?",
     "a": "Incorrect gestational dating.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7486,7 +7486,7 @@ export default [
   {
     "id": "s2fmfast-0681",
     "category": "Risk Factor Bullets",
-    "q": "Maternal serum AFP is high despite confirmed gestational dates. Which class of fetal malformation should be evaluated?",
+    "q": "High AFP with confirmed dates. Which malformation class?",
     "a": "Open neural tube defects, such as spina bifida or anencephaly.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7497,7 +7497,7 @@ export default [
   {
     "id": "s2fmfast-0682",
     "category": "Risk Factor Bullets",
-    "q": "A prenatal screen shows low AFP and estriol with elevated hCG and inhibin A. Which aneuploidy is suggested?",
+    "q": "Low AFP + low estriol + high hCG + high inhibin A. Aneuploidy?",
     "a": "Trisomy 21 (Down syndrome).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7508,7 +7508,7 @@ export default [
   {
     "id": "s2fmfast-0683",
     "category": "Risk Factor Bullets",
-    "q": "Which chromosomal condition is associated with neonatal duodenal atresia and Hirschsprung disease?",
+    "q": "Duodenal atresia + Hirschsprung. Which chromosomal condition?",
     "a": "Trisomy 21 (Down syndrome).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7519,7 +7519,7 @@ export default [
   {
     "id": "s2fmfast-0684",
     "category": "Risk Factor Bullets",
-    "q": "Child with smooth philtrum and fetal alcohol syndrome. Which prenatal exposure?",
+    "q": "Smooth philtrum + fetal alcohol syndrome. Exposure?",
     "a": "Alcohol exposure during pregnancy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7530,7 +7530,7 @@ export default [
   {
     "id": "s2fmfast-0685",
     "category": "Risk Factor Bullets",
-    "q": "Cystic fibrosis + peripheral neuropathy. Which fat-soluble vitamin deficiency?",
+    "q": "CF + peripheral neuropathy. Vitamin deficiency?",
     "a": "Vitamin E deficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7541,7 +7541,7 @@ export default [
   {
     "id": "s2fmfast-0686",
     "category": "Risk Factor Bullets",
-    "q": "Child with chronic diarrhea and iron deficiency anemia. Which malabsorptive disorder?",
+    "q": "Child + chronic diarrhea + iron deficiency. Malabsorptive disorder?",
     "a": "Celiac disease.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7552,7 +7552,7 @@ export default [
   {
     "id": "s2fmfast-0687",
     "category": "Risk Factor Bullets",
-    "q": "A child develops diarrhea after dairy meals soon after gastroenteritis. What transient enzyme deficiency explains the symptoms?",
+    "q": "Diarrhea after dairy following gastroenteritis. Enzyme deficiency?",
     "a": "Lactase deficiency.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7563,7 +7563,7 @@ export default [
   {
     "id": "s2fmfast-0688",
     "category": "Risk Factor Bullets",
-    "q": "Scarred kidney + tubular atrophy after recurrent UTIs. Which urinary tract risk factor?",
+    "q": "Scarred kidney after recurrent UTIs. Risk factor?",
     "a": "Vesicoureteral reflux.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7574,7 +7574,7 @@ export default [
   {
     "id": "s2fmfast-0689",
     "category": "Risk Factor Bullets",
-    "q": "Child with edema, ascites, and heavy proteinuria. Most likely glomerular diagnosis?",
+    "q": "Child + edema + ascites + heavy proteinuria. Dx?",
     "a": "Minimal change disease.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7585,7 +7585,7 @@ export default [
   {
     "id": "s2fmfast-0690",
     "category": "Risk Factor Bullets",
-    "q": "A patient with sickle cell disease develops nephrotic-range proteinuria. What glomerular lesion is associated with sickle cell nephropathy?",
+    "q": "Sickle cell + nephrotic-range proteinuria. Glomerular lesion?",
     "a": "Focal segmental glomerulosclerosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7596,7 +7596,7 @@ export default [
   {
     "id": "s2fmfast-0691",
     "category": "Risk Factor Bullets",
-    "q": "A patient with sickle cell disease has hematuria from ischemic injury to the renal medulla. What lesion should be considered?",
+    "q": "Sickle cell + hematuria from medullary ischemia. Lesion?",
     "a": "Renal papillary necrosis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7607,7 +7607,7 @@ export default [
   {
     "id": "s2fmfast-0692",
     "category": "Risk Factor Bullets",
-    "q": "Nafcillin + rash, AKI, and urinary white cells. Diagnosis?",
+    "q": "Nafcillin + rash + AKI + urinary WBCs. Dx?",
     "a": "Acute interstitial nephritis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7618,7 +7618,7 @@ export default [
   {
     "id": "s2fmfast-0693",
     "category": "Risk Factor Bullets",
-    "q": "A patient receiving gentamicin develops oliguric acute kidney injury. Which drug-related renal injury is typical?",
+    "q": "Gentamicin + oliguric AKI. Renal injury?",
     "a": "Acute tubular injury (acute tubular necrosis).",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7629,7 +7629,7 @@ export default [
   {
     "id": "s2fmfast-0694",
     "category": "Risk Factor Bullets",
-    "q": "RA treated with gold salts + new proteinuria. Which glomerular lesion?",
+    "q": "Gold salts + new proteinuria. Glomerular lesion?",
     "a": "Membranous nephropathy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7640,7 +7640,7 @@ export default [
   {
     "id": "s2fmfast-0695",
     "category": "Risk Factor Bullets",
-    "q": "A patient with chronic hepatitis B develops nephrotic syndrome. Which glomerular lesion is classically associated?",
+    "q": "Chronic hepatitis B + nephrotic syndrome. Lesion?",
     "a": "Membranous nephropathy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7651,7 +7651,7 @@ export default [
   {
     "id": "s2fmfast-0696",
     "category": "Risk Factor Bullets",
-    "q": "Hepatitis C + nephritic syndrome and cryoglobulinemia. Which glomerular pattern?",
+    "q": "Hepatitis C + nephritic syndrome + cryoglobulinemia. Pattern?",
     "a": "Membranoproliferative glomerulonephritis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7662,7 +7662,7 @@ export default [
   {
     "id": "s2fmfast-0697",
     "category": "Risk Factor Bullets",
-    "q": "A medium-vessel vasculitis causes fibrinoid necrosis and beaded arteries. Which viral infection is linked to polyarteritis nodosa?",
+    "q": "Polyarteritis nodosa. Linked viral infection?",
     "a": "Hepatitis B.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7673,7 +7673,7 @@ export default [
   {
     "id": "s2fmfast-0698",
     "category": "Risk Factor Bullets",
-    "q": "A patient with SLE develops hematuria from active proliferative lupus nephritis. Which widespread glomerular pattern is classically tested?",
+    "q": "Active proliferative lupus nephritis. Glomerular pattern?",
     "a": "Diffuse proliferative (class IV) lupus nephritis. Biopsy establishes the class.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7684,7 +7684,7 @@ export default [
   {
     "id": "s2fmfast-0699",
     "category": "Risk Factor Bullets",
-    "q": "A 12-year-old develops hematuria one to three days after a sore throat. What diagnosis fits this closely timed onset?",
+    "q": "Hematuria 1-3 days after sore throat. Dx?",
     "a": "IgA nephropathy.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7695,7 +7695,7 @@ export default [
   {
     "id": "s2fmfast-0700",
     "category": "Risk Factor Bullets",
-    "q": "A 12-year-old develops hematuria one to three weeks after a streptococcal sore throat. What diagnosis fits this delayed onset?",
+    "q": "Hematuria 1-3 weeks after strep throat. Dx?",
     "a": "Poststreptococcal glomerulonephritis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7706,7 +7706,7 @@ export default [
   {
     "id": "s2fmfast-0701",
     "category": "Risk Factor Bullets",
-    "q": "Flank pain, hematuria, hypercalcemia, and erythrocytosis. What malignancy can produce this paraneoplastic pattern?",
+    "q": "Flank pain + hematuria + hypercalcemia + erythrocytosis. Malignancy?",
     "a": "Renal cell carcinoma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7717,7 +7717,7 @@ export default [
   {
     "id": "s2fmfast-0702",
     "category": "Risk Factor Bullets",
-    "q": "A 50-year-old smoker develops hematuria. Which bladder malignancy is strongly associated with tobacco use?",
+    "q": "50M smoker + hematuria. Bladder malignancy?",
     "a": "Urothelial carcinoma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7728,7 +7728,7 @@ export default [
   {
     "id": "s2fmfast-0703",
     "category": "Risk Factor Bullets",
-    "q": "Hematuria after freshwater exposure in Africa. Which parasite can cause chronic bladder disease and increase squamous carcinoma risk?",
+    "q": "Hematuria after freshwater exposure in Africa. Parasite?",
     "a": "Schistosoma haematobium.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7739,7 +7739,7 @@ export default [
   {
     "id": "s2fmfast-0704",
     "category": "Risk Factor Bullets",
-    "q": "A traveler has hemolysis with confirmed malaria. Which dangerous blood glucose abnormality can occur in severe infection?",
+    "q": "Severe malaria. Dangerous glucose abnormality?",
     "a": "Hypoglycemia.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7750,7 +7750,7 @@ export default [
   {
     "id": "s2fmfast-0705",
     "category": "Risk Factor Bullets",
-    "q": "Barefoot child with eosinophilia and microcytic anemia. Which parasites?",
+    "q": "Barefoot child + eosinophilia + microcytic anemia. Parasites?",
     "a": "Hookworms.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7761,7 +7761,7 @@ export default [
   {
     "id": "s2fmfast-0706",
     "category": "Risk Factor Bullets",
-    "q": "Weight loss, hyponatremia, and inappropriately concentrated urine from SIADH. Which lung cancer should be considered?",
+    "q": "Weight loss + hyponatremia + SIADH. Lung cancer?",
     "a": "Small cell lung cancer.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7772,7 +7772,7 @@ export default [
   {
     "id": "s2fmfast-0707",
     "category": "Risk Factor Bullets",
-    "q": "A patient with lung cancer has PTH-related peptide-mediated hypercalcemia. Which histologic subtype is classically associated?",
+    "q": "Lung cancer + PTHrP hypercalcemia. Subtype?",
     "a": "Squamous cell carcinoma of the lung.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7783,7 +7783,7 @@ export default [
   {
     "id": "s2fmfast-0708",
     "category": "Risk Factor Bullets",
-    "q": "A patient with lung cancer has proximal weakness that improves with repeated effort. Which paraneoplastic neuromuscular disorder fits?",
+    "q": "Lung cancer + weakness improving with effort. Disorder?",
     "a": "Lambert-Eaton myasthenic syndrome.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7794,7 +7794,7 @@ export default [
   {
     "id": "s2fmfast-0709",
     "category": "Risk Factor Bullets",
-    "q": "Lung cancer + progressive ataxia, no brain metastasis. Which paraneoplastic syndrome?",
+    "q": "Lung cancer + progressive ataxia, no metastasis. Syndrome?",
     "a": "Paraneoplastic cerebellar degeneration, classically associated with small cell lung cancer.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7805,7 +7805,7 @@ export default [
   {
     "id": "s2fmfast-0710",
     "category": "Risk Factor Bullets",
-    "q": "Diplopia, dysphagia, and eyelid ptosis that worsen with use over the day. What neuromuscular junction disorder fits?",
+    "q": "Diplopia + dysphagia + ptosis worsening with use. Dx?",
     "a": "Myasthenia gravis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7816,7 +7816,7 @@ export default [
   {
     "id": "s2fmfast-0711",
     "category": "Risk Factor Bullets",
-    "q": "Ovarian mass + violaceous eyelids, knuckle papules, proximal weakness. Diagnosis?",
+    "q": "Ovarian mass + violaceous eyelids + proximal weakness. Dx?",
     "a": "Dermatomyositis.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7827,7 +7827,7 @@ export default [
   {
     "id": "s2fmfast-0712",
     "category": "Risk Factor Bullets",
-    "q": "Back pain, nephrotic syndrome, and suspected cardiac infiltration. Which plasma cell malignancy can underlie systemic AL amyloidosis?",
+    "q": "Back pain + nephrotic syndrome + cardiac infiltration. Malignancy?",
     "a": "Multiple myeloma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
@@ -7838,7 +7838,7 @@ export default [
   {
     "id": "s2fmfast-0713",
     "category": "Risk Factor Bullets",
-    "q": "A child treated for hereditary retinoblastoma has an increased future risk of which primary bone malignancy?",
+    "q": "Treated retinoblastoma. Future bone malignancy risk?",
     "a": "Osteosarcoma.",
     "source": {
       "title": "Mehlman HY Family Medicine",
