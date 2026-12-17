@@ -63,18 +63,6 @@
     </div>
     <div id="formStatus"></div>
   </div>
-  <div class="card">
-    <h2 id="uploadTitle">Or load a form from files</h2>
-    <label class="fld">Questions PDF (required)</label>
-    <input type="file" id="qFile" accept="application/pdf">
-    <label class="fld">Answer + explanations PDF (optional, needed for score and review)</label>
-    <input type="file" id="aFile" accept="application/pdf">
-    <div class="row" style="margin-top:10px">
-      <button class="btn" id="loadBtn">Save to this device</button>
-      <span class="muted" id="loadMsg"></span>
-    </div>
-    <p class="fineprint">Answer key and explanations are read on this device only after you submit the whole test.</p>
-  </div>
 </div>
 
 <!-- ============ EXAM ============ -->
@@ -247,8 +235,10 @@
     <div id="scoreBox"></div>
     <div class="row" style="margin-top:10px">
       <button class="btn" id="reviewBtn">Review questions</button>
+      <button class="btn secondary hidden" id="exportAttemptBtn">Download attempt PDF</button>
       <button class="btn secondary" id="homeBtn2">Exam home</button>
     </div>
+    <p class="fineprint hidden" id="exportAttemptStatus" role="status" aria-live="polite"></p>
     <p class="fineprint" id="scoreFineprint">Raw percent correct on this practice form. Not an official NBME score and not a predicted scaled score.</p>
   </div>
 </div>
@@ -313,6 +303,6 @@
 
 <script src="./labs.js"></script>
 <script src="./form-config.js"></script>
-<script type="module" src="./test.js?v=20261213-7"></script>
+<script type="module" src="./test.js?v=20261217-1"></script>
 </body>
 </html>

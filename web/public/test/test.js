@@ -486,7 +486,7 @@ function renderForms() {
   const list = $('formList');
   list.innerHTML = '';
   if (!rot.forms.length) {
-    list.innerHTML = `<p class="muted">No forms hosted for ${rot.name} yet. Drop questions.pdf and answers.pdf into <code>test/forms/</code> and add an entry to <code>forms.json</code>.</p>`;
+    list.innerHTML = `<p class="muted">No forms available for ${rot.name} yet.</p>`;
     $('formStatus').innerHTML = '';
     return;
   }
@@ -617,13 +617,7 @@ async function loadForm(f, { results = false } = {}) {
 function homeView() {
   show('home');
   applyTheme();
-  if ((qDoc || QJ) && CFG) {
-    $('uploadTitle').textContent = 'Replace the stored form';
-    renderPicker();
-  } else {
-    $('uploadTitle').textContent = 'Or load a form from files';
-    renderPicker();
-  }
+  renderPicker();
 }
 
 function showOverview() {
@@ -1312,10 +1306,69 @@ async function scoreNow() {
   save();
 }
 
+let exportingAttempt = null;
+function updateAttemptExport() {
+  const button = $('exportAttemptBtn');
+  if (!button) return;
+  button.classList.toggle('hidden', !(S.status === 'finished' && CFG?.structured && QJ));
+  button.disabled = exportingAttempt !== null;
+  button.textContent = exportingAttempt === S ? 'Preparing PDF…' : 'Download attempt PDF';
+}
+
+async function exportAttempt() {
+  if (exportingAttempt || S.status !== 'finished' || !CFG?.structured || !QJ) return;
+  const completed = S, config = CFG, questionData = QJ;
+  const status = $('exportAttemptStatus');
+  const update = message => {
+    status.textContent = message;
+    status.classList.toggle('hidden', !message);
+  };
+  exportingAttempt = completed;
+  updateAttemptExport();
+  update('Preparing the questions, answers and figures…');
+  try {
+    const key = await ensureKey();
+    if (S !== completed || CFG !== config) return;
+    if (!key || AJdir !== completed.dir || !AJ) {
+      update('The answer key could not load. Check your connection and try downloading again.');
+      return;
+    }
+    const answers = AJ.answers;
+    const { makeAttemptPdf } = await import('./attempt-export.js');
+    const rotation = CATALOG.rotations.find(r => r.forms.some(f => f.dir === completed.dir));
+    const form = rotation?.forms.find(f => f.dir === completed.dir);
+    const title = form?.label || (rotation && form ? `${rotation.name} Form ${form.n}` : config.name || questionData.title || 'Practice exam');
+    const { blob, submittedDay } = await makeAttemptPdf({
+      title, attempt: completed, items: questionData.items, answers,
+      directory: config.structured, unofficial: !!config.independent_answer_count,
+    });
+    if (S !== completed || CFG !== config) return;
+    const filename = ['validmed', completed.dir, submittedDay].filter(Boolean).join('-') + '.pdf';
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = filename;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+    update('PDF ready. Attach it in Claude to review your attempt.');
+  } catch (error) {
+    console.warn('Attempt PDF export could not finish', error);
+    if (S === completed && CFG === config) update('Could not make the complete PDF. Check your connection and try again.');
+  } finally {
+    exportingAttempt = null;
+    updateAttemptExport();
+  }
+}
+$('exportAttemptBtn')?.addEventListener('click', exportAttempt);
+
 async function doneView() {
   show('done');
   applyTheme();
   const submitted = S;
+  if (exportingAttempt !== S) $('exportAttemptStatus')?.classList.add('hidden');
+  updateAttemptExport();
   const sb = $('scoreBox');
   if (!S.score) {
     sb.textContent = 'Loading your score… Your submitted answers are saved on this device.';
@@ -1512,20 +1565,6 @@ document.addEventListener('keydown', e => {
     }
   }
 });
-
-// ---------- manual file import ----------
-$('loadBtn').onclick = async () => {
-  const qf = $('qFile').files[0], af = $('aFile').files[0];
-  if (!qf) { $('loadMsg').textContent = 'Pick the questions PDF first.'; return; }
-  $('loadMsg').textContent = 'Saving...';
-  await idbSet('qpdf', qf);
-  if (af) await idbSet('apdf', af);
-  await idbSet('key', null); await idbSet('amap', null);
-  S = blankSession(); save();
-  await openDocs();
-  $('loadMsg').textContent = 'Saved on this device.';
-  homeView();
-};
 
 window.addEventListener('beforeunload', () => { try { save(); } catch {} });
 
