@@ -266,6 +266,7 @@ export default function Questions() {
   const [swiping, setSwiping] = useState(false);
   const [flags, setFlags] = useState(loadFlags);
   const [flagFlash, setFlagFlash] = useState(null);
+  const cardRef = useRef(null);
   const touchRef = useRef({ startX: 0, startY: 0, locked: false });
 
 
@@ -443,7 +444,9 @@ export default function Questions() {
       if (el && el.closest && el.closest("button, a, input, textarea, select, label, .q-topline, .q-actionbar, .q-sheet, .q-sheet-backdrop")) return;
       const t = e.touches[0];
       const fromEdge = t.clientX < EDGE_DEAD_ZONE || t.clientX > window.innerWidth - EDGE_DEAD_ZONE;
-      touchRef.current = { startX: t.clientX, startY: t.clientY, locked: fromEdge, horizontal: false, samples: [{ x: t.clientX, t: Date.now() }], ySamples: [{ y: t.clientY, t: Date.now() }] };
+      const card = cardRef.current;
+      const atCardBottom = card && card.scrollTop + card.clientHeight >= card.scrollHeight - 2;
+      touchRef.current = { startX: t.clientX, startY: t.clientY, locked: fromEdge, atCardBottom, horizontal: false, samples: [{ x: t.clientX, t: Date.now() }], ySamples: [{ y: t.clientY, t: Date.now() }] };
       setSwiping(false);
       setSwipeX(0);
     };
@@ -465,15 +468,11 @@ export default function Questions() {
       ref.ySamples.push({ y: t.clientY, t: Date.now() });
       if (ref.ySamples.length > 12) ref.ySamples.shift();
       if (!ref.horizontal) {
-        // Upward swipe flags when the page can't scroll any further down.
-        // Works before or after the reveal. Mid-scroll, an upward swipe keeps
-        // scrolling (the browser owns it).
-        if (dy < 0) {
-          const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 8;
-          if (atBottom) {
-            if (e.cancelable) e.preventDefault();
-            ref.flagCandidate = true;
-          }
+        // An upward swipe can flag only if it started at the end of the
+        // card. A swipe that starts before the end stays native scrolling.
+        if (dy < 0 && ref.atCardBottom) {
+          if (e.cancelable) e.preventDefault();
+          ref.flagCandidate = true;
         }
         return;
       }
@@ -922,7 +921,7 @@ export default function Questions() {
   if (!q) return null;
 
   return (
-    <div className="q-container">
+    <div className="q-container q-study">
       {/* One control: what you are studying, tap to change */}
       <div className="q-topline">
         <button className="q-context" onClick={openSheet}>
@@ -951,6 +950,11 @@ export default function Questions() {
 
       {/* Card */}
       <div
+        key={`${bank}:${current}:${q.id}`}
+        ref={cardRef}
+        role="region"
+        aria-label="Flashcard"
+        tabIndex={0}
         className={`q-card ${swiping && swipeX > SWIPE_THRESHOLD ? "q-card-right" : ""} ${swiping && swipeX < -SWIPE_THRESHOLD ? "q-card-left" : ""}`}
         onClick={() => !revealed && !swiping && setRevealed(true)}
         style={swiping ? { transform: `translateX(${swipeX * 0.4}px) rotate(${swipeX * 0.02}deg)`, transition: "none" } : {}}
