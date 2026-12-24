@@ -2,11 +2,15 @@
   "rewrites": [
     {
       "source": "/chet",
-      "destination": "/chet/index.html"
+      "destination": "/api/chet"
     },
     {
       "source": "/chet/",
-      "destination": "/chet/index.html"
+      "destination": "/api/chet"
+    },
+    {
+      "source": "/chet/index.html",
+      "destination": "/api/chet"
     },
     {
       "source": "/rotations",

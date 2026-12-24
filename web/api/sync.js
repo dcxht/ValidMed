@@ -1,5 +1,7 @@
+import { authenticated, privateHeaders, sameOrigin } from '../server/chet-session.js';
+
 // Server-side memory for personal copies (/c, /jai, ...), keyed by link name.
-// No accounts, no login: the link IS the slot. Free Upstash Redis via Vercel
+// Legacy public card slots remain unchanged; the personal hub requires an owner session. Free Upstash Redis via Vercel
 // Marketplace injects KV_REST_API_URL / KV_REST_API_TOKEN when connected.
 const URL = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
 const TOKEN = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
@@ -34,13 +36,19 @@ export default async function handler(req, res) {
     res.status(503).json({ error: "storage not connected" });
     return;
   }
-  const name = (req.query.name || "").toLowerCase();
+  const rawName = req.query.name;
+  const name = typeof rawName === "string" ? rawName.toLowerCase() : "";
   if (!NAME_RE.test(name)) {
     res.status(400).json({ error: "bad name" });
     return;
   }
   const k = `vm:${name}`;
   try {
+    if (name === "chethub") {
+      privateHeaders(res);
+      if (!(await authenticated(req))) return res.status(401).json({ error: "sign in required" });
+      if (req.method === "POST" && !sameOrigin(req)) return res.status(403).json({ error: "origin" });
+    }
     if (req.method === "GET") {
       const { result } = await redis(["get", k]);
       res.status(200).json({ state: result ? JSON.parse(result) : null });
@@ -56,7 +64,8 @@ export default async function handler(req, res) {
       const { state } = JSON.parse(body);
       // Every chethub POST goes through the atomic merge (an omitted shelf log
       // carries the cloud copy forward, never wipes it). Other slots: plain SET.
-      if (name === "chethub" && state && typeof state === "object") {
+      if (name === "chethub") {
+        if (!state || typeof state !== "object" || Array.isArray(state)) return res.status(400).json({ error: "invalid hub state" });
         // one retry for transient REST hiccups, then fail closed: no write, no
         // non-atomic fallback. The client keeps its local copy and retries.
         for (let attempt = 0; attempt < 2; attempt++) {
